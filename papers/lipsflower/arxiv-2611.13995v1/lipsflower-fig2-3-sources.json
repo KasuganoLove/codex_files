@@ -1,0 +1,37 @@
+{
+  "title": "Lipschitz-Controlled Flow Matching for Robust Image Restoration",
+  "authors": [
+    "Sedjro Salomon Hotegni",
+    "Konstantin Sonntag",
+    "Paul-Christian Bürkner",
+    "Sebastian Peitz"
+  ],
+  "paper": "https://arxiv.org/abs/2611.13995v1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "assets": [
+    {
+      "figure": 2,
+      "asset": "lf-fig2-official-raster.png",
+      "source_asset": "https://arxiv.org/html/2611.13995v1/flow_formulations.svg",
+      "source_location": "https://arxiv.org/html/2611.13995v1#S3.F2",
+      "width": 1500,
+      "height": 804,
+      "sha256": "0c2f244e655dd4a9ef39d36ac42569249a67fb44bd9e09a30966ec536d54b0ff",
+      "bytes": 159152,
+      "git_blob_sha": "f0f0209d2d913292be567f0bf17264e2efcccce1",
+      "change": "Rasterized from the official SVG onto a white background. Labels, layout and colors preserved."
+    },
+    {
+      "figure": 3,
+      "asset": "lf-fig3-official-raster.png",
+      "source_asset": "https://arxiv.org/html/2611.13995v1/gain_regularization.svg",
+      "source_location": "https://arxiv.org/html/2611.13995v1#S5.F3",
+      "width": 1800,
+      "height": 755,
+      "sha256": "eff73c2a3b21e24b816a8526ad3dc1238be6ece12dadd6029b61a591aa13abb8",
+      "bytes": 228723,
+      "git_blob_sha": "cc2114b495a9d06d82b2bbfd616b92d2d0aca0e9",
+      "change": "Rasterized from the official SVG onto a white background. Labels, layout and colors preserved."
+    }
+  ]
+}
