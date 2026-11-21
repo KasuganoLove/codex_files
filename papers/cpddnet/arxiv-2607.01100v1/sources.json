@@ -1,0 +1,9 @@
+{
+  "paper": "https://arxiv.org/abs/2607.01100v1",
+  "asset": "gate-fusion-synthetic-teaching.png",
+  "asset_kind": "original synthetic teaching plot",
+  "note": "Shows 0.60 + 0.20 GELU(g) over a synthetic scalar input and constant 0.60 baseline. Not a figure from the paper, experimental data, or model output.",
+  "width": 1275,
+  "height": 570,
+  "sha256": "b1c8dcc8202c1b16e9d88a5a0b2e659240d9433f7f75859ea3f973b4ce8ec314"
+}
