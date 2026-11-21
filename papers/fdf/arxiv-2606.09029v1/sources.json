@@ -1,0 +1,45 @@
+{
+  "work": "Frequency Decoupled Framework for Screen Content Image Super-Resolution",
+  "authors": [
+    "Xufei Wang",
+    "Qicheng Zhang",
+    "Qi Wu",
+    "Ziyang Gu",
+    "Shizhuang Weng"
+  ],
+  "version": "arXiv:2606.09029v1 (2026-06-08)",
+  "paper": "https://arxiv.org/abs/2606.09029v1",
+  "pdf": "https://arxiv.org/pdf/2606.09029v1",
+  "arxiv_html": "https://arxiv.org/html/2606.09029v1",
+  "source_archive": "https://arxiv.org/src/2606.09029v1",
+  "source_archive_sha256": "d5032cdac111cf089dde4eacecacecd7e654e33e0c47fa646bd9571dcc9bd048",
+  "license": "CC BY-NC-ND 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "credit": "Original, unmodified author PNGs from the arXiv source package, provided here for noncommercial educational commentary. No endorsement implied. Asset filenames describe figure numbers; contents are byte-identical.",
+  "figures": [
+    {
+      "filename": "fig-4-acm.png",
+      "tar_member": "tex/figure/image/ACM.png",
+      "bytes": 85342,
+      "width": 1047,
+      "height": 1026,
+      "sha256": "4b0aaa3599cc551a7912b5559b1f23399f70f90302ddd601b5cc228dc082cad1"
+    },
+    {
+      "filename": "fig-5-pcsa.png",
+      "tar_member": "tex/figure/image/PCSA.png",
+      "bytes": 120809,
+      "width": 1694,
+      "height": 891,
+      "sha256": "c3cdf1e1f9e81b0d1acd16cfdaed1f6eab3ecad9d13086039e82648fd8929383"
+    },
+    {
+      "filename": "fig-6-oaif-net.png",
+      "tar_member": "tex/figure/image/PEIF-Net.png",
+      "bytes": 134652,
+      "width": 893,
+      "height": 604,
+      "sha256": "db783245fc1d416460edfc677453e28987da52cc581f7f7c792ef2d1c49285ff"
+    }
+  ]
+}
