@@ -1,0 +1,64 @@
+{
+  "author": "Samuel Hurault",
+  "paper": "Convergent Plug-and-Play Image Restoration with Annealed Noise Levels",
+  "source": "https://arxiv.org/abs/2609.32393v2",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "description": "Original curves for Figs. 2\u20136 rasterized from author SVG assets to PNG for browser compatibility. No changes to axes, labels, data or colours.",
+  "assets": [
+    {
+      "name": "curves_ffhq_hole32.png",
+      "figure": "2",
+      "original": "https://arxiv.org/html/2609.32393v2/curves_ffhq_hole32.svg",
+      "original_sha256": "537a85075894d4103579617c2016da721339c64e4c3f0a56730f7c39aedd757b",
+      "sha256": "720ea52c1bb7e055167c348e9c396ef1c040e52fedb438da74e6470d3ccfe56d",
+      "git_blob": "a5b04cfb657039c5dec17143d383e0efbd6a3b80",
+      "bytes": 139935,
+      "width": 1480,
+      "height": 426
+    },
+    {
+      "name": "curves_ffhq_demosaic.png",
+      "figure": "3",
+      "original": "https://arxiv.org/html/2609.32393v2/curves_ffhq_demosaic.svg",
+      "original_sha256": "926be73022619236c308525c049850c63dce5e860de5026a3a67ef7c18d5bf95",
+      "sha256": "c4ee2cfaf3864074fa9f844639a146654bf33ef76432d2e27d8679601a009935",
+      "git_blob": "6996efe4897981492f98f3ed472a5596cf8025b9",
+      "bytes": 145988,
+      "width": 1480,
+      "height": 426
+    },
+    {
+      "name": "curves_ffhq_srx4.png",
+      "figure": "4",
+      "original": "https://arxiv.org/html/2609.32393v2/curves_ffhq_srx4.svg",
+      "original_sha256": "e02a6521204ab07724284a8541d7018913afcd1b2d484cd202a1940b026a86b5",
+      "sha256": "e95e75d3febc6a3243930a989149a83ff4b060d171adce2edbb159a6c3e77d98",
+      "git_blob": "176d23768ece802a61ef0efb8711db4f4618225a",
+      "bytes": 129495,
+      "width": 1480,
+      "height": 426
+    },
+    {
+      "name": "curves_natural_tomo60.png",
+      "figure": "5",
+      "original": "https://arxiv.org/html/2609.32393v2/curves_natural_tomo60.svg",
+      "original_sha256": "35b7159f148b6f189f139db0896d9cca17674cadfed36570998e87d712818179",
+      "sha256": "a3d523fc1ab7566dee92388a00b471be2c0ee6e79360cedb595a363b2c303c56",
+      "git_blob": "887a19f5465fd1d81c2d5a8ca483ae7552699454",
+      "bytes": 117999,
+      "width": 1480,
+      "height": 426
+    },
+    {
+      "name": "curves_natural_inpaint50.png",
+      "figure": "6",
+      "original": "https://arxiv.org/html/2609.32393v2/curves_natural_inpaint50.svg",
+      "original_sha256": "2cf4932ce445fc23905d05d8887bf7263cd1920da0dae113e596ffc2f9c48e61",
+      "sha256": "f0a8458293c0b4e3886600f10b90472bb02f1eee6708dd3f30044efe2b919ca3",
+      "git_blob": "1457b3520bda03498970d05968f2bac8454d8f9e",
+      "bytes": 125782,
+      "width": 1480,
+      "height": 426
+    }
+  ]
+}
