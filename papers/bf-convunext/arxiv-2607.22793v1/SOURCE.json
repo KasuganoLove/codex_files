@@ -1,0 +1,30 @@
+{
+  "author": "Nikolas Markou",
+  "paper": "Small, Bias-Free, Blind and Convolutional Denoiser: A compact ConvNeXt U-Net for blind Gaussian color-image denoising",
+  "source": "https://arxiv.org/pdf/2607.22793v1",
+  "source_pdf_sha256": "4ac9fdf6a3555d918552244cbefd07a40787b739d190491fc61e89b92d18125e",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "description": "Figures 1 and 2 rendered and cropped from the licensed original PDF, preserving axes, labels, colors and geometry; captions referenced in the source. No user or private research content.",
+  "assets": [
+    {
+      "name": "figure-1.png",
+      "figure": 1,
+      "page": 3,
+      "bytes": 93171,
+      "width": 975,
+      "height": 1110,
+      "sha256": "e829b1392c77ff54b8faab354a857ef04d891baf6b34d5eb4bdb10057567a4cf",
+      "git_blob": "f8d32a4a702dcb110c7de854174387df1346c7ed"
+    },
+    {
+      "name": "figure-2.png",
+      "figure": 2,
+      "page": 8,
+      "bytes": 34230,
+      "width": 834,
+      "height": 424,
+      "sha256": "e0813230d197f1f4dcb896dedd5e98d12a8369789fdf2db1c98d20c4ab9acfb1",
+      "git_blob": "c8ed9a76e9a6ba3c6d347fb5848113791cb536eb"
+    }
+  ]
+}
