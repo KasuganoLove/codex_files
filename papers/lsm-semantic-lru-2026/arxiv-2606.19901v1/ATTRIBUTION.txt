@@ -1,0 +1,9 @@
+LSM — Linear Recurrent Unit with Semantic Modulation for Image Super-Resolution
+Mingyu Choi, Woo Kyoung Han, Sunghoon Im, Kyong Hwan Jin.
+CVPR 2026 Findings, pp. 4950–4960; DOI 10.1109/CVPRF71909.2026.00476; arXiv:2606.19901v1 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
+Author repository: https://github.com/MingyuChoi-run/LSM/tree/69012514b6e28a7b117247e0602e76f66d30c6df (Apache-2.0; included original LICENSE).
+initialization.png: exact author-published image, Figure 5, https://raw.githubusercontent.com/MingyuChoi-run/LSM/69012514b6e28a7b117247e0602e76f66d30c6df/figures/initialization.png
+qual_classic_sr.png: exact author-published image, Figure 6, https://raw.githubusercontent.com/MingyuChoi-run/LSM/69012514b6e28a7b117247e0602e76f66d30c6df/figures/qual_classic_sr.png
+Original paper: https://arxiv.org/pdf/2606.19901v1
+Formal proceedings: https://openaccess.thecvf.com/content/CVPR2026F/papers/Choi_Linear_Recurrent_Unit_with_Semantic_Modulation_for_Image_Super-Resolution_CVPRF_2026_paper.pdf
+Unmodified files, mirrored for stable image display, with author attribution. No claim to rights in underlying benchmark imagery.
