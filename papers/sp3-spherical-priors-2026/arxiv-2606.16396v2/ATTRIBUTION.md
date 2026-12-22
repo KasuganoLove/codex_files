@@ -1,0 +1,11 @@
+# SP³ chart attribution
+
+Sean Man, Ron Raphaeli, Matan Kleiner, Or Ronai. *SP³: Spherical Priors for Plug-and-Play Restoration*, NeurIPS 2026, arXiv:2606.16396v2. [Original PDF](https://arxiv.org/pdf/2606.16396v2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Charts are rasterized from the authors’ original vector files at 2000 pixels on longest dimension; no chart data changed. The original paper images depicting dataset examples are linked directly, not mirrored here.
+
+- hero_2.png: [original chart](https://arxiv.org/html/2606.16396v2/hero_2.svg), source PDF SHA-256 `238c85f08463047dc8274febc77c0d9cdbd61a27b81d1cff9c62caa1f735b9c3`, PNG SHA-256 `a3e9901ec5bec1160eb85432cff2741846686c82525d0ecba428b70fda2022f6`.
+- motiv.png: [original chart](https://arxiv.org/html/2606.16396v2/motiv.svg), source PDF SHA-256 `6a44c5410552f443b5fb4a3eb55b43c01fefdff9be7c65c173ed27f4bad5063a`, PNG SHA-256 `fd90c1145a9700fea59fc9f7b7c29066f6a4aad9c8f9a3cf7cf4bb73ec0d0513`.
+- residual_mse.png: [original chart](https://arxiv.org/html/2606.16396v2/residual_mse.svg), source PDF SHA-256 `99972da31ca9b8b7e9f5b856640845faa7b6d4a30dc78bcd6ef0259034f89f2a`, PNG SHA-256 `ccc6a64a2e45b196ac8257cf45f0beb41bc738fed4048239f64f337e90f0ff03`.
+- metrics_1.png: [original chart](https://arxiv.org/html/2606.16396v2/metrics_1.svg), source PDF SHA-256 `b66443ad61b911c6b9171292d387494e98b02440cbda9ed4d6c650f4f6f02364`, PNG SHA-256 `4a02f6bffe5e8c4a7d37474510f1df280ea4870ed28e40c13adec1d13dd52819`.
+- time_1.png: [original chart](https://arxiv.org/html/2606.16396v2/time_1.svg), source PDF SHA-256 `cb8d1759f28f989c722f9fb4109269fb9d152710bcbeaaa164eb3bdd03c038e2`, PNG SHA-256 `615c513b8df23c72bef6f80af6b9a3985ad81c6b45f61477beb7bfce41d6802a`.
+- operator_gain_all_radii.png: [original chart](https://arxiv.org/html/2606.16396v2/operator_gain_all_radii.svg), source PDF SHA-256 `4017c4db5b13be8163f515481b2fc168d481799fc35b7aa00f7e5b7b5c7646e4`, PNG SHA-256 `dd04f4af0787fe8987e63218d2d6817292b0a0fd29f15e2eaef906a65145bdd7`.
+- operator_alpha_all_radii.png: [original chart](https://arxiv.org/html/2606.16396v2/operator_alpha_all_radii.svg), source PDF SHA-256 `046deb3960b0da41291febc9cb7fe25c5138c6504c0d1e8815baba0f46b2ccce`, PNG SHA-256 `c5b925350daad3a5d10add01e22e098446da7f1a147b1d98c8b461829e1f8d28`.
