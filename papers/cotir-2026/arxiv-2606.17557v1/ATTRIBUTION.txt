@@ -1,0 +1,10 @@
+CoTIR: Universal Image Restoration via Internalized Chain-of-Thought Reasoning
+Yu Guo, Zhengru Fang, Shengfeng He, Senkang Hu, Yihang Tao, Phone Lin, Yuguang Fang.
+arXiv:2606.17557v1 (CC BY 4.0 https://creativecommons.org/licenses/by/4.0/).
+Paper: https://arxiv.org/pdf/2606.17557v1
+Source: https://arxiv.org/src/2606.17557v1
+CoTIR-Bench.png is rasterized from the exact source figure fig/CoTIR-Bench.pdf (Fig.4).
+method_violin.png is rasterized from the exact source figure fig/method_violin.pdf (Fig.7).
+Analysis.png is rasterized from the exact source figure fig/Analysis.pdf (Fig.10).
+Original SVGs: https://arxiv.org/html/2606.17557v1/CoTIR-Bench.svg ; https://arxiv.org/html/2606.17557v1/method_violin.svg ; https://arxiv.org/html/2606.17557v1/Analysis.svg .
+Transformation: PDF-to-PNG rasterization at 2000 px width only, with author's original plotting, labels and values preserved. No other modifications.
