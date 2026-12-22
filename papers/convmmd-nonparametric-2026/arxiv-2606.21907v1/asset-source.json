@@ -1,0 +1,22 @@
+[
+  {
+    "name": "convMMD_rate.png",
+    "width": 2245,
+    "height": 712,
+    "bytes": 258700,
+    "sha256": "c99771c2a223dfa942f46c4f5a8b8a29e528d33094f6b69d35f90788391d46e9",
+    "original_svg_url": "https://arxiv.org/html/2606.21907v1/convMMD_rate.svg",
+    "original_sha256": "3d629dd17d866d27cb5c56f991c3fab024f8ac797f42060c86178b519a637f25",
+    "change": "Rasterized author-provided SVG to RGB PNG, same content, no crop or annotation changes"
+  },
+  {
+    "name": "bandwidth_sensitivity.png",
+    "width": 1500,
+    "height": 685,
+    "bytes": 138967,
+    "sha256": "1ab1a360b640093c52578c48e1ea091290ad6bf6402602b2101fc6d2c32ecc36",
+    "original_svg_url": "https://arxiv.org/html/2606.21907v1/bandwidth_sensitivity.svg",
+    "original_sha256": "26b034eb6b6a78efd8b7188f51664cf3eee42e7f480ead7cec4fc1c53f963de4",
+    "change": "Rasterized author-provided SVG to RGB PNG, same content, no crop or annotation changes"
+  }
+]
