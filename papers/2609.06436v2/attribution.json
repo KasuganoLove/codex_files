@@ -1,0 +1,141 @@
+{
+  "title": "PLSR: Progressive and Localized Super-Resolution of 3D Objects via Localized Latent Voxel Diffusion",
+  "authors": [
+    "Yuxin Liu",
+    "Minshan Xie",
+    "Jiawen Liang",
+    "Runsong Zhu",
+    "Chi-Wing Fu",
+    "Tien-Tsin Wong"
+  ],
+  "source_version": "arxiv:2609.06436v2",
+  "source_pdf": "https://arxiv.org/pdf/2609.06436v2",
+  "assets": [
+    {
+      "figure_id": "plsr-media-0",
+      "kind": "paper",
+      "caption": "原图 2 · PLSR v2 · 打开原尺寸图 · 作者 / CC BY 4.0",
+      "source_url": "https://arxiv.org/pdf/2609.06436v2",
+      "source_sha256": "8c6f24e9d761b36a3b515873b4b4ef2ab806fcd393de67640bc8898bbe8ac5c1",
+      "site_sha256": "8c6f24e9d761b36a3b515873b4b4ef2ab806fcd393de67640bc8898bbe8ac5c1",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "plsr-media-1",
+      "kind": "teaching",
+      "caption": "原创教学图 · 玩具数值；权重并非论文具体参数。每一步融合，不是最后才拼接。",
+      "source_url": "https://arxiv.org/pdf/2609.06436v2",
+      "source_sha256": "2311eee9dfc5cf694edabb882c22ffaf2bae272d8ec42f7d4ffc57bd713b85b5",
+      "site_sha256": "4a2f62d0e509d6640ea5339e9d4f8c604adc28a89ac8ab4d08cf1b983081604e",
+      "rasterized_svg": true
+    },
+    {
+      "figure_id": "plsr-media-2",
+      "kind": "paper",
+      "caption": "原图 3 · PLSR v2 · 打开原尺寸图 · 作者 / CC BY 4.0",
+      "source_url": "https://arxiv.org/pdf/2609.06436v2",
+      "source_sha256": "c8b9092eeb725bd47fabf0f0d361b7eef9a045919b22c44ee1f9aab744c8c5dd",
+      "site_sha256": "c8b9092eeb725bd47fabf0f0d361b7eef9a045919b22c44ee1f9aab744c8c5dd",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "plsr-media-3",
+      "kind": "paper",
+      "caption": "原图 4 · PLSR v2 · 打开原尺寸图 · 作者 / CC BY 4.0",
+      "source_url": "https://arxiv.org/pdf/2609.06436v2",
+      "source_sha256": "15583f921ea59419b50d9f6eeea8b5568541a21cd711e0a95d0c7ddb60ef0907",
+      "site_sha256": "15583f921ea59419b50d9f6eeea8b5568541a21cd711e0a95d0c7ddb60ef0907",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "plsr-media-4",
+      "kind": "paper",
+      "caption": "原图 5 · PLSR v2 · 打开原尺寸图 · 作者 / CC BY 4.0",
+      "source_url": "https://arxiv.org/pdf/2609.06436v2",
+      "source_sha256": "59c3ca6a483f4177de11a3fc7124387a03618a6489d4643b91ffcddddccf94e6",
+      "site_sha256": "59c3ca6a483f4177de11a3fc7124387a03618a6489d4643b91ffcddddccf94e6",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "plsr-teaser",
+      "kind": "paper",
+      "caption": "原图1：爱因斯坦半身像，几何和法线都展示了局部增细；先看头发与衣褶，再看整体轮廓。",
+      "source_url": "https://arxiv.org/pdf/2609.06436v2",
+      "source_sha256": "178d01a5e2e171d2a93247e10ff734cff3b0c295719b6163d0b10728894e9536",
+      "site_sha256": "178d01a5e2e171d2a93247e10ff734cff3b0c295719b6163d0b10728894e9536",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "plsr-antique",
+      "kind": "paper",
+      "caption": "原图4·雕饰架完整比较组：比较各方法在卷曲装饰与边缘的细节和结构。",
+      "source_url": "https://arxiv.org/pdf/2609.06436v2",
+      "source_sha256": "33e046e04d64f12a89a193aa11700f1a1887aee7ef76a344d99d83075668734e",
+      "site_sha256": "33e046e04d64f12a89a193aa11700f1a1887aee7ef76a344d99d83075668734e",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "plsr-potions",
+      "kind": "paper",
+      "caption": "原图4·桌台及花瓶完整比较组：看器物轮廓、间隙与细小结构，不只看纹理强度。",
+      "source_url": "https://arxiv.org/pdf/2609.06436v2",
+      "source_sha256": "0861983bc40d3f489184c91020123ff34fb09868ec95eb768ef14c80d067c920",
+      "site_sha256": "0861983bc40d3f489184c91020123ff34fb09868ec95eb768ef14c80d067c920",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "plsr-selective",
+      "kind": "paper",
+      "caption": "附录原图1：三个物体的框内局部增细，框外通过上下文保持衔接。",
+      "source_url": "https://arxiv.org/pdf/2609.06436v2#page=21",
+      "source_sha256": "63df632774058b289a1b37205402ae150dc420d1caf8f239fcbfe5cf48b877c9",
+      "site_sha256": "63df632774058b289a1b37205402ae150dc420d1caf8f239fcbfe5cf48b877c9",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "plsr-views",
+      "kind": "paper",
+      "caption": "附录原图2：无图、一视图、四视图；橙框是正面可见，绿框是遮挡区域。四视图提供侧背额外信息。",
+      "source_url": "https://arxiv.org/pdf/2609.06436v2#page=23",
+      "source_sha256": "d7c6bb3ab760f48799319a8127cb41d947a9db22ca4e226da94adaf15ca8e007",
+      "site_sha256": "d7c6bb3ab760f48799319a8127cb41d947a9db22ca4e226da94adaf15ca8e007",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "plsr-eq1",
+      "kind": "equation",
+      "caption": "Eq.1：模型预测当前条件速度，定义为 dZₜ/dt。",
+      "source_url": "https://arxiv.org/pdf/2609.06436v2#page=6",
+      "source_sha256": "62d4f3db5e2757ffbb633303ed987148d8d603b8aa1849d5e9de48fa68584159",
+      "site_sha256": "62d4f3db5e2757ffbb633303ed987148d8d603b8aa1849d5e9de48fa68584159",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "plsr-eq2",
+      "kind": "equation",
+      "caption": "Eq.2：论文打印形式为 Zₜ−Δt = Zₜ + Δt·vθ，注意与逆时间方向的符号冲突。",
+      "source_url": "https://arxiv.org/pdf/2609.06436v2#page=6",
+      "source_sha256": "2e6866d2ee946c1a7109327b8b8c6b1343200d04e1ab4139cf96623c42135519",
+      "site_sha256": "2e6866d2ee946c1a7109327b8b8c6b1343200d04e1ab4139cf96623c42135519",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "plsr-eq3",
+      "kind": "equation",
+      "caption": "Eq.3：速度由当前高分块、低分块解码特征、图像特征和时间共同决定。",
+      "source_url": "https://arxiv.org/pdf/2609.06436v2#page=8",
+      "source_sha256": "47a6ebd41ecd62efa89ba58504dda376e03978717602ef24c3c821f7c75ce317",
+      "site_sha256": "47a6ebd41ecd62efa89ba58504dda376e03978717602ef24c3c821f7c75ce317",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "plsr-eq4",
+      "kind": "equation",
+      "caption": "Eq.4：条件流匹配均方损失，目标 ε−Pₕ,₀。",
+      "source_url": "https://arxiv.org/pdf/2609.06436v2#page=8",
+      "source_sha256": "2b7640117a264e3c807a4316a33f211b111a2873d74d83ae1dccd16c4d7ef292",
+      "site_sha256": "2b7640117a264e3c807a4316a33f211b111a2873d74d83ae1dccd16c4d7ef292",
+      "rasterized_svg": false
+    }
+  ]
+}

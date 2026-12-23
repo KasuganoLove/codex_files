@@ -1,0 +1,150 @@
+{
+  "title": "MirrorDistill: Illumination-Aware Latent Distillation for Efficient Low-Light Restoration",
+  "authors": [
+    "Farida Mohsen",
+    "Tala Zaim",
+    "Nurul Izni Rusli",
+    "Ali Al-Zawqari",
+    "Ali Safa",
+    "Samir Brahim Belhaouari"
+  ],
+  "source_version": "arxiv:2609.25331v1",
+  "source_pdf": "https://arxiv.org/pdf/2609.25331v1",
+  "assets": [
+    {
+      "figure_id": "mirror-media-0",
+      "kind": "paper",
+      "caption": "原图2，PDF p3。先辨认上下输入域，再看共享编码器和仅解码器EMA；双向虚线不是双向梯度。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1#page=3",
+      "source_sha256": "3f2f0890832c25ebe8c1f2be75570cbe21990ca8f6ecaff7be32c4004b84666b",
+      "site_sha256": "3f2f0890832c25ebe8c1f2be75570cbe21990ca8f6ecaff7be32c4004b84666b",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "mirror-media-1",
+      "kind": "teaching",
+      "caption": "教学图1：训练路径与参数更新边界。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1",
+      "source_sha256": "35d9ccbc2df1a2a0ac67ef2fe70751f4f34524b169cd4b7e1e8825bf90dbe3ae",
+      "site_sha256": "1e68ec401fdae221070e5999d0beae0292b7cf07fa32406e8535b48a44e3c5af",
+      "rasterized_svg": true
+    },
+    {
+      "figure_id": "mirror-media-2",
+      "kind": "equation",
+      "caption": "原式(1)，PDF p3：共享编码器产出五尺度特征。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1#page=3",
+      "source_sha256": "261bd60d9ad23f8fccb81580c0c3d5fbe69b2a3ddb158b21da93890eec19e117",
+      "site_sha256": "261bd60d9ad23f8fccb81580c0c3d5fbe69b2a3ddb158b21da93890eec19e117",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "mirror-media-3",
+      "kind": "equation",
+      "caption": "原式(2)，PDF p3：先把解码器输出与输入相加，再过sigmoid。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1#page=3",
+      "source_sha256": "944a4aa5bbf6830e7af6bfa00f0cd9b88c99cbb81ff107a6c42123ef7c5ba19d",
+      "site_sha256": "944a4aa5bbf6830e7af6bfa00f0cd9b88c99cbb81ff107a6c42123ef7c5ba19d",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "mirror-media-4",
+      "kind": "equation",
+      "caption": "原式(3)，PDF p3：教师解码器参数EMA，μ=0.999。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1#page=3",
+      "source_sha256": "e63f766422a6fac384744dfcb1fe0758ac7674a71f067a39c3e57f1b37d4527a",
+      "site_sha256": "e63f766422a6fac384744dfcb1fe0758ac7674a71f067a39c3e57f1b37d4527a",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "mirror-media-5",
+      "kind": "equation",
+      "caption": "原式(4)，PDF p3：亮度权重，β=0.6。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1#page=3",
+      "source_sha256": "a08d951a353f92d65721d1a2ada1c8d9420ba8b790e2dc842f8aa6450bb8684a",
+      "site_sha256": "a08d951a353f92d65721d1a2ada1c8d9420ba8b790e2dc842f8aa6450bb8684a",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "mirror-media-6",
+      "kind": "teaching",
+      "caption": "教学图2：手算相对亮度与加权均值；不是测量结果。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1",
+      "source_sha256": "33727e749f0f9687194ac8e26ac5ff925556b21c39c9863d17cf2d835f770858",
+      "site_sha256": "d9a9c96079f7bf2bd5c4ef84d1ac5f8907c9038c2cdaacecd276c61fe931caa9",
+      "rasterized_svg": true
+    },
+    {
+      "figure_id": "mirror-media-7",
+      "kind": "equation",
+      "caption": "原式(5)，PDF p4：五尺度原始编码特征的加权L1。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1#page=4",
+      "source_sha256": "5957f94b990d8388624a98731ef2b833091921f371ade03d40cebd816de38de4",
+      "site_sha256": "5957f94b990d8388624a98731ef2b833091921f371ade03d40cebd816de38de4",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "mirror-media-8",
+      "kind": "equation",
+      "caption": "原式(6)，PDF p4：四尺度标准化解码器投影对齐。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1#page=4",
+      "source_sha256": "6e0a050731b3f462471a8f4be9db5630b5c161bc7f5abbc6c4bf31cb40b48791",
+      "site_sha256": "6e0a050731b3f462471a8f4be9db5630b5c161bc7f5abbc6c4bf31cb40b48791",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "mirror-media-9",
+      "kind": "teaching",
+      "caption": "教学图3：标准化保留模式、消去整体偏移与正比例尺度（忽略ε的简化）。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1",
+      "source_sha256": "8dff5a55ba888ac5611d71da5d34d1c71f15409ce473070242740d6690776109",
+      "site_sha256": "e8c5fb2f56869ec37818bdc622ee6ecf8fad85243bc4b62e3e6c845bc87b2bcd",
+      "rasterized_svg": true
+    },
+    {
+      "figure_id": "mirror-media-10",
+      "kind": "equation",
+      "caption": "原式(7)，PDF p4：图像重建与两类mirror的组合。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1#page=4",
+      "source_sha256": "e5d3d2d6aa74a566a32d94f9fedd2ea42361e7dc1ea740478ab2584d788727e2",
+      "site_sha256": "e5d3d2d6aa74a566a32d94f9fedd2ea42361e7dc1ea740478ab2584d788727e2",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "mirror-media-11",
+      "kind": "paper",
+      "caption": "原表I，PDF p5。请把full-resolution指标与计算量、来自外部引用的时延分开读。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1#page=5",
+      "source_sha256": "784e5cc1e7fecbe68001d26c948095f1a5eb767134198b55112cee8c1fae2bba",
+      "site_sha256": "784e5cc1e7fecbe68001d26c948095f1a5eb767134198b55112cee8c1fae2bba",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "mirror-media-12",
+      "kind": "paper",
+      "caption": "原图1，PDF p1。横轴为对数尺度GMACs（256×256），纵轴为LOL-v2-Real PSNR。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1#page=1",
+      "source_sha256": "c53c9ed462c87a776459a12cc41aa8fcf2394234467d57552bdb004c067c7ece",
+      "site_sha256": "c53c9ed462c87a776459a12cc41aa8fcf2394234467d57552bdb004c067c7ece",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "mirror-media-13",
+      "kind": "paper",
+      "caption": "原表II，PDF p6。此处评估为256×256，不与表I SSIM直接相减。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1#page=6",
+      "source_sha256": "4833d105d945ad26dfaa09d39ea079b16f734d5dd5d9086a7df663187619f47f",
+      "site_sha256": "4833d105d945ad26dfaa09d39ea079b16f734d5dd5d9086a7df663187619f47f",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "mirror-media-14",
+      "kind": "paper",
+      "caption": "原图3，PDF p5。三个作者选定场景：输入、MIRNet、Retinexformer、本文、参考。不是失败率或泛化证明。",
+      "source_url": "https://arxiv.org/pdf/2609.25331v1#page=5",
+      "source_sha256": "0af96acfa3ed0cedaaf4fb33039ca9ca0d43036fcea0cc5e9915420a150995f5",
+      "site_sha256": "0af96acfa3ed0cedaaf4fb33039ca9ca0d43036fcea0cc5e9915420a150995f5",
+      "rasterized_svg": false
+    }
+  ]
+}
