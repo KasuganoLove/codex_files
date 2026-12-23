@@ -1,0 +1,1855 @@
+{
+  "schema": "atlas-public-figure-attribution-v1",
+  "source": "Versioned public paper citations, reviewed paper-figure crops, independent teaching and formula illustrations. No unpublished research notes.",
+  "files": [
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-0.png",
+      "alias": "prism-lora",
+      "fig_index": 0,
+      "kind": "formula",
+      "sha256": "666b48123f9e0b80d44fe1275e493390e28914428373f7cc0610586a832f0c53",
+      "bytes": 6445,
+      "width": 403,
+      "height": 82,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "cccacf848ecb96f86603d1b6a9be8d30695fac14d796e4d891c035274e20c90a"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/teaching-1.png",
+      "alias": "prism-lora",
+      "fig_index": 1,
+      "kind": "teaching",
+      "sha256": "4ea1286b99696505c988a9b009d7b4adea46072b612b602321afa961d86e990b",
+      "bytes": 139998,
+      "width": 1625,
+      "height": 717,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "reviewed source teaching illustration rendered, not author experiment",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": "fdbdaee213d0b3556add9d5ca6a29e6af129cd2d1f181ce22547fcf1dfc20f97"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-2.png",
+      "alias": "prism-lora",
+      "fig_index": 2,
+      "kind": "formula",
+      "sha256": "c4c4d18d1bcd4b3426b6aab52524270036a196ea6cb2fe3bb244ac1aa21c8d6a",
+      "bytes": 27225,
+      "width": 864,
+      "height": 152,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "ef6e99d9ea38bfd4deebd25471b4a11e3e1ce410a8c565f51d27204c3f667111",
+        "1efcef0517e20e2d038b7c956b4e23d6b30fe2345e25bd8175622b1fc455df19"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-3.png",
+      "alias": "prism-lora",
+      "fig_index": 3,
+      "kind": "formula",
+      "sha256": "f062c44703e5511ef68ed0b679ab2f719f82c1bfc4bda8d70c7f3d0ef3d5ea2e",
+      "bytes": 16189,
+      "width": 884,
+      "height": 102,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "4197347a7120accc64c4242ff6b4e52da9e898a6677fd5c0ae37e75875ba281a"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/teaching-4.png",
+      "alias": "prism-lora",
+      "fig_index": 4,
+      "kind": "teaching",
+      "sha256": "39fd2a628c708187e8f68cabf2fbbf5945d2ee1a8e3915a1f2bbf59b2e016e3c",
+      "bytes": 227364,
+      "width": 1625,
+      "height": 750,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "reviewed source teaching illustration rendered, not author experiment",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": "ca2200cca7d3655cf651d7ad38c8bf7a36ce3f1a4080812ddb94c37c8d10de50"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-5.png",
+      "alias": "prism-lora",
+      "fig_index": 5,
+      "kind": "formula",
+      "sha256": "3db968f74019cffc9aa717fc5d43d720c4d41de9f06ae5ac1d2162d2a910ec49",
+      "bytes": 35366,
+      "width": 759,
+      "height": 239,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "c4cf3b0f30b5bfa4d1a3bd6fead13000887785e63ae97bf700199b64ca51acc9",
+        "444ebf197ca0dfad70182fbc767ebce0dcfc92f10acc4a5440a7a20bddee3726"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-6.png",
+      "alias": "prism-lora",
+      "fig_index": 6,
+      "kind": "formula",
+      "sha256": "9a141431243f3c3155631ce39b915b6ecf80388790d399bd673dba6df11578ed",
+      "bytes": 17881,
+      "width": 914,
+      "height": 177,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "f1f7644a7a616694110f825920b07952c9a7065ae72b08b0e4d810e96f2ef71f",
+        "3cd18224cfbee5496338ba5ed5a5db17b6d63e0585272932ad7df9c13609d82e"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/teaching-7.png",
+      "alias": "prism-lora",
+      "fig_index": 7,
+      "kind": "teaching",
+      "sha256": "579ab7edf0d63d59e7e7c30f6d30cb458a037f2aaf836a85d50765b60badc664",
+      "bytes": 181472,
+      "width": 1625,
+      "height": 733,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "reviewed source teaching illustration rendered, not author experiment",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": "93d3884e83edd01e50c7fb8a1a40993c976ede1e47ffb7b5763556a1f9e6f277"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-8.png",
+      "alias": "prism-lora",
+      "fig_index": 8,
+      "kind": "formula",
+      "sha256": "efb2b9fa114ca4091f7470dba9d28acb076d4fc5928b4ef826b37a3c83d7318c",
+      "bytes": 15656,
+      "width": 351,
+      "height": 192,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "2ce8984fdf1c735e43ca813ca9b6febc6437e51c4efd7f0ec4fbb81d8ea7823f",
+        "4b09fedc0cc2890985627ecd778018908f1f7e8fb16e90670e6747310d3ac6e8"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-9.png",
+      "alias": "prism-lora",
+      "fig_index": 9,
+      "kind": "formula",
+      "sha256": "757b573e15d11118125207c8b10886e92da9bc7488d1b28ea10915c359e8d6c9",
+      "bytes": 33913,
+      "width": 903,
+      "height": 167,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "ee0538b9e10e84e9132851e824b09907d0be6c59a17c239b8f26c14f043d4854",
+        "c3e28d9986d5da7fedc170138dd5f729162f09b75b41c02502df86f7444e278b"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-10.png",
+      "alias": "prism-lora",
+      "fig_index": 10,
+      "kind": "formula",
+      "sha256": "d2c5b0c8eef8d3b310d9d6b51ba2aad6d64d3c810897774d048c9f94abc7a589",
+      "bytes": 41777,
+      "width": 1128,
+      "height": 174,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "e17d7c75b0e7fea36d9201a7f4ef771824d7c22eddc55ed4b7dd9b8e0f0f338d",
+        "b653972125d53334d5d5044d63649de0ef0edf9129920f200a5fe38a2257302a"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-13.png",
+      "alias": "prism-lora",
+      "fig_index": 13,
+      "kind": "formula",
+      "sha256": "95ff1561c0a2cd1c51d764378123f5319b25f7570eb5e4797f09949823b5208a",
+      "bytes": 16472,
+      "width": 987,
+      "height": 102,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "4cf31b57332305199afdef84692b232b318bbfe1b95cf7264e33fcfca2c525df"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-14.png",
+      "alias": "prism-lora",
+      "fig_index": 14,
+      "kind": "formula",
+      "sha256": "3a8094a3f802404d6cdfcf56b6108a4c94099c644c0cb33bd244af7bb97e3840",
+      "bytes": 9161,
+      "width": 448,
+      "height": 107,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "2d17a8f33e73fc021286cac0f6ad3cafe7f34a2f92ffe9a0c883aa62b85db553"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-15.png",
+      "alias": "prism-lora",
+      "fig_index": 15,
+      "kind": "formula",
+      "sha256": "6cb7dcaa626624f746b8646e8638a5fdc14511418eaec22397777784fb9dd8f9",
+      "bytes": 19084,
+      "width": 528,
+      "height": 158,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "ff721f3bc46b1612c358f301ea4730a45c154e4ce9dcd30f731e627f643b3da1",
+        "7c2173ac4be97658913317d6a3855d32bf313848ba5dbad067bbbbf0863bcfca"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-16.png",
+      "alias": "prism-lora",
+      "fig_index": 16,
+      "kind": "formula",
+      "sha256": "097b1f7fb737dd22dd0bfc3190d4a1d1fb51c4b4757fe545a69683a716d9534c",
+      "bytes": 15414,
+      "width": 953,
+      "height": 88,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "de0ec0b66f171b24eb3d269c2f95a82f952776db73d7a71b716eb9d2f03efb82"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-17.png",
+      "alias": "prism-lora",
+      "fig_index": 17,
+      "kind": "formula",
+      "sha256": "96d96fb44d51fba0302883b32417ea44f0d5014d9f79622486b1b6eaf280ebe4",
+      "bytes": 7679,
+      "width": 395,
+      "height": 118,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "f7b8e7650de361e779df80c900d510f34f8c1f4ba85ced7431516320440afc58"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-18.png",
+      "alias": "prism-lora",
+      "fig_index": 18,
+      "kind": "formula",
+      "sha256": "6747d7258674284d856c35ef89aab6b393ef877433bb9c5c75fec63db4935a34",
+      "bytes": 21388,
+      "width": 570,
+      "height": 280,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "3a5ef9a52cb27e441fc7b33cf49410330aada3b7d70280b4365237f16eb3d55a",
+        "e548d054d54f6837894db1df507ca2b21685149c99b0e729864608c4a47699a1"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/teaching-19.png",
+      "alias": "prism-lora",
+      "fig_index": 19,
+      "kind": "teaching",
+      "sha256": "6c7e613760e47df92b0e50cf428865b2429c79deb8e2a5e6b2f4b57f6ef9d79c",
+      "bytes": 133683,
+      "width": 1625,
+      "height": 788,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "reviewed source teaching illustration rendered, not author experiment",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": "f729bbbd7d7a183626c661c7f10585d40a9e5731fb565d756be37981063669eb"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-20.png",
+      "alias": "prism-lora",
+      "fig_index": 20,
+      "kind": "formula",
+      "sha256": "168293db477268c03f83c6b28dfa6571630e9403b0510b1b0799dc260c58dc57",
+      "bytes": 10150,
+      "width": 487,
+      "height": 91,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "a510f041cadeaa5b1ff7d8ff09361d7adb3a243f058570fd1d1f445c6a1fd648"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-21.png",
+      "alias": "prism-lora",
+      "fig_index": 21,
+      "kind": "formula",
+      "sha256": "1add4bde1717a4356965b847f773a6e1093fb323a5b44d86e210eb0be8e8e266",
+      "bytes": 29709,
+      "width": 781,
+      "height": 169,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "6c30ab1dadca0a5fb66a54de821ff71ea71256fb79e0a882b4bdac10d71d9383",
+        "1a60f2ef4392f3fa8116811139692a150d84e5a4d401c34a411b103e532ddcbe"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-23.png",
+      "alias": "prism-lora",
+      "fig_index": 23,
+      "kind": "formula",
+      "sha256": "f3028c687c8e6334fac40f04ac3fb00fc484ede0178e49d4608e16f52fc75384",
+      "bytes": 22946,
+      "width": 1070,
+      "height": 82,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "a699bf75006a43e503ddf4f18489acf9d4f5e2518acd20bd2706e4d648a21448"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-24.png",
+      "alias": "prism-lora",
+      "fig_index": 24,
+      "kind": "formula",
+      "sha256": "f418288c0422e88d0bb2b3095345bbcadc62b242a59bad2a3386bac0ffc6bb6e",
+      "bytes": 17792,
+      "width": 856,
+      "height": 99,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "9191fa91aee4bbeef3d2d493de3cebeab1584aa0e4290d6a9e330221bd88dc77"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-25.png",
+      "alias": "prism-lora",
+      "fig_index": 25,
+      "kind": "formula",
+      "sha256": "9ff7bd7a0c93308ddc196b61c14a9edd651f2b7ed9702e28bc5043534ffe0a09",
+      "bytes": 7113,
+      "width": 303,
+      "height": 85,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "d12885c391d1c4b94a239c9b943d13c73b64c1b3571540939c31b6957a189595"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-26.png",
+      "alias": "prism-lora",
+      "fig_index": 26,
+      "kind": "formula",
+      "sha256": "0d302040ce9c533081eee5739076b904771164eaa9d002fc4d09def400470773",
+      "bytes": 17528,
+      "width": 901,
+      "height": 82,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "11e05edf414955edcddfdc6ce4ed6920f15a3fe6565ace01385a922c21abff84"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-27.png",
+      "alias": "prism-lora",
+      "fig_index": 27,
+      "kind": "formula",
+      "sha256": "a01587a66f34ca604a93a38bccf6c8e911f4c90720eb3242041658f5902e9c9c",
+      "bytes": 18123,
+      "width": 876,
+      "height": 91,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "163ff15bbe7965ce2940ca09feb83f8e745bee10c3c99ebbd65fe4d425962a95"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-28.png",
+      "alias": "prism-lora",
+      "fig_index": 28,
+      "kind": "formula",
+      "sha256": "4f625cf7d2a5e22398f1ee9b7307f1ed21b6fbf1cd56a348a2307a5ceef880f2",
+      "bytes": 17980,
+      "width": 914,
+      "height": 91,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "ea66bd581051159806f1ce413ab3897505a6fd23b305db0ddc148e583d5b3a42"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-29.png",
+      "alias": "prism-lora",
+      "fig_index": 29,
+      "kind": "formula",
+      "sha256": "a3e8e9feb0a2cb88609536898365f2790879406437a7529820c4681370fccd2c",
+      "bytes": 10645,
+      "width": 589,
+      "height": 88,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "781d6e8f2601b0fcc13cec270c29ebb3c68a12dbc7d92236b8a0e399c3e16e68"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-30.png",
+      "alias": "prism-lora",
+      "fig_index": 30,
+      "kind": "formula",
+      "sha256": "821ce10931ec95ef6549e1f08dab9bb3d337bb508d70bdfe00a3a4e00f4119f6",
+      "bytes": 25715,
+      "width": 1203,
+      "height": 82,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "b69e9e5e02c4fd5dc0bcf8f811d50570c332a4753575b06f730845f05baf28d7"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-31.png",
+      "alias": "prism-lora",
+      "fig_index": 31,
+      "kind": "formula",
+      "sha256": "f7305c24f38e9827486a17395a8d96d1d93dbdf01ca32e8149b6e23fa9b8e5ab",
+      "bytes": 75263,
+      "width": 1395,
+      "height": 231,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "213a14abddb43d4f09f27495b724533d07523742eee8c45632a803a50c91dd36",
+        "c1159d647e13d025b5e6fc43f7cf667ceb528d28df32109349be2ec55b85e43d",
+        "6bb5ac3f22ab752151a2f75cebafe7dc0f89af3eb111969d02fdec793a4a7dfa"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-32.png",
+      "alias": "prism-lora",
+      "fig_index": 32,
+      "kind": "formula",
+      "sha256": "5df1642bb5455eef29e30f73ef2d6993e6d3760345632b699efdcfc5b45fed78",
+      "bytes": 7555,
+      "width": 395,
+      "height": 118,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "c7d00bb8e72b2187b7ab0918dadcdbb182889306d1e2068bb7a01b964af22d16"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-33.png",
+      "alias": "prism-lora",
+      "fig_index": 33,
+      "kind": "formula",
+      "sha256": "91884965cb275878e7a21fa41d1a30a8223a1ee08f80f06e2ffd057198a656e5",
+      "bytes": 10897,
+      "width": 337,
+      "height": 180,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "096e49e0f4fe0690b5ca431b955d7fce792640ee07624b78cc71d9f5a7082c71"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-34.png",
+      "alias": "prism-lora",
+      "fig_index": 34,
+      "kind": "formula",
+      "sha256": "08521c183f607261db70195232fca217dd9457c7fa6aa4081154ae91b099d7b7",
+      "bytes": 17128,
+      "width": 751,
+      "height": 157,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "2d3804914bceac6d6ad026f900fa26b5c0b564698615dbf587584c7c16dc73ad"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-35.png",
+      "alias": "prism-lora",
+      "fig_index": 35,
+      "kind": "formula",
+      "sha256": "8903efb1b442868f0dd0d510fc1504329db4ca089d198309caead536c05221c0",
+      "bytes": 32491,
+      "width": 573,
+      "height": 418,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "b7af3f8a7c8765b6dcf81e5189c5a942036debeac172a1aa8c4bb5564b00ca17",
+        "d528c16f9791e95f2607df79dc37276413908f3ca086abe882fbdc0715937b78",
+        "6f0fa0e4aa3efddf57556a5e8df8bf96aa3535a56900beca068b2e60006e2f82",
+        "aecd6f41c74625710ca296d8814b54dcc319dda544cb0f23ddc78124fffdba93"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/prism-lora/formula-36.png",
+      "alias": "prism-lora",
+      "fig_index": 36,
+      "kind": "formula",
+      "sha256": "7e7087a452d5ff7c7f22df90b2f9d68a4ba908edbcc479a7b90596e0b3c07aee",
+      "bytes": 21747,
+      "width": 995,
+      "height": 82,
+      "source_paper": "https://arxiv.org/pdf/2609.15643v2",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Gu, Jiayang",
+        "Fang, Zheng",
+        "Xiang, Lichaun",
+        "Liu, Fanghui",
+        "Cai, Xu",
+        "Wen, Hongkai"
+      ],
+      "source_svg_sha256": [
+        "a8881144a4d3bb2c98c5f19eff743bf9746303b17f091d01c1820375349ea0c4"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/teaching-1.png",
+      "alias": "lightbridge",
+      "fig_index": 1,
+      "kind": "teaching",
+      "sha256": "785b15fccdbeeec4cc396696b495ec2f23d729d2cf2b4190a3e0a3321c5ac83c",
+      "bytes": 613517,
+      "width": 3333,
+      "height": 2042,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "reviewed source teaching illustration rendered, not author experiment",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": "832515f38d90c39343d5d5b62e46fad0ddeb814d2f2f4ec54cf37dff7e3d635c"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/formula-2.png",
+      "alias": "lightbridge",
+      "fig_index": 2,
+      "kind": "formula",
+      "sha256": "4c0e65bed5a8b345a497d625ae047bc18c310445773a3de02bb99ac2b2f569e2",
+      "bytes": 14595,
+      "width": 709,
+      "height": 96,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": [
+        "5a376a1fa83d5bb539a243e4f93dd8e3367484a4a9fa48a8ce55cb69d3ccf3fb"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/formula-3.png",
+      "alias": "lightbridge",
+      "fig_index": 3,
+      "kind": "formula",
+      "sha256": "ff6ab991c06f773a56620f6b71ce3e2ac0c382ff6b80e255350e0f70f8615a65",
+      "bytes": 12731,
+      "width": 528,
+      "height": 91,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": [
+        "7222499d4b2509c6cca7c367c61367a99dad97609fbf41c9ab9976db72ae21a0"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/formula-5.png",
+      "alias": "lightbridge",
+      "fig_index": 5,
+      "kind": "formula",
+      "sha256": "45e5d0f5ef87ef7405224724000d927ea987f870c54711362bd35b22dd483bcf",
+      "bytes": 9948,
+      "width": 376,
+      "height": 127,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": [
+        "38f3a2bc816d2c8084c112a163f5784cd1421aa888ac23ab94d7466be73dd6fc"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/formula-6.png",
+      "alias": "lightbridge",
+      "fig_index": 6,
+      "kind": "formula",
+      "sha256": "b0d280ef58e6b219ffa2041993d432493b93726b4319ee63fefda28277f66a8f",
+      "bytes": 5546,
+      "width": 298,
+      "height": 88,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": [
+        "d84602879d1328642b47c5a8bc6d81aff2b263b4c16d273694dc5a8cd7cb2a9e"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/formula-7.png",
+      "alias": "lightbridge",
+      "fig_index": 7,
+      "kind": "formula",
+      "sha256": "3854f5cdc76f11e1d983be87fdb9f3f7f90534d632c6bf4a3061cccba1970bb9",
+      "bytes": 11278,
+      "width": 701,
+      "height": 107,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": [
+        "f9454df9b05f97516199c80df08de624dfb6825ad44d6b86ed91404c9bed2dd0"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/teaching-8.png",
+      "alias": "lightbridge",
+      "fig_index": 8,
+      "kind": "teaching",
+      "sha256": "84c704d1095c77a06631150ac54e8d8dae115f121958b9c3f74a411c5eb03715",
+      "bytes": 534730,
+      "width": 3333,
+      "height": 2146,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "reviewed source teaching illustration rendered, not author experiment",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": "f686a3dadc70ed255fcb020508534cd9b8006f9929cf78151fc07ad5342178e0"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/formula-9.png",
+      "alias": "lightbridge",
+      "fig_index": 9,
+      "kind": "formula",
+      "sha256": "31c604a31b21de9b964a8f16443fa02b01b6f34a79e8f9e328eab8f960f2ea1f",
+      "bytes": 18499,
+      "width": 781,
+      "height": 192,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": [
+        "b4bcc6bcce8cc4a0742475d0ab4c6d8d7ea8aee4a630aebceb97ca12183521bc",
+        "4914c89201050945d7797f057ccfb26e1466d35b423701cbd2f53faeab6aa9b9"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/formula-10.png",
+      "alias": "lightbridge",
+      "fig_index": 10,
+      "kind": "formula",
+      "sha256": "03f1768fed062cc67ed84c0355231e7c65c9bd62c7230c45d56b9a1092993d1c",
+      "bytes": 11804,
+      "width": 423,
+      "height": 153,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": [
+        "330c900f6d24d75fd360bcc193307571f94b3f6fb0af10f3b37a98dc095e7589",
+        "482627fb2695b12f771509e98c526f63427a47bb75d8dcf149e309381186cb44"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/formula-11.png",
+      "alias": "lightbridge",
+      "fig_index": 11,
+      "kind": "formula",
+      "sha256": "2ef464f4b338fcf4e76d838a39d3d46a644b2041a2ed56f49f6f8f9276f35971",
+      "bytes": 12931,
+      "width": 578,
+      "height": 88,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": [
+        "3ee1061060a3a2a11c2e988a1cc4af2a61dba2de6eb65c5c6af7189bed7ffcb7"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/formula-12.png",
+      "alias": "lightbridge",
+      "fig_index": 12,
+      "kind": "formula",
+      "sha256": "d2cae3c8a1e8ea4afaa22513d6f0a5ac30ccf8b85b1a767b06012e3ca423e2f9",
+      "bytes": 23713,
+      "width": 642,
+      "height": 241,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": [
+        "f990ba95f802302bc5478a39d52eccda4ddd1ee990f6f5afdd1310af52a07ce1",
+        "38491379d05c0000114d8d0ae7c1b8b1e9cff035f2e46a69209009bc1fa4060b"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/formula-13.png",
+      "alias": "lightbridge",
+      "fig_index": 13,
+      "kind": "formula",
+      "sha256": "5f4a5bd96923263b2f76874437433bd90db1c7b38a8ef64b64fe7c7462083ff0",
+      "bytes": 19839,
+      "width": 576,
+      "height": 191,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": [
+        "32f4a1227e7396b4c2d4728b8fad0fed07189f101ddcb4e21bfed3f578451afc",
+        "5718d010e49b71f3ba40e18f1b0c8ce92f909e66799e5e42178b986d05b89c24"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/teaching-14.png",
+      "alias": "lightbridge",
+      "fig_index": 14,
+      "kind": "teaching",
+      "sha256": "e961f294ed4efab657bb6802ecca666e2364c3918e8f02e765bc3dff33303aa3",
+      "bytes": 740146,
+      "width": 3333,
+      "height": 2458,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "reviewed source teaching illustration rendered, not author experiment",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": "008641d31e0981f95f9a6fb576adeb5d850320a06a0243e953b12df4c7a99551"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/formula-15.png",
+      "alias": "lightbridge",
+      "fig_index": 15,
+      "kind": "formula",
+      "sha256": "bda3d7e623add8821f40c7f6e0f0152fe5dce2573055c103febc453636dec699",
+      "bytes": 19820,
+      "width": 809,
+      "height": 96,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": [
+        "026dcc4566dab48d152d66adccff1c407812ed26556e8f1e5dcb742504cf3d9d"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/formula-16.png",
+      "alias": "lightbridge",
+      "fig_index": 16,
+      "kind": "formula",
+      "sha256": "d9e508fbe100de908a5869dac095254d6694e76133e8b06a4a1ba04da3d4b8f8",
+      "bytes": 13575,
+      "width": 523,
+      "height": 99,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": [
+        "39aae9686a2cfcce2c748850cc205db4e1d23c5e068fb7317fd788ed77496006"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/formula-17.png",
+      "alias": "lightbridge",
+      "fig_index": 17,
+      "kind": "formula",
+      "sha256": "2a8e419b96c2fe95af60c0340ec037b8e7f3477e159fca81948740703a607b62",
+      "bytes": 10792,
+      "width": 639,
+      "height": 93,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": [
+        "ee8f3a6bcf2ce7f916e4565b296ee1d159a47ee26154cb4a0ed031b6b996e854"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/teaching-18.png",
+      "alias": "lightbridge",
+      "fig_index": 18,
+      "kind": "teaching",
+      "sha256": "6da80291036dbeac5e3656f9ddd502394982918ecb7aad6d15931b4307e6e796",
+      "bytes": 822343,
+      "width": 3333,
+      "height": 2479,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "reviewed source teaching illustration rendered, not author experiment",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": "95730a1eee868d21982949911639ceeec47cdd58d9f0b2f3b8d3351674cea31b"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/lightbridge/formula-19.png",
+      "alias": "lightbridge",
+      "fig_index": 19,
+      "kind": "formula",
+      "sha256": "361c683a8c2f0752f323ecb0c9b683b145836607c973aa4072729e1e5826d0d0",
+      "bytes": 23674,
+      "width": 548,
+      "height": 200,
+      "source_paper": "https://arxiv.org/pdf/2609.02543v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Cao, Hezhi",
+        "Cheng, Panhao",
+        "du, huangsheng",
+        "Li, Qibiao",
+        "Cai, Youcheng",
+        "Liu, Ligang"
+      ],
+      "source_svg_sha256": [
+        "d875095fa6e9b352dfd95c45acda5ab1a46b4d742a47ef56a9004b971588f556",
+        "826fd1f6bc97da4e2dad88d002c948097d294c0832e1c177ad2fde27527a5b97"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/paper-0.webp",
+      "alias": "frequency-pixel",
+      "fig_index": 0,
+      "kind": "paper",
+      "sha256": "8f76b8b04824b910e5a91a266659f6dc38d726089b80f09763824c9a40bcf7df",
+      "bytes": 1106810,
+      "width": 2124,
+      "height": 725,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "exact reviewed lossless WebP PDF figure crop bytes",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "original_reviewed_webp_sha256": "8f76b8b04824b910e5a91a266659f6dc38d726089b80f09763824c9a40bcf7df",
+      "original_reviewed_webp_bytes": 1106810,
+      "figure_number": "1",
+      "source_pdf_sha256": "1bc922cebac4a29fb7f441e48c39049875c1c501e57ba558618492c52a191d07"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/paper-1.webp",
+      "alias": "frequency-pixel",
+      "fig_index": 1,
+      "kind": "paper",
+      "sha256": "ec5390a673d06e90b1a008b4fba388806a46691128bd964aa7699e33270c5fd6",
+      "bytes": 91938,
+      "width": 2138,
+      "height": 914,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "exact reviewed lossless WebP PDF figure crop bytes",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "original_reviewed_webp_sha256": "ec5390a673d06e90b1a008b4fba388806a46691128bd964aa7699e33270c5fd6",
+      "original_reviewed_webp_bytes": 91938,
+      "figure_number": "2",
+      "source_pdf_sha256": "1bc922cebac4a29fb7f441e48c39049875c1c501e57ba558618492c52a191d07"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/paper-2.webp",
+      "alias": "frequency-pixel",
+      "fig_index": 2,
+      "kind": "paper",
+      "sha256": "729b319c83268ae846e71b89f09059e2cbb828f3fadb0582651768a6d9c251c1",
+      "bytes": 83964,
+      "width": 1922,
+      "height": 1080,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "exact reviewed lossless WebP PDF figure crop bytes",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "original_reviewed_webp_sha256": "729b319c83268ae846e71b89f09059e2cbb828f3fadb0582651768a6d9c251c1",
+      "original_reviewed_webp_bytes": 83964,
+      "figure_number": "8",
+      "source_pdf_sha256": "1bc922cebac4a29fb7f441e48c39049875c1c501e57ba558618492c52a191d07"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/teaching-3.png",
+      "alias": "frequency-pixel",
+      "fig_index": 3,
+      "kind": "teaching",
+      "sha256": "04d00256654af54f45c61de4d598a9da06678a63fae4200863c7bc663f674c64",
+      "bytes": 81080,
+      "width": 1947,
+      "height": 665,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "reviewed source teaching illustration rendered, not author experiment",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": "0addd9d263a4437af57d5cbac754efb2af781d0db06a89a14624b713fa384261"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/teaching-4.png",
+      "alias": "frequency-pixel",
+      "fig_index": 4,
+      "kind": "teaching",
+      "sha256": "fd050a0249ff8e64242fa503d81d691b1b41e1076df4b64d788d8a04b4970bfa",
+      "bytes": 135444,
+      "width": 1900,
+      "height": 841,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "reviewed source teaching illustration rendered, not author experiment",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": "46182eb4f135a794377164188149d751d5844171eaa93829ab3865b1fb50b33e"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/paper-5.webp",
+      "alias": "frequency-pixel",
+      "fig_index": 5,
+      "kind": "paper",
+      "sha256": "3d212738a4536a5e29fe52475bb21b7705c549166db27f13633f641a12386574",
+      "bytes": 60174,
+      "width": 2080,
+      "height": 855,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "exact reviewed lossless WebP PDF figure crop bytes",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "original_reviewed_webp_sha256": "3d212738a4536a5e29fe52475bb21b7705c549166db27f13633f641a12386574",
+      "original_reviewed_webp_bytes": 60174,
+      "figure_number": "3",
+      "source_pdf_sha256": "1bc922cebac4a29fb7f441e48c39049875c1c501e57ba558618492c52a191d07"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/teaching-6.png",
+      "alias": "frequency-pixel",
+      "fig_index": 6,
+      "kind": "teaching",
+      "sha256": "7f11560d2cddb0c0b5a343c04e98a4635fccad23183d75c109daa154f3683765",
+      "bytes": 106271,
+      "width": 1551,
+      "height": 687,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "reviewed source teaching illustration rendered, not author experiment",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": "1aa1c335ffc9d56aabdc0015d27c40dcca38fa7fcb4db806dd89c4b685354c7d"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/teaching-7.png",
+      "alias": "frequency-pixel",
+      "fig_index": 7,
+      "kind": "teaching",
+      "sha256": "d08fb684dc41b2298136b5b4b5e3912908e771645048877d070d64649817e123",
+      "bytes": 99368,
+      "width": 1981,
+      "height": 561,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "reviewed source teaching illustration rendered, not author experiment",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": "0dda0d69f2a4c610c00b9f9b3bc493dfabe5376b4fee98ed40b735aa91dd1254"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/teaching-8.png",
+      "alias": "frequency-pixel",
+      "fig_index": 8,
+      "kind": "teaching",
+      "sha256": "befac06874f37aa0cb29385f920a3f242ea6c9efeb71c64b7b0c5f0d82084751",
+      "bytes": 84427,
+      "width": 1708,
+      "height": 661,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "reviewed source teaching illustration rendered, not author experiment",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": "a712211f37e1f96061f58ba00117aee1b8e65ef8156042183d9f8bbcec34e76b"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/paper-9.webp",
+      "alias": "frequency-pixel",
+      "fig_index": 9,
+      "kind": "paper",
+      "sha256": "ec0bd1b8d8a7d07a0c5e54210d224ed3349040a3058db215bc579d603c6b051a",
+      "bytes": 108522,
+      "width": 2080,
+      "height": 1611,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "exact reviewed lossless WebP PDF figure crop bytes",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "original_reviewed_webp_sha256": "ec0bd1b8d8a7d07a0c5e54210d224ed3349040a3058db215bc579d603c6b051a",
+      "original_reviewed_webp_bytes": 108522,
+      "figure_number": "4",
+      "source_pdf_sha256": "1bc922cebac4a29fb7f441e48c39049875c1c501e57ba558618492c52a191d07"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/paper-10.webp",
+      "alias": "frequency-pixel",
+      "fig_index": 10,
+      "kind": "paper",
+      "sha256": "80c3b22cc0ea88e62cc446ea43f59ec7b50165c70e87c6572cebcaf09a7162cc",
+      "bytes": 643386,
+      "width": 1643,
+      "height": 1557,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "same-size high quality WebP display re-encoding of prior fixed PDF image crop; complete original fixed PDF is linked",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "original_reviewed_webp_sha256": "898f350d0dc44ca5b65fb903da72b782d989b4259136047642a8dc35e3cfbb53",
+      "original_reviewed_webp_bytes": 2394906,
+      "figure_number": "5",
+      "source_pdf_sha256": "1bc922cebac4a29fb7f441e48c39049875c1c501e57ba558618492c52a191d07",
+      "psnr_db": 42.91084671020508,
+      "mean_absolute_error": 1.1449859142303467
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/paper-11.webp",
+      "alias": "frequency-pixel",
+      "fig_index": 11,
+      "kind": "paper",
+      "sha256": "fce43a90ddf3f605380a15d295e6042f73996c37e46428aa282eb65c67dca599",
+      "bytes": 1389742,
+      "width": 2084,
+      "height": 2228,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "same-size high quality WebP display re-encoding of prior fixed PDF image crop; complete original fixed PDF is linked",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "original_reviewed_webp_sha256": "5cb37cfefc45e3e86c291f88103cc94c88dd1f09aeaeda7b93d9276beed74c0f",
+      "original_reviewed_webp_bytes": 5388178,
+      "figure_number": "9",
+      "source_pdf_sha256": "1bc922cebac4a29fb7f441e48c39049875c1c501e57ba558618492c52a191d07",
+      "psnr_db": 41.377357482910156,
+      "mean_absolute_error": 1.4154151678085327
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/paper-12.webp",
+      "alias": "frequency-pixel",
+      "fig_index": 12,
+      "kind": "paper",
+      "sha256": "eb89ef1bfa9629b05dac52f702a37d3a7976dd1e581c65d93e7980cea2dbdc3a",
+      "bytes": 1139482,
+      "width": 2153,
+      "height": 1629,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "same-size high quality WebP display re-encoding of prior fixed PDF image crop; complete original fixed PDF is linked",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "original_reviewed_webp_sha256": "10f1709f2dea6d071d92e8fbb1eaeeb45f140186792d5b3b25d8e4feeba71502",
+      "original_reviewed_webp_bytes": 4956942,
+      "figure_number": "10",
+      "source_pdf_sha256": "1bc922cebac4a29fb7f441e48c39049875c1c501e57ba558618492c52a191d07",
+      "psnr_db": 39.0036735534668,
+      "mean_absolute_error": 2.0054469108581543
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/paper-13.webp",
+      "alias": "frequency-pixel",
+      "fig_index": 13,
+      "kind": "paper",
+      "sha256": "faf9cbd40dccb890e4a9388dc417580f7c6271e812a93d36f21491e3d3df99e3",
+      "bytes": 101838,
+      "width": 2048,
+      "height": 1220,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "exact reviewed lossless WebP PDF figure crop bytes",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "original_reviewed_webp_sha256": "faf9cbd40dccb890e4a9388dc417580f7c6271e812a93d36f21491e3d3df99e3",
+      "original_reviewed_webp_bytes": 101838,
+      "figure_number": "6",
+      "source_pdf_sha256": "1bc922cebac4a29fb7f441e48c39049875c1c501e57ba558618492c52a191d07"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/paper-14.webp",
+      "alias": "frequency-pixel",
+      "fig_index": 14,
+      "kind": "paper",
+      "sha256": "0e8c4b9eca385e599bfae3d87d1a719fbb46bf7f46f1e644600b09538a5382d0",
+      "bytes": 71822,
+      "width": 2107,
+      "height": 1180,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "exact reviewed lossless WebP PDF figure crop bytes",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "original_reviewed_webp_sha256": "0e8c4b9eca385e599bfae3d87d1a719fbb46bf7f46f1e644600b09538a5382d0",
+      "original_reviewed_webp_bytes": 71822,
+      "figure_number": "7",
+      "source_pdf_sha256": "1bc922cebac4a29fb7f441e48c39049875c1c501e57ba558618492c52a191d07"
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/formula-100.png",
+      "alias": "frequency-pixel",
+      "fig_index": 100,
+      "kind": "formula",
+      "sha256": "0a5c686238a87c06ee25d767f663d167434a17d704f8bfed3300424795806398",
+      "bytes": 6730,
+      "width": 520,
+      "height": 57,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": [
+        "3a4036aa2418a1ea0519333e15dac0320f9430138cead562dde12b76dc3a036f"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/formula-101.png",
+      "alias": "frequency-pixel",
+      "fig_index": 101,
+      "kind": "formula",
+      "sha256": "07cf485ae15ca25f17c6f87b5193f403e00e8bf75ba5f3671578e24ce3a1befe",
+      "bytes": 9435,
+      "width": 637,
+      "height": 77,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": [
+        "b457c9e4d50e3b3350c7d36f20d175be16f1705b3776965eab08f06e6e18098c"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/formula-102.png",
+      "alias": "frequency-pixel",
+      "fig_index": 102,
+      "kind": "formula",
+      "sha256": "52ae83649cf3a569ab440e288cd4b18b19f68a09a7275c073ea370ff40b77cda",
+      "bytes": 4209,
+      "width": 292,
+      "height": 63,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": [
+        "0c08cf811847d5d747724bf5f3c87419ebc51b7102dac6e76e5e98dd9546214b"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/formula-103.png",
+      "alias": "frequency-pixel",
+      "fig_index": 103,
+      "kind": "formula",
+      "sha256": "694c6aee21440d49d29e8d0e97c00dc3ed641854888f5dff83e54ff78562f379",
+      "bytes": 7712,
+      "width": 501,
+      "height": 71,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": [
+        "7063f78626b48e6ed07f2a49d88f57d9f43ba9ff0c9bb7dcddc38ec726d5527a"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/formula-104.png",
+      "alias": "frequency-pixel",
+      "fig_index": 104,
+      "kind": "formula",
+      "sha256": "a73ec4847769ccfb736db5ef040e7828ca0b8c24e11a4e9ab46a343f5add6905",
+      "bytes": 8251,
+      "width": 478,
+      "height": 80,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": [
+        "61198f3880dd742b7fd3970bfac26d55c5e6eeed3d399415fab0201d0c964208"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/formula-105.png",
+      "alias": "frequency-pixel",
+      "fig_index": 105,
+      "kind": "formula",
+      "sha256": "1b5b79bfa4008e39e3b0efd752f28a27d6341348f9125ae4591e6f0f8a7cd7dd",
+      "bytes": 15712,
+      "width": 956,
+      "height": 80,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": [
+        "8c3354d8f1d84a99b4ca9fa0eec25dfe00dff5977088811026d3b258d6bb838d"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/formula-106.png",
+      "alias": "frequency-pixel",
+      "fig_index": 106,
+      "kind": "formula",
+      "sha256": "0ad33a7f02f00468b9a7902fbf6d7542ff243a375aaf9a5eeb287af70f5dfdc8",
+      "bytes": 14399,
+      "width": 648,
+      "height": 93,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": [
+        "129708e8d8194772948581d61f443400acaffa3bf00711a43a6bf64ebec31f0a"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/formula-107.png",
+      "alias": "frequency-pixel",
+      "fig_index": 107,
+      "kind": "formula",
+      "sha256": "707a017648ea10474a911315c7c67d2a2810c0e4f523b68f3690a1450e6996e6",
+      "bytes": 17415,
+      "width": 951,
+      "height": 80,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": [
+        "fca77f78e6e725c0550e44a76994ab63a34d48c44f3719b554ef3f6aa8a2ffdd"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/formula-108.png",
+      "alias": "frequency-pixel",
+      "fig_index": 108,
+      "kind": "formula",
+      "sha256": "3b7251abdd30e78bac77a3504b811582192bf712b0ad6fab25c2a466eeedd40a",
+      "bytes": 9449,
+      "width": 576,
+      "height": 60,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": [
+        "2380b46c87a2e7cdaa1a3d483e22c6b71b9d3a954b7bc91039137fb494c833f0"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/formula-109.png",
+      "alias": "frequency-pixel",
+      "fig_index": 109,
+      "kind": "formula",
+      "sha256": "56b89c739a63ce25903903dd14568a6734446b28a96a8cc9f265e9690d489cea",
+      "bytes": 11685,
+      "width": 662,
+      "height": 63,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": [
+        "1f1434e410d71e010c2988ac0acadae7e62aed38c574d1d99188567c6df89b03"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/formula-110.png",
+      "alias": "frequency-pixel",
+      "fig_index": 110,
+      "kind": "formula",
+      "sha256": "a74c5908127c29e9d8a941b61a17141b5ff3d61d73f959fe0577d5606caf6827",
+      "bytes": 10052,
+      "width": 609,
+      "height": 66,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": [
+        "68fb47a7fc9083ee120998d51b403e31205be7b8cf1381eca2be806b742d475a"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/formula-111.png",
+      "alias": "frequency-pixel",
+      "fig_index": 111,
+      "kind": "formula",
+      "sha256": "44e9f89ed686e8247ef2b235e719f1004c5f2f95346089e8e3dd398c79415139",
+      "bytes": 15942,
+      "width": 812,
+      "height": 96,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": [
+        "48e29273a8fa4f5641fe05df5c2423a4f36d422364da4f5b4b4d27d5a010f642"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-prism-lightbridge-frequency-20261223/frequency-pixel/formula-112.png",
+      "alias": "frequency-pixel",
+      "fig_index": 112,
+      "kind": "formula",
+      "sha256": "b33042728ab07e2b172331a8605093681e69673237de696fadb83fe78b0013ff",
+      "bytes": 10866,
+      "width": 756,
+      "height": 57,
+      "source_paper": "https://arxiv.org/pdf/2609.02748v1",
+      "representation": "source reviewed formula rows, rendered exactly in order",
+      "authors": [
+        "Degeorge, Lucas",
+        "Couairon, Paul",
+        "Ghosh, Arijit",
+        "Efros, Alexei A.",
+        "Picard, David",
+        "Kalogeiton, Vicky"
+      ],
+      "source_svg_sha256": [
+        "491d940afaee637eb02341b1b59d876700f9c5dad9d17d7f1c36eeb795b88c0d"
+      ]
+    }
+  ]
+}
