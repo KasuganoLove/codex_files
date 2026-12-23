@@ -1,0 +1,1733 @@
+{
+  "scope": "Public academic equation renderings from fixed original paper and teaching explanations; exact existing displayed vector sources retained. PNG derivatives for site compatibility. No user research data or private notes.",
+  "assets": [
+    {
+      "paper_id": "vosr-2026",
+      "equation_id": "eq-conditions",
+      "source_url": "https://arxiv.org/html/2604.03225v1#S3.F2",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Zhang, Zhengqiang",
+        "Kong, Xiangtao",
+        "Zhao, Jixin",
+        "Wang, Shihao",
+        "Zhang, Lei"
+      ],
+      "current_sha256": "dbbf5e3efe3694b87ae5ed3993d6b68974c8f0f46ed71e2bd2e5074edcd4add9",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/dbbf5e3efe3694b87ae5ed3993d6b68974c8f0f46ed71e2bd2e5074edcd4add9.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/eab41840e57098b04264283c5f8016adef92b0f9ff1c9087b90f1c6c6476afaa.png",
+      "site_sha256": "eab41840e57098b04264283c5f8016adef92b0f9ff1c9087b90f1c6c6476afaa",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "vosr-2026",
+      "equation_id": "eq-path",
+      "source_url": "https://arxiv.org/html/2604.03225v1#S3.F2",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Zhang, Zhengqiang",
+        "Kong, Xiangtao",
+        "Zhao, Jixin",
+        "Wang, Shihao",
+        "Zhang, Lei"
+      ],
+      "current_sha256": "4629c92a42183d4ebb98858d22e5e34c39173bac41442ea1ce8430daff6e492b",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/4629c92a42183d4ebb98858d22e5e34c39173bac41442ea1ce8430daff6e492b.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/a1fb33b6bbb119cfd7e81920632a678c13d8fc4c2c28f3350cbf9d533a41f04a.png",
+      "site_sha256": "a1fb33b6bbb119cfd7e81920632a678c13d8fc4c2c28f3350cbf9d533a41f04a",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "vosr-2026",
+      "equation_id": "eq-loss",
+      "source_url": "https://arxiv.org/html/2604.03225v1#S3.F2",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Zhang, Zhengqiang",
+        "Kong, Xiangtao",
+        "Zhao, Jixin",
+        "Wang, Shihao",
+        "Zhang, Lei"
+      ],
+      "current_sha256": "3ae905f2c6172ded2d973475dd8f5b1f3f7925461ca23c8bb8ea34dbb3a7fd0e",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/3ae905f2c6172ded2d973475dd8f5b1f3f7925461ca23c8bb8ea34dbb3a7fd0e.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/29ff4e5dae3369f089a3b0ac77ffdf51615a3563597acbfa7c698eab8494e841.png",
+      "site_sha256": "29ff4e5dae3369f089a3b0ac77ffdf51615a3563597acbfa7c698eab8494e841",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "vosr-2026",
+      "equation_id": "eq-backward",
+      "source_url": "https://arxiv.org/html/2604.03225v1#S3.F2",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Zhang, Zhengqiang",
+        "Kong, Xiangtao",
+        "Zhao, Jixin",
+        "Wang, Shihao",
+        "Zhang, Lei"
+      ],
+      "current_sha256": "de8989864ebd8fee2a9def2ec497ee1bcea2881973003a064aa55ee5b3a145e1",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/de8989864ebd8fee2a9def2ec497ee1bcea2881973003a064aa55ee5b3a145e1.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/8f18f3197d7db43749075a05d461f648618febc37581b49bf41b7a38fbe5a2a9.png",
+      "site_sha256": "8f18f3197d7db43749075a05d461f648618febc37581b49bf41b7a38fbe5a2a9",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "vosr-2026",
+      "equation_id": "eq-branches",
+      "source_url": "https://arxiv.org/html/2604.03225v1#S3.F2",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Zhang, Zhengqiang",
+        "Kong, Xiangtao",
+        "Zhao, Jixin",
+        "Wang, Shihao",
+        "Zhang, Lei"
+      ],
+      "current_sha256": "8f99fdc89a78c86eb3eee4970734de6031230d184ef9fd2c4ce06945fd812e29",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/8f99fdc89a78c86eb3eee4970734de6031230d184ef9fd2c4ce06945fd812e29.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/228de4732e0ddbe396af4adacf2d25ecab8e3f194c51007cc71fc57c6194d2a5.png",
+      "site_sha256": "228de4732e0ddbe396af4adacf2d25ecab8e3f194c51007cc71fc57c6194d2a5",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "vosr-2026",
+      "equation_id": "eq-guidance",
+      "source_url": "https://arxiv.org/html/2604.03225v1#S3.F2",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Zhang, Zhengqiang",
+        "Kong, Xiangtao",
+        "Zhao, Jixin",
+        "Wang, Shihao",
+        "Zhang, Lei"
+      ],
+      "current_sha256": "0ee14fdb697ff4474fe23912626efd36cb0a243142dde047fde840ac3c227a18",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/0ee14fdb697ff4474fe23912626efd36cb0a243142dde047fde840ac3c227a18.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/bb7dea1397fe88bb28bff9228807cdcd7ad3008bff6878240e9dc9c219b8431d.png",
+      "site_sha256": "bb7dea1397fe88bb28bff9228807cdcd7ad3008bff6878240e9dc9c219b8431d",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "vosr-2026",
+      "equation_id": "eq-distill",
+      "source_url": "https://arxiv.org/html/2604.03225v1#S3.F2",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Zhang, Zhengqiang",
+        "Kong, Xiangtao",
+        "Zhao, Jixin",
+        "Wang, Shihao",
+        "Zhang, Lei"
+      ],
+      "current_sha256": "72d4de6fc5902fc9148669bb8ae9f3f2e91d9331deb97cd25b21416344f13ccc",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/72d4de6fc5902fc9148669bb8ae9f3f2e91d9331deb97cd25b21416344f13ccc.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/623a9f81e7a36c2ed5837dda6780d10ef86acf8a3611f2405cfc084d2c30c5f0.png",
+      "site_sha256": "623a9f81e7a36c2ed5837dda6780d10ef86acf8a3611f2405cfc084d2c30c5f0",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "vosr-2026",
+      "equation_id": "eq-warmstart",
+      "source_url": "https://arxiv.org/html/2604.03225v1#S3.F2",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Zhang, Zhengqiang",
+        "Kong, Xiangtao",
+        "Zhao, Jixin",
+        "Wang, Shihao",
+        "Zhang, Lei"
+      ],
+      "current_sha256": "315cd4860d3f6ff9884dabca7dda3b7aa481bcd7af099b57380d371331b6aa64",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/315cd4860d3f6ff9884dabca7dda3b7aa481bcd7af099b57380d371331b6aa64.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/a79e277944cf3a1ee144e34331376c24dbe3ebf537190b6f50e3e4942a72dbb0.png",
+      "site_sha256": "a79e277944cf3a1ee144e34331376c24dbe3ebf537190b6f50e3e4942a72dbb0",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "invsr-2025",
+      "equation_id": "inv-start",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yue_Arbitrary-steps_Image_Super-resolution_via_Diffusion_Inversion_CVPR_2025_paper.pdf#page=6",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "current_sha256": "52509617f9ef7ffa25a784509a3f35e8ba914e65649d9fc6e43733984e5f1d8b",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/52509617f9ef7ffa25a784509a3f35e8ba914e65649d9fc6e43733984e5f1d8b.webp",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/52509617f9ef7ffa25a784509a3f35e8ba914e65649d9fc6e43733984e5f1d8b.webp",
+      "site_sha256": "52509617f9ef7ffa25a784509a3f35e8ba914e65649d9fc6e43733984e5f1d8b",
+      "rasterized_svg": false
+    },
+    {
+      "paper_id": "invsr-2025",
+      "equation_id": "inv-noise",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yue_Arbitrary-steps_Image_Super-resolution_via_Diffusion_Inversion_CVPR_2025_paper.pdf#page=6",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "current_sha256": "e66e6e2365aa76efa523ac844e6063826aa2a25ac4f64270c3170b347b8ac920",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/e66e6e2365aa76efa523ac844e6063826aa2a25ac4f64270c3170b347b8ac920.webp",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/e66e6e2365aa76efa523ac844e6063826aa2a25ac4f64270c3170b347b8ac920.webp",
+      "site_sha256": "e66e6e2365aa76efa523ac844e6063826aa2a25ac4f64270c3170b347b8ac920",
+      "rasterized_svg": false
+    },
+    {
+      "paper_id": "invsr-2025",
+      "equation_id": "inv-train",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yue_Arbitrary-steps_Image_Super-resolution_via_Diffusion_Inversion_CVPR_2025_paper.pdf#page=6",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "current_sha256": "4266a0ab65731e27bd0c0a6d4f41a6d2a1f3d869dabe1e04bdee3ca9cbc96cfd",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/4266a0ab65731e27bd0c0a6d4f41a6d2a1f3d869dabe1e04bdee3ca9cbc96cfd.webp",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/4266a0ab65731e27bd0c0a6d4f41a6d2a1f3d869dabe1e04bdee3ca9cbc96cfd.webp",
+      "site_sha256": "4266a0ab65731e27bd0c0a6d4f41a6d2a1f3d869dabe1e04bdee3ca9cbc96cfd",
+      "rasterized_svg": false
+    },
+    {
+      "paper_id": "dps-2023",
+      "equation_id": "forward",
+      "source_url": "https://arxiv.org/pdf/2209.14687v4",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "current_sha256": "2324df547133356c6d2c4fda70059bfcc96d2fa68e27363279d397c986f7d336",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/2324df547133356c6d2c4fda70059bfcc96d2fa68e27363279d397c986f7d336.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/e0ee42d73e900885701fc6e6f769873531d811db94328703dda63d64dd8c2b34.png",
+      "site_sha256": "e0ee42d73e900885701fc6e6f769873531d811db94328703dda63d64dd8c2b34",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dps-2023",
+      "equation_id": "conditional",
+      "source_url": "https://arxiv.org/pdf/2209.14687v4",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "current_sha256": "137e6fc49d8cb711fabd7eba4b61ae5bcb6ddba355246663b27a24efa13e7246",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/137e6fc49d8cb711fabd7eba4b61ae5bcb6ddba355246663b27a24efa13e7246.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/acc7499bce5273cc83105f2489f16b7619a50d5c4f475d701229101be24cd0b4.png",
+      "site_sha256": "acc7499bce5273cc83105f2489f16b7619a50d5c4f475d701229101be24cd0b4",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dps-2023",
+      "equation_id": "tweedie",
+      "source_url": "https://arxiv.org/pdf/2209.14687v4",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "current_sha256": "dcc40ba28fc2ccea4f20901f67a840930888682bd1bede8d9675f505dbac6f84",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/dcc40ba28fc2ccea4f20901f67a840930888682bd1bede8d9675f505dbac6f84.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/cb59a585a5d07e0c1455bbfdefb3f50298b151540e31eefddaf4aaea9d2fe174.png",
+      "site_sha256": "cb59a585a5d07e0c1455bbfdefb3f50298b151540e31eefddaf4aaea9d2fe174",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dps-2023",
+      "equation_id": "integral",
+      "source_url": "https://arxiv.org/pdf/2209.14687v4",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "current_sha256": "30c04376e9f440dd465aa82d4e9f7297155a865704a53a388965fecda07a1ab7",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/30c04376e9f440dd465aa82d4e9f7297155a865704a53a388965fecda07a1ab7.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/8cdadf14f39387f269ac284f239b0d238270546cf0d9594b7a7578e086866789.png",
+      "site_sha256": "8cdadf14f39387f269ac284f239b0d238270546cf0d9594b7a7578e086866789",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dps-2023",
+      "equation_id": "scalar-score",
+      "source_url": "https://arxiv.org/pdf/2209.14687v4",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "current_sha256": "8068c770e82875db1fafc1770508be345ce8119bd71da53fec6cc3ab2d6eb9da",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/8068c770e82875db1fafc1770508be345ce8119bd71da53fec6cc3ab2d6eb9da.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/d639e06062dd7513e28292b8ff846643b2868f30ed7d684f372db9cf17bbe6c3.png",
+      "site_sha256": "d639e06062dd7513e28292b8ff846643b2868f30ed7d684f372db9cf17bbe6c3",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dps-2023",
+      "equation_id": "lipschitz",
+      "source_url": "https://arxiv.org/pdf/2209.14687v4",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "current_sha256": "bab5136916a17008f8a5f5c5e459b7e568decb3335bdbacf6bcef1fced07cf7e",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/bab5136916a17008f8a5f5c5e459b7e568decb3335bdbacf6bcef1fced07cf7e.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/f6265741dcdf465f147f59a02c25e2ba011bf320cd76035937091eea565c0a64.png",
+      "site_sha256": "f6265741dcdf465f147f59a02c25e2ba011bf320cd76035937091eea565c0a64",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dps-2023",
+      "equation_id": "chain",
+      "source_url": "https://arxiv.org/pdf/2209.14687v4",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "current_sha256": "76f484d61a1206b0792fd533cd617e17498f4f38151f7269fe1dc814cbb07d7f",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/76f484d61a1206b0792fd533cd617e17498f4f38151f7269fe1dc814cbb07d7f.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/904399e4154cc39a3e4136231ab7c82f7c9f54b154b5f9fefb4dc7f57f03d346.png",
+      "site_sha256": "904399e4154cc39a3e4136231ab7c82f7c9f54b154b5f9fefb4dc7f57f03d346",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dps-2023",
+      "equation_id": "poisson-loss",
+      "source_url": "https://arxiv.org/pdf/2209.14687v4",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "current_sha256": "7988835574ee68294a4ba16b98ab3959f00bc4cae005e08c30cd2eb253742b7d",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/7988835574ee68294a4ba16b98ab3959f00bc4cae005e08c30cd2eb253742b7d.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/7e3747a2afb2a2c053fd646c57f8f537203453aa85142b3a5a88fe6b4ba9548c.png",
+      "site_sha256": "7e3747a2afb2a2c053fd646c57f8f537203453aa85142b3a5a88fe6b4ba9548c",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-conditional-risk",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "ec0b2c8406adb1217515c88ec4ce7a756e2492dfedf4b8cc7896418e92d79a8f",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/ec0b2c8406adb1217515c88ec4ce7a756e2492dfedf4b8cc7896418e92d79a8f.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/89be9abcdfc0c7304db260e37ba2d3a60012b9c758a283d9c22e8b2ad86d1475.png",
+      "site_sha256": "89be9abcdfc0c7304db260e37ba2d3a60012b9c758a283d9c22e8b2ad86d1475",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-toy",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "05e12abdec4ff06e941a2f1ceef5cd70966941c1b0d0b7ff24c7678bfee36b8d",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/05e12abdec4ff06e941a2f1ceef5cd70966941c1b0d0b7ff24c7678bfee36b8d.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/6e21bc891bba2b9e5184a6d3ad3d54109c9fcd6db90a4784f51f35279186c342.png",
+      "site_sha256": "6e21bc891bba2b9e5184a6d3ad3d54109c9fcd6db90a4784f51f35279186c342",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-posterior",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "80488b9a5f6f6c296a419266047ca5ef25c1b891160746bae12495abc749f2a4",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/80488b9a5f6f6c296a419266047ca5ef25c1b891160746bae12495abc749f2a4.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/b53e6060665fb78e19782cce260007d89aaeef49774f276c643e2bf85431e2cc.png",
+      "site_sha256": "b53e6060665fb78e19782cce260007d89aaeef49774f276c643e2bf85431e2cc",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-posterior-known",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "1321bc5c9b6d37448656c597eff2972c5d81dfaf3f343326613c47b9cf2a47fe",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/1321bc5c9b6d37448656c597eff2972c5d81dfaf3f343326613c47b9cf2a47fe.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/28bf16ce184a8010b88b371293e09cd85d00aacc081a533a00e25a9fc7da87a9.png",
+      "site_sha256": "28bf16ce184a8010b88b371293e09cd85d00aacc081a533a00e25a9fc7da87a9",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-posterior-sample",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "7e2b7ed3e584b4565cad1aa9f0e40043c04965c5e84905d120df9146fef3d3fc",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/7e2b7ed3e584b4565cad1aa9f0e40043c04965c5e84905d120df9146fef3d3fc.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/2052de6388cd05f21469c67255b83e059d484c31faf4ac559f0baa6decaa743b.png",
+      "site_sha256": "2052de6388cd05f21469c67255b83e059d484c31faf4ac559f0baa6decaa743b",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-double-risk",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "2b2f898d3de303c9c6ac98ab82309a16f2d34808c6009d2d6447e3e20d0139d6",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/2b2f898d3de303c9c6ac98ab82309a16f2d34808c6009d2d6447e3e20d0139d6.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/9a6d4fb6925633aecd2f5cb19f95806d8dbeeb1a376f6b49c814d69df0e5aa40.png",
+      "site_sha256": "9a6d4fb6925633aecd2f5cb19f95806d8dbeeb1a376f6b49c814d69df0e5aa40",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-scale",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "831168db1c78b24df0f9f477993ecc733553577dd00c6e41b95cc017f4938f1c",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/831168db1c78b24df0f9f477993ecc733553577dd00c6e41b95cc017f4938f1c.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/d834481bfb8c9b10eb9a150ff021dd1cb64c7c2eab89b840f4422552205acddc.png",
+      "site_sha256": "d834481bfb8c9b10eb9a150ff021dd1cb64c7c2eab89b840f4422552205acddc",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-transport-risk",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "1bb011a86aa4f0a41b6e47288f881c8724ef120bb26e78430512aa68c77843fa",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/1bb011a86aa4f0a41b6e47288f881c8724ef120bb26e78430512aa68c77843fa.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/d4ab026dc933bcf446dabb073920f385612b461c720991f79ea998e611143b2b.png",
+      "site_sha256": "d4ab026dc933bcf446dabb073920f385612b461c720991f79ea998e611143b2b",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-decompose",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "7e7cbf348f13ad29773b08307d43e78b4a9e5855dc063bc184d7edaab8c6967f",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/7e7cbf348f13ad29773b08307d43e78b4a9e5855dc063bc184d7edaab8c6967f.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/e8cbe2abaffc0469f773fd43c0573520d56830d5dde82cf7565facf2f9c198f5.png",
+      "site_sha256": "e8cbe2abaffc0469f773fd43c0573520d56830d5dde82cf7565facf2f9c198f5",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-frontier",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "e12299804262c42c8ddda7b92493145dabff240ee2075769b38bb6bb371797b7",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/e12299804262c42c8ddda7b92493145dabff240ee2075769b38bb6bb371797b7.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/33ff591f3b410a6c2626732360c5724ba560b956b7943505a817a677cdb6fc22.png",
+      "site_sha256": "33ff591f3b410a6c2626732360c5724ba560b956b7943505a817a677cdb6fc22",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-interpolation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "da3d20b33a673938ddfe043836a604fc7aae25fa6719a237a5681f457bee4623",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/da3d20b33a673938ddfe043836a604fc7aae25fa6719a237a5681f457bee4623.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/6ba12bc861edab42439a9af558f75ff3198bb54d2e93f310736aeb4234fc3fbc.png",
+      "site_sha256": "6ba12bc861edab42439a9af558f75ff3198bb54d2e93f310736aeb4234fc3fbc",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-flow-loss",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "abe66795935f1cf8ccbe1edae4645e8502ef1d9ca8be1895846b260de5a90f75",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/abe66795935f1cf8ccbe1edae4645e8502ef1d9ca8be1895846b260de5a90f75.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/565f8c12f36c2da12c1b7af8148e808c56debe3118b1ed7164cb9481b9d3fba7.png",
+      "site_sha256": "565f8c12f36c2da12c1b7af8148e808c56debe3118b1ed7164cb9481b9d3fba7",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-conditional-velocity",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "a49477686b987c37b9106b8e655e4e227396fc122a140c7340e16f9185884938",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/a49477686b987c37b9106b8e655e4e227396fc122a140c7340e16f9185884938.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/22ff5a0dc40e54c30064cdc4449376ed18189ddd2b3c80bd1bf5fa69d0a7e7b0.png",
+      "site_sha256": "22ff5a0dc40e54c30064cdc4449376ed18189ddd2b3c80bd1bf5fa69d0a7e7b0",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-euler",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "c37a0cb727ba80ff9d8fd2abd25914f6def191dca096464233e18dc9c1f6d5c7",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/c37a0cb727ba80ff9d8fd2abd25914f6def191dca096464233e18dc9c1f6d5c7.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/2e761e1b0c7d0ce7a1bb0cfd6c20f8b5715c6f4dd26aac2e557fe7e07145b4a5.png",
+      "site_sha256": "2e761e1b0c7d0ce7a1bb0cfd6c20f8b5715c6f4dd26aac2e557fe7e07145b4a5",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-flow-gaussian",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "1d95ebd92401d5451db9e5ed1a2f770e7c18a9befda497daf0d60d6c3bada7f0",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/1d95ebd92401d5451db9e5ed1a2f770e7c18a9befda497daf0d60d6c3bada7f0.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/57f1d50253c3dad971275e1e4ebc251fb472e0d927780dc27efd1fe205bcf5ec.png",
+      "site_sha256": "57f1d50253c3dad971275e1e4ebc251fb472e0d927780dc27efd1fe205bcf5ec",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "openreview:hPOt3yUXii",
+      "equation_id": "eq-ode-solution",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "current_sha256": "077d43a164244b759f0ea07f90b45cd92248eeb2ac1d9e0e8c720c792673a602",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/077d43a164244b759f0ea07f90b45cd92248eeb2ac1d9e0e8c720c792673a602.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/81b93c18137277d35b16d049bf39d2562e9afcaf5803fa48a8a46ae0441b07e0.png",
+      "site_sha256": "81b93c18137277d35b16d049bf39d2562e9afcaf5803fa48a8a46ae0441b07e0",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "consistency-models-2023",
+      "equation_id": "cm-eq-pf",
+      "source_url": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=8",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "current_sha256": "da0d9fee8b37a86bfab6bb929bc06e4a974ce656dc26727ae826b77393d5bafb",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/da0d9fee8b37a86bfab6bb929bc06e4a974ce656dc26727ae826b77393d5bafb.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/7429c6c27f3b2852f2e54a69a1e77f51a23e2662cefad067fa172042c48d1bcb.png",
+      "site_sha256": "7429c6c27f3b2852f2e54a69a1e77f51a23e2662cefad067fa172042c48d1bcb",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "consistency-models-2023",
+      "equation_id": "cm-eq-boundary",
+      "source_url": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=8",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "current_sha256": "73cec2f7c8a0176e492a559a7846655244960ab8cf155cc244244823e48d21e8",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/73cec2f7c8a0176e492a559a7846655244960ab8cf155cc244244823e48d21e8.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/3ff1c33f06f193877c920457989b593d9a230505369b480c1eb3f43b3acb2aaa.png",
+      "site_sha256": "3ff1c33f06f193877c920457989b593d9a230505369b480c1eb3f43b3acb2aaa",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "consistency-models-2023",
+      "equation_id": "cm-eq-total",
+      "source_url": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=8",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "current_sha256": "63c111933159b05ee38aede5391a94415d6e041e70389601cff8d6b6271525ee",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/63c111933159b05ee38aede5391a94415d6e041e70389601cff8d6b6271525ee.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/f23893e8b2f47914160a64260d5d2bbf3921fccf9a41fce2438cb292bc709896.png",
+      "site_sha256": "f23893e8b2f47914160a64260d5d2bbf3921fccf9a41fce2438cb292bc709896",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "consistency-models-2023",
+      "equation_id": "cm-eq-cd",
+      "source_url": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=8",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "current_sha256": "e10f19583f64c17f993fe259f1b3ef12a96c897adfb99a95628f69407f69ab0a",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/e10f19583f64c17f993fe259f1b3ef12a96c897adfb99a95628f69407f69ab0a.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/d520597a739de2c011902cc9be99aaf066f31d51475e1011a12ae38e03d4a2fd.png",
+      "site_sha256": "d520597a739de2c011902cc9be99aaf066f31d51475e1011a12ae38e03d4a2fd",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "consistency-models-2023",
+      "equation_id": "cm-eq-ct",
+      "source_url": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=8",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "current_sha256": "31a2009726f8ed39f0d88bc55903b8ff242dff61a12a0d20f6e3e91c6970f615",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/31a2009726f8ed39f0d88bc55903b8ff242dff61a12a0d20f6e3e91c6970f615.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/982f93e6609a7962a8ffb2af023f73b69500c5970367752e18f716af724b1744.png",
+      "site_sha256": "982f93e6609a7962a8ffb2af023f73b69500c5970367752e18f716af724b1744",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dmd2-2024",
+      "equation_id": "dmd2-gradient",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "current_sha256": "c58a03279184780812060165cf347bd8eb38953a172ddabfad730f479cde7683",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/c58a03279184780812060165cf347bd8eb38953a172ddabfad730f479cde7683.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/3902b9a7b52f64e1e2ae4a3e5b542a6aa5444a8b03bc3bc9fd44c0265c818106.png",
+      "site_sha256": "3902b9a7b52f64e1e2ae4a3e5b542a6aa5444a8b03bc3bc9fd44c0265c818106",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dmd2-2024",
+      "equation_id": "dmd2-gan-g",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "current_sha256": "a4217ffe2bfec07ee0f62b8ddae59952d439dc86186a5f6cfb3ba2a5ff379ed7",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/a4217ffe2bfec07ee0f62b8ddae59952d439dc86186a5f6cfb3ba2a5ff379ed7.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/a382f231ad0ec1d6f9b40fb549fde23041cd15ac55d18322a69e662d983ead78.png",
+      "site_sha256": "a382f231ad0ec1d6f9b40fb549fde23041cd15ac55d18322a69e662d983ead78",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dmd2-2024",
+      "equation_id": "dmd2-gan-d",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "current_sha256": "334f62868ff17e09a8c4a4010584d909c78c081e0bfce50a7594de5bab9cdb59",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/334f62868ff17e09a8c4a4010584d909c78c081e0bfce50a7594de5bab9cdb59.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/b204d58646154e5032ff285c3418eaca52769a8d68f0c92388ee96ceddf6e9e9.png",
+      "site_sha256": "b204d58646154e5032ff285c3418eaca52769a8d68f0c92388ee96ceddf6e9e9",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dmd2-2024",
+      "equation_id": "dmd2-sampling",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "current_sha256": "543c862702604ec5ecdf2d7bc0f42a4149bd6025caf6396df052dcfb411b055b",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/543c862702604ec5ecdf2d7bc0f42a4149bd6025caf6396df052dcfb411b055b.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/4e6dd584043663eaed9aebd49d537e6605d158ebbbabbb354d63c19c06e868fb.png",
+      "site_sha256": "4e6dd584043663eaed9aebd49d537e6605d158ebbbabbb354d63c19c06e868fb",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dmd-2024",
+      "equation_id": "dmd-noise",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "current_sha256": "793f23b186fbbf01003db34b8265be394f20e7013f646498599d710d0a67d1c0",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/793f23b186fbbf01003db34b8265be394f20e7013f646498599d710d0a67d1c0.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/081cb90e489af620e3705f997b74b8763f28af1ca38c7173fe3b8d575f73f255.png",
+      "site_sha256": "081cb90e489af620e3705f997b74b8763f28af1ca38c7173fe3b8d575f73f255",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dmd-2024",
+      "equation_id": "dmd-kl",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "current_sha256": "f9b56a622c71a1138ece8c39f085817190078aa2c4ee56b986a9e31e30b5706d",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/f9b56a622c71a1138ece8c39f085817190078aa2c4ee56b986a9e31e30b5706d.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/404a4c17dde6ffce40418b7f752140b54d655610766e7f78269a57f17909b908.png",
+      "site_sha256": "404a4c17dde6ffce40418b7f752140b54d655610766e7f78269a57f17909b908",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dmd-2024",
+      "equation_id": "dmd-gradient",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "current_sha256": "96511a442ba8b48c8ac60d2adabd2341c0afe5e9000bdafff518062bd9fdf34d",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/96511a442ba8b48c8ac60d2adabd2341c0afe5e9000bdafff518062bd9fdf34d.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/1bd21d8cacdfa311d07eb53430436a5495f5cb4c7fb7a0a08add9690b133f21a.png",
+      "site_sha256": "1bd21d8cacdfa311d07eb53430436a5495f5cb4c7fb7a0a08add9690b133f21a",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dmd-2024",
+      "equation_id": "dmd-zero",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "current_sha256": "15754dfb724d3fdfee9140b9b361628507e36ef5e106863c20817b0e8854828e",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/15754dfb724d3fdfee9140b9b361628507e36ef5e106863c20817b0e8854828e.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/a276a6cef719152281eb9afcd5f83242e98a0b9816b080717b0689a9c89f0b7d.png",
+      "site_sha256": "a276a6cef719152281eb9afcd5f83242e98a0b9816b080717b0689a9c89f0b7d",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dmd-2024",
+      "equation_id": "dmd-score",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "current_sha256": "18974c8fdbcb270d00a86f7ea939c5d50e8d2bc6ab722fa3b5ff25de5bb94522",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/18974c8fdbcb270d00a86f7ea939c5d50e8d2bc6ab722fa3b5ff25de5bb94522.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/7d01426f02b538ef66f30a185bacf71b93c3152951af55c9f1bd3740f075a1f5.png",
+      "site_sha256": "7d01426f02b538ef66f30a185bacf71b93c3152951af55c9f1bd3740f075a1f5",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dmd-2024",
+      "equation_id": "dmd-noisy-gradient",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "current_sha256": "be4a3ded32ee2de4a2f9fa445b998d54ada99192bfe975fec21a03f6322e83b0",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/be4a3ded32ee2de4a2f9fa445b998d54ada99192bfe975fec21a03f6322e83b0.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/5d70abeec9057facd5f9cf54523742583d84d6448ce06c4db18248c1413dba2e.png",
+      "site_sha256": "5d70abeec9057facd5f9cf54523742583d84d6448ce06c4db18248c1413dba2e",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dmd-2024",
+      "equation_id": "dmd-injection",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "current_sha256": "bde70216f14adb495883b9512ad371119312be0d8edb76f24948859504ffed96",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/bde70216f14adb495883b9512ad371119312be0d8edb76f24948859504ffed96.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/5c8b826f24b308c13da3d6149626b2d6886c3d2a7b420dfdfc7a852832940dad.png",
+      "site_sha256": "5c8b826f24b308c13da3d6149626b2d6886c3d2a7b420dfdfc7a852832940dad",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dmd-2024",
+      "equation_id": "dmd-reg",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "current_sha256": "75d87c82764f121839e39defe00e17d853e36b51de579e47e91bfb7ba8e6ec0e",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/75d87c82764f121839e39defe00e17d853e36b51de579e47e91bfb7ba8e6ec0e.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/163ee3ecfb54f5607e3815adddc93978d199297907c9de2c285218fed65f06ab.png",
+      "site_sha256": "163ee3ecfb54f5607e3815adddc93978d199297907c9de2c285218fed65f06ab",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "osediff-2024",
+      "equation_id": "ose-map",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a8223b0ad64007423ffb308b0dd92298-Paper-Conference.pdf#page=9",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Ma, Zhiyuan",
+        "Zhang, Lei"
+      ],
+      "current_sha256": "3e0e2047301a14817bf7768d1eddbc7ca6ba6b8a15a831adc0c1e57b300111c2",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/3e0e2047301a14817bf7768d1eddbc7ca6ba6b8a15a831adc0c1e57b300111c2.webp",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/3e0e2047301a14817bf7768d1eddbc7ca6ba6b8a15a831adc0c1e57b300111c2.webp",
+      "site_sha256": "3e0e2047301a14817bf7768d1eddbc7ca6ba6b8a15a831adc0c1e57b300111c2",
+      "rasterized_svg": false
+    },
+    {
+      "paper_id": "osediff-2024",
+      "equation_id": "ose-vsd",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a8223b0ad64007423ffb308b0dd92298-Paper-Conference.pdf#page=9",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Ma, Zhiyuan",
+        "Zhang, Lei"
+      ],
+      "current_sha256": "fbacc98d3f29fff5decc9339aa3d8d36b9008f0f1580d01ca8b320a4b8442db4",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/fbacc98d3f29fff5decc9339aa3d8d36b9008f0f1580d01ca8b320a4b8442db4.webp",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/fbacc98d3f29fff5decc9339aa3d8d36b9008f0f1580d01ca8b320a4b8442db4.webp",
+      "site_sha256": "fbacc98d3f29fff5decc9339aa3d8d36b9008f0f1580d01ca8b320a4b8442db4",
+      "rasterized_svg": false
+    },
+    {
+      "paper_id": "ddbm-2024",
+      "equation_id": "reverse",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/20e45668fefa793bd9f2edf19be12c4b-Supplementary-Conference.pdf",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "current_sha256": "af149c4b6824c311b7a4a6bfcb5863e35c553cc65d7bc37970a0f691acdf67d0",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/af149c4b6824c311b7a4a6bfcb5863e35c553cc65d7bc37970a0f691acdf67d0.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/58662665a9b47c858287ed6d2256a3543939ebfb874517ce75e9bc43fc985f1f.png",
+      "site_sha256": "58662665a9b47c858287ed6d2256a3543939ebfb874517ce75e9bc43fc985f1f",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "ddbm-2024",
+      "equation_id": "gaussian",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/20e45668fefa793bd9f2edf19be12c4b-Supplementary-Conference.pdf",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "current_sha256": "8cffbd38d31140717d34cd49e5aaa645fd70a3ee205a92f8997161839fc9a2b7",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/8cffbd38d31140717d34cd49e5aaa645fd70a3ee205a92f8997161839fc9a2b7.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/356e08e5b68581559f31a4c39f0968c6e881dc49cc96ddee6642f0248311cff1.png",
+      "site_sha256": "356e08e5b68581559f31a4c39f0968c6e881dc49cc96ddee6642f0248311cff1",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "ddbm-2024",
+      "equation_id": "coefficients",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/20e45668fefa793bd9f2edf19be12c4b-Supplementary-Conference.pdf",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "current_sha256": "cba033b8659d456d720afbc3979d6d4c823932af0871a2845c23abadd2ba4ead",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/cba033b8659d456d720afbc3979d6d4c823932af0871a2845c23abadd2ba4ead.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/a1ac1c44e9b10f86b01ec06239d7abb47c06327cc724b0ebad407297c3c02900.png",
+      "site_sha256": "a1ac1c44e9b10f86b01ec06239d7abb47c06327cc724b0ebad407297c3c02900",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "ddbm-2024",
+      "equation_id": "label",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/20e45668fefa793bd9f2edf19be12c4b-Supplementary-Conference.pdf",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "current_sha256": "a9f32250ecb52a58a8602238952701b00a2e151f560870f3fc83bac5c3b56c08",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/a9f32250ecb52a58a8602238952701b00a2e151f560870f3fc83bac5c3b56c08.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/7121bc001ac8c7d1e098c0a5dca1d967daa6a8643b7f4fac512389ff3232c344.png",
+      "site_sha256": "7121bc001ac8c7d1e098c0a5dca1d967daa6a8643b7f4fac512389ff3232c344",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "ddbm-2024",
+      "equation_id": "fisher",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/20e45668fefa793bd9f2edf19be12c4b-Supplementary-Conference.pdf",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "current_sha256": "9dacb5bff762bd6fc89ab6c70a15f4346c3b2292e126201f2a98408b8cf14191",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/9dacb5bff762bd6fc89ab6c70a15f4346c3b2292e126201f2a98408b8cf14191.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/e6bd4b610497aa392793bf7153e3f4f290551c6f81c8dfef027e44a6da79012b.png",
+      "site_sha256": "e6bd4b610497aa392793bf7153e3f4f290551c6f81c8dfef027e44a6da79012b",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "meanflow-2025",
+      "equation_id": "mf-eq-conditional",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=3",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "current_sha256": "439d5677fd3e23d87a4b58a427d799a76fc072c243ad8db8db969c3d43bac42c",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/439d5677fd3e23d87a4b58a427d799a76fc072c243ad8db8db969c3d43bac42c.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/dda4eb63053c48a5b0bdc875e6bded8ccc785ea9eb590e4d88bd5945a8e670da.png",
+      "site_sha256": "dda4eb63053c48a5b0bdc875e6bded8ccc785ea9eb590e4d88bd5945a8e670da",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "meanflow-2025",
+      "equation_id": "mf-eq-average",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=3",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "current_sha256": "92764ef6c1e1bec6c007e129e577e272f3442763fb24f60c7726864a755eb481",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/92764ef6c1e1bec6c007e129e577e272f3442763fb24f60c7726864a755eb481.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/49d3d13925bc2483783d0e47204f15c139f1733dbe784860f27e3d07322cfe8c.png",
+      "site_sha256": "49d3d13925bc2483783d0e47204f15c139f1733dbe784860f27e3d07322cfe8c",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "meanflow-2025",
+      "equation_id": "mf-eq-additive",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=3",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "current_sha256": "53202348cb4411a0ecd2aa2562f14db82cc7bf62397ab6fcedb0115f0ba8994f",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/53202348cb4411a0ecd2aa2562f14db82cc7bf62397ab6fcedb0115f0ba8994f.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/8af62c4b379f7dc121b7e53f4b5c96db25199b2e07acd1cf8a47cbbeadf003bc.png",
+      "site_sha256": "8af62c4b379f7dc121b7e53f4b5c96db25199b2e07acd1cf8a47cbbeadf003bc",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "meanflow-2025",
+      "equation_id": "mf-eq-identity",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=3",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "current_sha256": "1959d63d59c11e196e2f10c301562a3a7a0fddfab8962a4e0ea3cd96970e09bf",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/1959d63d59c11e196e2f10c301562a3a7a0fddfab8962a4e0ea3cd96970e09bf.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/631c15ebbf41c327a43b231c1b777661d6e8e6d034eae3a49e1d98f0d155c552.png",
+      "site_sha256": "631c15ebbf41c327a43b231c1b777661d6e8e6d034eae3a49e1d98f0d155c552",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "meanflow-2025",
+      "equation_id": "mf-eq-jvp",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=3",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "current_sha256": "2c1faa6f21f4a4a86a4237478aaefb89f27e93691edabb826c17524bed6b4a65",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/2c1faa6f21f4a4a86a4237478aaefb89f27e93691edabb826c17524bed6b4a65.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/448c7db01f4fb6c75128b3191ce0434a9cf3794dc5ad328758f528c66ee7c44a.png",
+      "site_sha256": "448c7db01f4fb6c75128b3191ce0434a9cf3794dc5ad328758f528c66ee7c44a",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "meanflow-2025",
+      "equation_id": "mf-eq-toy-jvp",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=3",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "current_sha256": "0dd322d23292f76b2bcb9579949ac6d5fc2a9b284a25dc391affcf9ea54038af",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/0dd322d23292f76b2bcb9579949ac6d5fc2a9b284a25dc391affcf9ea54038af.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/8cd01d67fd7fc4dd627448487339f3c381c81e19e91f749c3bec45e7820ec759.png",
+      "site_sha256": "8cd01d67fd7fc4dd627448487339f3c381c81e19e91f749c3bec45e7820ec759",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "meanflow-2025",
+      "equation_id": "mf-eq-loss",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=3",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "current_sha256": "0ad76ac39bd6d7dcb82b075ed1ffb92f0ccdf8310a6499af1651bb7aded7432a",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/0ad76ac39bd6d7dcb82b075ed1ffb92f0ccdf8310a6499af1651bb7aded7432a.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/dce8208ff643bf55a8f99d5c0f5c360152f25ee9078f911e5d8f6b23cb3d4d23.png",
+      "site_sha256": "dce8208ff643bf55a8f99d5c0f5c360152f25ee9078f911e5d8f6b23cb3d4d23",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "meanflow-2025",
+      "equation_id": "mf-eq-weight",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=3",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "current_sha256": "50560079893136be059c800671fd750a8d8821b22035d11f9cabdb0cc3a19dab",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/50560079893136be059c800671fd750a8d8821b22035d11f9cabdb0cc3a19dab.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/5dc604ed0de9a5d902d1cb2188b85d0a4e19c8da45b99dffbbbc4075d49f6dc0.png",
+      "site_sha256": "5dc604ed0de9a5d902d1cb2188b85d0a4e19c8da45b99dffbbbc4075d49f6dc0",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "meanflow-2025",
+      "equation_id": "mf-eq-cfg",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=3",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "current_sha256": "f4b041888b63bd8d1444896d0b603651652cb1e1000bb8cd7ed4fb27a5afd54b",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/f4b041888b63bd8d1444896d0b603651652cb1e1000bb8cd7ed4fb27a5afd54b.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/e1aa17276aaf5d9da18607c3f1e17256a68d1530a2b99c2eae253d15231e5309.png",
+      "site_sha256": "e1aa17276aaf5d9da18607c3f1e17256a68d1530a2b99c2eae253d15231e5309",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "snap-2026",
+      "equation_id": "eq-observation",
+      "source_url": "https://arxiv.org/html/2609.34071v1#A2.F13",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "current_sha256": "20d9b776fe91ce6db766a356c903074775a7c253a1c824715b1c6a2190dc1379",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/20d9b776fe91ce6db766a356c903074775a7c253a1c824715b1c6a2190dc1379.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/f004f0a2b92641cc69af90aaea974f65cf9405b82146839cedf4168be7ad48c6.png",
+      "site_sha256": "f004f0a2b92641cc69af90aaea974f65cf9405b82146839cedf4168be7ad48c6",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "snap-2026",
+      "equation_id": "eq-center",
+      "source_url": "https://arxiv.org/html/2609.34071v1#A2.F13",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "current_sha256": "246a413e2453bf8c5466389a891ff5299999102fd45ed813d3fb7e34f7814ebd",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/246a413e2453bf8c5466389a891ff5299999102fd45ed813d3fb7e34f7814ebd.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/fd3827632b49e7974fa1e6b73d8e689b208e654d097c4b3bb4c8b2b40d8dfe36.png",
+      "site_sha256": "fd3827632b49e7974fa1e6b73d8e689b208e654d097c4b3bb4c8b2b40d8dfe36",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "snap-2026",
+      "equation_id": "eq-displacement",
+      "source_url": "https://arxiv.org/html/2609.34071v1#A2.F13",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "current_sha256": "729f98f3ff41c39b3bc6547f6001fca422ef8b84777e7bb7b3b714d4a185fa24",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/729f98f3ff41c39b3bc6547f6001fca422ef8b84777e7bb7b3b714d4a185fa24.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/83c70f2176b73ed1d4be9a360c013b5203f3e62c2c06f936de703323b87b8cf8.png",
+      "site_sha256": "83c70f2176b73ed1d4be9a360c013b5203f3e62c2c06f936de703323b87b8cf8",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "snap-2026",
+      "equation_id": "eq-source",
+      "source_url": "https://arxiv.org/html/2609.34071v1#A2.F13",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "current_sha256": "e4fd219fd26c3064dda3c78b3be8fd6411f1c35405cfb0d60721d93ee3c93375",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/e4fd219fd26c3064dda3c78b3be8fd6411f1c35405cfb0d60721d93ee3c93375.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/d698974e1b1e9338fd825589b72f073df7c1f2dafd839278a8106fcb3a534262.png",
+      "site_sha256": "d698974e1b1e9338fd825589b72f073df7c1f2dafd839278a8106fcb3a534262",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "snap-2026",
+      "equation_id": "eq-direction",
+      "source_url": "https://arxiv.org/html/2609.34071v1#A2.F13",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "current_sha256": "4aeb2be7a58663392a3ff293424cf906d8209a8c56e9d86e132a9588da56edd3",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/4aeb2be7a58663392a3ff293424cf906d8209a8c56e9d86e132a9588da56edd3.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/5e14ca40c6395a4268e3cef4acebda2eae0ab63869f8ff0a7d78fbde646acc4e.png",
+      "site_sha256": "5e14ca40c6395a4268e3cef4acebda2eae0ab63869f8ff0a7d78fbde646acc4e",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "snap-2026",
+      "equation_id": "eq-bridge",
+      "source_url": "https://arxiv.org/html/2609.34071v1#A2.F13",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "current_sha256": "d22044c8576711b3f6f03e497ca30db1063c1308c1ad9a8c2a773521494707a9",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/d22044c8576711b3f6f03e497ca30db1063c1308c1ad9a8c2a773521494707a9.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/5a91d7efd12a8d51ffec20cc7553b0181f56d7572b54ff7525b41bae6aecb597.png",
+      "site_sha256": "5a91d7efd12a8d51ffec20cc7553b0181f56d7572b54ff7525b41bae6aecb597",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "snap-2026",
+      "equation_id": "eq-average",
+      "source_url": "https://arxiv.org/html/2609.34071v1#A2.F13",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "current_sha256": "a424d949e84eb429878ec89609cb317322177f38baf1813ad15a0da21992dcd8",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/a424d949e84eb429878ec89609cb317322177f38baf1813ad15a0da21992dcd8.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/02e6460154c18c0ece6df2bdbc191ec36812f71c47c73dae19c7ef7a2a4adcef.png",
+      "site_sha256": "02e6460154c18c0ece6df2bdbc191ec36812f71c47c73dae19c7ef7a2a4adcef",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "snap-2026",
+      "equation_id": "eq-mf-identity",
+      "source_url": "https://arxiv.org/html/2609.34071v1#A2.F13",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "current_sha256": "c5d306e464259771be8199f892385207c8c164510dc06528c8eaff9db21dc8cb",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/c5d306e464259771be8199f892385207c8c164510dc06528c8eaff9db21dc8cb.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/0311e2ad68f83d2b4345d8b36c1fb31d9a12e0c4694ef259a4b64fcb1b2b35f3.png",
+      "site_sha256": "0311e2ad68f83d2b4345d8b36c1fb31d9a12e0c4694ef259a4b64fcb1b2b35f3",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "snap-2026",
+      "equation_id": "eq-training-target",
+      "source_url": "https://arxiv.org/html/2609.34071v1#A2.F13",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "current_sha256": "9c207e37b1eff605300e0ccf80a57d3988efa2981dade96d236ea34cb80caac9",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/9c207e37b1eff605300e0ccf80a57d3988efa2981dade96d236ea34cb80caac9.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/43a26625314a73cac3854b570d5eff15374877f04a9edfb1abb3d25497eac822.png",
+      "site_sha256": "43a26625314a73cac3854b570d5eff15374877f04a9edfb1abb3d25497eac822",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "snap-2026",
+      "equation_id": "eq-perturb-solve",
+      "source_url": "https://arxiv.org/html/2609.34071v1#A2.F13",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "current_sha256": "1563c37dd5b98764feded662b685bcd9e31393679671afab7322e3cf002b8534",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/1563c37dd5b98764feded662b685bcd9e31393679671afab7322e3cf002b8534.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/efe64edb99a9ad2d5f3eafc8f0821bdb234f59d221de341066d8f2523f99dea7.png",
+      "site_sha256": "efe64edb99a9ad2d5f3eafc8f0821bdb234f59d221de341066d8f2523f99dea7",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "snap-2026",
+      "equation_id": "eq-one-step",
+      "source_url": "https://arxiv.org/html/2609.34071v1#A2.F13",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "current_sha256": "ba88a8b1cd61dd89d4969c5d13d00c9fc9b3ee20283b452ac613dbe198341710",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/ba88a8b1cd61dd89d4969c5d13d00c9fc9b3ee20283b452ac613dbe198341710.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/5d48b626ad8b21a9b2e03eb6e4244f1964263c62dbb4e8c79a61d2a706b783e7.png",
+      "site_sha256": "5d48b626ad8b21a9b2e03eb6e4244f1964263c62dbb4e8c79a61d2a706b783e7",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "snap-2026",
+      "equation_id": "eq-calibration",
+      "source_url": "https://arxiv.org/html/2609.34071v1#A2.F13",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "current_sha256": "e5d7e41e5c7fa22c85dc1bc3e4f0f233ee3c6702567bf4d6e08db568d5d3343f",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/e5d7e41e5c7fa22c85dc1bc3e4f0f233ee3c6702567bf4d6e08db568d5d3343f.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/f443cb1ab73fc45772f79c98615f9190e0d868495728e7019270f4a0b198d440.png",
+      "site_sha256": "f443cb1ab73fc45772f79c98615f9190e0d868495728e7019270f4a0b198d440",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "snap-2026",
+      "equation_id": "eq-calibration-estimator",
+      "source_url": "https://arxiv.org/html/2609.34071v1#A2.F13",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "current_sha256": "5b490fb55b2c5b4a13ade996f50d7e9173e0bb0788adc055db48fba52850340d",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/5b490fb55b2c5b4a13ade996f50d7e9173e0bb0788adc055db48fba52850340d.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/47ae0fd300ad7701ff24de22f55d797bca38af5c07b0d66ba400ad0aaac1f319.png",
+      "site_sha256": "47ae0fd300ad7701ff24de22f55d797bca38af5c07b0d66ba400ad0aaac1f319",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dpdmd-2026",
+      "equation_id": "eq-target",
+      "source_url": "https://arxiv.org/html/2602.03139v1#S5.F3",
+      "authors": [
+        "Wu, Tianhe",
+        "Li, Ruibin",
+        "Zhang, Lei",
+        "Ma, Kede"
+      ],
+      "current_sha256": "537d419a8770dfbf0851569a68a614477ac10eb8f97c070a42c7d975fe0857da",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/537d419a8770dfbf0851569a68a614477ac10eb8f97c070a42c7d975fe0857da.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/e3e300fcaa54d6911159bebdfe2b5625fa5ff2b880036e24e8847d97305267ad.png",
+      "site_sha256": "e3e300fcaa54d6911159bebdfe2b5625fa5ff2b880036e24e8847d97305267ad",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dpdmd-2026",
+      "equation_id": "eq-diversity",
+      "source_url": "https://arxiv.org/html/2602.03139v1#S5.F3",
+      "authors": [
+        "Wu, Tianhe",
+        "Li, Ruibin",
+        "Zhang, Lei",
+        "Ma, Kede"
+      ],
+      "current_sha256": "c743fe0c085d59d074905aa9a1961f683b6fa371ec835d23c4cb8ab08d5c538e",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/c743fe0c085d59d074905aa9a1961f683b6fa371ec835d23c4cb8ab08d5c538e.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/5c7a8e7d1e2bd82ac90270992b03fa0149c70fed39851cb5fb8e17bc1da57f24.png",
+      "site_sha256": "5c7a8e7d1e2bd82ac90270992b03fa0149c70fed39851cb5fb8e17bc1da57f24",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dpdmd-2026",
+      "equation_id": "eq-score",
+      "source_url": "https://arxiv.org/html/2602.03139v1#S5.F3",
+      "authors": [
+        "Wu, Tianhe",
+        "Li, Ruibin",
+        "Zhang, Lei",
+        "Ma, Kede"
+      ],
+      "current_sha256": "87504de1b6020cc0f130e231511bc74fca496d70ac62e8c2307861fd5d7ae41b",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/87504de1b6020cc0f130e231511bc74fca496d70ac62e8c2307861fd5d7ae41b.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/079b4c6dff177aeeb6f2aa34906a7f489645ad221c07c5a61bf688da443246a5.png",
+      "site_sha256": "079b4c6dff177aeeb6f2aa34906a7f489645ad221c07c5a61bf688da443246a5",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dpdmd-2026",
+      "equation_id": "eq-dmd-gradient",
+      "source_url": "https://arxiv.org/html/2602.03139v1#S5.F3",
+      "authors": [
+        "Wu, Tianhe",
+        "Li, Ruibin",
+        "Zhang, Lei",
+        "Ma, Kede"
+      ],
+      "current_sha256": "ddc03b40efc4917d2728ea18191199c8916dde27f22383956fb01b0e82a26f50",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/ddc03b40efc4917d2728ea18191199c8916dde27f22383956fb01b0e82a26f50.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/dd1ee97a282013d899152a08b21117be63cfa02406c9e9c3973de873828eaa9b.png",
+      "site_sha256": "dd1ee97a282013d899152a08b21117be63cfa02406c9e9c3973de873828eaa9b",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dpdmd-2026",
+      "equation_id": "eq-detach",
+      "source_url": "https://arxiv.org/html/2602.03139v1#S5.F3",
+      "authors": [
+        "Wu, Tianhe",
+        "Li, Ruibin",
+        "Zhang, Lei",
+        "Ma, Kede"
+      ],
+      "current_sha256": "25a731bf157bce55fe709e249651da8a86e149348b6f51310157bcb352b1790e",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/25a731bf157bce55fe709e249651da8a86e149348b6f51310157bcb352b1790e.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/4f04d16ad0fc66727908956c621aa0a0fe27bbfbea815e25680b9fad25639be1.png",
+      "site_sha256": "4f04d16ad0fc66727908956c621aa0a0fe27bbfbea815e25680b9fad25639be1",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dpdmd-2026",
+      "equation_id": "eq-chain",
+      "source_url": "https://arxiv.org/html/2602.03139v1#S5.F3",
+      "authors": [
+        "Wu, Tianhe",
+        "Li, Ruibin",
+        "Zhang, Lei",
+        "Ma, Kede"
+      ],
+      "current_sha256": "c4e5e85e43b70d2a1f6865bedb8f3159c28771692f8d3642fcd830dc5b815e17",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/c4e5e85e43b70d2a1f6865bedb8f3159c28771692f8d3642fcd830dc5b815e17.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/1c9a11d152bc3d65f70d18eb07df3cd00ad18b6bcc313661b71e6d949a6ce579.png",
+      "site_sha256": "1c9a11d152bc3d65f70d18eb07df3cd00ad18b6bcc313661b71e6d949a6ce579",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dpdmd-2026",
+      "equation_id": "eq-total",
+      "source_url": "https://arxiv.org/html/2602.03139v1#S5.F3",
+      "authors": [
+        "Wu, Tianhe",
+        "Li, Ruibin",
+        "Zhang, Lei",
+        "Ma, Kede"
+      ],
+      "current_sha256": "5a3ef30e39276c88e4c007ecfd8e5f71f318d02d0099980cb7b5ee45156a620e",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/5a3ef30e39276c88e4c007ecfd8e5f71f318d02d0099980cb7b5ee45156a620e.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/eb2bd982da1f93a7d66bfa290e5c160919560b2543a0c7217a4ea87279f2335f.png",
+      "site_sha256": "eb2bd982da1f93a7d66bfa290e5c160919560b2543a0c7217a4ea87279f2335f",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dpdmd-2026",
+      "equation_id": "eq-diversity-metric",
+      "source_url": "https://arxiv.org/html/2602.03139v1#S5.F3",
+      "authors": [
+        "Wu, Tianhe",
+        "Li, Ruibin",
+        "Zhang, Lei",
+        "Ma, Kede"
+      ],
+      "current_sha256": "df41bce7543d7bbb8628ee0101317318989949f761d33a01a846bb8f3b861346",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/df41bce7543d7bbb8628ee0101317318989949f761d33a01a846bb8f3b861346.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/dc2c4c6e3c7431a7a97d500f2a203f9d554bb6b2249f8f037d4d4c0b1f1846d3.png",
+      "site_sha256": "dc2c4c6e3c7431a7a97d500f2a203f9d554bb6b2249f8f037d4d4c0b1f1846d3",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "bbdm-2023",
+      "equation_id": "marginal",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Li_BBDM_Image-to-Image_Translation_With_Brownian_Bridge_Diffusion_Models_CVPR_2023_paper.pdf",
+      "authors": [
+        "Li, Bo",
+        "Xue, Kaitao",
+        "Liu, Bin",
+        "Lai, Yu-Kun"
+      ],
+      "current_sha256": "fb4f3fb69b85187ef35d60347284d4b3161f69b3293508b28f48228d6580e838",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/fb4f3fb69b85187ef35d60347284d4b3161f69b3293508b28f48228d6580e838.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/a6ca6c9ce526b8cf5bf3a175fdace34551bc57ae4e9c1bfb1d1df3686a2d8e29.png",
+      "site_sha256": "a6ca6c9ce526b8cf5bf3a175fdace34551bc57ae4e9c1bfb1d1df3686a2d8e29",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "bbdm-2023",
+      "equation_id": "target",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Li_BBDM_Image-to-Image_Translation_With_Brownian_Bridge_Diffusion_Models_CVPR_2023_paper.pdf",
+      "authors": [
+        "Li, Bo",
+        "Xue, Kaitao",
+        "Liu, Bin",
+        "Lai, Yu-Kun"
+      ],
+      "current_sha256": "1f4574223dc64b9de3272636c5d51999b6257aa24e4a53128000e760e768363b",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/1f4574223dc64b9de3272636c5d51999b6257aa24e4a53128000e760e768363b.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/098e27c7b4f81e351f62da0990fb6c8f0893f9c21af88df07ecec244c73b9734.png",
+      "site_sha256": "098e27c7b4f81e351f62da0990fb6c8f0893f9c21af88df07ecec244c73b9734",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "bbdm-2023",
+      "equation_id": "simplify",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Li_BBDM_Image-to-Image_Translation_With_Brownian_Bridge_Diffusion_Models_CVPR_2023_paper.pdf",
+      "authors": [
+        "Li, Bo",
+        "Xue, Kaitao",
+        "Liu, Bin",
+        "Lai, Yu-Kun"
+      ],
+      "current_sha256": "d29ed47e75762f63a13ed8b8dace0552b69b3498f576cc9576a1cbe45694505f",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/d29ed47e75762f63a13ed8b8dace0552b69b3498f576cc9576a1cbe45694505f.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/64b49767189f18d262df44ab97a840628abc25d074124a8e2d35068faf28b882.png",
+      "site_sha256": "64b49767189f18d262df44ab97a840628abc25d074124a8e2d35068faf28b882",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "posterior-hardness-2024",
+      "equation_id": "linear",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "current_sha256": "b7358af9218940484480c06431643ee14ea70aebabd6d731c30e0423c1ee85e7",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/b7358af9218940484480c06431643ee14ea70aebabd6d731c30e0423c1ee85e7.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/c2d76986f0028b3f2b31b7c116a24d5529a5a2c8eeb18e2334c48602c288f1b5.png",
+      "site_sha256": "c2d76986f0028b3f2b31b7c116a24d5529a5a2c8eeb18e2334c48602c288f1b5",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "posterior-hardness-2024",
+      "equation_id": "score-accuracy",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "current_sha256": "6784d647ef4e4c5453533912d5499376a44cf0533294499de74ac0b267f44bb5",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/6784d647ef4e4c5453533912d5499376a44cf0533294499de74ac0b267f44bb5.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/04e209ccc71f8ce178b30f840d830b370d2e621ea2e977a40c634fe966b68196.png",
+      "site_sha256": "04e209ccc71f8ce178b30f840d830b370d2e621ea2e977a40c634fe966b68196",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "posterior-hardness-2024",
+      "equation_id": "coupling",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "current_sha256": "f5b94f5189e590446aeabcc184cf16f53bb8bdd4dcc2b1516d1923e3f822ee9d",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/f5b94f5189e590446aeabcc184cf16f53bb8bdd4dcc2b1516d1923e3f822ee9d.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/2ebed2e0a6c4ac76afbe0ab87c3935a18a3e966d17ab2ac36bb066a52938bbd1.png",
+      "site_sha256": "2ebed2e0a6c4ac76afbe0ab87c3935a18a3e966d17ab2ac36bb066a52938bbd1",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "posterior-hardness-2024",
+      "equation_id": "oneway",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "current_sha256": "256af804f3cc6fa229a3b746f8f09ad561970d60e977ad5965307418286b6402",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/256af804f3cc6fa229a3b746f8f09ad561970d60e977ad5965307418286b6402.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/b5eb174ae650782ce594508e12151c0f6e52faf05686a89b4e6449c550d2c9ff.png",
+      "site_sha256": "b5eb174ae650782ce594508e12151c0f6e52faf05686a89b4e6449c550d2c9ff",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "posterior-hardness-2024",
+      "equation_id": "reject",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "current_sha256": "8cc8c9636c4638473eb4127ea97ee647a218490f9371d64e90c4b954c57cab4a",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/8cc8c9636c4638473eb4127ea97ee647a218490f9371d64e90c4b954c57cab4a.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/ee0c66c4b1f816edd7955cc13a0e586ef635aa4c09c89dc871bfd2c5b5568272.png",
+      "site_sha256": "ee0c66c4b1f816edd7955cc13a0e586ef635aa4c09c89dc871bfd2c5b5568272",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "posterior-hardness-2024",
+      "equation_id": "upper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "current_sha256": "326c4a89f8c7c90958e500b0e41c4dfd071c34adb38f812cbf6be90c87eba9cc",
+      "vector_repo_file": "papers/atlas-legacy-portable-residual-20261224/326c4a89f8c7c90958e500b0e41c4dfd071c34adb38f812cbf6be90c87eba9cc.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/49a2af24520ac9c2e725d803a1dc5ebfc5bf694a35616f19cf01828d96596c12.png",
+      "site_sha256": "49a2af24520ac9c2e725d803a1dc5ebfc5bf694a35616f19cf01828d96596c12",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "ldm",
+      "equation_id": "ldm-eq-6",
+      "source_url": "https://arxiv.org/pdf/2112.10752v2#page=4",
+      "authors": [
+        "Rombach, Robin",
+        "Blattmann, Andreas",
+        "Lorenz, Dominik",
+        "Esser, Patrick",
+        "Ommer, Björn"
+      ],
+      "current_sha256": "41116212ec49ff99ec702e24bc81b375a5457250b68f57f1d080fee21095bac2",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/41116212ec49ff99ec702e24bc81b375a5457250b68f57f1d080fee21095bac2.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/700d749a7432d4d724cddd18144a44cd9656917666edc3dd59e76fab27c27577.png",
+      "site_sha256": "700d749a7432d4d724cddd18144a44cd9656917666edc3dd59e76fab27c27577",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "ldm",
+      "equation_id": "ldm-eq-17",
+      "source_url": "https://arxiv.org/pdf/2112.10752v2#page=4",
+      "authors": [
+        "Rombach, Robin",
+        "Blattmann, Andreas",
+        "Lorenz, Dominik",
+        "Esser, Patrick",
+        "Ommer, Björn"
+      ],
+      "current_sha256": "d027cbd8772a603b2cb2173db2874c6a96df038217dcf44b63daeaefccb58d87",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/d027cbd8772a603b2cb2173db2874c6a96df038217dcf44b63daeaefccb58d87.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/3cb80fd7457f55eef2477c934cb489fbfcaf5aec6ef1372affff49497dbf47a1.png",
+      "site_sha256": "3cb80fd7457f55eef2477c934cb489fbfcaf5aec6ef1372affff49497dbf47a1",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "ldm",
+      "equation_id": "ldm-eq-19",
+      "source_url": "https://arxiv.org/pdf/2112.10752v2#page=4",
+      "authors": [
+        "Rombach, Robin",
+        "Blattmann, Andreas",
+        "Lorenz, Dominik",
+        "Esser, Patrick",
+        "Ommer, Björn"
+      ],
+      "current_sha256": "5278930e2f19cae805c76a8b02574b11d61b9bf761582c33947f69ce062942a1",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/5278930e2f19cae805c76a8b02574b11d61b9bf761582c33947f69ce062942a1.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/20ff209e0bc3c59f41bc345620befc9b64f262e50c6ac29d8db0bf8299e2295a.png",
+      "site_sha256": "20ff209e0bc3c59f41bc345620befc9b64f262e50c6ac29d8db0bf8299e2295a",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "ldm",
+      "equation_id": "ldm-eq-25",
+      "source_url": "https://arxiv.org/pdf/2112.10752v2#page=4",
+      "authors": [
+        "Rombach, Robin",
+        "Blattmann, Andreas",
+        "Lorenz, Dominik",
+        "Esser, Patrick",
+        "Ommer, Björn"
+      ],
+      "current_sha256": "7b7782908edd9229ef57d423ccab6ed75376c5996578e93ceb0789ad118d7838",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/7b7782908edd9229ef57d423ccab6ed75376c5996578e93ceb0789ad118d7838.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/1dde65c285f544ae6a011907aacd57000fa1da3c8f0e16976534a3746d5ff51e.png",
+      "site_sha256": "1dde65c285f544ae6a011907aacd57000fa1da3c8f0e16976534a3746d5ff51e",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dit",
+      "equation_id": "dit-eq-11",
+      "source_url": "https://arxiv.org/pdf/2212.09748v2",
+      "authors": [
+        "Peebles, William",
+        "Xie, Saining"
+      ],
+      "current_sha256": "e23cf2773ff1e79ec535dbbab3811e125249f505ca14a45469ac425090127330",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/e23cf2773ff1e79ec535dbbab3811e125249f505ca14a45469ac425090127330.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/cdb25e368b8df9d7901fc352223b1fcd537be8b5ec633ec48bc4492afd1ddbbc.png",
+      "site_sha256": "cdb25e368b8df9d7901fc352223b1fcd537be8b5ec633ec48bc4492afd1ddbbc",
+      "rasterized_svg": true
+    },
+    {
+      "paper_id": "dit",
+      "equation_id": "dit-eq-25",
+      "source_url": "https://arxiv.org/pdf/2212.09748v2",
+      "authors": [
+        "Peebles, William",
+        "Xie, Saining"
+      ],
+      "current_sha256": "c8d9ecf62a295b703fb259166bd6974d2b360d21d72e07b26acb732577b44cfd",
+      "vector_repo_file": "papers/atlas-legacy-equations-20261224/c8d9ecf62a295b703fb259166bd6974d2b360d21d72e07b26acb732577b44cfd.svg",
+      "site_repo_file": "papers/atlas-legacy-equations-20261224/023a95a03fdf52b542628bc69a4742d401dd18311594fafeb52b6b35a5b12bfa.png",
+      "site_sha256": "023a95a03fdf52b542628bc69a4742d401dd18311594fafeb52b6b35a5b12bfa",
+      "rasterized_svg": true
+    }
+  ]
+}
