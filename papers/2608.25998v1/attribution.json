@@ -1,0 +1,124 @@
+{
+  "title": "Uncertainty-Guided Latent Diffusion Models for Faithful Super Resolution",
+  "authors": [
+    "Ren Wang",
+    "Yung-Yu Chuang"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2608.25998v1",
+  "source_version": "arxiv:2608.25998v1",
+  "source_license": "CC BY-NC-SA 4.0 for author plots rendered as PNG",
+  "assets": [
+    {
+      "figure_id": "ug-fig1",
+      "kind": "paper",
+      "caption": "原图1：横轴PSNR，纵轴NIQE（越低越好）；蓝/红曲线是特定参数下的两指标权衡。",
+      "source_url": "https://arxiv.org/html/2608.25998v1#S1.F1",
+      "source_sha256": "a4aa96119eb1c37f62285651cdf520098cdae33b2e75b463f598f7665e3cebf9",
+      "site_sha256": "d979d62a668400f25d5a1cc2ce2bb0c1f747bf657fb54f6f4d83fdceb04e7975",
+      "rasterized_svg": true,
+      "original_vector_url": "https://arxiv.org/html/2608.25998v1/tradeoff.svg",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "figure_id": "ug-fig2",
+      "kind": "paper",
+      "caption": "原图2：冻结BSRNet/VAE给保守均值，独立E′预测误差规模，指导扩散均值。",
+      "source_url": "https://arxiv.org/html/2608.25998v1#S1.F2",
+      "source_sha256": "de9ade623b93fa10aa9229fe67d213a120df33a3726bded701a4f977d2dacb48",
+      "site_sha256": "de9ade623b93fa10aa9229fe67d213a120df33a3726bded701a4f977d2dacb48",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ug-fig3",
+      "kind": "paper",
+      "caption": "原图3：DIV2K与RealSR的4倍复原对比，检查墙砖和肖像局部。",
+      "source_url": "https://arxiv.org/html/2608.25998v1#S3.F3",
+      "source_sha256": "7c9655361b252257f5689dbefa9b8d38ceb6185bf54ea602d508bd7a5d5daa93",
+      "site_sha256": "7c9655361b252257f5689dbefa9b8d38ceb6185bf54ea602d508bd7a5d5daa93",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ug-fig4",
+      "kind": "paper",
+      "caption": "原图4：指定噪声日程的相对权重随反向时间变化，低预测误差对应更强恢复权重。",
+      "source_url": "https://arxiv.org/html/2608.25998v1#S3.F4",
+      "source_sha256": "6d0d4c774962ed2fbe2e39afd6975943c420b273d91b4e0044a76e6a7f5f308b",
+      "site_sha256": "b4b8229f15b961531c7fc1628cd41dc7faa90996a53cbf26f48bd6c73c7f8231",
+      "rasterized_svg": true,
+      "original_vector_url": "https://arxiv.org/html/2608.25998v1/ratio.svg",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "figure_id": "ug-fig5",
+      "kind": "paper",
+      "caption": "原图5：不同γ对纹理及保真权衡的影响，比较果皮与叶片。",
+      "source_url": "https://arxiv.org/html/2608.25998v1#A2.F5",
+      "source_sha256": "a2ce998004e32cbe6b56a693a802ed3a979ded7225ca5c7d37b2bfa09b9b5751",
+      "site_sha256": "a2ce998004e32cbe6b56a693a802ed3a979ded7225ca5c7d37b2bfa09b9b5751",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ug-fig6",
+      "kind": "paper",
+      "caption": "原图6：有/无引导的采样过程与指标双轴曲线。",
+      "source_url": "https://arxiv.org/html/2608.25998v1#A3.F6",
+      "source_sha256": "0c70950da7684b37a8f0578554c0ae1b40515991e17a6c6f7041414d530babc6",
+      "site_sha256": "0c70950da7684b37a8f0578554c0ae1b40515991e17a6c6f7041414d530babc6",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ug-fig7",
+      "kind": "paper",
+      "caption": "补充原图7：DRealSR额外定性结果，检查同一局部的结构和纹理。",
+      "source_url": "https://arxiv.org/html/2608.25998v1#A5.F7",
+      "source_sha256": "f3c837e9afa31a92980bd0f965995fd6e5f77fa34bbc005f93616d94510167f0",
+      "site_sha256": "f3c837e9afa31a92980bd0f965995fd6e5f77fa34bbc005f93616d94510167f0",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ug-fig8",
+      "kind": "paper",
+      "caption": "补充原图8：DIV2K额外比较，注意较大γ产生的纹理是否与参考吻合。",
+      "source_url": "https://arxiv.org/html/2608.25998v1#A5.F8",
+      "source_sha256": "ee25c0fbd9d262af5030c839608a09634be7063f072e37f1beca31642c3fbca8",
+      "site_sha256": "ee25c0fbd9d262af5030c839608a09634be7063f072e37f1beca31642c3fbca8",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ug-teaching",
+      "kind": "teaching",
+      "caption": "教学图：三个误差方差尺度下恢复权重与引导目标的变化。",
+      "source_url": "https://arxiv.org/pdf/2608.25998v1",
+      "source_sha256": "8158e5aec20c657fd06a9db00b37078b9c295c04e3dbbfe425f47bdd95c7e838",
+      "site_sha256": "78a78b54507c2b9da199cd8eb1dfc1eee9b1a592f49df1bca7a7bee339c28c48",
+      "rasterized_svg": true
+    },
+    {
+      "figure_id": "ug-eq-nll",
+      "kind": "equation",
+      "caption": "固定均值且e非零时，高斯NLL的点态最优方差。",
+      "source_url": "https://arxiv.org/pdf/2608.25998v1",
+      "source_sha256": "4734988dbfa75711d5703d91b308e4d39ca6a2a3e0d74d0d513f7360f05eb137",
+      "site_sha256": "4734988dbfa75711d5703d91b308e4d39ca6a2a3e0d74d0d513f7360f05eb137",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ug-eq-weight",
+      "kind": "equation",
+      "caption": "两个高斯乘积的模态与恢复权重。",
+      "source_url": "https://arxiv.org/pdf/2608.25998v1",
+      "source_sha256": "c8610437436f4010ac57ec712ca9447564484770b40dab30a3b664d6341aac0d",
+      "site_sha256": "c8610437436f4010ac57ec712ca9447564484770b40dab30a3b664d6341aac0d",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ug-eq-var",
+      "kind": "equation",
+      "caption": "乘积方差与实际保留的采样方差不同。",
+      "source_url": "https://arxiv.org/pdf/2608.25998v1",
+      "source_sha256": "b3d30ed156f01671fe06f9068acb6a62f04c6a8a61e39ee8799d75a0fb414be7",
+      "site_sha256": "b3d30ed156f01671fe06f9068acb6a62f04c6a8a61e39ee8799d75a0fb414be7",
+      "rasterized_svg": false
+    }
+  ]
+}

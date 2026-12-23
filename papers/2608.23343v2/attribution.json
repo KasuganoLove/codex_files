@@ -1,0 +1,177 @@
+{
+  "title": "Controllable blind deblurring with diffusion models",
+  "authors": [
+    "Imane Si Salah",
+    "Emile Cribelier",
+    "Thomas Veit",
+    "Wolf Hauser",
+    "Arthur Leclaire"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2608.23343v2",
+  "source_version": "arxiv:2608.23343v2",
+  "source_license": "Nonexclusive arXiv listing: author originals are linked directly; published extra files are self-made mathematical panels only.",
+  "assets": [
+    {
+      "figure_id": "ss-cn",
+      "kind": "paper",
+      "caption": "原图1(a)：ControlNet训练，扩散主干冻结。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S1.F1.sf1",
+      "source_sha256": "1656ffd6c5c810b71a28b66456c12589a1980eccae57552ccb783aa21567c5ad",
+      "site_sha256": "1656ffd6c5c810b71a28b66456c12589a1980eccae57552ccb783aa21567c5ad",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-ft",
+      "kind": "paper",
+      "caption": "原图1(b)：直接微调扩散主干。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S1.F1.sf2",
+      "source_sha256": "d5943bb8de0186cefdd9bece3c9e24c75fba3b6c51c858518f736d1444c93376",
+      "site_sha256": "d5943bb8de0186cefdd9bece3c9e24c75fba3b6c51c858518f736d1444c93376",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-infer",
+      "kind": "paper",
+      "caption": "原图1(c)：真实推理只输入LQ、BM与噪声。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S1.F1.sf3",
+      "source_sha256": "062e19fcfc25f83eb103afa583b1c25bc51d75c2ba7f4c5044f410472f2a4775",
+      "site_sha256": "062e19fcfc25f83eb103afa583b1c25bc51d75c2ba7f4c5044f410472f2a4775",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-bm",
+      "kind": "paper",
+      "caption": "原图2：训练合成退化作用于多个脉冲，再重居中、平均、拟合高斯宽度。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S1.F2",
+      "source_sha256": "bc7928a1e1073922c8734b8485528a4759423cfe35ae425ea933b0e6ed60f217",
+      "site_sha256": "bc7928a1e1073922c8734b8485528a4759423cfe35ae425ea933b0e6ed60f217",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-f3-lq",
+      "kind": "paper",
+      "caption": "原图3第一个样本局部：模糊输入。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S1.F3",
+      "source_sha256": "1609ec07ba5c7e92f69e63f625b946349501c2fa72fbef8fd18769ee6f8a74be",
+      "site_sha256": "1609ec07ba5c7e92f69e63f625b946349501c2fa72fbef8fd18769ee6f8a74be",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-f3-pasd",
+      "kind": "paper",
+      "caption": "原图3同一局部：PASD。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S1.F3",
+      "source_sha256": "abd48e4a5a37876962a907db93fa7d7ab762e523fb022b1cade14f37f6079493",
+      "site_sha256": "abd48e4a5a37876962a907db93fa7d7ab762e523fb022b1cade14f37f6079493",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-f3-cn",
+      "kind": "paper",
+      "caption": "原图3同一局部：SupS-CN。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S1.F3",
+      "source_sha256": "d2cfdd684bb3674d037b8c566aef9438963abb53ce461de6d4c603bf2bbce50e",
+      "site_sha256": "d2cfdd684bb3674d037b8c566aef9438963abb53ce461de6d4c603bf2bbce50e",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-f3-ft",
+      "kind": "paper",
+      "caption": "原图3同一局部：SupS-FT。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S1.F3",
+      "source_sha256": "4ec33e7a82353407d93423352ac20830d156dfb009a3639c3dbb3d9658f1bd2d",
+      "site_sha256": "4ec33e7a82353407d93423352ac20830d156dfb009a3639c3dbb3d9658f1bd2d",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-f3-hq",
+      "kind": "paper",
+      "caption": "原图3同一局部：高清参考，检查真正存在的窗格与墙砖。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S1.F3",
+      "source_sha256": "d460cad7c3090f9d56b47427ad4a4d0d3e951e849c0e87931c0d9765e76189b3",
+      "site_sha256": "d460cad7c3090f9d56b47427ad4a4d0d3e951e849c0e87931c0d9765e76189b3",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-f4-lq",
+      "kind": "paper",
+      "caption": "原图4真实照片同一放大框：低清输入。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S2.F4",
+      "source_sha256": "9e6b3ea515d4b3fdec803a84978729ccef4268a7ab4737f3cebf7f8d8cb31138",
+      "site_sha256": "9e6b3ea515d4b3fdec803a84978729ccef4268a7ab4737f3cebf7f8d8cb31138",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-f4-cn",
+      "kind": "paper",
+      "caption": "原图4同一放大框：SupS-CN。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S2.F4",
+      "source_sha256": "fab6aca192336e16a299fbfac70d1e1c3e37b2cfbe27dca3a1206da20fe1d882",
+      "site_sha256": "fab6aca192336e16a299fbfac70d1e1c3e37b2cfbe27dca3a1206da20fe1d882",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-f4-ft",
+      "kind": "paper",
+      "caption": "原图4同一放大框：SupS-FT，真实照片没有配对锐利GT。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S2.F4",
+      "source_sha256": "c161d405b63962c72d6aee149ddbab1b065a216daca314bfa941669144e58854",
+      "site_sha256": "c161d405b63962c72d6aee149ddbab1b065a216daca314bfa941669144e58854",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-f5-lq",
+      "kind": "paper",
+      "caption": "原图5局部：输入。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S3.F5",
+      "source_sha256": "907c2ab6076e299728bd8332c8e6f3241406c9fde6424a2d5858fc5bbe7bba49",
+      "site_sha256": "907c2ab6076e299728bd8332c8e6f3241406c9fde6424a2d5858fc5bbe7bba49",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-f5-p07",
+      "kind": "paper",
+      "caption": "原图5同一局部：BM=0.7。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S3.F5",
+      "source_sha256": "debb489c765de3f7ef6c6880cddfefbd7649dae07a239fe96be8c15c758b426f",
+      "site_sha256": "debb489c765de3f7ef6c6880cddfefbd7649dae07a239fe96be8c15c758b426f",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-f5-p5",
+      "kind": "paper",
+      "caption": "原图5同一局部：BM=5。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S3.F5",
+      "source_sha256": "d6a518cc5fa97a97f5ed546a968a14f180829d8edb0f191b9f499c53ab4cb26a",
+      "site_sha256": "d6a518cc5fa97a97f5ed546a968a14f180829d8edb0f191b9f499c53ab4cb26a",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-f5-p8",
+      "kind": "paper",
+      "caption": "原图5同一局部：BM=8。",
+      "source_url": "https://arxiv.org/html/2608.23343v2#S3.F5",
+      "source_sha256": "270a30c472bc1ef09f5b8c2013d87042f50bf34eb9405366012390342bb287e0",
+      "site_sha256": "270a30c472bc1ef09f5b8c2013d87042f50bf34eb9405366012390342bb287e0",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-eq-noise",
+      "kind": "equation",
+      "caption": "从HQ潜变量加噪、以预测噪声为监督（式1–2，BM常量条件见原图与正文）。",
+      "source_url": "https://arxiv.org/pdf/2608.23343v2",
+      "source_sha256": "44325ac2ee59a37f1655dbdab3965319ac2987c39a4150a36bac3a36ef9e76c2",
+      "site_sha256": "44325ac2ee59a37f1655dbdab3965319ac2987c39a4150a36bac3a36ef9e76c2",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "ss-eq-bm",
+      "kind": "equation",
+      "caption": "多位置脉冲响应重居中平均，再搜索拟合强度（式3）。",
+      "source_url": "https://arxiv.org/pdf/2608.23343v2",
+      "source_sha256": "8ca8a0dd4787efa2894614b372da1502871eb6d78011b6c7fb0ecbb3d669097b",
+      "site_sha256": "8ca8a0dd4787efa2894614b372da1502871eb6d78011b6c7fb0ecbb3d669097b",
+      "rasterized_svg": false
+    }
+  ]
+}
