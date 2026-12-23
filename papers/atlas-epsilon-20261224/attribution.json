@@ -1,0 +1,569 @@
+{
+  "paper": "Epsilon-VAE: Denoising as Visual Decoding",
+  "authors": [
+    "Zhao, Long",
+    "Woo, Sanghyun",
+    "Wan, Ziyu",
+    "Li, Yandong",
+    "Zhang, Han",
+    "Gong, Boqing",
+    "Adam, Hartwig",
+    "Jia, Xuhui",
+    "Liu, Ting"
+  ],
+  "source": "https://arxiv.org/pdf/2410.04081v4",
+  "scope": "Attributed paper and official result images for noncommercial explanatory reading; original PDF crops verified pixel-identical, video frames verified to the fixed official video. Authored teaching equations and diagrams support paper explanation. No private notes or source PDF included.",
+  "figures": [
+    {
+      "asset_name": "figure5.png",
+      "repo_file": "papers/atlas-epsilon-20261224/figure5.png",
+      "kind": "paper",
+      "sha256": "7545035769b6e58cbe1a8a89349f450e8158de53a37e4cc66d9ca16c6051f4fe",
+      "width": 1228,
+      "height": 975,
+      "alt": "论文 Figure 5：真实图、常规 VAE 与 Epsilon-VAE 在 f8、f16、f32 的动物植物和栅栏重建",
+      "bytes": 2512194,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2410.04081v4",
+        "pdf_sha256": "ac8a717d05e7174c1420b24a6a0345307720084c1b62fb5c24ef56e61f5dd09e",
+        "page": 15,
+        "crop_points": [
+          53,
+          72,
+          544,
+          462
+        ],
+        "scale": 2.5,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "eq-objects.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/eq-objects.png",
+      "kind": "formula",
+      "sha256": "3e1ba2fe7a208259212bd315d9d1f97f0404e23a13f3e4595c6c29adf59ee9e9",
+      "width": 929,
+      "height": 205,
+      "alt": "真实图像为 H 乘 W 乘 3；z 的空间轴各缩小 f 倍、通道数 nz；网络输出速度与图像同形状",
+      "bytes": 30849,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "figure2.png",
+      "repo_file": "papers/atlas-epsilon-20261224/figure2.png",
+      "kind": "paper",
+      "sha256": "bb0620628112755007bad512cb57ef04f9e997cb0ba09079fc804c3825d1be60",
+      "width": 1228,
+      "height": 305,
+      "alt": "Figure 2：解码器架构、潜变量通道数与下采样倍率的三组重建曲线",
+      "bytes": 60507,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2410.04081v4",
+        "pdf_sha256": "ac8a717d05e7174c1420b24a6a0345307720084c1b62fb5c24ef56e61f5dd09e",
+        "page": 6,
+        "crop_points": [
+          53,
+          72,
+          544,
+          194
+        ],
+        "scale": 2.5,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "figure1.png",
+      "repo_file": "papers/atlas-epsilon-20261224/figure1.png",
+      "kind": "paper",
+      "sha256": "54c89414e6b6fca65e73ea80c61c94c73dbc768699943fda06862d70fee14c19",
+      "width": 1228,
+      "height": 505,
+      "alt": "Figure 1：训练编码图像、拼接条件并预测去噪目标，推理固定潜变量后重复去噪",
+      "bytes": 566080,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2410.04081v4",
+        "pdf_sha256": "ac8a717d05e7174c1420b24a6a0345307720084c1b62fb5c24ef56e61f5dd09e",
+        "page": 4,
+        "crop_points": [
+          53,
+          70,
+          544,
+          272
+        ],
+        "scale": 2.5,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "teaching-training-inference.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/teaching-training-inference.png",
+      "kind": "teaching",
+      "sha256": "297cc844a18e7612fa175790572e9fbd0b7265b98a1f3c489583a52d37ab6fc4",
+      "width": 1428,
+      "height": 717,
+      "alt": "教学对照：训练使用真实图像、噪声和随机时刻计算速度与端点损失；推理固定潜变量从噪声经 Euler 输出图像",
+      "bytes": 134529,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "eq-euler.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/eq-euler.png",
+      "kind": "formula",
+      "sha256": "2000889997c735f6fcf0a5c9602a2ca85f47cfa2103f696eeeec4ae9fdd37f78",
+      "width": 721,
+      "height": 201,
+      "alt": "Euler 更新为当前状态加负的时间差乘速度，时间从一递减到零",
+      "bytes": 21139,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "eq-path.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/eq-path.png",
+      "kind": "formula",
+      "sha256": "2a70f7d3b709d3214e35aa8812b5781306567bea463823282c7d957049d1ad63",
+      "width": 948,
+      "height": 212,
+      "alt": "x_t 等于一减 t 乘真实图加 t 乘噪声，其关于时间的导数为噪声减真实图",
+      "bytes": 21332,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "eq-rf.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/eq-rf.png",
+      "kind": "formula",
+      "sha256": "46b3b31d8f92911ae1caa9b8e8063efeb5c13b29a1f88e0ff82eca3d8c505a3a",
+      "width": 845,
+      "height": 95,
+      "alt": "速度损失是网络速度与噪声减真实图的平方差期望",
+      "bytes": 17258,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "eq-endpoint.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/eq-endpoint.png",
+      "kind": "formula",
+      "sha256": "d4dc896c0a401d97c18de1a6f4c4e6232639e25afa66cfd3ed5a0de9893327ca",
+      "width": 921,
+      "height": 205,
+      "alt": "预测端点等于 x_t 减 t 乘预测速度；代入真实速度后所有噪声项相消得到 x0",
+      "bytes": 21502,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "eq-example.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/eq-example.png",
+      "kind": "formula",
+      "sha256": "6f031234e5b34c051d51c042ad606f76333f26ab521cf1ec50f6cf04a1035cb7",
+      "width": 1027,
+      "height": 311,
+      "alt": "标量例子：真值0.8，噪声负0.4，t为0.75；扰动负0.1，真实速度负1.2；预测速度负1得到端点0.65",
+      "bytes": 40601,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "teaching-endpoint.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/teaching-endpoint.png",
+      "kind": "teaching",
+      "sha256": "fc27dd6bf51532febb16e43dc73e9e1c457028683434b669ba45c00dfb360dca",
+      "width": 1322,
+      "height": 576,
+      "alt": "一维教学轴上标出噪声负0.4、扰动负0.1、错误预测端点0.65、真实端点0.8及去噪箭头",
+      "bytes": 46532,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "eq-loss.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/eq-loss.png",
+      "kind": "formula",
+      "sha256": "67a7f2b87a519f7f6d2f87395d86c0e20a87b210c84ade2f4408eda043b7a466",
+      "width": 689,
+      "height": 205,
+      "alt": "自编码器总目标是速度损失加0.5感知损失加0.5对抗损失；感知损失比较预测端点与真实图",
+      "bytes": 23117,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "eq-score.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/eq-score.png",
+      "kind": "formula",
+      "sha256": "de4a354499d0581b9841b27f2383e52ea5020e71a656a934bd266cd14ed3942e",
+      "width": 824,
+      "height": 333,
+      "alt": "速度误差等于噪声误差除以一减t，平方后带权一除以一减t平方；条件score为噪声条件期望的负值除以t",
+      "bytes": 38068,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "eq-gan.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/eq-gan.png",
+      "kind": "formula",
+      "sha256": "b866a19dfdbe5f868925958a7299c1a02b23f602cff55e41e87c1aac0813fd3a",
+      "width": 932,
+      "height": 331,
+      "alt": "第一行为判别器对数目标；第二行为极小极大生成器目标log一减D；第三行为非饱和生成器目标负logD",
+      "bytes": 52284,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "eq11-original.png",
+      "repo_file": "papers/atlas-epsilon-20261224/eq11-original.png",
+      "kind": "formula",
+      "sha256": "f315c466d7b5fda69befec4a1087e346e7f3d971e764318b7176041167b0176b",
+      "width": 593,
+      "height": 111,
+      "alt": "固定论文第4页公式11的原始裁切",
+      "bytes": 13145,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2410.04081v4",
+        "pdf_sha256": "ac8a717d05e7174c1420b24a6a0345307720084c1b62fb5c24ef56e61f5dd09e",
+        "page": 4,
+        "crop_points": [
+          55,
+          675,
+          292,
+          719
+        ],
+        "scale": 2.5,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "eq-schedule.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/eq-schedule.png",
+      "kind": "formula",
+      "sha256": "aa3fefc7c848b6eb894ccc27fa8aabe5fef2cec076b44335a711bb4880f7b676",
+      "width": 1162,
+      "height": 215,
+      "alt": "反向对数映射rho(u)等于log一百减九十九u除以log一百，三步对应一、0.913037、0.765739、零",
+      "bytes": 35810,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "teaching-timesteps.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/teaching-timesteps.png",
+      "kind": "teaching",
+      "sha256": "0cd838751abc0d8ae004bba5d31ff32757c590dea515bf1f92be26d4cc16aa7b",
+      "width": 1304,
+      "height": 495,
+      "alt": "均匀三步与反向对数三步的时间轴对照，箭头从一向零",
+      "bytes": 54286,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "eq-snr.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/eq-snr.png",
+      "kind": "formula",
+      "sha256": "8eeb3afea911cf5d5fb891acd904c92da2a9a3d2a589534c6ab1240082fb29de",
+      "width": 734,
+      "height": 237,
+      "alt": "信噪比为信号方差与噪声方差之比，共同乘gamma后分子分母的gamma平方相消",
+      "bytes": 34030,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "eq-signal.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/eq-signal.png",
+      "kind": "formula",
+      "sha256": "a2cd3cf8a668763b80beaa1844878c1a44d4765863bf6bc0b30fecbbae47b229",
+      "width": 974,
+      "height": 92,
+      "alt": "如果只缩放干净信号项，信噪比才变为原来的gamma平方倍",
+      "bytes": 18464,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "figure3.png",
+      "repo_file": "papers/atlas-epsilon-20261224/figure3.png",
+      "kind": "paper",
+      "sha256": "4ac3d8d1c11949837cf00c920fa6a27a969b444a4a7bd00d502b0f69da67c951",
+      "width": 1228,
+      "height": 303,
+      "alt": "Figure 3：损失带来的少步提升、gamma曲线与不同时间间隔下的步数曲线",
+      "bytes": 56631,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2410.04081v4",
+        "pdf_sha256": "ac8a717d05e7174c1420b24a6a0345307720084c1b62fb5c24ef56e61f5dd09e",
+        "page": 8,
+        "crop_points": [
+          53,
+          229,
+          544,
+          350
+        ],
+        "scale": 2.5,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "table2-original.png",
+      "repo_file": "papers/atlas-epsilon-20261224/table2-original.png",
+      "kind": "paper",
+      "sha256": "5753e84b2ada027f90377bae3512357d081e444944b3c64f19a7c72916bac71e",
+      "width": 1098,
+      "height": 423,
+      "alt": "原Table2包含f8与f16的各基线、离散潜变量标记、通道维度以及两数据集重建指标",
+      "bytes": 113685,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2410.04081v4",
+        "pdf_sha256": "ac8a717d05e7174c1420b24a6a0345307720084c1b62fb5c24ef56e61f5dd09e",
+        "page": 7,
+        "crop_points": [
+          77,
+          115,
+          516,
+          284
+        ],
+        "scale": 2.5,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "teaching-throughput.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/teaching-throughput.png",
+      "kind": "teaching",
+      "sha256": "f4fb8bc2ab70fb5c2f81624505766e10c371da5c0238c8c3c64e024d0e8d4008",
+      "width": 1614,
+      "height": 623,
+      "alt": "按Table4数据重绘：同f8的epsilon吞吐略低，f16吞吐升至1192或1180，同时FID仍低于SD f8",
+      "bytes": 63609,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "eq-cost.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/eq-cost.png",
+      "kind": "formula",
+      "sha256": "a308b196f75a6b465625a6b9db33be86b908b44c9455356875c688f7c39fe809",
+      "width": 900,
+      "height": 217,
+      "alt": "跨压缩率吞吐比1192除522为2.284、1180除522为2.261，同f8则下降5.94%与8.62%",
+      "bytes": 31316,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    },
+    {
+      "asset_name": "table4-original.png",
+      "repo_file": "papers/atlas-epsilon-20261224/table4-original.png",
+      "kind": "paper",
+      "sha256": "0aa82f1966046d77cdf1c9ecdfc425f20281bd85b337d79fc08de905f30d9777",
+      "width": 588,
+      "height": 333,
+      "alt": "Table4原表，箭头连接SD f8与epsilon f16的吞吐",
+      "bytes": 54378,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2410.04081v4",
+        "pdf_sha256": "ac8a717d05e7174c1420b24a6a0345307720084c1b62fb5c24ef56e61f5dd09e",
+        "page": 7,
+        "crop_points": [
+          307,
+          357,
+          542,
+          490
+        ],
+        "scale": 2.5,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "table5-original.png",
+      "repo_file": "papers/atlas-epsilon-20261224/table5-original.png",
+      "kind": "paper",
+      "sha256": "4d887d04909d4a106638e409f12439246af90b3af5cb6e855ec78e2613d452aa",
+      "width": 788,
+      "height": 255,
+      "alt": "Table5原始累加消融，包含每一行网络评估次数和rFID",
+      "bytes": 51843,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2410.04081v4",
+        "pdf_sha256": "ac8a717d05e7174c1420b24a6a0345307720084c1b62fb5c24ef56e61f5dd09e",
+        "page": 8,
+        "crop_points": [
+          139,
+          112,
+          454,
+          214
+        ],
+        "scale": 2.5,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "table10-original.png",
+      "repo_file": "papers/atlas-epsilon-20261224/table10-original.png",
+      "kind": "paper",
+      "sha256": "0280a7b0ed09d13a8cea7068f11bf55089dc571fb56e24845d164f1d6c4c6dbe",
+      "width": 490,
+      "height": 153,
+      "alt": "Table10有CFG的类别条件生成FID，3.51、2.83、2.69",
+      "bytes": 16137,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2410.04081v4",
+        "pdf_sha256": "ac8a717d05e7174c1420b24a6a0345307720084c1b62fb5c24ef56e61f5dd09e",
+        "page": 20,
+        "crop_points": [
+          74,
+          125,
+          270,
+          186
+        ],
+        "scale": 2.5,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "figure4.png",
+      "repo_file": "papers/atlas-epsilon-20261224/figure4.png",
+      "kind": "paper",
+      "sha256": "6a8108992e8e38274d777cee508945b95c8a7e960ff1f7fe6df46c2567030ed1",
+      "width": 1228,
+      "height": 905,
+      "alt": "Figure4在512分辨率比较真实图、SD-VAE、epsilon-VAE的文字和人脸细节",
+      "bytes": 2320013,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2410.04081v4",
+        "pdf_sha256": "ac8a717d05e7174c1420b24a6a0345307720084c1b62fb5c24ef56e61f5dd09e",
+        "page": 9,
+        "crop_points": [
+          53,
+          70,
+          544,
+          432
+        ],
+        "scale": 2.5,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "figure6.png",
+      "repo_file": "papers/atlas-epsilon-20261224/figure6.png",
+      "kind": "paper",
+      "sha256": "fbdc22a82a172f20935ad8e070d78e5d4b761f90444304c9aeb2f218884876ac",
+      "width": 1228,
+      "height": 668,
+      "alt": "Figure6同一真实图在f8、f16、f32下使用不同随机种子重建，含动物建筑鸟和花",
+      "bytes": 1905893,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2410.04081v4",
+        "pdf_sha256": "ac8a717d05e7174c1420b24a6a0345307720084c1b62fb5c24ef56e61f5dd09e",
+        "page": 16,
+        "crop_points": [
+          53,
+          72,
+          544,
+          339
+        ],
+        "scale": 2.5,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "figure7.png",
+      "repo_file": "papers/atlas-epsilon-20261224/figure7.png",
+      "kind": "paper",
+      "sha256": "9d74fd9f55929459848ab3a2f4a0aa919d26fc10863c966eff861e8d3e1dccfd",
+      "width": 1228,
+      "height": 1483,
+      "alt": "Figure7在256分辨率按真实图、SD-VAE、epsilon-VAE成组三列比较人物文字动物和日常场景",
+      "bytes": 4147644,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2410.04081v4",
+        "pdf_sha256": "ac8a717d05e7174c1420b24a6a0345307720084c1b62fb5c24ef56e61f5dd09e",
+        "page": 19,
+        "crop_points": [
+          53,
+          82,
+          544,
+          675
+        ],
+        "scale": 2.5,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "table8-original.png",
+      "repo_file": "papers/atlas-epsilon-20261224/table8-original.png",
+      "kind": "paper",
+      "sha256": "d02b9ca8a21e0bceafa05822b2db11fa94880a223b59f43e847cbc40ff21dcfb",
+      "width": 953,
+      "height": 348,
+      "alt": "Table8原表显示256分辨率泛化标记列VAE L为4.78、epsilon L为2.60，但差额列写2.03和43.8%",
+      "bytes": 72571,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2410.04081v4",
+        "pdf_sha256": "ac8a717d05e7174c1420b24a6a0345307720084c1b62fb5c24ef56e61f5dd09e",
+        "page": 18,
+        "crop_points": [
+          110,
+          124,
+          491,
+          263
+        ],
+        "scale": 2.5,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "eq-table8.svg",
+      "repo_file": "papers/atlas-epsilon-20261224/eq-table8.png",
+      "kind": "formula",
+      "sha256": "5101c25935a74ebfeae0e83aa3ee6d698e904ae2003c499f0e3bd44af1299a6e",
+      "width": 988,
+      "height": 103,
+      "alt": "4.78减2.60等于2.18，相对下降45.61%，不同于原表列出的2.03和43.8%",
+      "bytes": 19412,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2410.04081v4"
+      }
+    }
+  ]
+}

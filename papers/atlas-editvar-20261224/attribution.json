@@ -1,0 +1,673 @@
+{
+  "paper": "Edit-VAR: Taming Visual Autoregressive Model for Precise Video Editing",
+  "authors": [
+    "Zhao, Chongbo",
+    "Wang, Jiangming",
+    "Wang, Xilai",
+    "Wang, Xinyu",
+    "Tang, Jingyi",
+    "Hao, Chunjie",
+    "Song, Pengjie",
+    "Ma, Yue"
+  ],
+  "source": "https://arxiv.org/pdf/2609.21268v1",
+  "scope": "Attributed paper and official result images for noncommercial explanatory reading; original PDF crops verified pixel-identical, video frames verified to the fixed official video. Authored teaching equations and diagrams support paper explanation. No private notes or source PDF included.",
+  "figures": [
+    {
+      "asset_name": "frog-source-f000.png",
+      "repo_file": "papers/atlas-editvar-20261224/frog-source-f000.png",
+      "kind": "paper",
+      "sha256": "65a7cd5865b2aaa1823baee7472603f6f02a0e8d31a0e0d06a03d23dda302c90",
+      "width": 720,
+      "height": 406,
+      "alt": "官方源视频第0帧：绿背红眼的蛙位于叶片上",
+      "bytes": 347413,
+      "source_provenance": {
+        "member": "editvar-presentation-r0/assets/frog-source-f000.png",
+        "official_video_url": "https://raw.githubusercontent.com/chongbozhao3-coder/Edit-VAR/2b7e70a7132174f208bdeb67f2b729415c7ef97d/docs/assets/comparison/group_2/source.mp4",
+        "source_video_sha256": "63cbb5e33c0bcb8faec5f5f7a73743314c65c272ce2cfa87fd9730a1051849f7",
+        "frame_index": 0,
+        "decoded_rgb_sha256": "309e7b2661fbbc5623d8f36f487a575280e5cb7bc2c58b1b7b30f21f1fb00dcd",
+        "png_sha256": "65a7cd5865b2aaa1823baee7472603f6f02a0e8d31a0e0d06a03d23dda302c90",
+        "size": [
+          720,
+          406
+        ]
+      }
+    },
+    {
+      "asset_name": "frog-ours-f000.png",
+      "repo_file": "papers/atlas-editvar-20261224/frog-ours-f000.png",
+      "kind": "paper",
+      "sha256": "af31edc0f9f333dacbffd5673e2f27adcefb056e3e1cc00a27995b7d7bb4a0fd",
+      "width": 720,
+      "height": 406,
+      "alt": "官方Edit-VAR结果第0帧：主体变成蓝黑外观，叶片大体延续",
+      "bytes": 344936,
+      "source_provenance": {
+        "member": "editvar-presentation-r0/assets/frog-ours-f000.png",
+        "official_video_url": "https://raw.githubusercontent.com/chongbozhao3-coder/Edit-VAR/2b7e70a7132174f208bdeb67f2b729415c7ef97d/docs/assets/comparison/group_2/ours.mp4",
+        "source_video_sha256": "cc0aef618feb18c040bd24d172b8527516964d15cdbac02c289e95156cfc83f3",
+        "frame_index": 0,
+        "decoded_rgb_sha256": "616a0ba5e7bb2badc2a71595cbca3865f3433ff35a5a63775b634df6505917a8",
+        "png_sha256": "af31edc0f9f333dacbffd5673e2f27adcefb056e3e1cc00a27995b7d7bb4a0fd",
+        "size": [
+          720,
+          406
+        ]
+      }
+    },
+    {
+      "asset_name": "teach-scales.svg",
+      "repo_file": "papers/atlas-editvar-20261224/teach-scales.png",
+      "kind": "teaching",
+      "sha256": "d7e438a4cf94a4bef839d0c74ffb20e7ff1c98fc282e27c0b82ef7b587b89ee4",
+      "width": 1540,
+      "height": 770,
+      "alt": "教学图：横向是不同时间切片，纵向是由粗到细的生成尺度，二者不是同一个轴",
+      "bytes": 69312,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "eq-factorization.svg",
+      "repo_file": "papers/atlas-editvar-20261224/eq-factorization.png",
+      "kind": "formula",
+      "sha256": "27160d32769cf424d0a7acefab53fb03321cc9de1d17bde3bad536c28e48a69f",
+      "width": 732,
+      "height": 201,
+      "alt": "p(x给定c)等于各尺度条件概率的乘积，每一尺度依赖此前尺度与文本",
+      "bytes": 11009,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "paper-fig8.png",
+      "repo_file": "papers/atlas-editvar-20261224/paper-fig8.png",
+      "kind": "paper",
+      "sha256": "a06fc2e266d58d8d4f5cbb5e89356efc3e05245d37b65e2adfa52d2168da1b46",
+      "width": 1512,
+      "height": 924,
+      "alt": "论文图8完整三行重建比较，源视频、Wan2.1重建和InfinityStar重建",
+      "bytes": 2291982,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2609.21268v1",
+        "pdf_sha256": "a17ffb0dbac4ffd3813135ab7e75b656f4a47e48ee38469b6a319423bfcf4115",
+        "page": 13,
+        "crop_points": [
+          54.666666666666664,
+          196.0,
+          558.6666666666666,
+          504.0
+        ],
+        "scale": 3,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "teach-two-phases.svg",
+      "repo_file": "papers/atlas-editvar-20261224/teach-two-phases.png",
+      "kind": "teaching",
+      "sha256": "eb61f2fa6575456e66e019dd6a4b8fbdf2bfd3fae7b3cf8ceeb30fa480469e55",
+      "width": 1540,
+      "height": 658,
+      "alt": "两阶段教学流程：源视频编码后强制回放，缓存源token概率和attention；目标条件预测再结合缓存与gamma选择token",
+      "bytes": 135477,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "eq-source-prob.svg",
+      "repo_file": "papers/atlas-editvar-20261224/eq-source-prob.png",
+      "kind": "formula",
+      "sha256": "de97d354b8f8264b5b1f7944d0b5637bb3ff2e6af1732c698778a81fa43c8c96",
+      "width": 640,
+      "height": 126,
+      "alt": "源概率等于固定模型在源token历史和源文本条件下对当前尺度token的概率",
+      "bytes": 11255,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "teach-attention.svg",
+      "repo_file": "papers/atlas-editvar-20261224/teach-attention.png",
+      "kind": "teaching",
+      "sha256": "64d058b19b8985eafd2083cbace8b26878e314580554cbe5b652501816d698e4",
+      "width": 1540,
+      "height": 910,
+      "alt": "attention矩阵示意：当前尺度视觉query为行，拼接的早尺度视觉key、文本key与当前视觉key为列；只取文本锚词列做定位",
+      "bytes": 137718,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "eq-attention.svg",
+      "repo_file": "papers/atlas-editvar-20261224/eq-attention.png",
+      "kind": "formula",
+      "sha256": "471f70658e31f1cd7039d2af70970dcf335b27a92a28c71e336bf46687565128",
+      "width": 1344,
+      "height": 137,
+      "alt": "attention等于视觉Q乘拼接K的转置除以根号d后softmax；K由早尺度、文本、当前尺度三段沿序列轴拼接",
+      "bytes": 20799,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "paper-fig4.png",
+      "repo_file": "papers/atlas-editvar-20261224/paper-fig4.png",
+      "kind": "paper",
+      "sha256": "3ce45c556b7aefb790ffe002eac2f687c7195fe83d7396b1f7630630f1154fce",
+      "width": 724,
+      "height": 512,
+      "alt": "论文图4完整四列：源视频、attention热图、编辑区域、编辑结果",
+      "bytes": 432568,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2609.21268v1",
+        "pdf_sha256": "a17ffb0dbac4ffd3813135ab7e75b656f4a47e48ee38469b6a319423bfcf4115",
+        "page": 5,
+        "crop_points": [
+          315.3333333333333,
+          68.0,
+          556.6666666666666,
+          238.66666666666666
+        ],
+        "scale": 3,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "paper-fig7.png",
+      "repo_file": "papers/atlas-editvar-20261224/paper-fig7.png",
+      "kind": "paper",
+      "sha256": "16c7fd57dd61620352efd33f640ab6508da64640cac72479e11fc1e7f3d078f2",
+      "width": 1510,
+      "height": 360,
+      "alt": "论文图7的layer1、3、5、10、36完整attention比较",
+      "bytes": 411036,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2609.21268v1",
+        "pdf_sha256": "a17ffb0dbac4ffd3813135ab7e75b656f4a47e48ee38469b6a319423bfcf4115",
+        "page": 13,
+        "crop_points": [
+          55.333333333333336,
+          66.66666666666667,
+          558.6666666666666,
+          186.66666666666666
+        ],
+        "scale": 3,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "paper-fig3.png",
+      "repo_file": "papers/atlas-editvar-20261224/paper-fig3.png",
+      "kind": "paper",
+      "sha256": "cb05dd062aa1a40b849fb033c24868a05ceeeb2d080e9417eac401cd4cdf45d5",
+      "width": 1504,
+      "height": 1012,
+      "alt": "论文图3完整方法图，两阶段、概率缓存、attention gamma、token替换和右侧残差剪枝全部保留",
+      "bytes": 558113,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2609.21268v1",
+        "pdf_sha256": "a17ffb0dbac4ffd3813135ab7e75b656f4a47e48ee38469b6a319423bfcf4115",
+        "page": 4,
+        "crop_points": [
+          55.333333333333336,
+          67.33333333333333,
+          556.6666666666666,
+          404.6666666666667
+        ],
+        "scale": 3,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "eq-competition-bias.svg",
+      "repo_file": "papers/atlas-editvar-20261224/eq-competition-bias.png",
+      "kind": "formula",
+      "sha256": "c539a3674fe3598131ce02b0bfa6c9eb9ac83128c27cbffb86da52f8a0691735",
+      "width": 1192,
+      "height": 157,
+      "alt": "最优目标候选为argmax pedit；源token加分b等于gamma减源概率的正部",
+      "bytes": 18474,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "eq-competition-keep.svg",
+      "repo_file": "papers/atlas-editvar-20261224/eq-competition-keep.png",
+      "kind": "formula",
+      "sha256": "7c31e96fb3b7cb8b871beb4661fdc807ee8cb4a6c0a05f9dfc0325e3db070d28",
+      "width": 917,
+      "height": 123,
+      "alt": "当源token的目标概率加偏置大于等于目标最优概率时保留源token",
+      "bytes": 10399,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "teach-competition.svg",
+      "repo_file": "papers/atlas-editvar-20261224/teach-competition.png",
+      "kind": "teaching",
+      "sha256": "ea3cc9ef1bd326ecf3d3b08dd5141d4da4f965974dd5cf6f8d65804c242dc73b",
+      "width": 1540,
+      "height": 616,
+      "alt": "教学手算：源概率0.95，编辑后源0.10、新0.90；gamma1.60得到源分数0.75而替换，gamma1.78得到0.93而保留",
+      "bytes": 131946,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "eq-competition-rewrite.svg",
+      "repo_file": "papers/atlas-editvar-20261224/eq-competition-rewrite.png",
+      "kind": "formula",
+      "sha256": "2c76dc72436dc3f84655a295a67d8e4baee1880cca6f5cdf13faf7ab4ba756cb",
+      "width": 1094,
+      "height": 124,
+      "alt": "源比较分数等于gamma减去源条件概率与目标条件源token概率之差，条件是b大于零",
+      "bytes": 13646,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "eq-scale.svg",
+      "repo_file": "papers/atlas-editvar-20261224/eq-scale.png",
+      "kind": "formula",
+      "sha256": "b4c335ed10fe333db2c2f92bd92c579745842eb6245fdb1083737441a33ca105",
+      "width": 1100,
+      "height": 141,
+      "alt": "尺度gamma上下界等于gamma起点加前背景终点差乘尺度sigmoid",
+      "bytes": 18871,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "eq-spatial.svg",
+      "repo_file": "papers/atlas-editvar-20261224/eq-spatial.png",
+      "kind": "formula",
+      "sha256": "3965621fb5972b6ae4e00421c4d8a0ccbd41c6b2c550aa9326c2ae3d28cb02d9",
+      "width": 999,
+      "height": 139,
+      "alt": "每个位置gamma由gamma高值向低值插值，插值系数是归一化attention的sigmoid",
+      "bytes": 15026,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "teach-gamma.svg",
+      "repo_file": "papers/atlas-editvar-20261224/teach-gamma.png",
+      "kind": "teaching",
+      "sha256": "c88a7cdccea3423befdb006c9ce7970250c87aaf7992931e063a67ffd2b4fd81",
+      "width": 1484,
+      "height": 672,
+      "alt": "gamma曲线，横轴锚词attention零到一，纵轴gamma约1.78下降到1.60",
+      "bytes": 75096,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "paper-fig6.png",
+      "repo_file": "papers/atlas-editvar-20261224/paper-fig6.png",
+      "kind": "paper",
+      "sha256": "2efa555f72d5ff2feba3a1bf88079b01c7d0dee4f3833d8b19ee8cbeae9f6dee",
+      "width": 1514,
+      "height": 398,
+      "alt": "论文图6完整七列狗跑步消融，输入、uniform gamma、去attention、去尺度包络、去解耦、50%剪枝、完整方法",
+      "bytes": 999002,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2609.21268v1",
+        "pdf_sha256": "a17ffb0dbac4ffd3813135ab7e75b656f4a47e48ee38469b6a319423bfcf4115",
+        "page": 7,
+        "crop_points": [
+          53.333333333333336,
+          253.33333333333334,
+          558.0,
+          386.0
+        ],
+        "scale": 3,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "eq-residual.svg",
+      "repo_file": "papers/atlas-editvar-20261224/eq-residual.png",
+      "kind": "formula",
+      "sha256": "3c1cfd16251224ec447779ba1e6bed7324e6bcca1c6ad53c00dfd840c014bf78",
+      "width": 674,
+      "height": 136,
+      "alt": "前一尺度位置i的残差活动度等于输出隐藏状态减输入隐藏状态的二范数",
+      "bytes": 7631,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "teach-pruning.svg",
+      "repo_file": "papers/atlas-editvar-20261224/teach-pruning.png",
+      "kind": "teaching",
+      "sha256": "48e322f07aa1d85b19f0fb8a918b35f8abe5d9e772c9283456c610c2978db910",
+      "width": 1540,
+      "height": 651,
+      "alt": "残差剪枝教学流程，活跃位置跑Transformer，非活跃位置旁路，合并完整网格后所有位置通过logits head",
+      "bytes": 123445,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "paper-table3.png",
+      "repo_file": "papers/atlas-editvar-20261224/paper-table3.png",
+      "kind": "paper",
+      "sha256": "94405e105cf14b926b6290a25c2c3e0dfb846eddfabc70c9ea067ae719a6c646",
+      "width": 740,
+      "height": 512,
+      "alt": "论文表3完整参数，gamma起终点、转折尺度、宽度、attention层数、长度阈值、stop尺度和剪枝率",
+      "bytes": 63757,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2609.21268v1",
+        "pdf_sha256": "a17ffb0dbac4ffd3813135ab7e75b656f4a47e48ee38469b6a319423bfcf4115",
+        "page": 11,
+        "crop_points": [
+          313.3333333333333,
+          406.6666666666667,
+          560.0,
+          577.3333333333334
+        ],
+        "scale": 3,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "eq-metric.svg",
+      "repo_file": "papers/atlas-editvar-20261224/eq-metric.png",
+      "kind": "formula",
+      "sha256": "55e333bf83ad46a05c08d33b7b0ac924fef3ee03c4377482f98cc8e9ba01aff3",
+      "width": 519,
+      "height": 207,
+      "alt": "总指标是对案例平均，每个案例先对自己的各帧平均",
+      "bytes": 10788,
+      "source_provenance": {
+        "type": "authored public teaching diagram or formula rendering of paper mechanism",
+        "source_pdf_url": "https://arxiv.org/pdf/2609.21268v1"
+      }
+    },
+    {
+      "asset_name": "paper-table1.png",
+      "repo_file": "papers/atlas-editvar-20261224/paper-table1.png",
+      "kind": "paper",
+      "sha256": "eee618c78c00d2960eceffaf6dc46df6804666a9801e1b55cc93a6fca6dfef30",
+      "width": 1280,
+      "height": 562,
+      "alt": "论文表1完整主结果，所有六方法、指标方向与时间列保留",
+      "bytes": 94367,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2609.21268v1",
+        "pdf_sha256": "a17ffb0dbac4ffd3813135ab7e75b656f4a47e48ee38469b6a319423bfcf4115",
+        "page": 6,
+        "crop_points": [
+          93.33333333333333,
+          66.66666666666667,
+          520.0,
+          254.0
+        ],
+        "scale": 3,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "paper-fig5.png",
+      "repo_file": "papers/atlas-editvar-20261224/paper-fig5.png",
+      "kind": "paper",
+      "sha256": "7c3231413f03df1d844ef340fd8b60a261d0e24511ca7509033976473951133c",
+      "width": 1514,
+      "height": 742,
+      "alt": "论文图5完整定性比较，船体改色和树蛙替换两类，每类两帧与所有方法标签保留",
+      "bytes": 1703399,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2609.21268v1",
+        "pdf_sha256": "a17ffb0dbac4ffd3813135ab7e75b656f4a47e48ee38469b6a319423bfcf4115",
+        "page": 6,
+        "crop_points": [
+          54.0,
+          259.3333333333333,
+          558.6666666666666,
+          506.6666666666667
+        ],
+        "scale": 3,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "paper-table2.png",
+      "repo_file": "papers/atlas-editvar-20261224/paper-table2.png",
+      "kind": "paper",
+      "sha256": "bd951e9d25736dff827b5f3b331700424182d2f65e1e41d898a72981d6578f3a",
+      "width": 1506,
+      "height": 538,
+      "alt": "论文表2完整消融表，所有变体、指标、秒数与表注保留",
+      "bytes": 125342,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2609.21268v1",
+        "pdf_sha256": "a17ffb0dbac4ffd3813135ab7e75b656f4a47e48ee38469b6a319423bfcf4115",
+        "page": 7,
+        "crop_points": [
+          55.333333333333336,
+          66.66666666666667,
+          557.3333333333334,
+          246.0
+        ],
+        "scale": 3,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "paper-table6.png",
+      "repo_file": "papers/atlas-editvar-20261224/paper-table6.png",
+      "kind": "paper",
+      "sha256": "134fadda74237857dc993d0a77864c83f45473d5800a11068d3f0b90dc4c717e",
+      "width": 1514,
+      "height": 514,
+      "alt": "论文表6完整效率质量表，包括Phase2和TwoPhase两种速度比、保留率与随机对照",
+      "bytes": 111794,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2609.21268v1",
+        "pdf_sha256": "a17ffb0dbac4ffd3813135ab7e75b656f4a47e48ee38469b6a319423bfcf4115",
+        "page": 16,
+        "crop_points": [
+          54.0,
+          66.66666666666667,
+          558.6666666666666,
+          238.0
+        ],
+        "scale": 3,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "frog-source-f023.png",
+      "repo_file": "papers/atlas-editvar-20261224/frog-source-f023.png",
+      "kind": "paper",
+      "sha256": "d324d4d8684b7fddc7c910f88640d848408916f65b2a877598f51a6c041435b7",
+      "width": 720,
+      "height": 406,
+      "alt": "源视频第23帧绿色青蛙，前肢活动阶段",
+      "bytes": 349752,
+      "source_provenance": {
+        "member": "editvar-presentation-r0/assets/frog-source-f023.png",
+        "official_video_url": "https://raw.githubusercontent.com/chongbozhao3-coder/Edit-VAR/2b7e70a7132174f208bdeb67f2b729415c7ef97d/docs/assets/comparison/group_2/source.mp4",
+        "source_video_sha256": "63cbb5e33c0bcb8faec5f5f7a73743314c65c272ce2cfa87fd9730a1051849f7",
+        "frame_index": 23,
+        "decoded_rgb_sha256": "a64e71073cdc633979aac390161953f6b30514e0986075eb06a74007aeef871b",
+        "png_sha256": "d324d4d8684b7fddc7c910f88640d848408916f65b2a877598f51a6c041435b7",
+        "size": [
+          720,
+          406
+        ]
+      }
+    },
+    {
+      "asset_name": "frog-ours-f023.png",
+      "repo_file": "papers/atlas-editvar-20261224/frog-ours-f023.png",
+      "kind": "paper",
+      "sha256": "31e8d268cfd20d04a075e0f678294c2ce24fa1952deb9c2c73fd69cd3d430d29",
+      "width": 720,
+      "height": 406,
+      "alt": "Edit-VAR第23帧蓝黑青蛙，外观延续但轮廓不与源逐像素一致",
+      "bytes": 353218,
+      "source_provenance": {
+        "member": "editvar-presentation-r0/assets/frog-ours-f023.png",
+        "official_video_url": "https://raw.githubusercontent.com/chongbozhao3-coder/Edit-VAR/2b7e70a7132174f208bdeb67f2b729415c7ef97d/docs/assets/comparison/group_2/ours.mp4",
+        "source_video_sha256": "cc0aef618feb18c040bd24d172b8527516964d15cdbac02c289e95156cfc83f3",
+        "frame_index": 23,
+        "decoded_rgb_sha256": "e911fd94734bd95f0e01bc0f152ea3340e1d42bce0d2efc1097cf84d7555252a",
+        "png_sha256": "31e8d268cfd20d04a075e0f678294c2ce24fa1952deb9c2c73fd69cd3d430d29",
+        "size": [
+          720,
+          406
+        ]
+      }
+    },
+    {
+      "asset_name": "frog-wan_edit-f023.png",
+      "repo_file": "papers/atlas-editvar-20261224/frog-wan_edit-f023.png",
+      "kind": "paper",
+      "sha256": "f89baf8ee5b96dbf0fd1432433ed71a97e875a502db80a8c7fff2afa877867fe",
+      "width": 720,
+      "height": 416,
+      "alt": "Wan-Edit第23帧，绿色背部蓝色侧腹",
+      "bytes": 361171,
+      "source_provenance": {
+        "member": "editvar-presentation-r0/assets/frog-wan_edit-f023.png",
+        "official_video_url": "https://raw.githubusercontent.com/chongbozhao3-coder/Edit-VAR/2b7e70a7132174f208bdeb67f2b729415c7ef97d/docs/assets/comparison/group_2/wan_edit.mp4",
+        "source_video_sha256": "212bfd9e0b85c68fd8fdc40c7450767d063ff4e71591d4abbaddeed8c9ae8988",
+        "frame_index": 23,
+        "decoded_rgb_sha256": "9299c900c1a60e261fdba39a961971b9eb73bf2cbe9d3d60550dca570166468c",
+        "png_sha256": "f89baf8ee5b96dbf0fd1432433ed71a97e875a502db80a8c7fff2afa877867fe",
+        "size": [
+          720,
+          416
+        ]
+      }
+    },
+    {
+      "asset_name": "paper-table5.png",
+      "repo_file": "papers/atlas-editvar-20261224/paper-table5.png",
+      "kind": "paper",
+      "sha256": "b4a71b9123940f7f90fe1d58e35e23218029c007a9c219f1ccd00403cd558bc8",
+      "width": 742,
+      "height": 912,
+      "alt": "论文表5完整敏感性分析，前背景gamma和stopscale所有行与指标保留",
+      "bytes": 102147,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2609.21268v1",
+        "pdf_sha256": "a17ffb0dbac4ffd3813135ab7e75b656f4a47e48ee38469b6a319423bfcf4115",
+        "page": 12,
+        "crop_points": [
+          312.6666666666667,
+          66.66666666666667,
+          560.0,
+          370.6666666666667
+        ],
+        "scale": 3,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "paper-table7.png",
+      "repo_file": "papers/atlas-editvar-20261224/paper-table7.png",
+      "kind": "paper",
+      "sha256": "50bd6e85a4097aa557891e0988a690956166ba6cb46032ffc32f64b59ae14b72",
+      "width": 1514,
+      "height": 512,
+      "alt": "论文表7完整四类任务统计和BestBaseline标签",
+      "bytes": 100969,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2609.21268v1",
+        "pdf_sha256": "a17ffb0dbac4ffd3813135ab7e75b656f4a47e48ee38469b6a319423bfcf4115",
+        "page": 16,
+        "crop_points": [
+          54.0,
+          246.66666666666666,
+          558.6666666666666,
+          417.3333333333333
+        ],
+        "scale": 3,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "paper-fig10.png",
+      "repo_file": "papers/atlas-editvar-20261224/paper-fig10.png",
+      "kind": "paper",
+      "sha256": "a17db8f7e085592c986d2175fd2bb4066bd5c71d42fd26bde31e63b3fb4b88b9",
+      "width": 1510,
+      "height": 434,
+      "alt": "论文图10完整三组主观评级堆叠图，b1到b5、ours、图例和比例均保留",
+      "bytes": 238208,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2609.21268v1",
+        "pdf_sha256": "a17ffb0dbac4ffd3813135ab7e75b656f4a47e48ee38469b6a319423bfcf4115",
+        "page": 15,
+        "crop_points": [
+          55.333333333333336,
+          430.6666666666667,
+          558.6666666666666,
+          575.3333333333334
+        ],
+        "scale": 3,
+        "pixel_identical": true
+      }
+    },
+    {
+      "asset_name": "paper-fig15.png",
+      "repo_file": "papers/atlas-editvar-20261224/paper-fig15.png",
+      "kind": "paper",
+      "sha256": "e0c676323e8b951ee43e71005d53b65cbb27f1e7ad1c4644fb7b35d047b292e0",
+      "width": 1460,
+      "height": 1022,
+      "alt": "论文图15完整失败图，上半草地改竹林仍残留草，下半长颈鹿改骆驼出现局部不合理形变",
+      "bytes": 2586160,
+      "source_provenance": {
+        "pdf_url": "https://arxiv.org/pdf/2609.21268v1",
+        "pdf_sha256": "a17ffb0dbac4ffd3813135ab7e75b656f4a47e48ee38469b6a319423bfcf4115",
+        "page": 21,
+        "crop_points": [
+          60.0,
+          160.0,
+          546.6666666666666,
+          500.6666666666667
+        ],
+        "scale": 3,
+        "pixel_identical": true
+      }
+    }
+  ]
+}
