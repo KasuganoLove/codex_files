@@ -1,0 +1,929 @@
+{
+  "description": "Math typography for public-paper educational explanations; rendered exact previously reviewed SVG formula panels. Formula LaTeX remains in the private site database. The diagrams are educational, not experimental outputs.",
+  "assets": [
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-3dd113bf1674e59b58a0ad39.png",
+      "source_sha256": "3dd113bf1674e59b58a0ad3999bbb98ed1e1980cd4eae27e8d45aff61c947f24",
+      "source_bytes": 13168,
+      "sha256": "b825edfbea7160a1c3036269363071679ad4f025c491615ebc0f03e084fa5110",
+      "bytes": 12980,
+      "width": 620,
+      "height": 53,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (1): x_{t_{s}}=\\sqrt{\\bar{\\alpha}_{t_{s}}}y+\\sqrt{1-\\bar{\\alpha}_{t_{s}}}\\varepsilon,\\quad\\varepsilon\\sim\\mathcal{N}(0,\\mathbf{I}),",
+      "latex_lines": [
+        "x_{t_{s}}=\\sqrt{\\bar{\\alpha}_{t_{s}}}y+\\sqrt{1-\\bar{\\alpha}_{t_{s}}}\\varepsilon,\\quad\\varepsilon\\sim\\mathcal{N}(0,\\mathbf{I}),"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-a21fac7661a260055442b0e1.png",
+      "source_sha256": "a21fac7661a260055442b0e148bff4df4f0920872388d8ea57668bbeae13d9b9",
+      "source_bytes": 17131,
+      "sha256": "13b6cf6ba6975ee06a965b62cba11a09150ccb7d87a76426aa39136d71425aba",
+      "bytes": 15900,
+      "width": 680,
+      "height": 44,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (2): \\tilde{x}_{t-1}=\\mu_{t}\\!\\left(x_{t},\\hat{x}_{0|t}^{*}\\right)-\\zeta_{t}\\tilde{g}_{t}+\\sigma_{t}\\varepsilon,\\quad\\varepsilon\\sim\\mathcal{N}(0,\\mathbf{I}),",
+      "latex_lines": [
+        "\\tilde{x}_{t-1}=\\mu_{t}\\left(x_{t},\\hat{x}_{0|t}^{*}\\right)-\\zeta_{t}\\tilde{g}_{t}+\\sigma_{t}\\varepsilon,\\quad\\varepsilon\\sim\\mathcal{N}(0,\\mathbf{I}),"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-7cda9476219428193a2dbaa1.png",
+      "source_sha256": "7cda9476219428193a2dbaa1818aaddd969361792de4a62cb0aca9c37fde89e9",
+      "source_bytes": 16342,
+      "sha256": "c4458c181311aaae9227a994242904bd8dd6301c6f1bd8cdc4ca9b24995ecb8d",
+      "bytes": 10570,
+      "width": 367,
+      "height": 67,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (3): \\tilde{g}_{t}=\\frac{\\nabla_{x_{t}}\\mathcal{L}_{total}}{\\max(\\|\\nabla_{x_{t}}\\mathcal{L}_{total}\\|_{2},1)+\\epsilon_{g}}.",
+      "latex_lines": [
+        "\\tilde{g}_{t}=\\frac{\\nabla_{x_{t}}\\mathcal{L}_{total}}{\\max(\\|\\nabla_{x_{t}}\\mathcal{L}_{total}\\|_{2},1)+\\epsilon_{g}}."
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-56366331ef97f9b235307e39.png",
+      "source_sha256": "56366331ef97f9b235307e39d8a5f447a36cf67ff399addb2e6693cd268872ef",
+      "source_bytes": 6617,
+      "sha256": "3467aa15557ca59fb03948ccc30f9fee00bd71cefa387ec66020d514b179746a",
+      "bytes": 4847,
+      "width": 184,
+      "height": 40,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (4): u_{t}=A(\\hat{x}_{0|t}).",
+      "latex_lines": [
+        "u_{t}=A(\\hat{x}_{0|t})."
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-e27afca830883f05b2773e47.png",
+      "source_sha256": "e27afca830883f05b2773e470a36a2c5cd85cdb459204d589378ed2fb0191997",
+      "source_bytes": 9762,
+      "sha256": "59e1567d73b99a2d65279a2c97a8dfde36d47ee6b059ef97686ba261cc4dc97e",
+      "bytes": 5834,
+      "width": 302,
+      "height": 40,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (5): \\mathcal{L}_{pixel}=\\|u_{t}-u_{y}\\|_{2}.",
+      "latex_lines": [
+        "\\mathcal{L}_{pixel}=\\|u_{t}-u_{y}\\|_{2}."
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-a6c6855cd13c017523d937fb.png",
+      "source_sha256": "a6c6855cd13c017523d937fbdcf48b9e1d3f7cdb2e1c582118a0395dfabf2550",
+      "source_bytes": 10993,
+      "sha256": "33b4dc7da8e4828171e10a32035efd094cd89531a9e6680a47d2617252e2b67c",
+      "bytes": 9567,
+      "width": 409,
+      "height": 40,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (9): \\mathcal{L}_{wave}=\\|\\phi(u_{t})-\\phi(u_{y})\\|_{2}.",
+      "latex_lines": [
+        "\\mathcal{L}_{wave}=\\|\\phi(u_{t})-\\phi(u_{y})\\|_{2}."
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-b5fa3c3d9e499f06f32c9d55.png",
+      "source_sha256": "b5fa3c3d9e499f06f32c9d55d7231e269fe54abcf3092577d386845b381bc95d",
+      "source_bytes": 11711,
+      "sha256": "a684f8a8588e65091c8fea67845d9ebce5f6000968c2eb29ce9a1dc54ac8c5b8",
+      "bytes": 8814,
+      "width": 376,
+      "height": 40,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (10): \\mathcal{L}_{total}=\\mathcal{L}_{pixel}+\\lambda_{t}\\mathcal{L}_{wave}.",
+      "latex_lines": [
+        "\\mathcal{L}_{total}=\\mathcal{L}_{pixel}+\\lambda_{t}\\mathcal{L}_{wave}."
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-3a1e9549198fa83a953e3ad7.png",
+      "source_sha256": "3a1e9549198fa83a953e3ad7d93703fc8c9ccc1f88c381bd9f7da19551cb4665",
+      "source_bytes": 12448,
+      "sha256": "dd63baa8a6c8bd9c8624e3d7274f4343722a6f92c121a3d3634c4e086b64d6f7",
+      "bytes": 13866,
+      "width": 673,
+      "height": 44,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (6): v_{0}=\\nabla_{d}^{2}u=K_{\\Delta}*u,\\quad U=\\mathcal{F}(u),\\quad V=\\mathcal{F}(v_{0}),",
+      "latex_lines": [
+        "v_{0}=\\nabla_{d}^{2}u=K_{\\Delta}*u,\\quad U=\\mathcal{F}(u),\\quad V=\\mathcal{F}(v_{0}),"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-404ce871d14d00d98f2da6dc.png",
+      "source_sha256": "404ce871d14d00d98f2da6dc8fe9bd52423e7591daea75e6f72818b63c7b56ec",
+      "source_bytes": 12185,
+      "sha256": "2660b775eb0790f9a889a0f1bce2868a51a10fe55d69d537b2132c26b4f92516",
+      "bytes": 15431,
+      "width": 573,
+      "height": 67,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (7): \\omega_{d}(k_{x},k_{y})=\\sqrt{v_{x}^{2}k_{x}^{2}+v_{y}^{2}k_{y}^{2}-(\\alpha/2)^{2}},",
+      "latex_lines": [
+        "\\omega_{d}(k_{x},k_{y})=\\sqrt{v_{x}^{2}k_{x}^{2}+v_{y}^{2}k_{y}^{2}-(\\alpha/2)^{2}},"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-4937bd6a499f678a8fa72dcc.png",
+      "source_sha256": "4937bd6a499f678a8fa72dcc061046461e4aacbd2e698e0945b3e84b5c650c0f",
+      "source_bytes": 19569,
+      "sha256": "41dee9c55c9e2ed2f1101d214198cfcabc62e11a936731e1c3a0f1e8f31d798c",
+      "bytes": 21068,
+      "width": 798,
+      "height": 53,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (8): \\phi(u)=\\mathcal{F}^{-1}\\left[e^{-\\alpha\\tau/2}\\left(U\\cos(\\omega_{d}\\tau)+\\frac{V+\\alpha U/2}{\\omega_{d}+\\epsilon}\\sin(\\omega_{d}\\tau)\\right)\\right],",
+      "latex_lines": [
+        "\\phi(u)=\\mathcal{F}^{-1}\\left[e^{-\\alpha\\tau/2}\\left(U\\cos(\\omega_{d}\\tau)+\\frac{V+\\alpha U/2}{\\omega_{d}+\\epsilon}\\sin(\\omega_{d}\\tau)\\right)\\right],"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-2991af3707faa09cd9bbb26e.png",
+      "source_sha256": "2991af3707faa09cd9bbb26ea76e1b17dbef64ef801250be5bbe2a5adb741e8b",
+      "source_bytes": 11124,
+      "sha256": "81357dda3794f607e1430769086727614c90356b9e8be3ce3838a243a8796c12",
+      "bytes": 13462,
+      "width": 616,
+      "height": 51,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "教学推导 3: q^{\\prime\\prime}+\\alpha q^{\\prime}+\\Omega^2q=0,\\quad\\Omega^2=v_x^2k_x^2+v_y^2k_y^2",
+      "latex_lines": [
+        "q^{\\prime\\prime}+\\alpha q^{\\prime}+\\Omega^2q=0,\\quad\\Omega^2=v_x^2k_x^2+v_y^2k_y^2"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-d7cad88d23e6c1789a6cd95a.png",
+      "source_sha256": "d7cad88d23e6c1789a6cd95a88cc3e8a58d5d3a949fb1ef298f4c183a0a66c12",
+      "source_bytes": 11261,
+      "sha256": "e49a32c6448141fb72cc674df8d4d59e885013a85dd1347f7ef6e61f1d40c02a",
+      "bytes": 13513,
+      "width": 678,
+      "height": 42,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "教学推导 4: q(\\tau)=e^{-\\alpha\\tau/2}z(\\tau)\\ \\Longrightarrow\\ z^{\\prime\\prime}+\\left(\\Omega^2-\\alpha^2/4\\right)z=0",
+      "latex_lines": [
+        "q(\\tau)=e^{-\\alpha\\tau/2}z(\\tau)\\ \\Longrightarrow\\ z^{\\prime\\prime}+\\left(\\Omega^2-\\alpha^2/4\\right)z=0"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-1007c8fcda929fe94a6430b2.png",
+      "source_sha256": "1007c8fcda929fe94a6430b24c69d6bff62d5266dcef400701a621723b169a68",
+      "source_bytes": 7965,
+      "sha256": "2b81e98779e81d4003a604d7d4e3c7b697ce0149ca1ce4b8b5f9a45376095e07",
+      "bytes": 9453,
+      "width": 436,
+      "height": 42,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "教学推导 5: z(0)=U,\\quad z^{\\prime}(0)=V+\\alpha U/2",
+      "latex_lines": [
+        "z(0)=U,\\quad z^{\\prime}(0)=V+\\alpha U/2"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-5bc6e1fb5ae2c84d1afd47bd.png",
+      "source_sha256": "5bc6e1fb5ae2c84d1afd47bd1ef9d6737116d8b11288820902c8487eea48c083",
+      "source_bytes": 14810,
+      "sha256": "0587428a5be83dd9807be835d084532be7a33d827293f08bd2ca8cc5445d07b0",
+      "bytes": 18496,
+      "width": 696,
+      "height": 51,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "教学推导 6: z(\\tau)=U\\cos(\\omega_d\\tau)+\\frac{V+\\alpha U/2}{\\omega_d}\\sin(\\omega_d\\tau),\\quad\\omega_d^2>0",
+      "latex_lines": [
+        "z(\\tau)=U\\cos(\\omega_d\\tau)+\\frac{V+\\alpha U/2}{\\omega_d}\\sin(\\omega_d\\tau),\\quad\\omega_d^2&gt;0"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-6c1e07ad48200a96d2309fb7.png",
+      "source_sha256": "6c1e07ad48200a96d2309fb76eb80adfcbcfcaa7843edbb3f337b05b9c24c74e",
+      "source_bytes": 11213,
+      "sha256": "ce854554b1228e17a26cd7cb0f8eb9beea838607d6fe11a8574cf127dc31bba8",
+      "bytes": 12950,
+      "width": 716,
+      "height": 40,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "教学推导 1: e=u_t-u_y,\\quad\\phi(u)=Bu,\\quad\\mathcal{L}=\\|e\\|_2+\\lambda_t\\|Be\\|_2",
+      "latex_lines": [
+        "e=u_t-u_y,\\quad\\phi(u)=Bu,\\quad\\mathcal{L}=\\|e\\|_2+\\lambda_t\\|Be\\|_2"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-856db11cd9128d4f433d7c71.png",
+      "source_sha256": "856db11cd9128d4f433d7c7153e9204e3b17ccdde898213c218f4cda9665cfc4",
+      "source_bytes": 17366,
+      "sha256": "9f4247b181ee41495eea0cead633d3a40143605d945267f33a461bc2bfd0c302",
+      "bytes": 19626,
+      "width": 678,
+      "height": 64,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "教学推导 7: B(k)=e^{-\\alpha\\tau/2}\\left[\\cos(\\omega_d\\tau)+\\frac{\\widehat K_\\Delta(k)+\\alpha/2}{\\omega_d+\\epsilon}\\sin(\\omega_d\\tau)\\right]",
+      "latex_lines": [
+        "B(k)=e^{-\\alpha\\tau/2}\\left[\\cos(\\omega_d\\tau)+\\frac{\\widehat K_\\Delta(k)+\\alpha/2}{\\omega_d+\\epsilon}\\sin(\\omega_d\\tau)\\right]"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-eabe5049d52c9f80413c96a0.png",
+      "source_sha256": "eabe5049d52c9f80413c96a014ddc237dc1e23bc26e596ce5ee158c1052c3ee9",
+      "source_bytes": 7428,
+      "sha256": "5837fb0e2063b83e8d207aab50813995dc81144b6d750081878fc0564bd34c0e",
+      "bytes": 10868,
+      "width": 369,
+      "height": 71,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "教学推导 8: \\|Be\\|_2^2=\\sum_k|B(k)|^2|\\widehat e(k)|^2",
+      "latex_lines": [
+        "\\|Be\\|_2^2=\\sum_k|B(k)|^2|\\widehat e(k)|^2"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-52dd30ef95a1f2e98667fd9b.png",
+      "source_sha256": "52dd30ef95a1f2e98667fd9bdd54d1680c5ed0d970519949238060d44e8e314b",
+      "source_bytes": 12631,
+      "sha256": "69ab33b5e9c070b8b8ae3db586acef2430e1fc530efa34fbfe3e0b70fa48e59b",
+      "bytes": 12661,
+      "width": 502,
+      "height": 62,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "教学推导 2: \\nabla_{x_t}\\mathcal{L}=J_{\\hat x}(x_t)^{\\mathsf{T}}A^{\\mathsf{T}}\\left[\\frac{e}{\\|e\\|_2}+\\lambda_t\\frac{B^{\\mathsf{T}}Be}{\\|Be\\|_2}\\right]",
+      "latex_lines": [
+        "\\nabla_{x_t}\\mathcal{L}=J_{\\hat x}(x_t)^{\\mathsf{T}}A^{\\mathsf{T}}\\left[\\frac{e}{\\|e\\|_2}+\\lambda_t\\frac{B^{\\mathsf{T}}Be}{\\|Be\\|_2}\\right]"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-565ae1377b046e588527218f.png",
+      "source_sha256": "565ae1377b046e588527218fb37cec315634e116b9af5a7ce1bb0996a14190c4",
+      "source_bytes": 16131,
+      "sha256": "d589aa3eb366a825d4593171b94291805f4b65220706445325b9c7e112cce49c",
+      "bytes": 18524,
+      "width": 751,
+      "height": 67,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "教学推导 12: \\|\\zeta_t\\widetilde g_t\\|_2=|\\zeta_t|\\frac{\\|g_t\\|_2}{\\max(\\|g_t\\|_2,1)+\\epsilon_g}<|\\zeta_t|\\quad(\\epsilon_g>0,\\ \\zeta_t\\ne0)",
+      "latex_lines": [
+        "\\|\\zeta_t\\widetilde g_t\\|_2=|\\zeta_t|\\frac{\\|g_t\\|_2}{\\max(\\|g_t\\|_2,1)+\\epsilon_g}&lt;|\\zeta_t|\\quad(\\epsilon_g&gt;0,\\ \\zeta_t\\ne0)"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-c3945fc7c09280173bd0dba7.png",
+      "source_sha256": "c3945fc7c09280173bd0dba7a4d48e9ce3245f666545c0b7ca451af1da385998",
+      "source_bytes": 11106,
+      "sha256": "8352d865120cdd77e0ee5c718c4e19f55c37c8b87679da85ddf90e08053c9c41",
+      "bytes": 10912,
+      "width": 447,
+      "height": 51,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (11): \\left(LL_{z},\\{H_{z}^{j}\\}_{j=1}^{J}\\right)=\\mathrm{DWT}_{J}(z),",
+      "latex_lines": [
+        "\\left(LL_{z},\\{H_{z}^{j}\\}_{j=1}^{J}\\right)=\\mathrm{DWT}_{J}(z),"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-62d1660dc3b399d974ecafd5.png",
+      "source_sha256": "62d1660dc3b399d974ecafd541015f5453e5472484944b730ba5a0277d8f641f",
+      "source_bytes": 6160,
+      "sha256": "b2580efff7ed80200972a003d369ee699530150aaf2d64eb1fc82fa2c144c5b6",
+      "bytes": 5406,
+      "width": 233,
+      "height": 40,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (12): \\varphi_{y}=\\angle\\mathcal{F}(LL_{y}).",
+      "latex_lines": [
+        "\\varphi_{y}=\\angle\\mathcal{F}(LL_{y})."
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-4d0abaca3db702b0f58b06b7.png",
+      "source_sha256": "4d0abaca3db702b0f58b06b71803794014c9ff3790d0e1de2a55a2e8d206ee68",
+      "source_bytes": 11596,
+      "sha256": "3e277e36091d197ebe1f4dcdc903a14fc632ffeff9751121134444c8a84d5505",
+      "bytes": 9579,
+      "width": 351,
+      "height": 40,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (13): \\mathcal{F}(LL_{\\hat{x}_{0|t}})=A_{t}\\exp(\\mathrm{i}\\varphi_{t}),",
+      "latex_lines": [
+        "\\mathcal{F}(LL_{\\hat{x}_{0|t}})=A_{t}\\exp(\\mathrm{i}\\varphi_{t}),"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-d1cbdcdbd1dc0b045a7b728e.png",
+      "source_sha256": "d1cbdcdbd1dc0b045a7b728edd50bec8ece044c74088c21b6d90b048bc6b8b71",
+      "source_bytes": 13187,
+      "sha256": "56f7a1ba5ad910604465fa3264864d8b8f428f2e539c0ba3e253bfa3c4d4b5b0",
+      "bytes": 10079,
+      "width": 413,
+      "height": 44,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (14): LL^{corr}=\\mathcal{F}^{-1}\\left(A_{t}\\exp(\\mathrm{i}\\varphi_{y})\\right).",
+      "latex_lines": [
+        "LL^{corr}=\\mathcal{F}^{-1}\\left(A_{t}\\exp(\\mathrm{i}\\varphi_{y})\\right)."
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-f626743a3f07d55b9d6b41db.png",
+      "source_sha256": "f626743a3f07d55b9d6b41dbdda4edb5090d8e3802fa836192a62636d1abfecb",
+      "source_bytes": 14879,
+      "sha256": "7fa6a71e3c891011e11d2e553463b4bdef057516f2a41e72031f11a38c6233a7",
+      "bytes": 18205,
+      "width": 713,
+      "height": 47,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "教学推导 9: \\widehat f_{\\delta}(k)=e^{-\\mathrm{i}2\\pi k\\delta/N}\\widehat f(k),\\quad f_{\\delta}[n]=f[(n-\\delta)\\mathrm{mod}\\,N]",
+      "latex_lines": [
+        "\\widehat f_{\\delta}(k)=e^{-\\mathrm{i}2\\pi k\\delta/N}\\widehat f(k),\\quad f_{\\delta}[n]=f[(n-\\delta)\\mathrm{mod} N]"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-10ad0f02061f7572fdc0f8d2.png",
+      "source_sha256": "10ad0f02061f7572fdc0f8d225466c82163e707a51a15952e0af7f892387c32e",
+      "source_bytes": 9700,
+      "sha256": "1a7f0cd984b3f88fbd823d2e37daa49071de85a2d465e03f2f4bb61692f126c0",
+      "bytes": 11401,
+      "width": 511,
+      "height": 47,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "教学推导 10: \\delta\\varphi\\ \\simeq\\ \\mathrm{Im}\\!\\left(\\frac{\\delta c}{c}\\right),\\quad c\\ne 0,\\quad |\\delta c|\\ll|c|",
+      "latex_lines": [
+        "\\delta\\varphi\\ \\simeq\\ \\mathrm{Im}\\left(\\frac{\\delta c}{c}\\right),\\quad c\\ne 0,\\quad |\\delta c|\\ll|c|"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-1a2b1b701aa7cb3c9504ebe6.png",
+      "source_sha256": "1a2b1b701aa7cb3c9504ebe64f37ffc032f595409c0dd887c7b82928cede265e",
+      "source_bytes": 14068,
+      "sha256": "dd95c4e74fe2b57344cb33ae8a5bb5982435caa7d25d0a26efc12a784ed7d5e5",
+      "bytes": 15874,
+      "width": 764,
+      "height": 53,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (15): LL_{t}^{corr}=\\sqrt{\\bar{\\alpha}_{t}}LL^{corr}+\\sqrt{1-\\bar{\\alpha}_{t}}\\varepsilon_{t},\\quad\\varepsilon_{t}\\sim\\mathcal{N}(0,\\mathbf{I}).",
+      "latex_lines": [
+        "LL_{t}^{corr}=\\sqrt{\\bar{\\alpha}_{t}}LL^{corr}+\\sqrt{1-\\bar{\\alpha}_{t}}\\varepsilon_{t},\\quad\\varepsilon_{t}\\sim\\mathcal{N}(0,\\mathbf{I})."
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-ad892e219f014834cb14ae73.png",
+      "source_sha256": "ad892e219f014834cb14ae7311cc7d1ed21aa590846e717ff8af41809315b9ff",
+      "source_bytes": 15257,
+      "sha256": "e862755a303c67b1bcfb9eed7e7e62a80e9cbef7aa5f5a8e45d0d308abad51c0",
+      "bytes": 12465,
+      "width": 562,
+      "height": 56,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (16): x_{t-1}=\\mathrm{IDWT}_{J}\\left(LL_{t}^{corr},\\{H_{\\tilde{x}_{t-1}}^{j}\\}_{j=1}^{J}\\right).",
+      "latex_lines": [
+        "x_{t-1}=\\mathrm{IDWT}_{J}\\left(LL_{t}^{corr},\\{H_{\\tilde{x}_{t-1}}^{j}\\}_{j=1}^{J}\\right)."
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-b5874d63c80d35615b5bd9ff.png",
+      "source_sha256": "b5874d63c80d35615b5bd9ffef1c3390a6f9b86afcbc30bc95774b71789a6504",
+      "source_bytes": 10732,
+      "sha256": "8f292db3506d0cceb562bfa496a34dd2c53b058ba72fcfac5f80cd3663343ce8",
+      "bytes": 10941,
+      "width": 422,
+      "height": 42,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (17): (LL_{\\hat{x}_{0|t}},H_{\\hat{x}_{0|t}})=\\mathrm{DWT}_{J}(\\hat{x}_{0|t}),",
+      "latex_lines": [
+        "(LL_{\\hat{x}_{0|t}},H_{\\hat{x}_{0|t}})=\\mathrm{DWT}_{J}(\\hat{x}_{0|t}),"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-ea1824e60300707fc6d524ce.png",
+      "source_sha256": "ea1824e60300707fc6d524cee42cf7ea02f16baa1b58a79318b569882a60b66e",
+      "source_bytes": 11753,
+      "sha256": "e60eb1daf7267a20388245d6463236a8c89be132ed38c0a9e181837619717cd2",
+      "bytes": 9952,
+      "width": 384,
+      "height": 56,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (18): \\bar{H}_{\\hat{x}_{0|t}}^{j}=\\mathrm{clip}\\left(H_{\\hat{x}_{0|t}}^{j},-k,k\\right),",
+      "latex_lines": [
+        "\\bar{H}_{\\hat{x}_{0|t}}^{j}=\\mathrm{clip}\\left(H_{\\hat{x}_{0|t}}^{j},-k,k\\right),"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-1f5d41694a03950d2dad0e45.png",
+      "source_sha256": "1f5d41694a03950d2dad0e454bab66379b3a88211e7752a5e917dfe9c65ae5e7",
+      "source_bytes": 11209,
+      "sha256": "f8b82ef7c84e83a917183c90ce3a444ea592d2af5d1c87fdbb9d542a9412e367",
+      "bytes": 11251,
+      "width": 402,
+      "height": 56,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (19): \\widetilde{H}_{\\hat{x}_{0|t}}^{j}=H_{\\hat{x}_{0|t}}^{j}+\\gamma_{t}M^{j}\\odot\\bar{H}_{\\hat{x}_{0|t}}^{j},",
+      "latex_lines": [
+        "\\widetilde{H}_{\\hat{x}_{0|t}}^{j}=H_{\\hat{x}_{0|t}}^{j}+\\gamma_{t}M^{j}\\odot\\bar{H}_{\\hat{x}_{0|t}}^{j},"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-b276a7a809410ca99f1d8e18.png",
+      "source_sha256": "b276a7a809410ca99f1d8e18c6f32ed46b05ea1fa74a889c8a029bc1409616c4",
+      "source_bytes": 16031,
+      "sha256": "dcbe987cfb1d45fa405c15fe89ab08ac558eccec9f4d5d4ac973a633822667cd",
+      "bytes": 13571,
+      "width": 509,
+      "height": 58,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "原式 (20): \\hat{x}_{0|t}^{*}=\\mathrm{IDWT}_{J}\\left(LL_{\\hat{x}_{0|t}},\\{\\widetilde{H}_{\\hat{x}_{0|t}}^{j}\\}_{j=1}^{J}\\right).",
+      "latex_lines": [
+        "\\hat{x}_{0|t}^{*}=\\mathrm{IDWT}_{J}\\left(LL_{\\hat{x}_{0|t}},\\{\\widetilde{H}_{\\hat{x}_{0|t}}^{j}\\}_{j=1}^{J}\\right)."
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-412dc381f183d995288bafd5.png",
+      "source_sha256": "412dc381f183d995288bafd533dcf727fb9788adf461780d111c40e3ebb2b75d",
+      "source_bytes": 12243,
+      "sha256": "6cdc0126a1e255935bfac96de16dd5f627cf0723b20d33143b305c5829d821cb",
+      "bytes": 17040,
+      "width": 802,
+      "height": 38,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "教学推导 11: \\Delta H=\\gamma_t M\\,\\mathrm{clip}(H,-k,k),\\quad|\\Delta H|\\leq|\\gamma_t|k\\quad(0\\leq M\\leq1)",
+      "latex_lines": [
+        "\\Delta H=\\gamma_t M \\mathrm{clip}(H,-k,k),\\quad|\\Delta H|\\leq|\\gamma_t|k\\quad(0\\leq M\\leq1)"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-e875c7a2a16855d11fd7ecd6.png",
+      "source_sha256": "e875c7a2a16855d11fd7ecd6765a8d55c86f690f67cb379c3cec3c136d81d0d4",
+      "source_bytes": 6729,
+      "sha256": "7e916695d09eb74494ed33de1c669e11399741ee405289299c8143b82a43f7bb",
+      "bytes": 3688,
+      "width": 158,
+      "height": 58,
+      "source_paper": "https://arxiv.org/pdf/2608.06717v1",
+      "caption": "路由式（原文未编号）: r_{y}=\\frac{E_{1}}{E_{3}+\\epsilon}.",
+      "latex_lines": [
+        "r_{y}=\\frac{E_{1}}{E_{3}+\\epsilon}."
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-c0e6bb3023f89412ea9fe6c3.png",
+      "source_sha256": "c0e6bb3023f89412ea9fe6c30b262fa8d966f00da7a46294703b7e1d4fca1b5c",
+      "source_bytes": 11891,
+      "sha256": "ba52d8251073fc9228e5e7922a92c612dd37b1cfc02a4bfe0af21822609e503f",
+      "bytes": 13718,
+      "width": 958,
+      "height": 87,
+      "source_paper": "https://arxiv.org/pdf/2606.30012v1",
+      "caption": "式1：目标像素在两端图像取样再混合。",
+      "latex_lines": [
+        "\\hat I^{(skel)}_\\tau=M_\\tau\\odot\\mathcal{W}(I_0,F_{\\tau\\rightarrow0})+(1-M_\\tau)\\odot\\mathcal{W}(I_1,F_{\\tau\\rightarrow1})"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-57a6d30bdea046dc0ef014ff.png",
+      "source_sha256": "57a6d30bdea046dc0ef014ff25f9b995752660a3d6898363b0bb79190cb57929",
+      "source_bytes": 14165,
+      "sha256": "e5e15656ecfdf2c2fbd36f5e4c4ee177ce20facbe4a5747caba3b8aebb88340c",
+      "bytes": 10059,
+      "width": 722,
+      "height": 80,
+      "source_paper": "https://arxiv.org/pdf/2606.30012v1",
+      "caption": "式2：基础扩散的直接预测对象是噪声。",
+      "latex_lines": [
+        "\\mathcal{L}_{base}=\\mathbb{E}_{t,\\hat I_\\tau,\\epsilon}\\left[\\|\\epsilon-f_\\theta(x_t,t,I_0,I_1,\\tau)\\|_2^2\\right]"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-2f47c62cb8890f98806894e3.png",
+      "source_sha256": "2f47c62cb8890f98806894e3b46c408e5c2940cf94b04398ab47a423ff41e63e",
+      "source_bytes": 8295,
+      "sha256": "b4c72294cf1724aa9dea0e1f30a91cb7919335c08b2fb6a7aa54b3de94587ed0",
+      "bytes": 10775,
+      "width": 511,
+      "height": 207,
+      "source_paper": "https://arxiv.org/pdf/2606.30012v1",
+      "caption": "教学位置推导：A到B相对位置0.75，B到A相对位置0.25。",
+      "latex_lines": [
+        "\\frac{0-(\\tau-1)}{\\tau-(\\tau-1)}=1-\\tau=0.75",
+        "\\frac{\\tau-0}{\\tau-(\\tau-1)}=\\tau=0.25"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-bb277e777550319c11f1e168.png",
+      "source_sha256": "bb277e777550319c11f1e168e054c4ea106649652f8200d1d34b001255c0cc7d",
+      "source_bytes": 14573,
+      "sha256": "ce46a0298a4765ac05194746a1624b54c309ba42aad2ccd67e8b2cbb79fec6e4",
+      "bytes": 12007,
+      "width": 712,
+      "height": 118,
+      "source_paper": "https://arxiv.org/pdf/2606.30012v1",
+      "caption": "式3：双向条件共享真实中央切片的噪声监督。",
+      "latex_lines": [
+        "\\mathcal{L}_{adapt}=\\sum_{\\phi\\in\\Phi}\\mathbb{E}_{\\epsilon,I_0,t}\\left[\\|\\epsilon-f_\\theta(x_t,t,\\phi)\\|_2^2\\right]"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-0f3a72cf01ae92eefd94c1a0.png",
+      "source_sha256": "0f3a72cf01ae92eefd94c1a0103cae95c0b83b43758ff64f46fbfded20e2eb5f",
+      "source_bytes": 13756,
+      "sha256": "73f33301461bd667da7d99e40fac11e03ac30c5ecf453c3ac940a366cbc3cd34",
+      "bytes": 25743,
+      "width": 660,
+      "height": 292,
+      "source_paper": "https://arxiv.org/pdf/2606.30012v1",
+      "caption": "未归一化二维DFT示例：2×2常数误差0.10只有直流项0.40，其余三个频率为零。",
+      "latex_lines": [
+        "E_{ij}=c=0.10\\quad (i,j\\in\\{0,1\\})",
+        "\\mathcal{F}(E)_{00}=\\sum_{i=0}^{1}\\sum_{j=0}^{1}E_{ij}=4c=0.40",
+        "\\mathcal{F}(E)_{01}=\\mathcal{F}(E)_{10}=\\mathcal{F}(E)_{11}=0"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-2304cab8dc6b80b7211936d6.png",
+      "source_sha256": "2304cab8dc6b80b7211936d61b72c7b29561c5bd89ac2ec811a5013a63ca813b",
+      "source_bytes": 12766,
+      "sha256": "a2e56ab893ed06f47204a8eaa132e00e08f54ef88008f0fca7bcb67a4c726ec4",
+      "bytes": 11326,
+      "width": 668,
+      "height": 88,
+      "source_paper": "https://arxiv.org/pdf/2606.30012v1",
+      "caption": "式5：频域L1没有显式高频权重；残差并非严格频带分解。",
+      "latex_lines": [
+        "\\mathcal{L}_{freq}=\\|\\mathcal{F}_{fft}(f_\\Delta(\\hat I^{(skel)}_\\tau))-\\mathcal{F}_{fft}(\\Delta_{gt})\\|_1"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-5df8386ba8217c85a0154825.png",
+      "source_sha256": "5df8386ba8217c85a0154825ca00d3d15ef9c2da3f9b93fac72aea33300baecb",
+      "source_bytes": 11709,
+      "sha256": "d078d10376094fec6e9495deab403e72f202793065dd5b293bb3308642279653",
+      "bytes": 10931,
+      "width": 702,
+      "height": 89,
+      "source_paper": "https://arxiv.org/pdf/2606.30012v1",
+      "caption": "式6及9：像素先验加噪初始化，λ仅在消融式9中显式引入。",
+      "latex_lines": [
+        "x_{t_S}=\\sqrt{\\bar\\alpha_{t_S}}(\\hat I^{(skel)}_\\tau+\\lambda\\Delta_\\tau)+\\sqrt{1-\\bar\\alpha_{t_S}}\\epsilon"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-0d2968b4b52472f5f6dcd60d.png",
+      "source_sha256": "0d2968b4b52472f5f6dcd60d265ae7f8736315393e2084bf732bbb2f9d33db74",
+      "source_bytes": 14901,
+      "sha256": "ee50c9c807bec040469b4c679aac6c23e201c1eacb4a342ee1d046ee32ec1ef6",
+      "bytes": 34198,
+      "width": 982,
+      "height": 310,
+      "source_paper": "https://arxiv.org/pdf/2606.30012v1",
+      "caption": "同一教学像素：骨架0.70加残差0.10得到先验0.80，加噪0.80718，再用完美噪声估计还原0.80。",
+      "latex_lines": [
+        "P=0.70+1\\times0.10=0.80",
+        "x=\\sqrt{0.81}\\times0.80+\\sqrt{0.19}\\times0.20\\approx0.80718",
+        "\\hat x_0=\\frac{0.80718-\\sqrt{0.19}\\times0.20}{\\sqrt{0.81}}\\approx0.80"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-9ee90e1ef31fda558e00d2a1.png",
+      "source_sha256": "9ee90e1ef31fda558e00d2a119529176d0776d0034c42fd5c3cc1826e1acdf3d",
+      "source_bytes": 10740,
+      "sha256": "a9004a5257b5f3e798fd8df92a92df86320fb2c7075b7ec79d73b017abd8e2f7",
+      "bytes": 8861,
+      "width": 537,
+      "height": 124,
+      "source_paper": "https://arxiv.org/pdf/2606.30012v1",
+      "caption": "式7：由噪声预测还原干净图像估计。",
+      "latex_lines": [
+        "\\hat x_0=\\frac{x_{t_n}-\\sqrt{1-\\bar\\alpha_{t_n}}f_\\theta(x_{t_n},t_n,I_0,I_1,\\tau)}{\\sqrt{\\bar\\alpha_{t_n}}}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-8e5a67f5d7299560e5c9a3b8.png",
+      "source_sha256": "8e5a67f5d7299560e5c9a3b8a395bea8a337ad11c51e0ff4b2495c7915424379",
+      "source_bytes": 12395,
+      "sha256": "865c1570d71875e8d5a73381029eecbc6090cad5b8de766178eccdf3324f2129",
+      "bytes": 13272,
+      "width": 838,
+      "height": 114,
+      "source_paper": "https://arxiv.org/pdf/2606.30012v1",
+      "caption": "式8：原论文系数。跳步α与σ未定义，详见紧接的审读。",
+      "latex_lines": [
+        "x_{t_{n-1}}=\\frac{\\sqrt{\\alpha_{t_n}}(1-\\bar\\alpha_{t_{n-1}})}{1-\\bar\\alpha_{t_n}}x_{t_n}+\\frac{\\sqrt{\\bar\\alpha_{t_{n-1}}}(1-\\alpha_{t_n})}{1-\\bar\\alpha_{t_n}}\\hat x_0+\\sigma_{t_n}z"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-19dc67624d66504b5cd14678.png",
+      "source_sha256": "19dc67624d66504b5cd1467822573643fa67b2c59d61225a6039b4df954f2179",
+      "source_bytes": 16884,
+      "sha256": "2448b23f177f9f505c7455daffc33680cfda22b2b113e979077c8325f3f7ef6f",
+      "bytes": 28346,
+      "width": 765,
+      "height": 334,
+      "source_paper": "https://arxiv.org/pdf/2606.30012v1",
+      "caption": "标准高斯前向链的教学推导：跨间隔信号保留率等于累计alpha在t与s的比值。",
+      "latex_lines": [
+        "\\bar\\alpha_t=\\prod_{k=1}^{t}\\alpha_k,\\qquad \\bar\\alpha_s=\\prod_{k=1}^{s}\\alpha_k",
+        "a_{t\\mid s}=\\prod_{k=s+1}^{t}\\alpha_k=\\frac{\\bar\\alpha_t}{\\bar\\alpha_s}\\qquad(t&gt;s)",
+        "q(x_t\\mid x_s)=\\mathcal{N}\\!\\left(\\sqrt{a_{t\\mid s}}x_s,\\,(1-a_{t\\mid s})I\\right)"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-3c27745850397876e15f845d.png",
+      "source_sha256": "3c27745850397876e15f845dabd79f63cd41970bc18feee766f6c0e03a802c55",
+      "source_bytes": 16041,
+      "sha256": "800bb1529a15ad1fd063ffbdb74b9ac4427c468344bea7c2102b04ad55eef1be",
+      "bytes": 19337,
+      "width": 745,
+      "height": 221,
+      "source_paper": "https://arxiv.org/pdf/2606.30012v1",
+      "caption": "标准前向高斯链后验的条件性解释；用干净估计替代未知x0。不是已确认作者的采样实现。",
+      "latex_lines": [
+        "\\mu_{t\\to s}=\\frac{\\sqrt{a_{t\\mid s}}(1-\\bar\\alpha_s)}{1-\\bar\\alpha_t}x_t+\\frac{\\sqrt{\\bar\\alpha_s}(1-a_{t\\mid s})}{1-\\bar\\alpha_t}\\hat x_0",
+        "\\sigma^2_{t\\to s}=\\frac{(1-\\bar\\alpha_s)(1-a_{t\\mid s})}{1-\\bar\\alpha_t}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-343f0b1a6c554f0ba91291c0.png",
+      "source_sha256": "343f0b1a6c554f0ba91291c0b2cb7e4351b59c67b9fdabe0757afff688e63cf5",
+      "source_bytes": 7675,
+      "sha256": "98c55a7720d92ff27cca708f33567520594fe5a54f25413a1e03749d6a52c795",
+      "bytes": 10165,
+      "width": 598,
+      "height": 66,
+      "source_paper": "https://arxiv.org/pdf/2606.28785v1",
+      "caption": "观测 y 等于 H(x) 加噪声 ε；图像 x 为 n 维，观测 y 为 m 维。",
+      "latex_lines": [
+        "y=H(x)+\\varepsilon,\\quad x\\in\\mathbb{R}^{n},\\quad y\\in\\mathbb{R}^{m}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-4422cdbc2ec5bac60d95f24e.png",
+      "source_sha256": "4422cdbc2ec5bac60d95f24e2bfc37ba32cd68f2132f82f1155a4bd04cef63db",
+      "source_bytes": 5358,
+      "sha256": "6be7cd3ca3147fbccc2ed62df6a4325244a58eebdfd562039a82c487dbc92da3",
+      "bytes": 6969,
+      "width": 398,
+      "height": 72,
+      "source_paper": "https://arxiv.org/pdf/2606.28785v1",
+      "caption": "修正估计 q帽等于 (I−H伪逆H)q 加 H伪逆y。",
+      "latex_lines": [
+        "\\hat q=(I-H^{\\dagger}H)q+H^{\\dagger}y"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-dd2f84a2d681696760ea410b.png",
+      "source_sha256": "dd2f84a2d681696760ea410b048e8c1d0aac9b99478ecf8819efacefb7097c36",
+      "source_bytes": 7191,
+      "sha256": "1298cfaa2e8a571304b1a2ff91c36d9fd88db86da9626bf613b96cc5065e354f",
+      "bytes": 11223,
+      "width": 591,
+      "height": 65,
+      "source_paper": "https://arxiv.org/pdf/2606.28785v1",
+      "caption": "状态微分为 (fτ xτ + gτ uτ)dτ + gτ dWτ。",
+      "latex_lines": [
+        "\\mathrm{d}x_{\\tau}=(f_{\\tau}x_{\\tau}+g_{\\tau}u_{\\tau})\\,\\mathrm{d}\\tau+g_{\\tau}\\,\\mathrm{d}W_{\\tau}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-92081ed5d28199107e9e9f7e.png",
+      "source_sha256": "92081ed5d28199107e9e9f7e99994a9d2ed0bd754bebadc5e990c55bad8784c8",
+      "source_bytes": 11463,
+      "sha256": "4bc3e18bac53a47c9de28502fc36b6abd3828f63aa7cad2fd380a2301514c259",
+      "bytes": 13429,
+      "width": 689,
+      "height": 103,
+      "source_paper": "https://arxiv.org/pdf/2606.28785v1",
+      "caption": "最小化期望：从0到T的二分之一控制能量积分，加 γ/2 倍终端测量残差平方。",
+      "latex_lines": [
+        "\\min_u\\ \\mathbb{E}\\left[\\int_0^T\\frac{1}{2}\\Vert u_{\\tau}\\Vert^2\\,\\mathrm{d}\\tau+\\frac{\\gamma}{2}\\Vert y-H(x_T)\\Vert^2\\right]"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-ae72179b352b925e76888f4c.png",
+      "source_sha256": "ae72179b352b925e76888f4cbcd38647ebf8a997f101cbb56c00b5d58a10efa2",
+      "source_bytes": 9440,
+      "sha256": "19cd5cf504b0d7191f6fd02ec64ebd5c595d18acbf9f005b670d3df31cd2eb77",
+      "bytes": 16401,
+      "width": 1060,
+      "height": 90,
+      "source_paper": "https://arxiv.org/pdf/2606.28785v1",
+      "caption": "J(z)=z²/2+γ(1−z)²/2，令导数z+γ(z−1)=0，得到 z*=γ/(1+γ)。",
+      "latex_lines": [
+        "J(z)=\\frac{z^2}{2}+\\frac{\\gamma}{2}(1-z)^2,\\quad J^{\\prime}(z)=z+\\gamma(z-1)=0\\ \\Rightarrow\\ z^*=\\frac{\\gamma}{1+\\gamma}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-cf641f1d22380d41e5a970b9.png",
+      "source_sha256": "cf641f1d22380d41e5a970b965b3409a74c7ee108a5814d21b03faeeff0f0634",
+      "source_bytes": 9650,
+      "sha256": "90774e424c7cc64f107f26fc3e766d9b5954630ee0b2b2063f4f029f99d75acf",
+      "bytes": 13527,
+      "width": 659,
+      "height": 96,
+      "source_paper": "https://arxiv.org/pdf/2606.28785v1",
+      "caption": "Fτ为从0到τ的f积分；Gτ为从0到τ的 exp(−2Fs)gs² 积分。",
+      "latex_lines": [
+        "F_{\\tau}=\\int_0^{\\tau}f_s\\,\\mathrm{d}s,\\qquad G_{\\tau}=\\int_0^{\\tau}e^{-2F_s}g_s^2\\,\\mathrm{d}s"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-aca496e04a03069513360589.png",
+      "source_sha256": "aca496e04a030695133605895772de22c738ca4265cd70a0970d64c3067253e8",
+      "source_bytes": 7507,
+      "sha256": "5d59fef7c8f860c2f4438053e8b44f2ff0be91f0b4a6ce005c7efd25d5bf44ec",
+      "bytes": 8602,
+      "width": 546,
+      "height": 71,
+      "source_paper": "https://arxiv.org/pdf/2606.28785v1",
+      "caption": "κ=exp(2FT)GT；a=y−A exp(FT)ξ。",
+      "latex_lines": [
+        "\\kappa=e^{2F_T}G_T,\\qquad a=y-Ae^{F_T}\\xi"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-62f304ebb8d62ffdb79a2356.png",
+      "source_sha256": "62f304ebb8d62ffdb79a2356d01b7db67d43827f90ab3105f9f9d6fbc501bac4",
+      "source_bytes": 9241,
+      "sha256": "167d66bfe79775301bbd327979819130e7b473c6eaea107f343612a1fd90355d",
+      "bytes": 12060,
+      "width": 803,
+      "height": 71,
+      "source_paper": "https://arxiv.org/pdf/2606.28785v1",
+      "caption": "uτ=−gτpτ，p的导数=−fτpτ，终点xT=exp(FT)ξ−κpT。",
+      "latex_lines": [
+        "u_{\\tau}=-g_{\\tau}p_{\\tau},\\quad \\dot p_{\\tau}=-f_{\\tau}p_{\\tau},\\quad x_T=e^{F_T}\\xi-\\kappa p_T"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-f8f600319432aee76fb3a1b6.png",
+      "source_sha256": "f8f600319432aee76fb3a1b66483b0b219324326b9814622f3d9c85e0471b8a4",
+      "source_bytes": 8586,
+      "sha256": "5ac2159bad1a5f02417a339446dad248d9cdc2ed404036a3336916882c34d2a6",
+      "bytes": 14730,
+      "width": 833,
+      "height": 71,
+      "source_paper": "https://arxiv.org/pdf/2606.28785v1",
+      "caption": "pT=γA转置(AxT−y)，所以 (I+γκA转置A)pT=−γA转置a。",
+      "latex_lines": [
+        "p_T=\\gamma A^{\\mathsf{T}}(Ax_T-y)\\ \\Rightarrow\\ (I+\\gamma\\kappa A^{\\mathsf{T}}A)p_T=-\\gamma A^{\\mathsf{T}}a"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-354fd76d1d22a671884b5a54.png",
+      "source_sha256": "354fd76d1d22a671884b5a549a4d7dbd593a30d4a60253ba4bb8e3c70b942f10",
+      "source_bytes": 9970,
+      "sha256": "a614fca84f32f9c2ab53f50cbd1d0f07c46ce306994a952ee8ccdc784127855f",
+      "bytes": 13602,
+      "width": 729,
+      "height": 71,
+      "source_paper": "https://arxiv.org/pdf/2606.28785v1",
+      "caption": "xτ=exp(Fτ)ξ + γ exp(Fτ+FT)Gτ (I+γκA转置A)的逆 A转置a。",
+      "latex_lines": [
+        "x_{\\tau}=e^{F_{\\tau}}\\xi+\\gamma e^{F_{\\tau}+F_T}G_{\\tau}(I+\\gamma\\kappa A^{\\mathsf{T}}A)^{-1}A^{\\mathsf{T}}a"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-11ecc41b60ce3d167272d270.png",
+      "source_sha256": "11ecc41b60ce3d167272d270320813a4b4e1d88f6a4096843a1c850f2166b4a0",
+      "source_bytes": 7899,
+      "sha256": "789cca264fb89e01ef30b1cb7c583326c7d6a8aaaa8cada7480de20bf1956718",
+      "bytes": 14211,
+      "width": 811,
+      "height": 67,
+      "source_paper": "https://arxiv.org/pdf/2606.28785v1",
+      "caption": "H(x) 约等于 H(x横线)+J(x−x横线)；等效观测y波浪=y−H(x横线)+Jx横线。",
+      "latex_lines": [
+        "H(x)\\approx H(\\bar x)+J(x-\\bar x),\\qquad \\tilde y=y-H(\\bar x)+J\\bar x"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-3252d408d3eb23437b5c04eb.png",
+      "source_sha256": "3252d408d3eb23437b5c04eb848ce5f7967898df0c126e66c140bf636c6bc8e7",
+      "source_bytes": 7445,
+      "sha256": "06d1910597e1b3291c99abd3ff259b079a15448a28f4c3bd73d4d4f31ff60160",
+      "bytes": 7495,
+      "width": 338,
+      "height": 115,
+      "source_paper": "https://arxiv.org/pdf/2606.28785v1",
+      "caption": "测量残差平方为各方向 ai²/(1+γκλi)² 的求和。",
+      "latex_lines": [
+        "\\Vert r_{\\gamma}\\Vert^2=\\sum_i\\frac{a_i^2}{(1+\\gamma\\kappa\\lambda_i)^2}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-5d3ad3cb46c7cc31dd993e75.png",
+      "source_sha256": "5d3ad3cb46c7cc31dd993e75a5a300b0f5e362ec5d47ad7fbc4a8a5a850ca461",
+      "source_bytes": 11906,
+      "sha256": "09044aadb2b568d42b6728f5ec984d8eff19131af1bc57d4b1e1b0514d9b685e",
+      "bytes": 19955,
+      "width": 929,
+      "height": 101,
+      "source_paper": "https://arxiv.org/pdf/2606.28785v1",
+      "caption": "有限的二次控制能量期望，不推出二分之一能量指数的期望有限。",
+      "latex_lines": [
+        "\\mathbb{E}_{P}\\int_0^T\\Vert u_{\\tau}\\Vert^2\\,\\mathrm{d}\\tau&lt;\\infty\\quad\\not\\Rightarrow\\quad\\mathbb{E}_{P}\\exp\\left(\\frac{1}{2}\\int_0^T\\Vert u_{\\tau}\\Vert^2\\,\\mathrm{d}\\tau\\right)&lt;\\infty"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-5628c850918535a6f556bb84.png",
+      "source_sha256": "5628c850918535a6f556bb84077bd63c8fcdaad431a9aa1089fae0fe0df1ba40",
+      "source_bytes": 13727,
+      "sha256": "e04223a2663de074ea2578e14cd43bf2aa09af1627f783ef8a1e5523a3a2874f",
+      "bytes": 23567,
+      "width": 700,
+      "height": 230,
+      "source_paper": "https://arxiv.org/pdf/2606.28039v1",
+      "caption": "DDPM中间态等于根号alpha bar乘目标，加根号一减alpha bar乘噪声；损失回归噪声epsilon。",
+      "latex_lines": [
+        "x_t=\\sqrt{\\bar{\\alpha}_t}\\,x_0+\\sqrt{1-\\bar{\\alpha}_t}\\,\\epsilon",
+        "\\mathcal{L}_{\\rm DDPM}=\\mathbb{E}\\,[\\|\\epsilon-\\epsilon_\\theta(x_t,t,y_0)\\|^2]"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-078ceeddda75ac42265d4bbd.png",
+      "source_sha256": "078ceeddda75ac42265d4bbd8f76726690369905bf5e67fc4c4388379ebf9e85",
+      "source_bytes": 13680,
+      "sha256": "37d3f88b329ee204f4044d548f45369abcf7963c85ced72d1cda3220328a865d",
+      "bytes": 21882,
+      "width": 940,
+      "height": 145,
+      "source_paper": "https://arxiv.org/pdf/2606.28039v1",
+      "caption": "从DDPM构造式移项，x0等于xt减噪声项后除以根号alpha bar；正确噪声代入得到0.8。",
+      "latex_lines": [
+        "x_0=\\frac{x_t-\\sqrt{1-\\bar{\\alpha}_t}\\,\\epsilon}{\\sqrt{\\bar{\\alpha}_t}}=\\frac{0.573205-\\sqrt{0.75}\\,(0.2)}{0.5}\\approx0.8"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-f7991639365c69c79a18df43.png",
+      "source_sha256": "f7991639365c69c79a18df4304f9f558b917c57ad23555b60a72d3f5b91aa4f5",
+      "source_bytes": 14203,
+      "sha256": "042f81fc19dbc105bff2578b13b63fdbe056ff4381f446106fafe3b472ead3b1",
+      "bytes": 28115,
+      "width": 796,
+      "height": 235,
+      "source_paper": "https://arxiv.org/pdf/2606.28039v1",
+      "caption": "Flow Matching直线路径xt等于一减t乘x0加t乘epsilon。增大t的样本速度是epsilon减x0。损失回归路径速度。",
+      "latex_lines": [
+        "x_t=(1-t)x_0+t\\epsilon,\\qquad \\frac{d x_t}{dt}=\\epsilon-x_0",
+        "\\mathcal{L}_{\\rm FM}=\\mathbb{E}\\,[\\|v_\\theta(x_t,t,y_0)-u_t(x_t)\\|^2]"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-ed43dd2616441fe7152dd64f.png",
+      "source_sha256": "ed43dd2616441fe7152dd64fe82007de2243ce96078ff796502e67d2d76268e5",
+      "source_bytes": 19635,
+      "sha256": "ead94a78267740adbef798eb659498e063c397ffdeafbe62171199296f32ca7f",
+      "bytes": 41592,
+      "width": 673,
+      "height": 368,
+      "source_paper": "https://arxiv.org/pdf/2606.28039v1",
+      "caption": "I平方SB均值是目标与条件按两侧累计方差加权；中间态为均值加标准差乘噪声；本文损失回归epsilon。",
+      "latex_lines": [
+        "m_t=\\frac{\\bar{\\sigma}_t^2}{\\bar{\\sigma}_t^2+\\sigma_t^2}\\,x_0+\\frac{\\sigma_t^2}{\\bar{\\sigma}_t^2+\\sigma_t^2}\\,y_0",
+        "s_t^2=\\frac{\\sigma_t^2\\bar{\\sigma}_t^2}{\\bar{\\sigma}_t^2+\\sigma_t^2},\\qquad x_t=m_t+s_t\\epsilon",
+        "\\mathcal{L}_{I^2SB}=\\mathbb{E}\\,[\\|\\epsilon_\\theta(x_t,t,y_0)-\\epsilon\\|^2]"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-b8d85921bbe4072c5e7bc36a.png",
+      "source_sha256": "b8d85921bbe4072c5e7bc36a9552886a3bb3f77f32fbe0777422e19e666840b3",
+      "source_bytes": 17748,
+      "sha256": "2b0e10cefe78b434a2820d2aaf18fc9c686ba4a812831e9dc4c82a8e966f089a",
+      "bytes": 30556,
+      "width": 812,
+      "height": 226,
+      "source_paper": "https://arxiv.org/pdf/2606.28039v1",
+      "caption": "ResShift中间态由目标、条件与噪声组成；加权平方误差使网络直接回归干净目标x0。",
+      "latex_lines": [
+        "x_t=(1-\\eta_t)x_0+\\eta_t y_0+\\kappa\\sqrt{\\eta_t}\\,\\epsilon",
+        "\\mathcal{L}_{\\rm ResShift}=\\mathbb{E}\\,[w_t\\,\\|f_\\theta(x_t,y_0,t)-x_0\\|^2]"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-47ec7c42cf27de4f2badbc31.png",
+      "source_sha256": "47ec7c42cf27de4f2badbc31186caf7d36d4b76a4d92d981b1c61d8c5ce85b53",
+      "source_bytes": 11777,
+      "sha256": "b2aaaf5fe89a923582eca8bc4e9c2a27209c7586e05769fbcb4efdfc7413b6d0",
+      "bytes": 13289,
+      "width": 841,
+      "height": 125,
+      "source_paper": "https://arxiv.org/pdf/2606.28039v1",
+      "caption": "UniDB损失对预测反向均值与目标反向均值的L1差异，乘以一除二sigma平方的系数。",
+      "latex_lines": [
+        "\\mathcal{L}_{\\rm UniDB}=\\mathbb{E}\\!\\left[\\frac{1}{2\\sigma_{t-1,\\theta}^{2}}\\,\\|\\mu_{t-1,\\theta}-\\mu_{t-1,\\gamma}\\|_1\\right]"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-formulas-20261223/eq-6e81a79d923039c665449262.png",
+      "source_sha256": "6e81a79d923039c66544926218a7b437b94799b35e8622142e699ad1f0ba0bdd",
+      "source_bytes": 7465,
+      "sha256": "7a1ebf8d5fcfe7a22646baad435190f6e9199867fc9210577ffab69780c967a0",
+      "bytes": 13171,
+      "width": 386,
+      "height": 236,
+      "source_paper": "https://arxiv.org/pdf/2606.28039v1",
+      "caption": "IoU为TP除TP加FP加FN；F1为两倍TP除两倍TP加FP加FN。",
+      "latex_lines": [
+        "\\mathrm{IoU}=\\frac{TP}{TP+FP+FN}",
+        "F_1=\\frac{2TP}{2TP+FP+FN}"
+      ]
+    }
+  ]
+}
