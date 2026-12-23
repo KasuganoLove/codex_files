@@ -1,0 +1,85 @@
+{
+  "paper": "RCL-Mamba: A Dual-domain State Space Model for Measurement-oriented Image Restoration in Rotational Sparse-view Cone-beam CT",
+  "author": "Xuyang Duan et al.",
+  "version": "arXiv:2606.31353v2",
+  "source_pdf": "https://arxiv.org/pdf/2606.31353v2",
+  "description": "Exact embedded figure image bytes of Fig. 3, 4, 12 and 14 for educational reference.",
+  "assets": [
+    {
+      "number": 3,
+      "page": 5,
+      "xref": 53,
+      "bbox": [
+        226.9199981689453,
+        235.44000244140625,
+        367.67999267578125,
+        366.7200012207031
+      ],
+      "source_pdf_sha256": "830c6bfe65187a978f4c1b96ffa3ca3e4249c70261630bf8203afd0bd539a34e",
+      "source_url": "https://arxiv.org/pdf/2606.31353v2#page=5",
+      "repo_file": "papers/rcl-mamba/arxiv-2606.31353v2/fig3.jpg",
+      "sha256": "52aced2d7aa4d01b0fb13e4ce2cf93148c75c6948afa66b0934f756a49fe338f",
+      "bytes": 95170,
+      "width": 1280,
+      "height": 1193,
+      "extraction": "exact embedded PDF image object"
+    },
+    {
+      "number": 4,
+      "page": 6,
+      "xref": 61,
+      "bbox": [
+        59.15999984741211,
+        132.36001586914062,
+        535.9199829101562,
+        566.52001953125
+      ],
+      "source_pdf_sha256": "830c6bfe65187a978f4c1b96ffa3ca3e4249c70261630bf8203afd0bd539a34e",
+      "source_url": "https://arxiv.org/pdf/2606.31353v2#page=6",
+      "repo_file": "papers/rcl-mamba/arxiv-2606.31353v2/fig4.jpg",
+      "sha256": "126a45f6c8db3d0ff8b3d6641f40e00abbc458c887c718db4e83ec9bfca13f67",
+      "bytes": 893602,
+      "width": 3973,
+      "height": 3618,
+      "extraction": "exact embedded PDF image object"
+    },
+    {
+      "number": 12,
+      "page": 16,
+      "xref": 111,
+      "bbox": [
+        59.15999984741211,
+        460.91998291015625,
+        536.1599731445312,
+        623.8800048828125
+      ],
+      "source_pdf_sha256": "830c6bfe65187a978f4c1b96ffa3ca3e4249c70261630bf8203afd0bd539a34e",
+      "source_url": "https://arxiv.org/pdf/2606.31353v2#page=16",
+      "repo_file": "papers/rcl-mamba/arxiv-2606.31353v2/fig12.jpg",
+      "sha256": "0a242cf05347165c2b067fe9b3b6a0a800609444c3969bec65a45843d5ac7398",
+      "bytes": 332937,
+      "width": 3975,
+      "height": 1358,
+      "extraction": "exact embedded PDF image object"
+    },
+    {
+      "number": 14,
+      "page": 18,
+      "xref": 121,
+      "bbox": [
+        70.68000030517578,
+        519.239990234375,
+        523.7999877929688,
+        689.4000244140625
+      ],
+      "source_pdf_sha256": "830c6bfe65187a978f4c1b96ffa3ca3e4249c70261630bf8203afd0bd539a34e",
+      "source_url": "https://arxiv.org/pdf/2606.31353v2#page=18",
+      "repo_file": "papers/rcl-mamba/arxiv-2606.31353v2/fig14.jpg",
+      "sha256": "75d1f7f6838fafed29522e76ae6781e12200fd48d4e95749c64f96adb7e192be",
+      "bytes": 310565,
+      "width": 3778,
+      "height": 1418,
+      "extraction": "exact embedded PDF image object"
+    }
+  ]
+}
