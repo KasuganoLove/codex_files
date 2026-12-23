@@ -1,0 +1,452 @@
+{
+  "title": "From Local Mismatch to Global Impact: Optimizing Cache Reuse Policy for Efficient Diffusion",
+  "authors": [
+    "Xichen Ye",
+    "Yifan Wu",
+    "Zhikang Xie",
+    "Xiangyu Yue",
+    "Cheng Jin",
+    "Weizhong Zhang"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2608.13043v1",
+  "source_version": "arxiv:2608.13043v1",
+  "policy": "作者原图优先固定arXiv直链；FourTune原图1的HTML缺图，使用固定PDF原样裁切（附定位）；自绘教学和公式与来源索引固定GitHub链接。",
+  "assets": [
+    {
+      "figure_id": "gc-fig1-1",
+      "kind": "paper",
+      "caption": "原图1：FLUX单次缓存局部Rel-L1与最终LPIPS双纵轴。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#S1.F1",
+      "source_sha256": "7973dc8c30ceb4ce23d5b5261fc139b2494c614424cfbaccf62f73fe17ed5392",
+      "site_url": "https://arxiv.org/html/2608.13043v1/intro_2.svg",
+      "site_sha256": "7973dc8c30ceb4ce23d5b5261fc139b2494c614424cfbaccf62f73fe17ed5392"
+    },
+    {
+      "figure_id": "gc-fig2-1",
+      "kind": "paper",
+      "caption": "原图2：CogVideoX固定注入噪声在不同时间的传播曲线。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#S3.F2",
+      "source_sha256": "3e5b5cbf110c1ec15cb66fff9539dc5297a50b7f4267e60308d8ed14be968719",
+      "site_url": "https://arxiv.org/html/2608.13043v1/motivation_error_propagation.svg",
+      "site_sha256": "3e5b5cbf110c1ec15cb66fff9539dc5297a50b7f4267e60308d8ed14be968719"
+    },
+    {
+      "figure_id": "gc-fig3-1",
+      "kind": "paper",
+      "caption": "原图3：缓存策略误差轨迹（K=10）。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#S3.F3",
+      "source_sha256": "7f0b058d17348edc03d43e1969b781d17771ce2f7b532d8499119c4f3c8933a3",
+      "site_url": "https://arxiv.org/html/2608.13043v1/policy_compare.svg",
+      "site_sha256": "7f0b058d17348edc03d43e1969b781d17771ce2f7b532d8499119c4f3c8933a3"
+    },
+    {
+      "figure_id": "gc-fig3-2",
+      "kind": "paper",
+      "caption": "原图3：归一化log传播误差与理论、经验估计。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#S3.F3",
+      "source_sha256": "8616be5c1f4ef25382f6498eb2138867d8febf4822b3341117784c56b9cf3ade",
+      "site_url": "https://arxiv.org/html/2608.13043v1/error_estimate.svg",
+      "site_sha256": "8616be5c1f4ef25382f6498eb2138867d8febf4822b3341117784c56b9cf3ade"
+    },
+    {
+      "figure_id": "gc-fig4-1",
+      "kind": "paper",
+      "caption": "原图4：Wan2.1熊猫视频，ERTACache/GCache/原模型六帧对照。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#S4.F4",
+      "source_sha256": "9acde932dc1d5b5389606584d26f10509dbc1629546700cbf085c8019044a3e0",
+      "site_url": "https://arxiv.org/html/2608.13043v1/panda_case.png",
+      "site_sha256": "9acde932dc1d5b5389606584d26f10509dbc1629546700cbf085c8019044a3e0"
+    },
+    {
+      "figure_id": "gc-fig5-1",
+      "kind": "paper",
+      "caption": "原图5：FLUX烟囱计数和网球姿态，三种生成对照。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#S4.F5",
+      "source_sha256": "23962257404151779244777ade7504014d8799daad885060a1e1c9ecfdc12771",
+      "site_url": "https://arxiv.org/html/2608.13043v1/flux_results.png",
+      "site_sha256": "23962257404151779244777ade7504014d8799daad885060a1e1c9ecfdc12771"
+    },
+    {
+      "figure_id": "gc-fig6-1",
+      "kind": "paper",
+      "caption": "原图6：CogVideoX原始残差代理和实际复用轨迹局部误差。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A5.F6",
+      "source_sha256": "6569dad755fae8112a0a3582a589418795637a42df32726c5a7b96b9713e7e32",
+      "site_url": "https://arxiv.org/html/2608.13043v1/precompute_error.svg",
+      "site_sha256": "6569dad755fae8112a0a3582a589418795637a42df32726c5a7b96b9713e7e32"
+    },
+    {
+      "figure_id": "gc-fig7-1",
+      "kind": "paper",
+      "caption": "原图7：FLUX八组额外原模型与两种缓存策略样例。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F7",
+      "source_sha256": "e78bf2928554318fc03c0f67d040bdd76f19896cad0f90c2cf33353af35e21fa",
+      "site_url": "https://arxiv.org/html/2608.13043v1/flux_app.png",
+      "site_sha256": "e78bf2928554318fc03c0f67d040bdd76f19896cad0f90c2cf33353af35e21fa"
+    },
+    {
+      "figure_id": "gc-fig8-1",
+      "kind": "paper",
+      "caption": "原图8：CogVideoX-2B，杯与沙发，ERTACache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F8",
+      "source_sha256": "64c1c684f6ca4a37b849dcee66a47b18bdfa40302129b313d22c61963c9094d0",
+      "site_url": "https://arxiv.org/html/2608.13043v1/ertacache.png",
+      "site_sha256": "64c1c684f6ca4a37b849dcee66a47b18bdfa40302129b313d22c61963c9094d0"
+    },
+    {
+      "figure_id": "gc-fig8-2",
+      "kind": "paper",
+      "caption": "原图8：CogVideoX-2B，杯与沙发，GCache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F8",
+      "source_sha256": "ab4e9e2feeefbb53ec92a8bd1ada2d83a9712e1093935ed4c74f60046237c0e4",
+      "site_url": "https://arxiv.org/html/2608.13043v1/gcache.png",
+      "site_sha256": "ab4e9e2feeefbb53ec92a8bd1ada2d83a9712e1093935ed4c74f60046237c0e4"
+    },
+    {
+      "figure_id": "gc-fig8-3",
+      "kind": "paper",
+      "caption": "原图8：CogVideoX-2B，杯与沙发，原完整模型的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F8",
+      "source_sha256": "ebaa863d7486808cf05876856ae3cfcbc2fd6481561e11c6fa7ff57a45baa376",
+      "site_url": "https://arxiv.org/html/2608.13043v1/gt.png",
+      "site_sha256": "ebaa863d7486808cf05876856ae3cfcbc2fd6481561e11c6fa7ff57a45baa376"
+    },
+    {
+      "figure_id": "gc-fig8-4",
+      "kind": "paper",
+      "caption": "原图8：CogVideoX-2B，宇航员，ERTACache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F8",
+      "source_sha256": "f6853bb4ba0ab65a33ccc1d1bc96e2ecc14798dda369807b33a8019769124a62",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x1.png",
+      "site_sha256": "f6853bb4ba0ab65a33ccc1d1bc96e2ecc14798dda369807b33a8019769124a62"
+    },
+    {
+      "figure_id": "gc-fig8-5",
+      "kind": "paper",
+      "caption": "原图8：CogVideoX-2B，宇航员，GCache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F8",
+      "source_sha256": "ebcdf0d409ae59e37c4e0faf6c653c7f99adc7ed912e8fd7fcad167eff748b41",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x2.png",
+      "site_sha256": "ebcdf0d409ae59e37c4e0faf6c653c7f99adc7ed912e8fd7fcad167eff748b41"
+    },
+    {
+      "figure_id": "gc-fig8-6",
+      "kind": "paper",
+      "caption": "原图8：CogVideoX-2B，宇航员，原完整模型的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F8",
+      "source_sha256": "b4ed8a75bc79dc933cf909a6aa47ce365f9b8a7fb09ecbb24e87cd634c3cafaf",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x3.png",
+      "site_sha256": "b4ed8a75bc79dc933cf909a6aa47ce365f9b8a7fb09ecbb24e87cd634c3cafaf"
+    },
+    {
+      "figure_id": "gc-fig8-7",
+      "kind": "paper",
+      "caption": "原图8：CogVideoX-2B，烟花，ERTACache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F8",
+      "source_sha256": "443f4710412f98d27b3e47e024d9a3a6a815e81565534113ca6b981426a2873a",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x4.png",
+      "site_sha256": "443f4710412f98d27b3e47e024d9a3a6a815e81565534113ca6b981426a2873a"
+    },
+    {
+      "figure_id": "gc-fig8-8",
+      "kind": "paper",
+      "caption": "原图8：CogVideoX-2B，烟花，GCache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F8",
+      "source_sha256": "26de4cf732d7e5c2e8fed090685b8b9a6a3d15cc71ad8be70fa666e41ab80cd4",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x5.png",
+      "site_sha256": "26de4cf732d7e5c2e8fed090685b8b9a6a3d15cc71ad8be70fa666e41ab80cd4"
+    },
+    {
+      "figure_id": "gc-fig8-9",
+      "kind": "paper",
+      "caption": "原图8：CogVideoX-2B，烟花，原完整模型的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F8",
+      "source_sha256": "ed5083e35f3d98a8d340426f33d230dbd690dc9794491fa5bebb00be2e14d1fa",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x6.png",
+      "site_sha256": "ed5083e35f3d98a8d340426f33d230dbd690dc9794491fa5bebb00be2e14d1fa"
+    },
+    {
+      "figure_id": "gc-fig8-10",
+      "kind": "paper",
+      "caption": "原图8：CogVideoX-2B，海滩，ERTACache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F8",
+      "source_sha256": "b828d40733b93eb7e2ccff2d4df80545d31d4e712bc80e09458056336582f483",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x7.png",
+      "site_sha256": "b828d40733b93eb7e2ccff2d4df80545d31d4e712bc80e09458056336582f483"
+    },
+    {
+      "figure_id": "gc-fig8-11",
+      "kind": "paper",
+      "caption": "原图8：CogVideoX-2B，海滩，GCache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F8",
+      "source_sha256": "b5ebf7107d639f8fec0f104e9fb7d7599358a33e8e5721b15acf907d1690bdfa",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x8.png",
+      "site_sha256": "b5ebf7107d639f8fec0f104e9fb7d7599358a33e8e5721b15acf907d1690bdfa"
+    },
+    {
+      "figure_id": "gc-fig8-12",
+      "kind": "paper",
+      "caption": "原图8：CogVideoX-2B，海滩，原完整模型的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F8",
+      "source_sha256": "8e5429f090de31292ae8001e094253c7554177ece95d7a3f6b28b6b68d838bce",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x9.png",
+      "site_sha256": "8e5429f090de31292ae8001e094253c7554177ece95d7a3f6b28b6b68d838bce"
+    },
+    {
+      "figure_id": "gc-fig9-1",
+      "kind": "paper",
+      "caption": "原图9：Open-Sora1.2，赛博朋克读书，ERTACache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F9",
+      "source_sha256": "8f0eba0864e3e3800cf52eb5d10c9cfd41421f82d7e2f94e832bb50e50c7b88e",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x10.png",
+      "site_sha256": "8f0eba0864e3e3800cf52eb5d10c9cfd41421f82d7e2f94e832bb50e50c7b88e"
+    },
+    {
+      "figure_id": "gc-fig9-2",
+      "kind": "paper",
+      "caption": "原图9：Open-Sora1.2，赛博朋克读书，GCache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F9",
+      "source_sha256": "6f44e067d2023b62c29eb48c66049f481613347fb082ed527725f47e323545de",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x11.png",
+      "site_sha256": "6f44e067d2023b62c29eb48c66049f481613347fb082ed527725f47e323545de"
+    },
+    {
+      "figure_id": "gc-fig9-3",
+      "kind": "paper",
+      "caption": "原图9：Open-Sora1.2，赛博朋克读书，原完整模型的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F9",
+      "source_sha256": "0c9f503e307f91abf16d5fdd953c54c697ccafe1ba1cf9997fad25505ba19618",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x12.png",
+      "site_sha256": "0c9f503e307f91abf16d5fdd953c54c697ccafe1ba1cf9997fad25505ba19618"
+    },
+    {
+      "figure_id": "gc-fig9-4",
+      "kind": "paper",
+      "caption": "原图9：Open-Sora1.2，手机，ERTACache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F9",
+      "source_sha256": "9ff4e779a125bd091a5361a8b4e6b64c07e6ec548aedd23a5f8e4a2f90998603",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x13.png",
+      "site_sha256": "9ff4e779a125bd091a5361a8b4e6b64c07e6ec548aedd23a5f8e4a2f90998603"
+    },
+    {
+      "figure_id": "gc-fig9-5",
+      "kind": "paper",
+      "caption": "原图9：Open-Sora1.2，手机，GCache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F9",
+      "source_sha256": "c7ec6e4cd857fc4af1e91e2c9b758e72ac9b831afa71520b871da65be21b88f7",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x14.png",
+      "site_sha256": "c7ec6e4cd857fc4af1e91e2c9b758e72ac9b831afa71520b871da65be21b88f7"
+    },
+    {
+      "figure_id": "gc-fig9-6",
+      "kind": "paper",
+      "caption": "原图9：Open-Sora1.2，手机，原完整模型的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F9",
+      "source_sha256": "e3bfd49b708075fb4f2b37d259cc39302ffa69b6f98b94c16dcc0f6674fa37ed",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x15.png",
+      "site_sha256": "e3bfd49b708075fb4f2b37d259cc39302ffa69b6f98b94c16dcc0f6674fa37ed"
+    },
+    {
+      "figure_id": "gc-fig9-7",
+      "kind": "paper",
+      "caption": "原图9：Open-Sora1.2，雨伞，ERTACache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F9",
+      "source_sha256": "3bba3d54defcfa5136c28357842a8c7333f49af10beb0e9d3f0a3906d4969b1b",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x16.png",
+      "site_sha256": "3bba3d54defcfa5136c28357842a8c7333f49af10beb0e9d3f0a3906d4969b1b"
+    },
+    {
+      "figure_id": "gc-fig9-8",
+      "kind": "paper",
+      "caption": "原图9：Open-Sora1.2，雨伞，GCache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F9",
+      "source_sha256": "2ae59609f9ec511a0450de02d868bfeeb1583a750917c0d42acc5ca42c7bbec0",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x17.png",
+      "site_sha256": "2ae59609f9ec511a0450de02d868bfeeb1583a750917c0d42acc5ca42c7bbec0"
+    },
+    {
+      "figure_id": "gc-fig9-9",
+      "kind": "paper",
+      "caption": "原图9：Open-Sora1.2，雨伞，原完整模型的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F9",
+      "source_sha256": "8538dca9a51a95b66139f6b0b36e1d92c4d1e457e05a31047c0dd5000d9c20f6",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x18.png",
+      "site_sha256": "8538dca9a51a95b66139f6b0b36e1d92c4d1e457e05a31047c0dd5000d9c20f6"
+    },
+    {
+      "figure_id": "gc-fig9-10",
+      "kind": "paper",
+      "caption": "原图9：Open-Sora1.2，鲨鱼，ERTACache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F9",
+      "source_sha256": "5fe9ef4a6430d57c699a52291ea0d9bd0864c5b74eb4ee73260c5a61e9c6943a",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x19.png",
+      "site_sha256": "5fe9ef4a6430d57c699a52291ea0d9bd0864c5b74eb4ee73260c5a61e9c6943a"
+    },
+    {
+      "figure_id": "gc-fig9-11",
+      "kind": "paper",
+      "caption": "原图9：Open-Sora1.2，鲨鱼，GCache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F9",
+      "source_sha256": "18c393997ebcaadb2a67b426b964ccdc4c3cbe339f78a3b2435eab4404038a14",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x20.png",
+      "site_sha256": "18c393997ebcaadb2a67b426b964ccdc4c3cbe339f78a3b2435eab4404038a14"
+    },
+    {
+      "figure_id": "gc-fig9-12",
+      "kind": "paper",
+      "caption": "原图9：Open-Sora1.2，鲨鱼，原完整模型的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F9",
+      "source_sha256": "b0b72d1a823f6c723a2b5660e7c6120d1ca5f5ebc68fc28e470ed068cf7b92ed",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x21.png",
+      "site_sha256": "b0b72d1a823f6c723a2b5660e7c6120d1ca5f5ebc68fc28e470ed068cf7b92ed"
+    },
+    {
+      "figure_id": "gc-fig10-1",
+      "kind": "paper",
+      "caption": "原图10：Wan2.1-1.3B，熊爬树，ERTACache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F10",
+      "source_sha256": "7141056679053cb4b849b2ca117ca3bb76637f62f2c6392567c99d8402fd4864",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x22.png",
+      "site_sha256": "7141056679053cb4b849b2ca117ca3bb76637f62f2c6392567c99d8402fd4864"
+    },
+    {
+      "figure_id": "gc-fig10-2",
+      "kind": "paper",
+      "caption": "原图10：Wan2.1-1.3B，熊爬树，GCache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F10",
+      "source_sha256": "9654d453119567fa969d791e4876d25c8cffed84e3923585e031872a60eca391",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x23.png",
+      "site_sha256": "9654d453119567fa969d791e4876d25c8cffed84e3923585e031872a60eca391"
+    },
+    {
+      "figure_id": "gc-fig10-3",
+      "kind": "paper",
+      "caption": "原图10：Wan2.1-1.3B，熊爬树，原完整模型的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F10",
+      "source_sha256": "3977669d2d7e354c72727ce5ba9d7ff209466f50758a197a1e048a863b36e489",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x24.png",
+      "site_sha256": "3977669d2d7e354c72727ce5ba9d7ff209466f50758a197a1e048a863b36e489"
+    },
+    {
+      "figure_id": "gc-fig10-4",
+      "kind": "paper",
+      "caption": "原图10：Wan2.1-1.3B，熊猫咖啡，ERTACache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F10",
+      "source_sha256": "fd319d0aafa2b775aa2265b5d5a75a7cc819e20216cecf46aecb518468a86074",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x25.png",
+      "site_sha256": "fd319d0aafa2b775aa2265b5d5a75a7cc819e20216cecf46aecb518468a86074"
+    },
+    {
+      "figure_id": "gc-fig10-5",
+      "kind": "paper",
+      "caption": "原图10：Wan2.1-1.3B，熊猫咖啡，GCache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F10",
+      "source_sha256": "6276248ebf4d80c3feb90dd1d32040935a7f40171399b432750cd787b7021fed",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x26.png",
+      "site_sha256": "6276248ebf4d80c3feb90dd1d32040935a7f40171399b432750cd787b7021fed"
+    },
+    {
+      "figure_id": "gc-fig10-6",
+      "kind": "paper",
+      "caption": "原图10：Wan2.1-1.3B，熊猫咖啡，原完整模型的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F10",
+      "source_sha256": "15e63827ec83eb603e035ded11a0c9dfa09aec471c54248bb0a457ed11e29a2a",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x27.png",
+      "site_sha256": "15e63827ec83eb603e035ded11a0c9dfa09aec471c54248bb0a457ed11e29a2a"
+    },
+    {
+      "figure_id": "gc-fig10-7",
+      "kind": "paper",
+      "caption": "原图10：Wan2.1-1.3B，浴室，ERTACache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F10",
+      "source_sha256": "6ba8a87246f96c48ed18cc1a38d0e5f98dcd6bbeeac6d991f91a0f8ff106c442",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x28.png",
+      "site_sha256": "6ba8a87246f96c48ed18cc1a38d0e5f98dcd6bbeeac6d991f91a0f8ff106c442"
+    },
+    {
+      "figure_id": "gc-fig10-8",
+      "kind": "paper",
+      "caption": "原图10：Wan2.1-1.3B，浴室，GCache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F10",
+      "source_sha256": "95b360f4a31611707e791e98140263eafbe0df2f2188cb17262e7fc53bce7fae",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x29.png",
+      "site_sha256": "95b360f4a31611707e791e98140263eafbe0df2f2188cb17262e7fc53bce7fae"
+    },
+    {
+      "figure_id": "gc-fig10-9",
+      "kind": "paper",
+      "caption": "原图10：Wan2.1-1.3B，浴室，原完整模型的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F10",
+      "source_sha256": "2974380e6c5114e097c6e9721ddc59c8f3861552bb377eaa04f2315030072e12",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x30.png",
+      "site_sha256": "2974380e6c5114e097c6e9721ddc59c8f3861552bb377eaa04f2315030072e12"
+    },
+    {
+      "figure_id": "gc-fig10-10",
+      "kind": "paper",
+      "caption": "原图10：Wan2.1-1.3B，滑雪，ERTACache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F10",
+      "source_sha256": "11638788bea7cc6a3749459b654d521664cf53f2ab39a769b1a04926c5113516",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x31.png",
+      "site_sha256": "11638788bea7cc6a3749459b654d521664cf53f2ab39a769b1a04926c5113516"
+    },
+    {
+      "figure_id": "gc-fig10-11",
+      "kind": "paper",
+      "caption": "原图10：Wan2.1-1.3B，滑雪，GCache的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F10",
+      "source_sha256": "3d71c256f1fa71bfce15211040495a402906c47d543b1f09d015baa5b3857772",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x32.png",
+      "site_sha256": "3d71c256f1fa71bfce15211040495a402906c47d543b1f09d015baa5b3857772"
+    },
+    {
+      "figure_id": "gc-fig10-12",
+      "kind": "paper",
+      "caption": "原图10：Wan2.1-1.3B，滑雪，原完整模型的六帧。",
+      "source_url": "https://arxiv.org/html/2608.13043v1#A8.F10",
+      "source_sha256": "17391cc72e9d191a27f07da435f51bb1c9b65ba7891eda2a002c69d51c099e1f",
+      "site_url": "https://arxiv.org/html/2608.13043v1/x33.png",
+      "site_sha256": "17391cc72e9d191a27f07da435f51bb1c9b65ba7891eda2a002c69d51c099e1f"
+    },
+    {
+      "figure_id": "gc-eq-residual",
+      "kind": "equation",
+      "caption": "中间残差缓存：复用上次刷新j的残差，仍算输入和输出层。",
+      "source_url": "https://arxiv.org/pdf/2608.13043v1",
+      "source_sha256": "519727888e07bf89dd1bf77e69186082313f85a298384a635ea24575b9ad1893",
+      "site_sha256": "519727888e07bf89dd1bf77e69186082313f85a298384a635ea24575b9ad1893"
+    },
+    {
+      "figure_id": "gc-eq-error",
+      "kind": "equation",
+      "caption": "同一学习模型的完整与缓存Euler轨迹状态L1误差递推。",
+      "source_url": "https://arxiv.org/pdf/2608.13043v1",
+      "source_sha256": "a81844835cd2dd43f898243ce6db15e3ed64a9b23cbb9f37d8d8548990ea8ea6",
+      "site_sha256": "a81844835cd2dd43f898243ce6db15e3ed64a9b23cbb9f37d8d8548990ea8ea6"
+    },
+    {
+      "figure_id": "gc-eq-weight",
+      "kind": "equation",
+      "caption": "代理：原完整轨迹的残差差，乘以经验Bernstein时间权重。",
+      "source_url": "https://arxiv.org/pdf/2608.13043v1",
+      "source_sha256": "c63d2fdf27a69152db928e16ff3a1463c6221a53f44cccec2032418a4c7b6414",
+      "site_sha256": "c63d2fdf27a69152db928e16ff3a1463c6221a53f44cccec2032418a4c7b6414"
+    },
+    {
+      "figure_id": "gc-eq-dp",
+      "kind": "equation",
+      "caption": "固定预算K动态规划求解可加分段代理；首步刷新。",
+      "source_url": "https://arxiv.org/pdf/2608.13043v1",
+      "source_sha256": "e6287f4eeed6113c8201eb2086db39f0bea1f4e095781a4a18b47cf1e47cde83",
+      "site_sha256": "e6287f4eeed6113c8201eb2086db39f0bea1f4e095781a4a18b47cf1e47cde83"
+    },
+    {
+      "figure_id": "gc-teaching",
+      "kind": "teaching",
+      "caption": "自绘例：A局部1乘传播5得到5，B局部2乘传播1得到2，固定只能复用一个时选B。",
+      "source_url": "https://arxiv.org/pdf/2608.13043v1",
+      "source_sha256": "35998d6cf16c458cefbf50be6434f24c9db5df3cf2f808b646429064fa5d8e93",
+      "site_sha256": "35998d6cf16c458cefbf50be6434f24c9db5df3cf2f808b646429064fa5d8e93"
+    }
+  ]
+}

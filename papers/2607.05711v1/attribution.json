@@ -1,0 +1,168 @@
+{
+  "title": "FourTune: Towards Fully 4-Bit Efficient Post-Training for Diffusion Models",
+  "authors": [
+    "Bowen Xue",
+    "Zihan Min",
+    "Xingyang Li",
+    "Zhekai Zhang",
+    "Haocheng Xi",
+    "Lvmin Zhang",
+    "Maneesh Agrawala",
+    "Jun-Yan Zhu",
+    "Song Han",
+    "Yujun Lin",
+    "Muyang Li"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2607.05711v1",
+  "source_version": "arxiv:2607.05711v1",
+  "policy": "作者原图优先固定arXiv直链；FourTune原图1的HTML缺图，使用固定PDF原样裁切（附定位）；自绘教学和公式与来源索引固定GitHub链接。",
+  "assets": [
+    {
+      "figure_id": "fo-fig2-1",
+      "kind": "paper",
+      "caption": "原图2：LoRA、QLoRA与FourTune前向和输入梯度精度对照。",
+      "source_url": "https://arxiv.org/html/2607.05711v1#S1.F2",
+      "source_sha256": "7606a763c679d6f7cab6b136829dea3cf9bae4940ff9eee253f7d9aa573575f3",
+      "site_url": "https://arxiv.org/html/2607.05711v1/pic2.png",
+      "site_sha256": "7606a763c679d6f7cab6b136829dea3cf9bae4940ff9eee253f7d9aa573575f3"
+    },
+    {
+      "figure_id": "fo-fig3-1",
+      "kind": "paper",
+      "caption": "原图3：SVD稳定器、原生4-bit骨干和可训练LoRA三支。",
+      "source_url": "https://arxiv.org/html/2607.05711v1#S2.F3",
+      "source_sha256": "b2419b854e6ecbcd89e23fc250868b36c8d2a6e63b4f551ebf16e57ec290a151",
+      "site_url": "https://arxiv.org/html/2607.05711v1/pic3.png",
+      "site_sha256": "b2419b854e6ecbcd89e23fc250868b36c8d2a6e63b4f551ebf16e57ec290a151"
+    },
+    {
+      "figure_id": "fo-fig4-1",
+      "kind": "paper",
+      "caption": "原图4：定制任务按墙钟和按训练步的验证曲线。",
+      "source_url": "https://arxiv.org/html/2607.05711v1#S4.F4",
+      "source_sha256": "57d427e31fa71332d555105ecf452a2d8a81d7a762fde31a2d901d8fc79e6a73",
+      "site_url": "https://arxiv.org/html/2607.05711v1/curve.svg",
+      "site_sha256": "57d427e31fa71332d555105ecf452a2d8a81d7a762fde31a2d901d8fc79e6a73"
+    },
+    {
+      "figure_id": "fo-fig5-1",
+      "kind": "paper",
+      "caption": "原图5：人物身份和汽车定制定性对照。",
+      "source_url": "https://arxiv.org/html/2607.05711v1#S4.F5",
+      "source_sha256": "5d0823bb6711bc3f6d87b6f7a06782cc9bd96456ff8f5dc73b25f7d6df827acb",
+      "site_url": "https://arxiv.org/html/2607.05711v1/customization.png",
+      "site_sha256": "5d0823bb6711bc3f6d87b6f7a06782cc9bd96456ff8f5dc73b25f7d6df827acb"
+    },
+    {
+      "figure_id": "fo-fig6-1",
+      "kind": "paper",
+      "caption": "原图6：强化学习示例（基础、全参数及不同LoRA）。",
+      "source_url": "https://arxiv.org/html/2607.05711v1#S4.F6",
+      "source_sha256": "0edef239b1010726f35d6e57a9240d2dc91df30c8c1e7a879203893cbb5f1641",
+      "site_url": "https://arxiv.org/html/2607.05711v1/RL.png",
+      "site_sha256": "0edef239b1010726f35d6e57a9240d2dc91df30c8c1e7a879203893cbb5f1641"
+    },
+    {
+      "figure_id": "fo-fig7-1",
+      "kind": "paper",
+      "caption": "原图7：4步蒸馏示例（企鹅与瓶子）。",
+      "source_url": "https://arxiv.org/html/2607.05711v1#S4.F7",
+      "source_sha256": "0350a6c779a814c3ed3bcc04dd0cc80705ceae616fbbd7bbd73903617b0b59ee",
+      "site_url": "https://arxiv.org/html/2607.05711v1/distillation.png",
+      "site_sha256": "0350a6c779a814c3ed3bcc04dd0cc80705ceae616fbbd7bbd73903617b0b59ee"
+    },
+    {
+      "figure_id": "fo-fig8-1",
+      "kind": "paper",
+      "caption": "原图8：无稳定器/有稳定器蒸馏梯度范数。",
+      "source_url": "https://arxiv.org/html/2607.05711v1#S4.F8",
+      "source_sha256": "d345e189be2ce1b23200673bee5e39473de4563dedd8957e22986075c1978e0f",
+      "site_url": "https://arxiv.org/html/2607.05711v1/stabilizer.png",
+      "site_sha256": "d345e189be2ce1b23200673bee5e39473de4563dedd8957e22986075c1978e0f"
+    },
+    {
+      "figure_id": "fo-fig9-1",
+      "kind": "paper",
+      "caption": "原图9：单RTX5090的DiT每步延迟和融合消融。",
+      "source_url": "https://arxiv.org/html/2607.05711v1#S4.F9",
+      "source_sha256": "c815ca5f750bd7f4c49d71c4d922b75e9fa564a096c88c75595f617e83d0c67d",
+      "site_url": "https://arxiv.org/html/2607.05711v1/fusion.png",
+      "site_sha256": "c815ca5f750bd7f4c49d71c4d922b75e9fa564a096c88c75595f617e83d0c67d"
+    },
+    {
+      "figure_id": "fo-fig10-1",
+      "kind": "paper",
+      "caption": "原图10：训练数据样例——人类身份。",
+      "source_url": "https://arxiv.org/html/2607.05711v1#A1.F10",
+      "source_sha256": "cf0fc1c73c218351db1b9f1a6f659eb6eb78dddfbe756f1b2089a640e2185144",
+      "site_url": "https://arxiv.org/html/2607.05711v1/person.png",
+      "site_sha256": "cf0fc1c73c218351db1b9f1a6f659eb6eb78dddfbe756f1b2089a640e2185144"
+    },
+    {
+      "figure_id": "fo-fig10-2",
+      "kind": "paper",
+      "caption": "原图10：训练数据样例——艺术风格。",
+      "source_url": "https://arxiv.org/html/2607.05711v1#A1.F10",
+      "source_sha256": "01f7b56f71782dc1cda1e08a259895c360207783f85bd0516bfef0bc71ff2c98",
+      "site_url": "https://arxiv.org/html/2607.05711v1/style.png",
+      "site_sha256": "01f7b56f71782dc1cda1e08a259895c360207783f85bd0516bfef0bc71ff2c98"
+    },
+    {
+      "figure_id": "fo-fig10-3",
+      "kind": "paper",
+      "caption": "原图10：训练数据样例——一般主体。",
+      "source_url": "https://arxiv.org/html/2607.05711v1#A1.F10",
+      "source_sha256": "2c700cc28733c8b13cb38d6f668b7942921c88c1d640c7cf699deac93c89f052",
+      "site_url": "https://arxiv.org/html/2607.05711v1/object.png",
+      "site_sha256": "2c700cc28733c8b13cb38d6f668b7942921c88c1d640c7cf699deac93c89f052"
+    },
+    {
+      "figure_id": "fo-fig1-1",
+      "kind": "paper",
+      "caption": "原图1：定制/RL/蒸馏选例及FLUX 1024²训练显存、端到端每步时间。固定v1 PDF第一页原图裁切。",
+      "source_url": "https://arxiv.org/pdf/2607.05711v1#page=1",
+      "source_sha256": "60b71e51adb9b3e1cf9e9533f35166d24862bd3dbd096c6746d5a3584d72abdc",
+      "site_sha256": "60b71e51adb9b3e1cf9e9533f35166d24862bd3dbd096c6746d5a3584d72abdc"
+    },
+    {
+      "figure_id": "fo-eq-forward",
+      "kind": "equation",
+      "caption": "式1–2：4bit冻结残差+16bit冻结稳定器+可训练LoRA。",
+      "source_url": "https://arxiv.org/pdf/2607.05711v1",
+      "source_sha256": "56e4dfb1b564762723967f6a792aeb38230b2928501b4bf5f8a098257019ece1",
+      "site_sha256": "56e4dfb1b564762723967f6a792aeb38230b2928501b4bf5f8a098257019ece1"
+    },
+    {
+      "figure_id": "fo-eq-dx",
+      "kind": "equation",
+      "caption": "式3：冻结并不意味着切断输入梯度，三支均向前一层传播。",
+      "source_url": "https://arxiv.org/pdf/2607.05711v1",
+      "source_sha256": "78ac05c60429273af58117e8d1ac82737f1f01789bfe40c0ed5bcbe1e0ade8fb",
+      "site_sha256": "78ac05c60429273af58117e8d1ac82737f1f01789bfe40c0ed5bcbe1e0ade8fb"
+    },
+    {
+      "figure_id": "fo-eq-lora",
+      "kind": "equation",
+      "caption": "教学链式法则：LoRA可训练参数的梯度；骨干与稳定器不更新。",
+      "source_url": "https://arxiv.org/pdf/2607.05711v1",
+      "source_sha256": "d6782d4bde49660e795bfd11cfbe714907f3deba1fef66b3e6a980f6b350fd2f",
+      "site_sha256": "d6782d4bde49660e795bfd11cfbe714907f3deba1fef66b3e6a980f6b350fd2f"
+    },
+    {
+      "figure_id": "fo-eq-scale",
+      "kind": "equation",
+      "caption": "逐输出通道量化的scale在反传归约轴内，不能直接提出求和。",
+      "source_url": "https://arxiv.org/pdf/2607.05711v1",
+      "source_sha256": "9a8b13eceff2eb54465a64748947fb58110ac4e4524666020905f6b35268f17a",
+      "site_sha256": "9a8b13eceff2eb54465a64748947fb58110ac4e4524666020905f6b35268f17a"
+    },
+    {
+      "figure_id": "fo-teaching",
+      "kind": "teaching",
+      "caption": "自绘X=2、R=3、稳定器=1、A=.5、B=2三支算例，Y=10且dX=5，仅A/B更新。",
+      "source_url": "https://arxiv.org/pdf/2607.05711v1",
+      "source_sha256": "31d3ef5ebd7b7f1eb72b597c42a9d454005d7e8ee2d20aa0b385e4b1e772ed0f",
+      "site_sha256": "31d3ef5ebd7b7f1eb72b597c42a9d454005d7e8ee2d20aa0b385e4b1e772ed0f"
+    }
+  ]
+}
