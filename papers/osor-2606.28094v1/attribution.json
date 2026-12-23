@@ -1,0 +1,79 @@
+{
+  "paper": "OSOR: One-Step Diffusion Inpainting for Effect-Aware Object Removal",
+  "version": "arXiv:2606.28094v1",
+  "authors": [
+    "Qinming Zhou",
+    "Chenxi Sun",
+    "Deyang Kong",
+    "Junhao He",
+    "Xiangheng Tang",
+    "Peike Yu",
+    "Haotian Wu",
+    "Leilei Cao",
+    "Linfeng Zhang"
+  ],
+  "source": "https://arxiv.org/abs/2606.28094v1",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "adaptation": "Original author vector diagrams rasterized and cropped solely for figure display; no scientific content altered.",
+  "figures": [
+    {
+      "id": "10",
+      "sha256": "3d6a7b75b4010df244675a43dfaffaea99e5d6878ae0a9f7d862077b464f283d",
+      "bytes": 46269,
+      "width": 1140,
+      "height": 388,
+      "caption": "OSOR Figure 10, arXiv v1 PDF p19, cropped from source without modification other than cropping/rendering",
+      "source_pdf_url": "https://arxiv.org/pdf/2606.28094v1#page=19",
+      "source_pdf_sha256": "d4e85311b6af28ad575138434e807b876b1dc0f1903d47efa7f083f2cccb58ed",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_authors": [
+        "Qinming Zhou",
+        "Chenxi Sun",
+        "Deyang Kong",
+        "Junhao He",
+        "Xiangheng Tang",
+        "Peike Yu",
+        "Haotian Wu",
+        "Leilei Cao",
+        "Linfeng Zhang"
+      ],
+      "crop_pdf_points": [
+        70,
+        72,
+        545,
+        233
+      ]
+    },
+    {
+      "id": "11",
+      "sha256": "2ab14e08caa807ac1ec5fedbfeb91dd427934b5ec8d39cd3bc06e82043716fd8",
+      "bytes": 25104,
+      "width": 1092,
+      "height": 109,
+      "caption": "OSOR Figure 11, arXiv v1 PDF p19, cropped from source without modification other than cropping/rendering",
+      "source_pdf_url": "https://arxiv.org/pdf/2606.28094v1#page=19",
+      "source_pdf_sha256": "d4e85311b6af28ad575138434e807b876b1dc0f1903d47efa7f083f2cccb58ed",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_authors": [
+        "Qinming Zhou",
+        "Chenxi Sun",
+        "Deyang Kong",
+        "Junhao He",
+        "Xiangheng Tang",
+        "Peike Yu",
+        "Haotian Wu",
+        "Leilei Cao",
+        "Linfeng Zhang"
+      ],
+      "crop_pdf_points": [
+        80,
+        279,
+        535,
+        324
+      ]
+    }
+  ]
+}
