@@ -1,0 +1,65 @@
+{
+  "purpose": "Original noncommercial teaching diagrams based on public paper descriptions; no author experiment or private source.",
+  "assets": [
+    {
+      "paper_id": "arxiv:2006.11239",
+      "id": "ddpm-train-generate",
+      "source_svg_sha256": "46bcb947c33b47c5706ea88a667c7456033284ef55e453b18346577f1bbf0a79",
+      "source_svg_bytes": 23963,
+      "asset_sha256": "406574b5b0eda3297f067644d1203c18e02b97dd88baae271c5983731a5d262c",
+      "bytes": 84807,
+      "width": 680,
+      "height": 680,
+      "caption": "训练时把答案造出来，生成时反复使用学到的去噪规律。",
+      "source_paper": "https://arxiv.org/pdf/2006.11239v2",
+      "kind": "original independent teaching illustration, not author experiment",
+      "file": "ddpm-train-generate.png",
+      "conversion": "exact originally embedded SVG rendered as PNG for external linking"
+    },
+    {
+      "paper_id": "lipsflower-2026",
+      "id": "lipsflower-fig-3",
+      "source_svg_sha256": "a5284b26b386ce0bcb501e0d6da9ea50d1443f8b3590a999b8d988706113e298",
+      "source_svg_bytes": 5216,
+      "asset_sha256": "6890e05af86eea5b35aa410b9b7374360783b2367a831b000850b7769ea176df",
+      "bytes": 36778,
+      "width": 820,
+      "height": 410,
+      "caption": "原创教学图：同一个观测差，可能被放大、收缩或逐步注入。蓝线与橙线的速度场 Lipschitz 常数都为 1。",
+      "source_paper": "https://arxiv.org/pdf/2611.13995v1",
+      "kind": "original independent teaching illustration, not author experiment",
+      "file": "lipsflower-fig-3.png",
+      "conversion": "exact originally embedded SVG rendered as PNG for external linking"
+    },
+    {
+      "paper_id": "dual-rate-2026",
+      "id": "dualrate-teaching-1",
+      "source_svg_sha256": "0bb693dc0435c480855c31640f8f2834e31fd3539c9fae84f7ae4c21aa4db32a",
+      "source_svg_bytes": 3402,
+      "asset_sha256": "5e7872696139658afcd8a28399121a61fa2f560482d540784156951db8117d6b",
+      "bytes": 28329,
+      "width": 920,
+      "height": 300,
+      "caption": "K2 k8 时间线，重网在1与二分之一刷新，轻网每步运行",
+      "source_paper": "https://arxiv.org/pdf/2605.18190v2",
+      "kind": "original independent teaching illustration, not author experiment",
+      "file": "dualrate-teaching-1.png",
+      "conversion": "exact originally embedded SVG rendered as PNG for external linking"
+    },
+    {
+      "paper_id": "dual-rate-2026",
+      "id": "dualrate-teaching-2",
+      "source_svg_sha256": "9fc5e6bcefa8f85b3fd5a81a3547657596d1c904ebd4e14d0009ad9d89f7d47c",
+      "source_svg_bytes": 1239,
+      "asset_sha256": "d4e1c01781a2702686b08b4c9a48986bdd89bea8f3f8b6a93afb8ee93836ca1f",
+      "bytes": 53794,
+      "width": 920,
+      "height": 285,
+      "caption": "MMD全轨迹教学示意，从噪声到刷新状态，再生成训练状态",
+      "source_paper": "https://arxiv.org/pdf/2605.18190v2",
+      "kind": "original independent teaching illustration, not author experiment",
+      "file": "dualrate-teaching-2.png",
+      "conversion": "exact originally embedded SVG rendered as PNG for external linking"
+    }
+  ]
+}
