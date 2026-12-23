@@ -1,0 +1,106 @@
+{
+  "title": "Tensor-Train Joint Modeling for Few-Step Discrete Diffusion",
+  "authors": [
+    "Byoungkwon Kim",
+    "Minhyuk Sung"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2607.03788v2",
+  "source_version": "arxiv:2607.03788v2",
+  "policy": "作者原图固定arXiv直链；仓库仅自绘教学与公式、来源索引。",
+  "assets": [
+    {
+      "figure_id": "te-fig1-1",
+      "kind": "paper",
+      "caption": "原图1：CPD的全局rank-1成分之和与TT连续矩阵链。",
+      "source_url": "https://arxiv.org/html/2607.03788v2#S4.F1",
+      "source_sha256": "88b74ba670cb007a86bdd0b6fea3c67979260dc0662525d5d9dfef2bb5007e31",
+      "site_url": "https://arxiv.org/html/2607.03788v2/decompositions.svg",
+      "site_sha256": "88b74ba670cb007a86bdd0b6fea3c67979260dc0662525d5d9dfef2bb5007e31"
+    },
+    {
+      "figure_id": "te-fig2-1",
+      "kind": "paper",
+      "caption": "原图2：原MDM词表头、1-layer大输出头和共享词表头的2-layer扩展。",
+      "source_url": "https://arxiv.org/html/2607.03788v2#S4.F2",
+      "source_sha256": "e61f5e36d7b891679958542ed01166487dd1bbda10dae6655ed5bd5321016431",
+      "site_url": "https://arxiv.org/html/2607.03788v2/architectures.png",
+      "site_sha256": "e61f5e36d7b891679958542ed01166487dd1bbda10dae6655ed5bd5321016431"
+    },
+    {
+      "figure_id": "te-fig3-1",
+      "kind": "paper",
+      "caption": "原图3：QM9少步下有效、独特有效和新颖有效分子数量。",
+      "source_url": "https://arxiv.org/html/2607.03788v2#S5.F3",
+      "source_sha256": "542a3d699b0e239766dbe04f9711dab64a00918e540aa2ed0d30aa7502dee5d9",
+      "site_url": "https://arxiv.org/html/2607.03788v2/qm9_topk_random_counts_vs_steps.svg",
+      "site_sha256": "542a3d699b0e239766dbe04f9711dab64a00918e540aa2ed0d30aa7502dee5d9"
+    },
+    {
+      "figure_id": "te-fig4-1",
+      "kind": "paper",
+      "caption": "原图4：随机、高置信度、从左至右三种揭示次序的QM9对比。",
+      "source_url": "https://arxiv.org/html/2607.03788v2#A5.F4",
+      "source_sha256": "173f857ce16213de5dae8a0581e404e224c0f291f10718b09664c0c0e87675f5",
+      "site_url": "https://arxiv.org/html/2607.03788v2/qm9_topk_counts_vs_steps_by_ordering.svg",
+      "site_sha256": "173f857ce16213de5dae8a0581e404e224c0f291f10718b09664c0c0e87675f5"
+    },
+    {
+      "figure_id": "te-fig5-1",
+      "kind": "paper",
+      "caption": "原图5：EB采样器下横轴是平均扩散步数。",
+      "source_url": "https://arxiv.org/html/2607.03788v2#A5.F5",
+      "source_sha256": "f978901069db31ea6d2c01a96703258735bc2f98a3acd427acc93640e135cb6c",
+      "site_url": "https://arxiv.org/html/2607.03788v2/qm9_eb_confidence_counts_vs_steps.svg",
+      "site_sha256": "f978901069db31ea6d2c01a96703258735bc2f98a3acd427acc93640e135cb6c"
+    },
+    {
+      "figure_id": "te-fig6-1",
+      "kind": "paper",
+      "caption": "原图6：QM9 rank2/4/8消融，右列新颖有效数不严格单调。",
+      "source_url": "https://arxiv.org/html/2607.03788v2#A5.F6",
+      "source_sha256": "626f6d0caf265abb4dc303ab78b9e35c0e5c17d21a7cb8d33ea7d3e02a60f8c2",
+      "site_url": "https://arxiv.org/html/2607.03788v2/qm9_topk_confidence_rank_scaling_counts_vs_steps.svg",
+      "site_sha256": "626f6d0caf265abb4dc303ab78b9e35c0e5c17d21a7cb8d33ea7d3e02a60f8c2"
+    },
+    {
+      "figure_id": "te-eq-joint",
+      "kind": "equation",
+      "caption": "式8–10：每个token选一个r×r非负矩阵，整链收缩得到联合概率。",
+      "source_url": "https://arxiv.org/pdf/2607.03788v2",
+      "source_sha256": "249635a331ea58fe7548e94e32b03f4184224575abef1fc64bc787b7772501b3",
+      "site_sha256": "249635a331ea58fe7548e94e32b03f4184224575abef1fc64bc787b7772501b3"
+    },
+    {
+      "figure_id": "te-eq-normal",
+      "kind": "equation",
+      "caption": "按输出token和下一状态联合归一化；所有序列求和为1。",
+      "source_url": "https://arxiv.org/pdf/2607.03788v2",
+      "source_sha256": "e125f146887ceba0eceab6fa1c3c6518231d3bb3da8bf525917dcd992af10345",
+      "site_sha256": "e125f146887ceba0eceab6fa1c3c6518231d3bb3da8bf525917dcd992af10345"
+    },
+    {
+      "figure_id": "te-eq-condition",
+      "kind": "equation",
+      "caption": "式13–17：已抽位置使用其切片，未知位置用边缘矩阵B，左右收缩后按候选v归一化。",
+      "source_url": "https://arxiv.org/pdf/2607.03788v2",
+      "source_sha256": "4c6bada5a44d0f2a6def65b44d44b42f7a509ced719d3fedcb784cfbf8cff658",
+      "site_sha256": "4c6bada5a44d0f2a6def65b44d44b42f7a509ced719d3fedcb784cfbf8cff658"
+    },
+    {
+      "figure_id": "te-eq-loss",
+      "kind": "equation",
+      "caption": "训练联合NLL与论文辅助收缩一致性；作者固定代码的辅助MSE使用log B。",
+      "source_url": "https://arxiv.org/pdf/2607.03788v2",
+      "source_sha256": "daf0bf3f12b5f9582983f0ba975bb0faae4c931a5b83239605ee79c7dcb355d4",
+      "site_sha256": "daf0bf3f12b5f9582983f0ba975bb0faae4c931a5b83239605ee79c7dcb355d4"
+    },
+    {
+      "figure_id": "te-teaching",
+      "kind": "teaching",
+      "caption": "自绘概率例：正确序列只包括00和11，边缘独立模型会给01与10错误合计半数概率。",
+      "source_url": "https://arxiv.org/pdf/2607.03788v2",
+      "source_sha256": "7713489ad47131b2570b605e5c3a3be0cb9b861e12094ac60cf6af58d3168b96",
+      "site_sha256": "7713489ad47131b2570b605e5c3a3be0cb9b861e12094ac60cf6af58d3168b96"
+    }
+  ]
+}

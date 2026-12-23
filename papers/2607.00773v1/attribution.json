@@ -1,0 +1,163 @@
+{
+  "title": "Accelerating Discrete Diffusion Models with Parallel-In-Time Sampling",
+  "authors": [
+    "Yu Yao",
+    "Huanjian Zhou",
+    "Andi Han",
+    "Wei Huang",
+    "Masashi Sugiyama"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2607.00773v1",
+  "source_version": "arxiv:2607.00773v1",
+  "policy": "作者原图固定arXiv直链；仓库仅自绘教学与公式、来源索引。",
+  "assets": [
+    {
+      "figure_id": "pa-fig1-1",
+      "kind": "paper",
+      "caption": "原图1：oracle维度scaling 所选Picard块数与log/linear参照。",
+      "source_url": "https://arxiv.org/html/2607.00773v1#S5.F1",
+      "source_sha256": "bcbd18c872162cb9c0faded35ea939eae95fbb2e2737019b93e6523e97a6ce13",
+      "site_url": "https://arxiv.org/html/2607.00773v1/figures/synthetic_block_scaling.png",
+      "site_sha256": "bcbd18c872162cb9c0faded35ea939eae95fbb2e2737019b93e6523e97a6ce13"
+    },
+    {
+      "figure_id": "pa-fig1-2",
+      "kind": "paper",
+      "caption": "原图1：oracle维度scaling 串行/并行采样实际墙钟。",
+      "source_url": "https://arxiv.org/html/2607.00773v1#S5.F1",
+      "source_sha256": "2e8279dff4220045dd935f8c1c1e74f4690ca62fb87e1640b216f219d91d6211",
+      "site_url": "https://arxiv.org/html/2607.00773v1/figures/synthetic_wallclock.png",
+      "site_sha256": "2e8279dff4220045dd935f8c1c1e74f4690ca62fb87e1640b216f219d91d6211"
+    },
+    {
+      "figure_id": "pa-fig2-1",
+      "kind": "paper",
+      "caption": "原图2：实际样本轨迹有限配置中的加权敏感度随序列长度。",
+      "source_url": "https://arxiv.org/html/2607.00773v1#A6.F2",
+      "source_sha256": "06fb8de6b791866caa629e5e0bb85ea3a7aa68ce2548182292b9d06e159ec582",
+      "site_url": "https://arxiv.org/html/2607.00773v1/figures/fig_L_constant_clean.png",
+      "site_sha256": "06fb8de6b791866caa629e5e0bb85ea3a7aa68ce2548182292b9d06e159ec582"
+    },
+    {
+      "figure_id": "pa-fig3-1",
+      "kind": "paper",
+      "caption": "原图3：固定512长度，mask比例和未加权score敏感度关系。",
+      "source_url": "https://arxiv.org/html/2607.00773v1#A6.F3",
+      "source_sha256": "22a8c7587e188ddf48a504aa597e3a63bc47db9655d4f35c4a431948bf33ab21",
+      "site_url": "https://arxiv.org/html/2607.00773v1/figures/Lscore_unweighted_by_mask_fraction_len512.png",
+      "site_sha256": "22a8c7587e188ddf48a504aa597e3a63bc47db9655d4f35c4a431948bf33ab21"
+    },
+    {
+      "figure_id": "pa-fig4-1",
+      "kind": "paper",
+      "caption": "原图4：固定序列下块质量随块索引变化，接近干净端质量升高。",
+      "source_url": "https://arxiv.org/html/2607.00773v1#A6.F4",
+      "source_sha256": "7bc58045088c809fdc85039d9255ff2b202f185d89cbdbaa5d6150047a864b5f",
+      "site_url": "https://arxiv.org/html/2607.00773v1/figures/unweighted_B_raw_by_block_len512.png",
+      "site_sha256": "7bc58045088c809fdc85039d9255ff2b202f185d89cbdbaa5d6150047a864b5f"
+    },
+    {
+      "figure_id": "pa-fig5-1",
+      "kind": "paper",
+      "caption": "原图5：8×8棋盘目标、Picard、串行分布；同网格对照。",
+      "source_url": "https://arxiv.org/html/2607.00773v1#A6.F5",
+      "source_sha256": "3f031d8efed6446b1ede00df926aaec2f8bc5032803e84e4b5a6f53215bef574",
+      "site_url": "https://arxiv.org/html/2607.00773v1/figures/chess.png",
+      "site_sha256": "3f031d8efed6446b1ede00df926aaec2f8bc5032803e84e4b5a6f53215bef574"
+    },
+    {
+      "figure_id": "pa-fig6-1",
+      "kind": "paper",
+      "caption": "原图6：32×32圆环目标、Picard和串行样本分布。",
+      "source_url": "https://arxiv.org/html/2607.00773v1#A6.F6",
+      "source_sha256": "50c8a59a9be89350cab0722302c1ffbce2fa877751cf13a5901a69010fac598a",
+      "site_url": "https://arxiv.org/html/2607.00773v1/figures/circle.png",
+      "site_sha256": "50c8a59a9be89350cab0722302c1ffbce2fa877751cf13a5901a69010fac598a"
+    },
+    {
+      "figure_id": "pa-fig7-1",
+      "kind": "paper",
+      "caption": "原图7：oracle同质量维度实验 每坐标KL；与表3逐项比较。",
+      "source_url": "https://arxiv.org/html/2607.00773v1#A6.F7",
+      "source_sha256": "85755c73757ab0f3d7545275d69c099e32e88378a16b3d2aa479e704e6e00638",
+      "site_url": "https://arxiv.org/html/2607.00773v1/figures/synthetic_quality.png",
+      "site_sha256": "85755c73757ab0f3d7545275d69c099e32e88378a16b3d2aa479e704e6e00638"
+    },
+    {
+      "figure_id": "pa-fig7-2",
+      "kind": "paper",
+      "caption": "原图7：oracle同质量维度实验 所选块数；与表3逐项比较。",
+      "source_url": "https://arxiv.org/html/2607.00773v1#A6.F7",
+      "source_sha256": "bcbd18c872162cb9c0faded35ea939eae95fbb2e2737019b93e6523e97a6ce13",
+      "site_url": "https://arxiv.org/html/2607.00773v1/figures/synthetic_block_scaling.png",
+      "site_sha256": "bcbd18c872162cb9c0faded35ea939eae95fbb2e2737019b93e6523e97a6ce13"
+    },
+    {
+      "figure_id": "pa-fig7-3",
+      "kind": "paper",
+      "caption": "原图7：oracle同质量维度实验 NFE与墙钟加速；与表3逐项比较。",
+      "source_url": "https://arxiv.org/html/2607.00773v1#A6.F7",
+      "source_sha256": "1dc488b126c78987d37e99d11e52930c07850c5a8caef51ec9a05754f2969ebf",
+      "site_url": "https://arxiv.org/html/2607.00773v1/figures/synthetic_speedup.png",
+      "site_sha256": "1dc488b126c78987d37e99d11e52930c07850c5a8caef51ec9a05754f2969ebf"
+    },
+    {
+      "figure_id": "pa-fig7-4",
+      "kind": "paper",
+      "caption": "原图7：oracle同质量维度实验 实际墙钟；与表3逐项比较。",
+      "source_url": "https://arxiv.org/html/2607.00773v1#A6.F7",
+      "source_sha256": "2e8279dff4220045dd935f8c1c1e74f4690ca62fb87e1640b216f219d91d6211",
+      "site_url": "https://arxiv.org/html/2607.00773v1/figures/synthetic_wallclock.png",
+      "site_sha256": "2e8279dff4220045dd935f8c1c1e74f4690ca62fb87e1640b216f219d91d6211"
+    },
+    {
+      "figure_id": "pa-fig8-1",
+      "kind": "paper",
+      "caption": "原图8：论文报告的ImageNet生成展示，共10张，未标两排分别为不同方法。",
+      "source_url": "https://arxiv.org/html/2607.00773v1#A6.F8",
+      "source_sha256": "f10dc055814d4e1631fb3cefb937496f24e4435aba1dcf5c9433323579e78b26",
+      "site_url": "https://arxiv.org/html/2607.00773v1/figures/img_exp.png",
+      "site_sha256": "f10dc055814d4e1631fb3cefb937496f24e4435aba1dcf5c9433323579e78b26"
+    },
+    {
+      "figure_id": "pa-eq-rate",
+      "kind": "equation",
+      "caption": "吸收式mask反向率：总揭示率乘归一化条件token分布。",
+      "source_url": "https://arxiv.org/pdf/2607.00773v1",
+      "source_sha256": "d27287918952c4a978b52dc2ae79639c417a12e81ad8c06976b76af1748152b8",
+      "site_sha256": "d27287918952c4a978b52dc2ae79639c417a12e81ad8c06976b76af1748152b8"
+    },
+    {
+      "figure_id": "pa-eq-factor",
+      "kind": "equation",
+      "caption": "共享随机源的有序递推：每轮依赖严格更早细胞，产生阶乘分母。",
+      "source_url": "https://arxiv.org/pdf/2607.00773v1",
+      "source_sha256": "550711d920295994bc3bd7d8318936466b99df0da211c333fde7594fadbafefd",
+      "site_sha256": "550711d920295994bc3bd7d8318936466b99df0da211c333fde7594fadbafefd"
+    },
+    {
+      "figure_id": "pa-eq-error",
+      "kind": "equation",
+      "caption": "总误差拆成终点、串行细步误差与有限Picard迭代误差。",
+      "source_url": "https://arxiv.org/pdf/2607.00773v1",
+      "source_sha256": "014d91287408983b077ac9610b74a57ccf4ad3df35ddda53f49c7fdebf57355e",
+      "site_sha256": "014d91287408983b077ac9610b74a57ccf4ad3df35ddda53f49c7fdebf57355e"
+    },
+    {
+      "figure_id": "pa-eq-cost",
+      "kind": "equation",
+      "caption": "关键路径并行调用数与实际评估状态数分开。",
+      "source_url": "https://arxiv.org/pdf/2607.00773v1",
+      "source_sha256": "9297b31df663722cc33daa50d8ecbcaf7d83e87ebab7c16ab41cbb650d296cc2",
+      "site_sha256": "9297b31df663722cc33daa50d8ecbcaf7d83e87ebab7c16ab41cbb650d296cc2"
+    },
+    {
+      "figure_id": "pa-teaching",
+      "kind": "teaching",
+      "caption": "自绘三细胞例：固定随机提案，A必为0，B复制已揭示A否则先猜1，C复制已揭示B否则先猜1，因果依赖逐轮传播到000。",
+      "source_url": "https://arxiv.org/pdf/2607.00773v1",
+      "source_sha256": "00d38ce8d1b4639a509a97dc17a2ff4db5cab793bbdade09005b1609dd4a5a38",
+      "site_sha256": "00d38ce8d1b4639a509a97dc17a2ff4db5cab793bbdade09005b1609dd4a5a38"
+    }
+  ]
+}
