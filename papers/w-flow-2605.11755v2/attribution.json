@@ -1,0 +1,11 @@
+{
+  "paper": "One-Step Generative Modeling via Wasserstein Gradient Flows",
+  "authors": ["Jiaqi Han", "Puheng Li", "Qiushan Guo", "Renyuan Xu", "Stefano Ermon", "Emmanuel J. Candès"],
+  "version": "arXiv:2605.11755v2",
+  "source": "https://arxiv.org/pdf/2605.11755v2",
+  "paper_license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "assets": [
+    {"file":"fig3.png","type":"paper figure excerpt","figure":"Figure 3, printed/PDF page 6","changes":"Cropped surrounding body text and caption; rendered vector content to PNG at 4x PDF scale; no content changes.","sha256":"ee4a2332a8a2efa46e3f7ea125eaa08ec856d04871e0136d5bec6d5d6715557e"},
+    {"file":"teaching-diagram.png","type":"original explanatory diagram","source":"Original teaching illustration based on the paper's publicly described method; not an experimental result.","changes":"Converted vector drawing to PNG.","sha256":"77a32c4c69e121eb7fda4fe64bd4ab674e2dd707e4d3cf6d4352bd77084bfbf6"}
+  ]
+}
