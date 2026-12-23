@@ -1,0 +1,85 @@
+{
+  "purpose": "Noncommercial educational paper commentary. Original teaching assets and one version-bound paper figure excerpt. No private research or credentials.",
+  "assets": [
+    {
+      "file": "nf-plane-teaching.webp",
+      "kind": "original educational diagram, not an author experiment",
+      "source_paper": "https://arxiv.org/pdf/2606.22696v1",
+      "explanation": "教学图：真实任务在高维图像空间，二维例子只说明“满足测量”和“唯一正确图像”是两回事。",
+      "asset_sha256": "4786039683e52ca1ebb4267db12c8fa2d21f2282a7205128a11315cbcb6af359",
+      "original_teaching_asset_sha256": "4786039683e52ca1ebb4267db12c8fa2d21f2282a7205128a11315cbcb6af359",
+      "transformation": "unchanged original webp"
+    },
+    {
+      "file": "teaching-wiener.webp",
+      "kind": "original educational diagram, not an author experiment",
+      "source_paper": "https://arxiv.org/pdf/2607.01642v1",
+      "explanation": "教学图：把表10的两个标准差代入局部高斯公式。竖线 σ=0.1 处，橙色高频方向更多回到先验；这不是额外模型实验，也不是真实频谱拟合。",
+      "asset_sha256": "3d104b461c7dd2fcb887e827954fbc18a5d69ac11c2faac0116e13497e0c5cbe",
+      "original_teaching_asset_sha256": "3d104b461c7dd2fcb887e827954fbc18a5d69ac11c2faac0116e13497e0c5cbe",
+      "transformation": "unchanged original webp"
+    },
+    {
+      "file": "pf-feature-teaching.webp",
+      "kind": "original educational diagram, not an author experiment",
+      "source_paper": "https://arxiv.org/pdf/2607.03524v1",
+      "explanation": "教学计算：表征可以把平均解推向模式附近，但不保证准确模式、模式比例或样本多样性。不是PFM模型运行。",
+      "asset_sha256": "523c08168c0e4db752015b349849b76a1172c5682b183a7be806aaca91023f17",
+      "original_teaching_asset_sha256": "523c08168c0e4db752015b349849b76a1172c5682b183a7be806aaca91023f17",
+      "transformation": "unchanged original webp"
+    },
+    {
+      "file": "form-teach-pipeline.png",
+      "kind": "original educational diagram, not an author experiment",
+      "source_paper": "https://arxiv.org/pdf/2608.05769v1",
+      "explanation": "自绘教学图：t 是训练期关系插值坐标；推理没有沿 t 的迭代采样。",
+      "asset_sha256": "78e08b45dc174165e5ea9e8ed7e1f7de98ce05a975b913796258ab96fad95852",
+      "original_teaching_asset_sha256": "ff07efabb10b315d2ad50d5e92853e83fb7496c40b7c8859764e060427a84ad8",
+      "transformation": "exact original teaching SVG rendered PNG"
+    },
+    {
+      "file": "form-teach-bridge.png",
+      "kind": "original educational diagram, not an author experiment",
+      "source_paper": "https://arxiv.org/pdf/2608.05769v1",
+      "explanation": "自绘教学图：学生行分布到教师行分布的凸组合；不能据此保证无约束 MLP 输出也在单纯形内。",
+      "asset_sha256": "c171d2c37cb5dac85bbdd741033ab904e54fb81ee6af2a67cd6a010000119d7f",
+      "original_teaching_asset_sha256": "802e642224c70a8633b310471684f8a1764154b181ded07a0ebbbb331aa0b7af",
+      "transformation": "exact original teaching SVG rendered PNG"
+    },
+    {
+      "file": "form-teach-semigroup.png",
+      "kind": "original educational diagram, not an author experiment",
+      "source_paper": "https://arxiv.org/pdf/2608.05769v1",
+      "explanation": "自绘教学图：右路输出 stop-gradient；它仍读当前网络的数值，没有 EMA 教师。换成真桥点是训练替代目标，不等于自动证明所有预测状态的组合律。",
+      "asset_sha256": "ea667b977dbf29755d59e3c98ca9a14224ead592f66fc037ad86b96eb5963dc0",
+      "original_teaching_asset_sha256": "b320a75842606626e26d15ed7391d79eff2ecb31aba92a4ffb04a98bfe570b30",
+      "transformation": "exact original teaching SVG rendered PNG"
+    },
+    {
+      "file": "form-teach-gradient.png",
+      "kind": "original educational diagram, not an author experiment",
+      "source_paper": "https://arxiv.org/pdf/2608.05769v1",
+      "explanation": "自绘教学图：Lmap 的输入与目标均含 z0，因此学生同时收到两条梯度；官方代码未找到，实际 detach 细节仍待确认。",
+      "asset_sha256": "c364e227a53e1e2563c6a4866d990b6df6b4abd5b5b4b3ec65bfee26cb690b35",
+      "original_teaching_asset_sha256": "a7b752bbab5ec0942f787cb3445d0bd1dd14d956a905d1bfd3f81af9fb73f88a",
+      "transformation": "exact original teaching SVG rendered PNG"
+    },
+    {
+      "file": "pixelir-fig1.png",
+      "kind": "paper figure excerpt",
+      "source_paper": "https://arxiv.org/pdf/2608.30782v1#page=1",
+      "source_pdf_sha256": "6cb5c086f734dca96c76e568224565803f8cb98627b0ff172a54f3f40e2d8c7e",
+      "authors": [
+        "Bingtian Qiao",
+        "Yue Shi",
+        "Yong Guo",
+        "Wenjun Zhang",
+        "Jiezhang Cao"
+      ],
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "transformation": "rasterized/cropped Figure 1 from version-pinned PDF, noncommercial educational use; crop distributed under same license",
+      "asset_sha256": "71e2f52fb598a5cbf6fb82c412addbea1016bff22f6b5aa26ac743cf0656e9df"
+    }
+  ]
+}
