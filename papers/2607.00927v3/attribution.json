@@ -1,0 +1,596 @@
+{
+  "title": "Post-Training Pruning for Diffusion Transformers",
+  "authors": [
+    "Chengzhi Hu",
+    "Xuewen Liu",
+    "Jing Zhang",
+    "Mengjuan Chen",
+    "Zhikai Li",
+    "Qingyi Gu"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2607.00927v3",
+  "source_version": "arxiv:2607.00927v3",
+  "policy": "作者原图固定arXiv直链；仓库仅自绘教学与公式、来源索引。",
+  "assets": [
+    {
+      "figure_id": "pr-fig1-1",
+      "kind": "paper",
+      "caption": "原图1：DiT与LLM部分层的权重绝对值直方图（不是带符号权重）。 第1个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#S1.F1",
+      "source_sha256": "b4e402c8c4d855533d0fbcfc755df989460e3ef100b5f459f3c32554974c5848",
+      "site_url": "https://arxiv.org/html/2607.00927v3/DiT_weights2.png",
+      "site_sha256": "b4e402c8c4d855533d0fbcfc755df989460e3ef100b5f459f3c32554974c5848"
+    },
+    {
+      "figure_id": "pr-fig1-2",
+      "kind": "paper",
+      "caption": "原图1：DiT与LLM部分层的权重绝对值直方图（不是带符号权重）。 第2个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#S1.F1",
+      "source_sha256": "2df3c165d76a721b57969a0045cb1f87f4bb9e2e892772e8aade9b0dc822bde7",
+      "site_url": "https://arxiv.org/html/2607.00927v3/LLM_weights2.png",
+      "site_sha256": "2df3c165d76a721b57969a0045cb1f87f4bb9e2e892772e8aade9b0dc822bde7"
+    },
+    {
+      "figure_id": "pr-fig2-1",
+      "kind": "paper",
+      "caption": "原图2：adaLN与attention的重要度矩阵，纵横为输出和输入通道。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#S1.F2",
+      "source_sha256": "3ccbb1ebd7d913fb9f47b049259485268e20dcbb8164b4a7afe35d0c70a23712",
+      "site_url": "https://arxiv.org/html/2607.00927v3/3D.png",
+      "site_sha256": "3ccbb1ebd7d913fb9f47b049259485268e20dcbb8164b4a7afe35d0c70a23712"
+    },
+    {
+      "figure_id": "pr-fig3-1",
+      "kind": "paper",
+      "caption": "原图3：STW重加权和CAG比较组设计。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#S2.F3",
+      "source_sha256": "fc6d13a33d353bbfd1f834cb50c3b20db590a148a6b9bf943a6e51e9b2d205ee",
+      "site_url": "https://arxiv.org/html/2607.00927v3/overview.svg",
+      "site_sha256": "fc6d13a33d353bbfd1f834cb50c3b20db590a148a6b9bf943a6e51e9b2d205ee"
+    },
+    {
+      "figure_id": "pr-fig4-1",
+      "kind": "paper",
+      "caption": "原图4：权重二次项与弹簧势能类比，是动机不是Hessian证明。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#S3.F4",
+      "source_sha256": "9f73e18c7bb150ab351bcb20640aa1092d3bad1e26e706277e73f17b49c8edf5",
+      "site_url": "https://arxiv.org/html/2607.00927v3/energy2.png",
+      "site_sha256": "9f73e18c7bb150ab351bcb20640aa1092d3bad1e26e706277e73f17b49c8edf5"
+    },
+    {
+      "figure_id": "pr-fig5-1",
+      "kind": "paper",
+      "caption": "原图5：DiT投影/MLP其余层权重分布。 第1个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A1.F5",
+      "source_sha256": "89f2d86fcb65e7b526947c330767cf3f322d9cc350663dcf037fbe7121acbbe5",
+      "site_url": "https://arxiv.org/html/2607.00927v3/DiT_weights3.png",
+      "site_sha256": "89f2d86fcb65e7b526947c330767cf3f322d9cc350663dcf037fbe7121acbbe5"
+    },
+    {
+      "figure_id": "pr-fig5-2",
+      "kind": "paper",
+      "caption": "原图5：DiT投影/MLP其余层权重分布。 第2个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A1.F5",
+      "source_sha256": "42d15acb526c3f69119e691135d7aae7f0d81217049226a3c2fa4c2166b09889",
+      "site_url": "https://arxiv.org/html/2607.00927v3/DiT_weights4.png",
+      "site_sha256": "42d15acb526c3f69119e691135d7aae7f0d81217049226a3c2fa4c2166b09889"
+    },
+    {
+      "figure_id": "pr-fig6-1",
+      "kind": "paper",
+      "caption": "原图6：对不同时间步范围收集校准样本后的报告指标。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A4.F6",
+      "source_sha256": "9e958a9092be5d34f1367ef38c0ac0c917731f7d4a4844af866a7ac703be1cd4",
+      "site_url": "https://arxiv.org/html/2607.00927v3/timesteps.png",
+      "site_sha256": "9e958a9092be5d34f1367ef38c0ac0c917731f7d4a4844af866a7ac703be1cd4"
+    },
+    {
+      "figure_id": "pr-fig7-1",
+      "kind": "paper",
+      "caption": "原图7：DiT-XL/2 256²，50%稀疏——Dense样本。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A6.F7",
+      "source_sha256": "4829ff774be93a763bf5d073b5e70bcb5e9c1db54ad85f5697d2fac66c09257e",
+      "site_url": "https://arxiv.org/html/2607.00927v3/p1.png",
+      "site_sha256": "4829ff774be93a763bf5d073b5e70bcb5e9c1db54ad85f5697d2fac66c09257e"
+    },
+    {
+      "figure_id": "pr-fig7-2",
+      "kind": "paper",
+      "caption": "原图7：DiT-XL/2 256²，50%稀疏——Magnitude样本。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A6.F7",
+      "source_sha256": "91a3b0f295099f6520ed53f35ab50a3df44f6eaf767f57e5ddd911aefb4a1162",
+      "site_url": "https://arxiv.org/html/2607.00927v3/m2.png",
+      "site_sha256": "91a3b0f295099f6520ed53f35ab50a3df44f6eaf767f57e5ddd911aefb4a1162"
+    },
+    {
+      "figure_id": "pr-fig7-3",
+      "kind": "paper",
+      "caption": "原图7：DiT-XL/2 256²，50%稀疏——Wanda样本。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A6.F7",
+      "source_sha256": "16663458694ed48ccc0a3fed228821f3b14fed45958047b706736a8b64c862da",
+      "site_url": "https://arxiv.org/html/2607.00927v3/w3.png",
+      "site_sha256": "16663458694ed48ccc0a3fed228821f3b14fed45958047b706736a8b64c862da"
+    },
+    {
+      "figure_id": "pr-fig7-4",
+      "kind": "paper",
+      "caption": "原图7：DiT-XL/2 256²，50%稀疏——DiT-Pruning样本。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A6.F7",
+      "source_sha256": "875dffd6cdf5eccb30f48fcb86ea7c94fdec204718c4688a8ad0733ed5ee39e1",
+      "site_url": "https://arxiv.org/html/2607.00927v3/d4.png",
+      "site_sha256": "875dffd6cdf5eccb30f48fcb86ea7c94fdec204718c4688a8ad0733ed5ee39e1"
+    },
+    {
+      "figure_id": "pr-fig8-1",
+      "kind": "paper",
+      "caption": "原图8：PixArt COCO 256²，四列Dense/Magnitude/Wanda/DiT-Pruning，50%稀疏。 第1个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F8",
+      "source_sha256": "1caca4943fc39a4a2fba447159488f12f727dad879d1e5c4795b341e76ae4f4b",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart11.png",
+      "site_sha256": "1caca4943fc39a4a2fba447159488f12f727dad879d1e5c4795b341e76ae4f4b"
+    },
+    {
+      "figure_id": "pr-fig8-2",
+      "kind": "paper",
+      "caption": "原图8：PixArt COCO 256²，四列Dense/Magnitude/Wanda/DiT-Pruning，50%稀疏。 第2个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F8",
+      "source_sha256": "3060ede625620a897e3f5a7e78d3c2a0eaf9c1b8eb1d744dc713e3292e2e25af",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart12.png",
+      "site_sha256": "3060ede625620a897e3f5a7e78d3c2a0eaf9c1b8eb1d744dc713e3292e2e25af"
+    },
+    {
+      "figure_id": "pr-fig8-3",
+      "kind": "paper",
+      "caption": "原图8：PixArt COCO 256²，四列Dense/Magnitude/Wanda/DiT-Pruning，50%稀疏。 第3个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F8",
+      "source_sha256": "1a62da83bc0656f22002fdff0e9952dc6161154e0318b0a290d2ea19859a431a",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart13.png",
+      "site_sha256": "1a62da83bc0656f22002fdff0e9952dc6161154e0318b0a290d2ea19859a431a"
+    },
+    {
+      "figure_id": "pr-fig8-4",
+      "kind": "paper",
+      "caption": "原图8：PixArt COCO 256²，四列Dense/Magnitude/Wanda/DiT-Pruning，50%稀疏。 第4个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F8",
+      "source_sha256": "649c1741deed1fda5994078934bd95adc51013517993133055cecd8b247d2f44",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart14.png",
+      "site_sha256": "649c1741deed1fda5994078934bd95adc51013517993133055cecd8b247d2f44"
+    },
+    {
+      "figure_id": "pr-fig8-5",
+      "kind": "paper",
+      "caption": "原图8：PixArt COCO 256²，四列Dense/Magnitude/Wanda/DiT-Pruning，50%稀疏。 第5个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F8",
+      "source_sha256": "c93a30ff148f4bacfcac8014dc505f589a55f366ae363972290dcff1717bd68a",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart15.png",
+      "site_sha256": "c93a30ff148f4bacfcac8014dc505f589a55f366ae363972290dcff1717bd68a"
+    },
+    {
+      "figure_id": "pr-fig8-6",
+      "kind": "paper",
+      "caption": "原图8：PixArt COCO 256²，四列Dense/Magnitude/Wanda/DiT-Pruning，50%稀疏。 第6个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F8",
+      "source_sha256": "268065406fcfea7c88de2c2a7fb2614b05d694e4441d54cfe3749145489289bf",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart16.png",
+      "site_sha256": "268065406fcfea7c88de2c2a7fb2614b05d694e4441d54cfe3749145489289bf"
+    },
+    {
+      "figure_id": "pr-fig8-7",
+      "kind": "paper",
+      "caption": "原图8：PixArt COCO 256²，四列Dense/Magnitude/Wanda/DiT-Pruning，50%稀疏。 第7个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F8",
+      "source_sha256": "d8d8f08eda653fff4fb1e497a2d4739881c4ec564c8d015e630b8ba560ebf115",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart17.png",
+      "site_sha256": "d8d8f08eda653fff4fb1e497a2d4739881c4ec564c8d015e630b8ba560ebf115"
+    },
+    {
+      "figure_id": "pr-fig8-8",
+      "kind": "paper",
+      "caption": "原图8：PixArt COCO 256²，四列Dense/Magnitude/Wanda/DiT-Pruning，50%稀疏。 第8个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F8",
+      "source_sha256": "a56336ba18809d2853c2b1d7fe6f1e6bdb858cbfcd242ed4754a4298fdf0e734",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart18.png",
+      "site_sha256": "a56336ba18809d2853c2b1d7fe6f1e6bdb858cbfcd242ed4754a4298fdf0e734"
+    },
+    {
+      "figure_id": "pr-fig9-1",
+      "kind": "paper",
+      "caption": "原图9：PixArt COCO 512²，四列同图8，50%稀疏。 第1个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F9",
+      "source_sha256": "3e030dd512331ad88bd95e24fa395cad86bcc28f48acc4c465b1f705aa874be9",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart1.png",
+      "site_sha256": "3e030dd512331ad88bd95e24fa395cad86bcc28f48acc4c465b1f705aa874be9"
+    },
+    {
+      "figure_id": "pr-fig9-2",
+      "kind": "paper",
+      "caption": "原图9：PixArt COCO 512²，四列同图8，50%稀疏。 第2个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F9",
+      "source_sha256": "40a9aab3a5714f2f3e21cf4a4e534cd3ccc756eec415d4440bb75d06c089934d",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart2.png",
+      "site_sha256": "40a9aab3a5714f2f3e21cf4a4e534cd3ccc756eec415d4440bb75d06c089934d"
+    },
+    {
+      "figure_id": "pr-fig9-3",
+      "kind": "paper",
+      "caption": "原图9：PixArt COCO 512²，四列同图8，50%稀疏。 第3个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F9",
+      "source_sha256": "6e9a20821b45dcf3e5d227301b48247f93999f9b77936b96b62896b236ecfbe8",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart3.png",
+      "site_sha256": "6e9a20821b45dcf3e5d227301b48247f93999f9b77936b96b62896b236ecfbe8"
+    },
+    {
+      "figure_id": "pr-fig9-4",
+      "kind": "paper",
+      "caption": "原图9：PixArt COCO 512²，四列同图8，50%稀疏。 第4个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F9",
+      "source_sha256": "773f2be894286ae245e47a7123f00c59cecc640345a1e0ba24794018c881af2b",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart4.png",
+      "site_sha256": "773f2be894286ae245e47a7123f00c59cecc640345a1e0ba24794018c881af2b"
+    },
+    {
+      "figure_id": "pr-fig9-5",
+      "kind": "paper",
+      "caption": "原图9：PixArt COCO 512²，四列同图8，50%稀疏。 第5个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F9",
+      "source_sha256": "8a164473922d96df72e6a8f02bb6ef1a428e7d736e4d76012352d2bd2f878694",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart5.png",
+      "site_sha256": "8a164473922d96df72e6a8f02bb6ef1a428e7d736e4d76012352d2bd2f878694"
+    },
+    {
+      "figure_id": "pr-fig9-6",
+      "kind": "paper",
+      "caption": "原图9：PixArt COCO 512²，四列同图8，50%稀疏。 第6个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F9",
+      "source_sha256": "4c1e9f592523cfe049b72128e393bd899091708312d7e68b251da8a2e1ff14c0",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart6.png",
+      "site_sha256": "4c1e9f592523cfe049b72128e393bd899091708312d7e68b251da8a2e1ff14c0"
+    },
+    {
+      "figure_id": "pr-fig9-7",
+      "kind": "paper",
+      "caption": "原图9：PixArt COCO 512²，四列同图8，50%稀疏。 第7个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F9",
+      "source_sha256": "2a3c9640e713bb5913730afea285b68dc59a65169541bdc249d22430bc243538",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart7.png",
+      "site_sha256": "2a3c9640e713bb5913730afea285b68dc59a65169541bdc249d22430bc243538"
+    },
+    {
+      "figure_id": "pr-fig9-8",
+      "kind": "paper",
+      "caption": "原图9：PixArt COCO 512²，四列同图8，50%稀疏。 第8个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F9",
+      "source_sha256": "18404b6af9fd816bb04054fa08e697dffcaae98934d9b21c62af810ec11995ff",
+      "site_url": "https://arxiv.org/html/2607.00927v3/pixart8.png",
+      "site_sha256": "18404b6af9fd816bb04054fa08e697dffcaae98934d9b21c62af810ec11995ff"
+    },
+    {
+      "figure_id": "pr-fig10-1",
+      "kind": "paper",
+      "caption": "原图10：FLUX COCO 256²，50%稀疏，四种方法对照。 第1个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F10",
+      "source_sha256": "a886728012e39a15771a86889127ff5970229a2364f14c7ed3f96bfb85bcd48c",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux11.png",
+      "site_sha256": "a886728012e39a15771a86889127ff5970229a2364f14c7ed3f96bfb85bcd48c"
+    },
+    {
+      "figure_id": "pr-fig10-2",
+      "kind": "paper",
+      "caption": "原图10：FLUX COCO 256²，50%稀疏，四种方法对照。 第2个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F10",
+      "source_sha256": "10ddb2882414db1a9c44d72aec4f897baf39a09df0e0191937894c79b124a1ce",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux12.png",
+      "site_sha256": "10ddb2882414db1a9c44d72aec4f897baf39a09df0e0191937894c79b124a1ce"
+    },
+    {
+      "figure_id": "pr-fig10-3",
+      "kind": "paper",
+      "caption": "原图10：FLUX COCO 256²，50%稀疏，四种方法对照。 第3个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F10",
+      "source_sha256": "5d1c486018ec4f8da0a2b89dfc4f10ce4addc3c854c3e6425d40fdd511fb07cb",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux13.png",
+      "site_sha256": "5d1c486018ec4f8da0a2b89dfc4f10ce4addc3c854c3e6425d40fdd511fb07cb"
+    },
+    {
+      "figure_id": "pr-fig10-4",
+      "kind": "paper",
+      "caption": "原图10：FLUX COCO 256²，50%稀疏，四种方法对照。 第4个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F10",
+      "source_sha256": "0c30034ab649e0512a94437b24e63560c731a20f99b945a1d3285bdf0d6a2b4b",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux14.png",
+      "site_sha256": "0c30034ab649e0512a94437b24e63560c731a20f99b945a1d3285bdf0d6a2b4b"
+    },
+    {
+      "figure_id": "pr-fig10-5",
+      "kind": "paper",
+      "caption": "原图10：FLUX COCO 256²，50%稀疏，四种方法对照。 第5个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F10",
+      "source_sha256": "b079e5325848385d29b94f7108a7f539851b94a3db3cf01776cdadd8df842884",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux15.png",
+      "site_sha256": "b079e5325848385d29b94f7108a7f539851b94a3db3cf01776cdadd8df842884"
+    },
+    {
+      "figure_id": "pr-fig10-6",
+      "kind": "paper",
+      "caption": "原图10：FLUX COCO 256²，50%稀疏，四种方法对照。 第6个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F10",
+      "source_sha256": "00fb6173d8f74893c3463d51298f8ba69b27e3db57cc765823d600fcb30f6fdd",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux16.png",
+      "site_sha256": "00fb6173d8f74893c3463d51298f8ba69b27e3db57cc765823d600fcb30f6fdd"
+    },
+    {
+      "figure_id": "pr-fig10-7",
+      "kind": "paper",
+      "caption": "原图10：FLUX COCO 256²，50%稀疏，四种方法对照。 第7个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F10",
+      "source_sha256": "026709a13b860856e0b55aa8a8c603052a82da00ce99a79ea5ea83ca75742061",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux17.png",
+      "site_sha256": "026709a13b860856e0b55aa8a8c603052a82da00ce99a79ea5ea83ca75742061"
+    },
+    {
+      "figure_id": "pr-fig10-8",
+      "kind": "paper",
+      "caption": "原图10：FLUX COCO 256²，50%稀疏，四种方法对照。 第8个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F10",
+      "source_sha256": "6b495c0689b9fe46bdb4e56dfcf79735a1e1f81f92633f80d916fbddf44f1d95",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux18.png",
+      "site_sha256": "6b495c0689b9fe46bdb4e56dfcf79735a1e1f81f92633f80d916fbddf44f1d95"
+    },
+    {
+      "figure_id": "pr-fig11-1",
+      "kind": "paper",
+      "caption": "原图11：FLUX COCO 512²，50%稀疏。 第1个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F11",
+      "source_sha256": "a2879839146e238487f700a84745d2c5950f20994559dd63672b8882375fd2a8",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux1.png",
+      "site_sha256": "a2879839146e238487f700a84745d2c5950f20994559dd63672b8882375fd2a8"
+    },
+    {
+      "figure_id": "pr-fig11-2",
+      "kind": "paper",
+      "caption": "原图11：FLUX COCO 512²，50%稀疏。 第2个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F11",
+      "source_sha256": "c595f3a03a5a5a87a87db27249a640af7b8be4d59ebef7b8710a63602c1b0d03",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux2.png",
+      "site_sha256": "c595f3a03a5a5a87a87db27249a640af7b8be4d59ebef7b8710a63602c1b0d03"
+    },
+    {
+      "figure_id": "pr-fig11-3",
+      "kind": "paper",
+      "caption": "原图11：FLUX COCO 512²，50%稀疏。 第3个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F11",
+      "source_sha256": "3c226d9d6a8d641eabe8eb00d2a61d7aef2e1492c7da9a7dd7a28dc875767fb0",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux3.png",
+      "site_sha256": "3c226d9d6a8d641eabe8eb00d2a61d7aef2e1492c7da9a7dd7a28dc875767fb0"
+    },
+    {
+      "figure_id": "pr-fig11-4",
+      "kind": "paper",
+      "caption": "原图11：FLUX COCO 512²，50%稀疏。 第4个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F11",
+      "source_sha256": "bd74b26cb42153ff7373555c808932ad314ab3204097094d9c6cd60404de8618",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux4.png",
+      "site_sha256": "bd74b26cb42153ff7373555c808932ad314ab3204097094d9c6cd60404de8618"
+    },
+    {
+      "figure_id": "pr-fig11-5",
+      "kind": "paper",
+      "caption": "原图11：FLUX COCO 512²，50%稀疏。 第5个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F11",
+      "source_sha256": "e9a0ef933b69ae1aa181cdb63a579d58f7dda8263f01d8c263ea12e372d44cdd",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux5.png",
+      "site_sha256": "e9a0ef933b69ae1aa181cdb63a579d58f7dda8263f01d8c263ea12e372d44cdd"
+    },
+    {
+      "figure_id": "pr-fig11-6",
+      "kind": "paper",
+      "caption": "原图11：FLUX COCO 512²，50%稀疏。 第6个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F11",
+      "source_sha256": "1cd6a68d79f702945a4516fc0cdff64129f2b92ce8ac902a9bf35a9edd55d905",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux6.png",
+      "site_sha256": "1cd6a68d79f702945a4516fc0cdff64129f2b92ce8ac902a9bf35a9edd55d905"
+    },
+    {
+      "figure_id": "pr-fig11-7",
+      "kind": "paper",
+      "caption": "原图11：FLUX COCO 512²，50%稀疏。 第7个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F11",
+      "source_sha256": "6e16f87bf71759c3fc30547ffc71eb38fe61ddd82fab281d571a6b031f4b6df6",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux7.png",
+      "site_sha256": "6e16f87bf71759c3fc30547ffc71eb38fe61ddd82fab281d571a6b031f4b6df6"
+    },
+    {
+      "figure_id": "pr-fig11-8",
+      "kind": "paper",
+      "caption": "原图11：FLUX COCO 512²，50%稀疏。 第8个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F11",
+      "source_sha256": "d642845b121bab93a4757cc6022ccb930659feb74bdc116b189963af8df70c03",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux8.png",
+      "site_sha256": "d642845b121bab93a4757cc6022ccb930659feb74bdc116b189963af8df70c03"
+    },
+    {
+      "figure_id": "pr-fig12-1",
+      "kind": "paper",
+      "caption": "原图12：FLUX MJHQ 256²，50%稀疏。 第1个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F12",
+      "source_sha256": "5b0a5abcc17c79aa461bcc94705f77f6deca74827c143db75dcb064e3e18c571",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux21.png",
+      "site_sha256": "5b0a5abcc17c79aa461bcc94705f77f6deca74827c143db75dcb064e3e18c571"
+    },
+    {
+      "figure_id": "pr-fig12-2",
+      "kind": "paper",
+      "caption": "原图12：FLUX MJHQ 256²，50%稀疏。 第2个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F12",
+      "source_sha256": "4c8d346c657bf3578f2327c40e66968e9113a6fd4aee53d59ebea3ab00bf2e59",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux22.png",
+      "site_sha256": "4c8d346c657bf3578f2327c40e66968e9113a6fd4aee53d59ebea3ab00bf2e59"
+    },
+    {
+      "figure_id": "pr-fig12-3",
+      "kind": "paper",
+      "caption": "原图12：FLUX MJHQ 256²，50%稀疏。 第3个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F12",
+      "source_sha256": "ae755062989b49b0f2d621cdf98c3ec948a2838c8d9431d96390b9b3beb4be46",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux23.png",
+      "site_sha256": "ae755062989b49b0f2d621cdf98c3ec948a2838c8d9431d96390b9b3beb4be46"
+    },
+    {
+      "figure_id": "pr-fig12-4",
+      "kind": "paper",
+      "caption": "原图12：FLUX MJHQ 256²，50%稀疏。 第4个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F12",
+      "source_sha256": "c595c36023720b168df5b3ece0b114b3fdcd3acb90442307dec84ebbb451a555",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux24.png",
+      "site_sha256": "c595c36023720b168df5b3ece0b114b3fdcd3acb90442307dec84ebbb451a555"
+    },
+    {
+      "figure_id": "pr-fig12-5",
+      "kind": "paper",
+      "caption": "原图12：FLUX MJHQ 256²，50%稀疏。 第5个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F12",
+      "source_sha256": "c1381932ce98f831272ba71fc64061839192a5d9ae81e7f692e64667baa2eadf",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux25.png",
+      "site_sha256": "c1381932ce98f831272ba71fc64061839192a5d9ae81e7f692e64667baa2eadf"
+    },
+    {
+      "figure_id": "pr-fig12-6",
+      "kind": "paper",
+      "caption": "原图12：FLUX MJHQ 256²，50%稀疏。 第6个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F12",
+      "source_sha256": "1e3937f645ca124c30e29816344794a46376ccbdf914fbd4cb82fd178a84b8c6",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux26.png",
+      "site_sha256": "1e3937f645ca124c30e29816344794a46376ccbdf914fbd4cb82fd178a84b8c6"
+    },
+    {
+      "figure_id": "pr-fig12-7",
+      "kind": "paper",
+      "caption": "原图12：FLUX MJHQ 256²，50%稀疏。 第7个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F12",
+      "source_sha256": "db1f79790860b092cae594573f9714838cffe9903513e34b374c2e5a2235ef48",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux27.png",
+      "site_sha256": "db1f79790860b092cae594573f9714838cffe9903513e34b374c2e5a2235ef48"
+    },
+    {
+      "figure_id": "pr-fig12-8",
+      "kind": "paper",
+      "caption": "原图12：FLUX MJHQ 256²，50%稀疏。 第8个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F12",
+      "source_sha256": "8b735aa6e90718246cdaff956ac630e7b7e3894c16e560b8da8abe4e1607c721",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux28.png",
+      "site_sha256": "8b735aa6e90718246cdaff956ac630e7b7e3894c16e560b8da8abe4e1607c721"
+    },
+    {
+      "figure_id": "pr-fig13-1",
+      "kind": "paper",
+      "caption": "原图13：FLUX MJHQ 512²，50%稀疏。 第1个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F13",
+      "source_sha256": "7dbdbaedd7818d9e95af849615150e09ca6c7175d4cd235a20596cfb59d1b4aa",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux31.png",
+      "site_sha256": "7dbdbaedd7818d9e95af849615150e09ca6c7175d4cd235a20596cfb59d1b4aa"
+    },
+    {
+      "figure_id": "pr-fig13-2",
+      "kind": "paper",
+      "caption": "原图13：FLUX MJHQ 512²，50%稀疏。 第2个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F13",
+      "source_sha256": "0e38563fa55ff682ef99027d975118a335dcbfb6907ac76d3e4b9401e5f76a40",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux32.png",
+      "site_sha256": "0e38563fa55ff682ef99027d975118a335dcbfb6907ac76d3e4b9401e5f76a40"
+    },
+    {
+      "figure_id": "pr-fig13-3",
+      "kind": "paper",
+      "caption": "原图13：FLUX MJHQ 512²，50%稀疏。 第3个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F13",
+      "source_sha256": "be26d8b5cb3fcbdadc046243ee0fb38bf06f6f8648db99d2dee33bd391ec2f96",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux33.png",
+      "site_sha256": "be26d8b5cb3fcbdadc046243ee0fb38bf06f6f8648db99d2dee33bd391ec2f96"
+    },
+    {
+      "figure_id": "pr-fig13-4",
+      "kind": "paper",
+      "caption": "原图13：FLUX MJHQ 512²，50%稀疏。 第4个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F13",
+      "source_sha256": "d9aef5315cf4ba1c1e156d755d796f08a517d015653e6d335042edfc7501c3f4",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux34.png",
+      "site_sha256": "d9aef5315cf4ba1c1e156d755d796f08a517d015653e6d335042edfc7501c3f4"
+    },
+    {
+      "figure_id": "pr-fig13-5",
+      "kind": "paper",
+      "caption": "原图13：FLUX MJHQ 512²，50%稀疏。 第5个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F13",
+      "source_sha256": "0ed9cf55f4f5b8b2ebab32afdd035e02b98635b268a6ca560a1464ac375b9464",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux35.png",
+      "site_sha256": "0ed9cf55f4f5b8b2ebab32afdd035e02b98635b268a6ca560a1464ac375b9464"
+    },
+    {
+      "figure_id": "pr-fig13-6",
+      "kind": "paper",
+      "caption": "原图13：FLUX MJHQ 512²，50%稀疏。 第6个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F13",
+      "source_sha256": "1caba8cdb42856ff9c138e13e7f253f51c0f29ecbd4bbade2b1007f36facd36f",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux36.png",
+      "site_sha256": "1caba8cdb42856ff9c138e13e7f253f51c0f29ecbd4bbade2b1007f36facd36f"
+    },
+    {
+      "figure_id": "pr-fig13-7",
+      "kind": "paper",
+      "caption": "原图13：FLUX MJHQ 512²，50%稀疏。 第7个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F13",
+      "source_sha256": "23189eb228faec551a786e3b85514861345c337ae03f15ef4ecb64d2055d1a59",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux37.png",
+      "site_sha256": "23189eb228faec551a786e3b85514861345c337ae03f15ef4ecb64d2055d1a59"
+    },
+    {
+      "figure_id": "pr-fig13-8",
+      "kind": "paper",
+      "caption": "原图13：FLUX MJHQ 512²，50%稀疏。 第8个panel。",
+      "source_url": "https://arxiv.org/html/2607.00927v3#A7.F13",
+      "source_sha256": "abeed3145faf69ab26e5384d413f02632857d61a3a9e0f19cee0d51eb38fd8ad",
+      "site_url": "https://arxiv.org/html/2607.00927v3/flux38.png",
+      "site_sha256": "abeed3145faf69ab26e5384d413f02632857d61a3a9e0f19cee0d51eb38fd8ad"
+    },
+    {
+      "figure_id": "pr-eq-taylor",
+      "kind": "equation",
+      "caption": "局部二阶剪枝近似：驻点且仅删单权重的OBD。",
+      "source_url": "https://arxiv.org/pdf/2607.00927v3",
+      "source_sha256": "b0d74d36f9569b2a9684795dfc8d3f93f5c62fcfcc04e95716824d32cfc7c695",
+      "site_sha256": "b0d74d36f9569b2a9684795dfc8d3f93f5c62fcfcc04e95716824d32cfc7c695"
+    },
+    {
+      "figure_id": "pr-eq-score",
+      "kind": "equation",
+      "caption": "两种重要度评分，STW只平方权重项；不是把模型权重平方。",
+      "source_url": "https://arxiv.org/pdf/2607.00927v3",
+      "source_sha256": "346808e5cdeb1c05c2105b07e3b5cc909c1297d1e2a171deb344896870e25bca",
+      "site_sha256": "346808e5cdeb1c05c2105b07e3b5cc909c1297d1e2a171deb344896870e25bca"
+    },
+    {
+      "figure_id": "pr-eq-cag",
+      "kind": "equation",
+      "caption": "式9–10：输出通道行均值的归一化异质性。",
+      "source_url": "https://arxiv.org/pdf/2607.00927v3",
+      "source_sha256": "10ba779338defd54f996132be882a6997f1c660450ba75506cad176b43b867df",
+      "site_sha256": "10ba779338defd54f996132be882a6997f1c660450ba75506cad176b43b867df"
+    },
+    {
+      "figure_id": "pr-eq-mask",
+      "kind": "equation",
+      "caption": "固定掩码乘回原权重，保留元素数值不改。",
+      "source_url": "https://arxiv.org/pdf/2607.00927v3",
+      "source_sha256": "cb4f08833f025fe63abaa53008c1f61177c58984154d6c409f1976cb671cc9d2",
+      "site_sha256": "cb4f08833f025fe63abaa53008c1f61177c58984154d6c409f1976cb671cc9d2"
+    },
+    {
+      "figure_id": "pr-teaching",
+      "kind": "teaching",
+      "caption": "自绘赢家翻转：Wanda保留A，STW保留B；将Wanda整体平方不会翻转。",
+      "source_url": "https://arxiv.org/pdf/2607.00927v3",
+      "source_sha256": "76f5ab06c3452893447443d461feca38b438093c0e782cf5b081a5c5d5d8176a",
+      "site_sha256": "76f5ab06c3452893447443d461feca38b438093c0e782cf5b081a5c5d5d8176a"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Bridging Diffusion Pruning and Step Distillation with Teacher-Aligned Repair",
+  "authors": [
+    "Jincheng Ying",
+    "Li Wenlin",
+    "Minghui Xu",
+    "Yinhao Xiao"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2607.06335v1",
+  "source_version": "arxiv:2607.06335v1",
+  "policy": "作者原图固定arXiv直链；仓库仅自绘教学与公式、来源索引。",
+  "assets": [
+    {
+      "figure_id": "re-fig1-1",
+      "kind": "paper",
+      "caption": "原图1：ImageNet512，20%剪枝1-NFE学生的16张样本；没有配对teacher对照。",
+      "source_url": "https://arxiv.org/html/2607.06335v1#A2.F1",
+      "source_sha256": "11f654f25be38f02ddf7791d87668fb62edad8380708532e6fd66a364d27bfbb",
+      "site_url": "https://arxiv.org/html/2607.06335v1/fakes_1.000000_037890.png",
+      "site_sha256": "11f654f25be38f02ddf7791d87668fb62edad8380708532e6fd66a364d27bfbb"
+    },
+    {
+      "figure_id": "re-fig2-1",
+      "kind": "paper",
+      "caption": "原图2：CIFAR10，34%剪枝Diff-Instruct一步学生生成网格。",
+      "source_url": "https://arxiv.org/html/2607.06335v1#A2.F2",
+      "source_sha256": "b35af11bbd7c65b4c86e2b4068b5b1ffa0f4dcaeb4b42ceccf95465b4178abd3",
+      "site_url": "https://arxiv.org/html/2607.06335v1/fakes004449.png",
+      "site_sha256": "b35af11bbd7c65b4c86e2b4068b5b1ffa0f4dcaeb4b42ceccf95465b4178abd3"
+    },
+    {
+      "figure_id": "re-eq-block",
+      "kind": "equation",
+      "caption": "固定校准样本下，暂删候选块前后teacher误差的差。",
+      "source_url": "https://arxiv.org/pdf/2607.06335v1",
+      "source_sha256": "f000861b187b916e3994d845c78544945145229daddd5c3cf71c22a7eab87ccf",
+      "site_sha256": "f000861b187b916e3994d845c78544945145229daddd5c3cf71c22a7eab87ccf"
+    },
+    {
+      "figure_id": "re-eq-taylor",
+      "kind": "equation",
+      "caption": "通道Taylor评分，是EDM去噪loss的一阶权重扰动代理。",
+      "source_url": "https://arxiv.org/pdf/2607.06335v1",
+      "source_sha256": "50bf09cb7229ac315770b76eb890427b70bd51cd1910192f72154d58945eb710",
+      "site_sha256": "50bf09cb7229ac315770b76eb890427b70bd51cd1910192f72154d58945eb710"
+    },
+    {
+      "figure_id": "re-eq-repair",
+      "kind": "equation",
+      "caption": "式12–15：真实图像latent加噪，学生匹配冻结teacher。",
+      "source_url": "https://arxiv.org/pdf/2607.06335v1",
+      "source_sha256": "7c2720b37d587272b14c42696f36d549cd016d02e35e34702892d5361b49a94e",
+      "site_sha256": "7c2720b37d587272b14c42696f36d549cd016d02e35e34702892d5361b49a94e"
+    },
+    {
+      "figure_id": "re-eq-bound",
+      "kind": "equation",
+      "caption": "式17：在蒸馏状态分布mu和局部稳定性假设下的动机界，不是训练收敛证明。",
+      "source_url": "https://arxiv.org/pdf/2607.06335v1",
+      "source_sha256": "1a5ef990511ba778248c5d550cc0a4ed6a16c61daa19e91573255a3f1a280074",
+      "site_sha256": "1a5ef990511ba778248c5d550cc0a4ed6a16c61daa19e91573255a3f1a280074"
+    },
+    {
+      "figure_id": "re-teaching",
+      "kind": "teaching",
+      "caption": "自绘三阶段流程：结构剪枝、teacher局部监督修复、一步蒸馏，训练和推理收益分开。",
+      "source_url": "https://arxiv.org/pdf/2607.06335v1",
+      "source_sha256": "9822bfc959a9860aa956d701b96e5bdd80e7b74fbc0068c67fc52e07a21b3a34",
+      "site_sha256": "9822bfc959a9860aa956d701b96e5bdd80e7b74fbc0068c67fc52e07a21b3a34"
+    }
+  ]
+}
