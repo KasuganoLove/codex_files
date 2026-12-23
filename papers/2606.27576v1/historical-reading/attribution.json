@@ -1,0 +1,238 @@
+{
+  "work": "DeLux: Cross-Modal Local Artifact Restoration in Video Using Neuromorphic Data",
+  "authors": [
+    "Bartosz Stachowiak",
+    "Dariusz Brzezinski"
+  ],
+  "fixed_version": "2606.27576v1",
+  "source_pdf": "https://arxiv.org/pdf/2606.27576v1",
+  "source_license": "CC BY 4.0 per fixed version official HTML",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "assets": [
+    {
+      "index": 0,
+      "kind": "paper",
+      "caption": "DeLux论文原图1，PDF第1页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=1",
+      "sha256": "0ec5623389d3424aa8bd21c0670c3978dc63d1adfec06421d765d99af2b84fe7",
+      "bytes": 286528,
+      "repo_file": "papers/2606.27576v1/historical-reading/0ec5623389d3424aa8bd21c0670c3978dc63d1adfec06421d765d99af2b84fe7.png"
+    },
+    {
+      "index": 1,
+      "kind": "paper",
+      "caption": "DeLux论文原图3，PDF第3页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=3",
+      "sha256": "c57426be8793f48cec940699bd322a4904e05be6c9e5f66c0405757ffce6e223",
+      "bytes": 474673,
+      "repo_file": "papers/2606.27576v1/historical-reading/c57426be8793f48cec940699bd322a4904e05be6c9e5f66c0405757ffce6e223.png"
+    },
+    {
+      "index": 2,
+      "kind": "paper",
+      "caption": "DeLux论文原图S19，PDF第37页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=37",
+      "sha256": "c72746c50f3638ca34170a9d9d92a1ee444c2ebd696569cb8a268305f6e3f7bd",
+      "bytes": 257134,
+      "repo_file": "papers/2606.27576v1/historical-reading/c72746c50f3638ca34170a9d9d92a1ee444c2ebd696569cb8a268305f6e3f7bd.png"
+    },
+    {
+      "index": 3,
+      "kind": "paper",
+      "caption": "DeLux论文原图S1，PDF第19页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=19",
+      "sha256": "4c94eeb1a9d21099fec5905c97c180a856ae6fe6808d63ad09d969c76a298011",
+      "bytes": 181767,
+      "repo_file": "papers/2606.27576v1/historical-reading/4c94eeb1a9d21099fec5905c97c180a856ae6fe6808d63ad09d969c76a298011.png"
+    },
+    {
+      "index": 4,
+      "kind": "paper",
+      "caption": "DeLux论文原图S4，PDF第23页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=23",
+      "sha256": "063458ea789bbb9cadadfed614159ccf5bb74a242d1e2b099f57cbcc75f587e1",
+      "bytes": 284095,
+      "repo_file": "papers/2606.27576v1/historical-reading/063458ea789bbb9cadadfed614159ccf5bb74a242d1e2b099f57cbcc75f587e1.png"
+    },
+    {
+      "index": 5,
+      "kind": "paper",
+      "caption": "DeLux论文原图S9，PDF第26页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=26",
+      "sha256": "876a4173679fd1ac46f2f4a26a12a648c3a5f9e032d1a27bb50d58a83227413f",
+      "bytes": 156568,
+      "repo_file": "papers/2606.27576v1/historical-reading/876a4173679fd1ac46f2f4a26a12a648c3a5f9e032d1a27bb50d58a83227413f.png"
+    },
+    {
+      "index": 6,
+      "kind": "paper",
+      "caption": "DeLux论文原图S10，PDF第27页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=27",
+      "sha256": "652816c900daee2962d40c23b48de9e76210a0f18637089aa9683f84fc313dc7",
+      "bytes": 155290,
+      "repo_file": "papers/2606.27576v1/historical-reading/652816c900daee2962d40c23b48de9e76210a0f18637089aa9683f84fc313dc7.png"
+    },
+    {
+      "index": 7,
+      "kind": "paper",
+      "caption": "DeLux论文原图6，PDF第13页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=13",
+      "sha256": "35e4e58a73c238405c5f3ad84fb9f31f17f354a421de825d63a6361ca600848f",
+      "bytes": 1240070,
+      "repo_file": "papers/2606.27576v1/historical-reading/35e4e58a73c238405c5f3ad84fb9f31f17f354a421de825d63a6361ca600848f.png"
+    },
+    {
+      "index": 8,
+      "kind": "paper",
+      "caption": "DeLux论文原图S13，PDF第32页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=32",
+      "sha256": "0a94bc786fa12326938cc66bcb43778cf779970392a3a4fe0b3af71c63cb3941",
+      "bytes": 777214,
+      "repo_file": "papers/2606.27576v1/historical-reading/0a94bc786fa12326938cc66bcb43778cf779970392a3a4fe0b3af71c63cb3941.png"
+    },
+    {
+      "index": 9,
+      "kind": "paper",
+      "caption": "DeLux论文原图2，PDF第2页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=2",
+      "sha256": "8883f57e73ebf4e9a6d253f757648d2ac4cd7ab34be08e328f2fe9401042c83e",
+      "bytes": 729720,
+      "repo_file": "papers/2606.27576v1/historical-reading/8883f57e73ebf4e9a6d253f757648d2ac4cd7ab34be08e328f2fe9401042c83e.png"
+    },
+    {
+      "index": 10,
+      "kind": "paper",
+      "caption": "DeLux论文原图4，PDF第8页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=8",
+      "sha256": "80a5b4b80c594b1e1e506a537a65918ade07d7a6b3528d48faea503f22c9e146",
+      "bytes": 130632,
+      "repo_file": "papers/2606.27576v1/historical-reading/80a5b4b80c594b1e1e506a537a65918ade07d7a6b3528d48faea503f22c9e146.png"
+    },
+    {
+      "index": 11,
+      "kind": "paper",
+      "caption": "DeLux论文原图5，PDF第12页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=12",
+      "sha256": "ddf72d2a84eaae270988e8ca1ff95a62b67c69ef8cf3d0bdda2bd9fd7be4609e",
+      "bytes": 812853,
+      "repo_file": "papers/2606.27576v1/historical-reading/ddf72d2a84eaae270988e8ca1ff95a62b67c69ef8cf3d0bdda2bd9fd7be4609e.png"
+    },
+    {
+      "index": 12,
+      "kind": "paper",
+      "caption": "DeLux论文原图S2，PDF第20页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=20",
+      "sha256": "cba0076b784e582cb7c183d742d19b2766f5607deab153296cc7cabca724d285",
+      "bytes": 365783,
+      "repo_file": "papers/2606.27576v1/historical-reading/cba0076b784e582cb7c183d742d19b2766f5607deab153296cc7cabca724d285.png"
+    },
+    {
+      "index": 13,
+      "kind": "paper",
+      "caption": "DeLux论文原图S3，PDF第22页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=22",
+      "sha256": "d736442763852f09660269bd95d707885fcc191b493d2b44ec1814070cf0429f",
+      "bytes": 451255,
+      "repo_file": "papers/2606.27576v1/historical-reading/d736442763852f09660269bd95d707885fcc191b493d2b44ec1814070cf0429f.png"
+    },
+    {
+      "index": 14,
+      "kind": "paper",
+      "caption": "DeLux论文原图S5，PDF第23页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=23",
+      "sha256": "aa804586d72f266b67491c141f8527c2cb64b46382160c3e9a90659054091069",
+      "bytes": 581151,
+      "repo_file": "papers/2606.27576v1/historical-reading/aa804586d72f266b67491c141f8527c2cb64b46382160c3e9a90659054091069.png"
+    },
+    {
+      "index": 15,
+      "kind": "paper",
+      "caption": "DeLux论文原图S6，PDF第24页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=24",
+      "sha256": "89377d1aad64433fe53674f3550ed1b295b1e49b027bcf39e2f3f43ea153119c",
+      "bytes": 440605,
+      "repo_file": "papers/2606.27576v1/historical-reading/89377d1aad64433fe53674f3550ed1b295b1e49b027bcf39e2f3f43ea153119c.png"
+    },
+    {
+      "index": 16,
+      "kind": "paper",
+      "caption": "DeLux论文原图S7，PDF第24页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=24",
+      "sha256": "8d38b42675f3df69c10f505a068183898286ed966f6901163fbd640b0a471984",
+      "bytes": 566798,
+      "repo_file": "papers/2606.27576v1/historical-reading/8d38b42675f3df69c10f505a068183898286ed966f6901163fbd640b0a471984.png"
+    },
+    {
+      "index": 17,
+      "kind": "paper",
+      "caption": "DeLux论文原图S8，PDF第25页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=25",
+      "sha256": "3a501217aea5aae48dc0893a7742f0048646013fcceeebda10f46922b9c4d44e",
+      "bytes": 324611,
+      "repo_file": "papers/2606.27576v1/historical-reading/3a501217aea5aae48dc0893a7742f0048646013fcceeebda10f46922b9c4d44e.png"
+    },
+    {
+      "index": 18,
+      "kind": "paper",
+      "caption": "DeLux论文原图S11，PDF第30页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=30",
+      "sha256": "a066953325ff183203cfee8eacceb9820c9076aad74f6c2d279d547db4a04eab",
+      "bytes": 1327757,
+      "repo_file": "papers/2606.27576v1/historical-reading/a066953325ff183203cfee8eacceb9820c9076aad74f6c2d279d547db4a04eab.png"
+    },
+    {
+      "index": 19,
+      "kind": "paper",
+      "caption": "DeLux论文原图S12，PDF第31页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=31",
+      "sha256": "e95820d35ceab01694e443963bdd46c8e827bd9e92fdb6e0ea0d2c8ed5dee778",
+      "bytes": 1436989,
+      "repo_file": "papers/2606.27576v1/historical-reading/e95820d35ceab01694e443963bdd46c8e827bd9e92fdb6e0ea0d2c8ed5dee778.png"
+    },
+    {
+      "index": 20,
+      "kind": "paper",
+      "caption": "DeLux论文原图S14，PDF第33页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=33",
+      "sha256": "f93b310c26c8c51b3f03190d826d2988f7cb828d42a5dc52c7614c1af1fe0fb0",
+      "bytes": 391695,
+      "repo_file": "papers/2606.27576v1/historical-reading/f93b310c26c8c51b3f03190d826d2988f7cb828d42a5dc52c7614c1af1fe0fb0.png"
+    },
+    {
+      "index": 21,
+      "kind": "paper",
+      "caption": "DeLux论文原图S15，PDF第33页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=33",
+      "sha256": "bc8ae6d2645709457b57acbdd6173c8c40407035dcc61251df8cd181fb33419e",
+      "bytes": 340103,
+      "repo_file": "papers/2606.27576v1/historical-reading/bc8ae6d2645709457b57acbdd6173c8c40407035dcc61251df8cd181fb33419e.png"
+    },
+    {
+      "index": 22,
+      "kind": "paper",
+      "caption": "DeLux论文原图S16，PDF第34页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=34",
+      "sha256": "fa1a398d669e44e5fe5738f346b3e9980124a34a582dc8667ea1c9013a5a82af",
+      "bytes": 324765,
+      "repo_file": "papers/2606.27576v1/historical-reading/fa1a398d669e44e5fe5738f346b3e9980124a34a582dc8667ea1c9013a5a82af.png"
+    },
+    {
+      "index": 23,
+      "kind": "paper",
+      "caption": "DeLux论文原图S17，PDF第35页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=35",
+      "sha256": "b52650dda004b943174b1c970df8653dd8ebc8ef375b5cda7e40ad74d204bd50",
+      "bytes": 521425,
+      "repo_file": "papers/2606.27576v1/historical-reading/b52650dda004b943174b1c970df8653dd8ebc8ef375b5cda7e40ad74d204bd50.png"
+    },
+    {
+      "index": 24,
+      "kind": "paper",
+      "caption": "DeLux论文原图S18，PDF第36页",
+      "source_url": "https://arxiv.org/pdf/2606.27576v1#page=36",
+      "sha256": "247d5cfc503f809a99ad5894fb1a5029b69020c75c307d131753594e5d84b857",
+      "bytes": 1600133,
+      "repo_file": "papers/2606.27576v1/historical-reading/247d5cfc503f809a99ad5894fb1a5029b69020c75c307d131753594e5d84b857.png"
+    }
+  ]
+}

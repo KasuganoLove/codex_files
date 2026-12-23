@@ -1,0 +1,269 @@
+{
+  "work": "IR-Flow: Bridging Discriminative and Generative Image Restoration via Rectified Flow",
+  "authors": [
+    "Zihao Fan",
+    "Xin Lu",
+    "Jie Xiao",
+    "Dong Li",
+    "Jie Huang",
+    "Xueyang Fu"
+  ],
+  "fixed_version": "2604.19680v1",
+  "source_pdf": "https://arxiv.org/pdf/2604.19680v1",
+  "source_license": "CC BY 4.0 per fixed version official HTML",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "assets": [
+    {
+      "index": 0,
+      "kind": "paper",
+      "caption": "原Figure1｜三种复原范式，PDF p1",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=1",
+      "sha256": "0cd0880f14ae5151894ef74e4aabd6435a5d6d04fb4a0f2a523f0244b38131a8",
+      "bytes": 232118,
+      "repo_file": "papers/2604.19680v1/historical-reading/0cd0880f14ae5151894ef74e4aabd6435a5d6d04fb4a0f2a523f0244b38131a8.png"
+    },
+    {
+      "index": 1,
+      "kind": "paper",
+      "caption": "原Figure2｜总体训练框架，PDF p2",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=2",
+      "sha256": "5f3230f1bc8ef940c10a2fded2692ea4630c4f5b55dacce009aa24108c033234",
+      "bytes": 190220,
+      "repo_file": "papers/2604.19680v1/historical-reading/5f3230f1bc8ef940c10a2fded2692ea4630c4f5b55dacce009aa24108c033234.png"
+    },
+    {
+      "index": 2,
+      "kind": "equation",
+      "caption": "$X_t=(1-t)X_0+tX_1,\\quad R=X_1-X_0,\\quad v^*(x,t)=\\mathbb{E}[R\\mid X_t=x,t]$",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1",
+      "sha256": "a8158aefe5e86b2cc429f1f8414f8c8f1f935b68cc74bbf2e1f90bf45459b352",
+      "bytes": 9566,
+      "repo_file": "papers/2604.19680v1/historical-reading/a8158aefe5e86b2cc429f1f8414f8c8f1f935b68cc74bbf2e1f90bf45459b352.svg"
+    },
+    {
+      "index": 3,
+      "kind": "equation",
+      "caption": "$r^*(x,t)=\\mathbb{E}[X_t-X_0\\mid X_t=x,t]=t\\,v^*(x,t)$",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1",
+      "sha256": "7aecb70d6f8599264bc85eb4f0bcc5f38d75d7a6a491c37ff6e646234846a9ea",
+      "bytes": 8062,
+      "repo_file": "papers/2604.19680v1/historical-reading/7aecb70d6f8599264bc85eb4f0bcc5f38d75d7a6a491c37ff6e646234846a9ea.svg"
+    },
+    {
+      "index": 4,
+      "kind": "teaching",
+      "caption": "教学示意：teaching-path",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1",
+      "sha256": "7b3900be632696e8898cc86b0e8b872cf297224f1bf722c06134a7e040e36a5e",
+      "bytes": 1070,
+      "repo_file": "papers/2604.19680v1/historical-reading/7b3900be632696e8898cc86b0e8b872cf297224f1bf722c06134a7e040e36a5e.svg"
+    },
+    {
+      "index": 5,
+      "kind": "equation",
+      "caption": "$x_{i-1}=x_i-\\frac{\\Delta t}{t_i}r_\\theta(x_i,t_i)=x_i-\\frac{1}{i}r_\\theta(x_i,i/N)$",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1",
+      "sha256": "380fecc2cdcbb1b436fc74fa18ef31a28d769867412a3239f70932599f56a1c9",
+      "bytes": 8381,
+      "repo_file": "papers/2604.19680v1/historical-reading/380fecc2cdcbb1b436fc74fa18ef31a28d769867412a3239f70932599f56a1c9.svg"
+    },
+    {
+      "index": 6,
+      "kind": "equation",
+      "caption": "$\\int_0^1\\mathbb{E}\\|tR\\|^2\\,dt=\\frac{1}{3}\\mathbb{E}\\|R\\|^2,\\quad v_{\\mathrm{effective}}=r/t$",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1",
+      "sha256": "2e15af4aabd36d5676ac59dd94bcd435ad4025185050051d2ab1c2afe48599a2",
+      "bytes": 11769,
+      "repo_file": "papers/2604.19680v1/historical-reading/2e15af4aabd36d5676ac59dd94bcd435ad4025185050051d2ab1c2afe48599a2.svg"
+    },
+    {
+      "index": 7,
+      "kind": "paper",
+      "caption": "原Figure3｜速度与CVF示意，PDF p3；1/3解释需校准",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=3",
+      "sha256": "ff58bb22e4374c52de04219f373b219d855ec5b5b7546eccc80dee31d72d36d5",
+      "bytes": 136955,
+      "repo_file": "papers/2604.19680v1/historical-reading/ff58bb22e4374c52de04219f373b219d855ec5b5b7546eccc80dee31d72d36d5.png"
+    },
+    {
+      "index": 8,
+      "kind": "equation",
+      "caption": "$L_{\\mathrm{MCT}}=\\mathbb{E}\\|\\mathrm{Solver}(r_\\theta,X_1)-X_0\\|^2,\\quad L=L_S+0.3L_{\\mathrm{MCT}}$",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1",
+      "sha256": "dd8ae2b440c83f7c986e23b0a1243606e40197211f9ce3f37182ee224e9c3fc5",
+      "bytes": 13330,
+      "repo_file": "papers/2604.19680v1/historical-reading/dd8ae2b440c83f7c986e23b0a1243606e40197211f9ce3f37182ee224e9c3fc5.svg"
+    },
+    {
+      "index": 9,
+      "kind": "teaching",
+      "caption": "教学示意：teaching-gradient",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1",
+      "sha256": "b385e69176edea8ad368a3740f9c780b4aae745c38328d04d52cf463e770a701",
+      "bytes": 958,
+      "repo_file": "papers/2604.19680v1/historical-reading/b385e69176edea8ad368a3740f9c780b4aae745c38328d04d52cf463e770a701.svg"
+    },
+    {
+      "index": 10,
+      "kind": "paper",
+      "caption": "原Figure4｜三任务定性比较，PDF p5",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=5",
+      "sha256": "c69c28ae686f0aea4f7db2749253849fa6efdf17c70018098a8b99b9dfd0cee6",
+      "bytes": 1855185,
+      "repo_file": "papers/2604.19680v1/historical-reading/c69c28ae686f0aea4f7db2749253849fa6efdf17c70018098a8b99b9dfd0cee6.png"
+    },
+    {
+      "index": 11,
+      "kind": "paper",
+      "caption": "原Figure7｜额外复原任务，PDF p8",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=8",
+      "sha256": "dd11932b6ba750a393c52e16c650f442172b13db0dd58bdad44f3fdf64663bdb",
+      "bytes": 2030269,
+      "repo_file": "papers/2604.19680v1/historical-reading/dd11932b6ba750a393c52e16c650f442172b13db0dd58bdad44f3fdf64663bdb.png"
+    },
+    {
+      "index": 12,
+      "kind": "paper",
+      "caption": "原Figure6｜训练曲线，PDF p7",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=7",
+      "sha256": "344cb982586ba57305f81a33d240875e205a26a0c77be18fdc779bf55f10bb13",
+      "bytes": 84699,
+      "repo_file": "papers/2604.19680v1/historical-reading/344cb982586ba57305f81a33d240875e205a26a0c77be18fdc779bf55f10bb13.png"
+    },
+    {
+      "index": 13,
+      "kind": "paper",
+      "caption": "原Figure8｜OOD去雨，PDF p9",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=9",
+      "sha256": "a59dd18d64d01538b95acefbdc1184faacca8b3842f8fcd9cfe44b3023ea96ec",
+      "bytes": 425642,
+      "repo_file": "papers/2604.19680v1/historical-reading/a59dd18d64d01538b95acefbdc1184faacca8b3842f8fcd9cfe44b3023ea96ec.png"
+    },
+    {
+      "index": 14,
+      "kind": "paper",
+      "caption": "原Figure9｜步数的感知–失真取舍，PDF p17",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=17",
+      "sha256": "a102ba207d5fc1a166eed9d61dfaed3111f976fd4e6fdb1e0da83c9333c57a5c",
+      "bytes": 111837,
+      "repo_file": "papers/2604.19680v1/historical-reading/a102ba207d5fc1a166eed9d61dfaed3111f976fd4e6fdb1e0da83c9333c57a5c.png"
+    },
+    {
+      "index": 15,
+      "kind": "paper",
+      "caption": "原Figure10｜1至50步定性结果，PDF p18",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=18",
+      "sha256": "ce03d20d9384d4032ae3a3aefeeb7f86244d24829f46b2f4b099a9938d7d7e8b",
+      "bytes": 2062923,
+      "repo_file": "papers/2604.19680v1/historical-reading/ce03d20d9384d4032ae3a3aefeeb7f86244d24829f46b2f4b099a9938d7d7e8b.png"
+    },
+    {
+      "index": 16,
+      "kind": "paper",
+      "caption": "原Figure5｜CIFAR10 50步示例，PDF p7",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=7",
+      "sha256": "fb593d5b1a2073209b5b9e8e3090a61a2b4085d89200683af98393a97e80fa37",
+      "bytes": 240219,
+      "repo_file": "papers/2604.19680v1/historical-reading/fb593d5b1a2073209b5b9e8e3090a61a2b4085d89200683af98393a97e80fa37.png"
+    },
+    {
+      "index": 17,
+      "kind": "paper",
+      "caption": "原Figure15｜CIFAR10多步视觉对比，PDF p21",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=21",
+      "sha256": "490fa8b576f3205c5f68eae81ff1784047ce973b54784596e6c46c86132e4cdb",
+      "bytes": 1377166,
+      "repo_file": "papers/2604.19680v1/historical-reading/490fa8b576f3205c5f68eae81ff1784047ce973b54784596e6c46c86132e4cdb.png"
+    },
+    {
+      "index": 18,
+      "kind": "paper",
+      "caption": "原表1–3｜PDF p6",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=6",
+      "sha256": "b8887119c85c285e9b31897230fc71961e98e65477f43cb424043f8df04ccca4",
+      "bytes": 368976,
+      "repo_file": "papers/2604.19680v1/historical-reading/b8887119c85c285e9b31897230fc71961e98e65477f43cb424043f8df04ccca4.png"
+    },
+    {
+      "index": 19,
+      "kind": "paper",
+      "caption": "原表4–8及对应上下文｜PDF p7",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=7",
+      "sha256": "43982391cafb3bfe6425d2c9a679200cf694cf0b79011bc545fbb1de78f12bd6",
+      "bytes": 633848,
+      "repo_file": "papers/2604.19680v1/historical-reading/43982391cafb3bfe6425d2c9a679200cf694cf0b79011bc545fbb1de78f12bd6.png"
+    },
+    {
+      "index": 20,
+      "kind": "paper",
+      "caption": "原表9–11及对应上下文｜PDF p9",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=9",
+      "sha256": "93f4e03695d6011534de22b368535748802b18a2cc79ba64c1ec552cb42570b1",
+      "bytes": 702336,
+      "repo_file": "papers/2604.19680v1/historical-reading/93f4e03695d6011534de22b368535748802b18a2cc79ba64c1ec552cb42570b1.png"
+    },
+    {
+      "index": 21,
+      "kind": "paper",
+      "caption": "原附录§6–10／Eq13–21｜PDF p14",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=14",
+      "sha256": "4c165e7bcdeadeb77e475a019144b62afe9ef177b57e073504f91e1f183759de",
+      "bytes": 377564,
+      "repo_file": "papers/2604.19680v1/historical-reading/4c165e7bcdeadeb77e475a019144b62afe9ef177b57e073504f91e1f183759de.png"
+    },
+    {
+      "index": 22,
+      "kind": "paper",
+      "caption": "原表12–13、算法1–2、§11–12｜PDF p15",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=15",
+      "sha256": "5ad066de2383b686833056be972132da0e392524c328dcd8141bf6fee6dccc72",
+      "bytes": 366954,
+      "repo_file": "papers/2604.19680v1/historical-reading/5ad066de2383b686833056be972132da0e392524c328dcd8141bf6fee6dccc72.png"
+    },
+    {
+      "index": 23,
+      "kind": "paper",
+      "caption": "原表14–16及局限｜PDF p16",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=16",
+      "sha256": "23bc92d9c7791399f37bb12c191e15fedf8cf67701d6d95b4ab3aecf7ce3c168",
+      "bytes": 292462,
+      "repo_file": "papers/2604.19680v1/historical-reading/23bc92d9c7791399f37bb12c191e15fedf8cf67701d6d95b4ab3aecf7ce3c168.png"
+    },
+    {
+      "index": 24,
+      "kind": "paper",
+      "caption": "原Figure11｜GoPro定性比较，PDF p19",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=19",
+      "sha256": "1ad2cc5c332bee15dcb088dd59d7522f0b76a6bd8a03648ad486449bd03999a5",
+      "bytes": 708881,
+      "repo_file": "papers/2604.19680v1/historical-reading/1ad2cc5c332bee15dcb088dd59d7522f0b76a6bd8a03648ad486449bd03999a5.png"
+    },
+    {
+      "index": 25,
+      "kind": "paper",
+      "caption": "原Figure12｜额外去雨结果，PDF p19",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=19",
+      "sha256": "04edb385af0be64b06f3715bfc1ee3c187b76ae8e82c96aa177cd289415e56c7",
+      "bytes": 1230125,
+      "repo_file": "papers/2604.19680v1/historical-reading/04edb385af0be64b06f3715bfc1ee3c187b76ae8e82c96aa177cd289415e56c7.png"
+    },
+    {
+      "index": 26,
+      "kind": "paper",
+      "caption": "原Figure13｜额外去噪结果，PDF p20",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=20",
+      "sha256": "499160f343a188d3ab1f0412b7c81393323213a5a5888b22147ecbc6fc0761ee",
+      "bytes": 830765,
+      "repo_file": "papers/2604.19680v1/historical-reading/499160f343a188d3ab1f0412b7c81393323213a5a5888b22147ecbc6fc0761ee.png"
+    },
+    {
+      "index": 27,
+      "kind": "paper",
+      "caption": "原Figure14｜额外雨滴结果，PDF p20",
+      "source_url": "https://arxiv.org/pdf/2604.19680v1#page=20",
+      "sha256": "ff3647c73b06bd1dd32347f0e25d96ee92c13b3a81a291600d45fb59c88125e1",
+      "bytes": 702296,
+      "repo_file": "papers/2604.19680v1/historical-reading/ff3647c73b06bd1dd32347f0e25d96ee92c13b3a81a291600d45fb59c88125e1.png"
+    }
+  ]
+}
