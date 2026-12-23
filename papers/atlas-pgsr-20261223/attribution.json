@@ -1,0 +1,382 @@
+{
+  "paper": "When Latents Forget Pixels: Restoring Fidelity in Diffusion Transformer Super-Resolution",
+  "authors": [
+    "Yu Shi",
+    "Yuyao Zhang",
+    "Yu-wing Tai"
+  ],
+  "source": "https://arxiv.org/pdf/2608.09133v1",
+  "notice": "Figures marked teaching are original explanatory illustrations of the public paper, not experimental outputs. Formula panels render the paper or explicitly labelled mathematical examples. Original paper figures are linked directly from arXiv, not copied here.",
+  "assets": [
+    {
+      "id": "eq-1",
+      "kind": "formula",
+      "alt": "z_{lr}=E_{\\mathrm{vae}}(x_{lr}^{\\uparrow}),\\quad z_{hr}=E_{\\mathrm{vae}}(x_{hr}).",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-1.png",
+      "sha256": "124bf85f8b62ef35e9452457d8bfbe08f25e0ecf1b8cd288d4a97a031ef4ba0a",
+      "bytes": 11109,
+      "width": 571,
+      "height": 47
+    },
+    {
+      "id": "diagram-routes",
+      "kind": "teaching",
+      "alt": "教学示意：LR 在条件侧和解码侧两次接回；默认全噪声起点仍有 LR 两条路径",
+      "repo_file": "papers/atlas-pgsr-20261223/diagram-routes.png",
+      "sha256": "d7b676b7dcffb5d49077db81f46fc48a9f392d1af5144f4f83e8fe98e936362c",
+      "bytes": 183197,
+      "width": 2077,
+      "height": 957
+    },
+    {
+      "id": "eq-4",
+      "kind": "formula",
+      "alt": "\\bigl(\\bar{p}_{lr},\\mathcal{S}_{lr}\\bigr)=P(x_{lr}^{\\uparrow}),\\qquad\\mathcal{S}_{lr}=\\{s_{1},s_{2},s_{3}\\}.",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-4.png",
+      "sha256": "e148dfca66d15f118efae7464060f557a6a285a3ecaba44232364fb44e432002",
+      "bytes": 13605,
+      "width": 696,
+      "height": 47
+    },
+    {
+      "id": "eq-fusion",
+      "kind": "formula",
+      "alt": "\\tilde z_{lr}=z_{lr}+\\lambda\\,\\mathrm{sigmoid}(g)\\,W_p(\\bar p_{lr})",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-fusion.png",
+      "sha256": "6836bb3292ffcd0657b15f95cfc258c7e02303066df5c798e4a438b6d4cdd029",
+      "bytes": 12535,
+      "width": 538,
+      "height": 44
+    },
+    {
+      "id": "eq-5",
+      "kind": "formula",
+      "alt": "\\Delta_{t}=C_{\\phi}(\\mathrm{Pack}(z_{t}),\\mathrm{Pack}(\\tilde{z}_{lr}),t),\\qquad\\hat{v}=F_{\\psi,\\omega}(\\mathrm{Pack}(z_{t}),t;\\Delta_{t}),",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-5.png",
+      "sha256": "2ae4f491658a2545ab0e3e6879b6d21d25754a9f76f701c42b49ea0131eac828",
+      "bytes": 21475,
+      "width": 1047,
+      "height": 49
+    },
+    {
+      "id": "diagram-scales",
+      "kind": "teaching",
+      "alt": "教学示意：DFM 的三个尺度映射与零初始化；512 输出网格只用于解释空间尺寸",
+      "repo_file": "papers/atlas-pgsr-20261223/diagram-scales.png",
+      "sha256": "bb3735db72f4e11174b2946ada0b88a224ece46313296cff6d4f4a31a1ffb08a",
+      "bytes": 121369,
+      "width": 1917,
+      "height": 797
+    },
+    {
+      "id": "eq-6",
+      "kind": "formula",
+      "alt": "\\tilde{f}_{d}^{\\ell}=f_{d}^{\\ell}+Z_{\\ell}(\\mathrm{SiLU}(A_{\\ell}(s_{\\ell}))),\\qquad\\ell\\in\\{0,1,2\\},",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-6.png",
+      "sha256": "1a7d697ec380e5b75def669df994b7f5bbb0b222d6055c135abfac04edc69c0c",
+      "bytes": 16046,
+      "width": 769,
+      "height": 51
+    },
+    {
+      "id": "eq-decode",
+      "kind": "formula",
+      "alt": "\\hat x_{hr}=D_{\\mathrm{vae}}^{\\mathrm{pg}}(\\hat z_0;\\mathcal{S}_{lr})",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-decode.png",
+      "sha256": "bea437fca5f487f67fdd76e7372706bb5511bcce73e54d1d32d6cdb6a8dc08bb",
+      "bytes": 9251,
+      "width": 311,
+      "height": 47
+    },
+    {
+      "id": "eq-2",
+      "kind": "formula",
+      "alt": "z_{t}=\\sigma_{t}\\epsilon+(1-\\sigma_{t})z_{hr},\\quad v^{\\star}=\\epsilon-z_{hr}.",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-2.png",
+      "sha256": "d8581f764a2d0b048391372194b562751574d6787f1b72d443cec0d229b30eae",
+      "bytes": 9303,
+      "width": 644,
+      "height": 36
+    },
+    {
+      "id": "diagram-time",
+      "kind": "teaching",
+      "alt": "教学示意：σ 从干净 0 向噪声 1，采样方向相反；数值是假设例子",
+      "repo_file": "papers/atlas-pgsr-20261223/diagram-time.png",
+      "sha256": "b55a6d5b4d136059c90cdd5ca416cd3a72d3d0f769c9ee181863ab5f20430bf2",
+      "bytes": 72370,
+      "width": 1917,
+      "height": 669
+    },
+    {
+      "id": "eq-3",
+      "kind": "formula",
+      "alt": "\\hat{z}_{0}=z_{t}-\\sigma_{t}\\hat{v},\\quad\\mathcal{L}_{\\mathrm{fm}}=\\|\\hat{v}-v^{\\star}\\|_{2}^{2}.",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-3.png",
+      "sha256": "47efd0c7602de3c3b4d6ce1f1698dabed0ae1c4b086eb1f0b9b97f676ac501c7",
+      "bytes": 9149,
+      "width": 571,
+      "height": 47
+    },
+    {
+      "id": "eq-clean-derive",
+      "kind": "formula",
+      "alt": "z_t-\\sigma_t v^*=\\sigma_t\\epsilon+(1-\\sigma_t)z_{hr}-\\sigma_t(\\epsilon-z_{hr})=z_{hr}",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-clean-derive.png",
+      "sha256": "94c1f7cd1587c79cda80914406a88bb3fdf666ccb2a36f6533e3fcd3d4eb513c",
+      "bytes": 13358,
+      "width": 816,
+      "height": 42
+    },
+    {
+      "id": "eq-error",
+      "kind": "formula",
+      "alt": "\\hat z_0-z_{hr}=-\\sigma_t(\\hat v-v^*)",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-error.png",
+      "sha256": "ea084401d95cf4539bdf2b8a4aede0899d9cf30ceb61d384b358473bafad0b75",
+      "bytes": 6878,
+      "width": 396,
+      "height": 42
+    },
+    {
+      "id": "eq-example",
+      "kind": "formula",
+      "alt": "z_{hr}=2,\\quad\\epsilon=-1,\\quad\\sigma=.2:\\quad z_t=1.4,\\quad v^*=-3,\\quad\\hat z_0=1.4-.2(-2.5)=1.9",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-example.png",
+      "sha256": "c10c061b4590057b6532d6f285c4336af561c107ddf381358685f5b6135fb28c",
+      "bytes": 15455,
+      "width": 1396,
+      "height": 42
+    },
+    {
+      "id": "eq-8",
+      "kind": "formula",
+      "alt": "\\mathcal{L}=\\mathcal{L}_{\\mathrm{fm}}+\\lambda_{\\mathrm{perc}}\\mathcal{L}_{\\mathrm{perc}}+\\lambda_{\\mathrm{pg}}\\mathcal{L}_{\\mathrm{pg}},",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-8.png",
+      "sha256": "b00c042dc705afc02fd2151ee1aea69372ba84ad9e7635edb5691708b77429e9",
+      "bytes": 10506,
+      "width": 533,
+      "height": 42
+    },
+    {
+      "id": "eq-9",
+      "kind": "formula",
+      "alt": "\\mathcal{L}_{\\mathrm{perc}}=m_{\\mathrm{perc}}\\,\\mathcal{L}_{\\mathrm{LPIPS}}(\\hat{x}_{hr},x_{hr}),\\quad\\mathcal{L}_{\\mathrm{pg}}=\\frac{1}{\\sum_{i}m_{i}}\\sum_{i}m_{i}\\|\\hat{x}_{hr}^{(i)}-x_{hr}^{(i)}\\|_{1}.",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-9.png",
+      "sha256": "640f355d869fb3fad791f881c0a639f66c4766f8261a570618308d354abac856",
+      "bytes": 23801,
+      "width": 1016,
+      "height": 89
+    },
+    {
+      "id": "eq-mask",
+      "kind": "formula",
+      "alt": "m_i=\\mathbf{1}[\\sigma_i\\leq\\tau]",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-mask.png",
+      "sha256": "8ffcad6604ed86485e04c4c0c32550c35854de0344366f32f0251ab65b18a533",
+      "bytes": 4038,
+      "width": 249,
+      "height": 36
+    },
+    {
+      "id": "eq-gradient",
+      "kind": "formula",
+      "alt": "\\frac{\\partial \\mathcal{L}}{\\partial \\hat z_0}=\\left(\\frac{\\partial D^{\\mathrm{pg}}}{\\partial\\hat z_0}\\right)^{\\!T}\\frac{\\partial\\mathcal{L}}{\\partial\\hat x};\\qquad\\frac{\\partial\\hat z_0}{\\partial\\hat v}=-\\sigma_t I",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-gradient.png",
+      "sha256": "6822a107edf2637f455f2df248933a255dfb558285b1b8e68b33b5b045514502",
+      "bytes": 14381,
+      "width": 511,
+      "height": 71
+    },
+    {
+      "id": "diagram-stages",
+      "kind": "teaching",
+      "alt": "教学示意：论文两阶段与推理；显式保留当前代码与论文阶段叙述的差异",
+      "repo_file": "papers/atlas-pgsr-20261223/diagram-stages.png",
+      "sha256": "d139adcb6645afc079b25b32e97661c458c4a32dd7821a74c4074b25f832ae1f",
+      "bytes": 131496,
+      "width": 1917,
+      "height": 765
+    },
+    {
+      "id": "eq-init",
+      "kind": "formula",
+      "alt": "z_{t_0}=\\sigma_{t_0}\\epsilon+(1-\\sigma_{t_0})z_{lr};\\qquad \\sigma_{t_0}=1\\ \\Rightarrow\\ z_{t_0}=\\epsilon",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-init.png",
+      "sha256": "8a705ec8c4094eab79cf86c333d8de67e9e713bc1378e73d9e11caa9f7cd0a3d",
+      "bytes": 11399,
+      "width": 787,
+      "height": 40
+    },
+    {
+      "id": "eq-11",
+      "kind": "formula",
+      "alt": "\\tilde{z}_{lr}=z_{lr}+\\lambda\\,\\sigma(g)\\,W_{p}(\\bar{p}_{lr}),",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-11.png",
+      "sha256": "af660e77931b857fed7043bd10d0b1e96d65d68579262ef4cf91c83b01ada425",
+      "bytes": 9996,
+      "width": 431,
+      "height": 44
+    },
+    {
+      "id": "eq-oracle-expand",
+      "kind": "formula",
+      "alt": "e=(\\lambda\\gamma-1)\\delta+\\lambda\\gamma\\eta,\\quad E\\|e\\|^2=(1-\\lambda\\gamma)^2a+\\lambda^2\\gamma^2\\nu",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-oracle-expand.png",
+      "sha256": "d2e07fa9cb75690ebbbfd59623c3b53019b8c149454e9f6ac44c3150f53145d6",
+      "bytes": 15506,
+      "width": 898,
+      "height": 47
+    },
+    {
+      "id": "eq-13",
+      "kind": "formula",
+      "alt": "\\mathcal{E}(\\gamma)=\\mathbb{E}\\left\\|z_{lr}+\\lambda\\gamma(\\delta+\\eta)-(z_{lr}+\\delta)\\right\\|_{2}^{2}=(1-\\lambda\\gamma)^{2}\\|\\delta\\|_{2}^{2}+\\lambda^{2}\\gamma^{2}\\nu.",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-13.png",
+      "sha256": "527c75ad6073f3ba8489d7a13f2f8bae1a379d2b4f0ad29d23f454f116bef2fa",
+      "bytes": 20992,
+      "width": 1098,
+      "height": 47
+    },
+    {
+      "id": "eq-oracle-derivative",
+      "kind": "formula",
+      "alt": "\\frac{d\\mathcal{E}}{d\\gamma}=-2\\lambda a+2\\lambda^2\\gamma(a+\\nu)=0",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-oracle-derivative.png",
+      "sha256": "0530a8ca2f5e5da66642f7c8f04a1ce92e81fe4fc515a3091e43d0b1e7524d0e",
+      "bytes": 10957,
+      "width": 511,
+      "height": 60
+    },
+    {
+      "id": "eq-12",
+      "kind": "formula",
+      "alt": "\\gamma^{\\star}=\\mathrm{clip}_{[0,1]}\\left(\\frac{\\|\\delta\\|_{2}^{2}}{\\lambda(\\|\\delta\\|_{2}^{2}+\\nu)}\\right),",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-12.png",
+      "sha256": "8d9de17c0d42c331db7eb44ccd4261b473ebf7c29249b9c3b327537cb401ee3b",
+      "bytes": 11273,
+      "width": 431,
+      "height": 78
+    },
+    {
+      "id": "eq-oracle-example",
+      "kind": "formula",
+      "alt": "a=1,\\ \\nu=3,\\ \\lambda=1:\\quad\\gamma^*=.25,\\quad\\mathcal{E}(.25)=.75<\\mathcal{E}(1)=3",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-oracle-example.png",
+      "sha256": "6281207b9326f3dfbb449de5982c2b7a0770813a2953c0b244e0544fcc4d2872",
+      "bytes": 14443,
+      "width": 1049,
+      "height": 44
+    },
+    {
+      "id": "eq-14",
+      "kind": "formula",
+      "alt": "q=B_{3}x_{lr}^{\\uparrow},\\qquad\\hat{r}_{\\ell}^{\\mathrm{flat}}=U_{\\ell}A_{\\ell}q,",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-14.png",
+      "sha256": "38cfcdcd9922b8663f53e22672add63a28102836fb94cfeb3fe89aff4b0e0c37",
+      "bytes": 9935,
+      "width": 493,
+      "height": 47
+    },
+    {
+      "id": "eq-15",
+      "kind": "formula",
+      "alt": "\\mathcal{E}_{\\mathrm{flat}}=\\min_{\\{A_{\\ell}\\}}\\sum_{\\ell}\\mathbb{E}\\left[\\left\\|r_{\\ell}-U_{\\ell}A_{\\ell}B_{3}x_{lr}^{\\uparrow}\\right\\|_{2}^{2}\\right].",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-15.png",
+      "sha256": "e0237d3b9c3709a34dd4d220919b4779b867d9ece43f741746ee9a5ab752b4bc",
+      "bytes": 14972,
+      "width": 604,
+      "height": 78
+    },
+    {
+      "id": "eq-16",
+      "kind": "formula",
+      "alt": "s_{\\ell}=B_{\\ell}x_{lr}^{\\uparrow},\\qquad\\hat{r}_{\\ell}^{\\mathrm{multi}}=A_{\\ell}s_{\\ell},",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-16.png",
+      "sha256": "24f51b59e18302c473e8b7c50820c9462b6d929b44eac187a55fb4f274649021",
+      "bytes": 9465,
+      "width": 487,
+      "height": 47
+    },
+    {
+      "id": "eq-17",
+      "kind": "formula",
+      "alt": "\\mathcal{E}_{\\mathrm{multi}}=\\min_{\\{A_{\\ell},B_{\\ell}\\}}\\sum_{\\ell}\\mathbb{E}\\left[\\left\\|r_{\\ell}-A_{\\ell}B_{\\ell}x_{lr}^{\\uparrow}\\right\\|_{2}^{2}\\right].",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-17.png",
+      "sha256": "67a35c29ea6d6d6db130e7af3e01b7e781788c36ed9571e7cf265f05ce53e4a9",
+      "bytes": 14819,
+      "width": 618,
+      "height": 78
+    },
+    {
+      "id": "eq-18",
+      "kind": "formula",
+      "alt": "\\mathcal{E}_{\\mathrm{multi}}\\leq\\mathcal{E}_{\\mathrm{flat}}.",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-18.png",
+      "sha256": "656ce39d634feb41b90e8b494f91ccb3b1ce68bef3fe9fbcc78fb2aa44c62e36",
+      "bytes": 4611,
+      "width": 222,
+      "height": 33
+    },
+    {
+      "id": "eq-19",
+      "kind": "formula",
+      "alt": "\\tilde{f}_{d}^{\\ell}=f_{d}^{\\ell}+Z_{\\ell}\\!\\left(\\mathrm{SiLU}(A_{\\ell}(s_{\\ell}))\\right),",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-19.png",
+      "sha256": "b1f509422be095f6f78b00734bd0bf4788884daf76e6b4ccdd683d13405f340b",
+      "bytes": 11457,
+      "width": 449,
+      "height": 51
+    },
+    {
+      "id": "eq-21",
+      "kind": "formula",
+      "alt": "Z_{\\ell}\\!\\left(\\mathrm{SiLU}(A_{\\ell}(s_{\\ell}))\\right)=0",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-21.png",
+      "sha256": "dea76dfc88ee234998fd8e6ba3751767784fa93268b13e59c9f648ae7e4afe95",
+      "bytes": 8732,
+      "width": 344,
+      "height": 36
+    },
+    {
+      "id": "eq-22",
+      "kind": "formula",
+      "alt": "\\tilde{f}_{d}^{\\ell}=f_{d}^{\\ell}+0=f_{d}^{\\ell}.",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-22.png",
+      "sha256": "d6d400f4167adb3228c3c6abe264c8dd6a455db0d70fc2d0e1aada70557355e9",
+      "bytes": 6201,
+      "width": 278,
+      "height": 51
+    },
+    {
+      "id": "eq-20",
+      "kind": "formula",
+      "alt": "\\tilde{f}_{d}^{\\ell}=f_{d}^{\\ell}\\quad\\mbox{for every decoder stage }\\ell.",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-20.png",
+      "sha256": "b38b606d157a631f21cdb60baa91e187b91c4502d2b363d9e5adf53c0a7a3568",
+      "bytes": 14915,
+      "width": 649,
+      "height": 51
+    },
+    {
+      "id": "eq-10",
+      "kind": "formula",
+      "alt": "\\mathcal{L}_{\\mathrm{ext}}=\\mathcal{L}_{\\mathrm{fm}}+\\lambda_{\\mathrm{perc}}\\mathcal{L}_{\\mathrm{perc}}+\\lambda_{\\mathrm{pg}}\\mathcal{L}_{\\mathrm{pg}}+\\lambda_{\\mathrm{pg\\mbox{-}perc}}\\mathcal{L}_{\\mathrm{pg\\mbox{-}perc}},\\quad\\mathcal{L}_{\\mathrm{pg\\mbox{-}perc}}=m_{\\mathrm{pg}}\\mathcal{L}_{\\mathrm{LPIPS}}(\\hat{x}_{hr}^{\\mathrm{DFM}},x_{hr}).",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-10.png",
+      "sha256": "296820c79e23b91c9f29ead119d77c80e5c393afd3ab48ff02c431b58de71be2",
+      "bytes": 30893,
+      "width": 1500,
+      "height": 49
+    },
+    {
+      "id": "eq-7",
+      "kind": "formula",
+      "alt": "\\mathrm{Attn}(q_{i})=\\sum_{j\\in\\mathcal{N}(i)\\cup\\mathcal{G}}\\alpha_{ij}v_{j},",
+      "repo_file": "papers/atlas-pgsr-20261223/eq-7.png",
+      "sha256": "e7d3173d6fe29da7bd9b5a05deb1e4a24d8bd424dd423b275eab422b6cd78fa1",
+      "bytes": 11240,
+      "width": 418,
+      "height": 84
+    }
+  ]
+}
