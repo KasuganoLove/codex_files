@@ -1,0 +1,148 @@
+{
+  "title": "Posterior Information Dynamics of Diffusion Models for Linear Inverse Problems",
+  "authors": [
+    "Xiangming Meng"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2608.21709v1",
+  "source_version": "arxiv:2608.21709v1",
+  "policy": "作者原图固定arXiv直链，不重新公开上传；仓库仅自绘教学图和公式、来源索引。",
+  "assets": [
+    {
+      "figure_id": "po-fig1-1",
+      "kind": "paper",
+      "caption": "原图1：两个相同测量谱但不同先验方向的高斯模型，右图为测量平均信息曲线。",
+      "source_url": "https://arxiv.org/html/2608.21709v1#S5.F1",
+      "source_sha256": "853753b5818520f1ede8f333921f5f7dc0ef7bbe4c097ec496d16ecf2c57419c",
+      "site_url": "https://arxiv.org/html/2608.21709v1/fig_anisotropic_alignment.svg",
+      "site_sha256": "853753b5818520f1ede8f333921f5f7dc0ef7bbe4c097ec496d16ecf2c57419c"
+    },
+    {
+      "figure_id": "po-fig2-1",
+      "kind": "paper",
+      "caption": "原图2：双类混合模型剩余分辨、静态类别证据及κ的局部形态阈值。",
+      "source_url": "https://arxiv.org/html/2608.21709v1#S7.F2",
+      "source_sha256": "3381cd911d6789a67ecf43e4dcf511b0b89e03dabbdc9abcd5bdfc9d4ca597a1",
+      "site_url": "https://arxiv.org/html/2608.21709v1/fig1_conditional_gmm.svg",
+      "site_sha256": "3381cd911d6789a67ecf43e4dcf511b0b89e03dabbdc9abcd5bdfc9d4ca597a1"
+    },
+    {
+      "figure_id": "po-fig3-1",
+      "kind": "paper",
+      "caption": "原图3：有限MNIST先验中测量后剩余索引预算、类别静态先验。",
+      "source_url": "https://arxiv.org/html/2608.21709v1#S7.F3",
+      "source_sha256": "d27d0551cb1d876d764e5e0ddff903130bb3682a254f141777258ea73838712f",
+      "site_url": "https://arxiv.org/html/2608.21709v1/fig3_mnist_empirical.svg",
+      "site_sha256": "d27d0551cb1d876d764e5e0ddff903130bb3682a254f141777258ea73838712f"
+    },
+    {
+      "figure_id": "po-fig4-1",
+      "kind": "paper",
+      "caption": "原图4：共同精确反向轨迹上的引导比例、索引熵、观测残差与信息账本。",
+      "source_url": "https://arxiv.org/html/2608.21709v1#S7.F4",
+      "source_sha256": "9715de50f53b6e027618e445c8a74686780d8a78a0686ea8f5765515fe4ac545",
+      "site_url": "https://arxiv.org/html/2608.21709v1/fig_unified_trajectories.svg",
+      "site_sha256": "9715de50f53b6e027618e445c8a74686780d8a78a0686ea8f5765515fe4ac545"
+    },
+    {
+      "figure_id": "po-fig5-1",
+      "kind": "paper",
+      "caption": "原图5：条件去噪均值的分散（蓝）与剩余条件方差（红）在归一化尺度上互补。",
+      "source_url": "https://arxiv.org/html/2608.21709v1#S7.F5",
+      "source_sha256": "abf7426b43b76d9e15502c6c4371389d59e2233f1b495484e52f85fb72605209",
+      "site_url": "https://arxiv.org/html/2608.21709v1/fig_exact_proxy_calibration.svg",
+      "site_sha256": "abf7426b43b76d9e15502c6c4371389d59e2233f1b495484e52f85fb72605209"
+    },
+    {
+      "figure_id": "po-fig6-1",
+      "kind": "paper",
+      "caption": "原图6：相同消失比例下，连续与随机mask的AUC比值对比；图轴不是nats。",
+      "source_url": "https://arxiv.org/html/2608.21709v1#S7.F6",
+      "source_sha256": "9d721656163a051f7f8ffc9dc4921f6519aa12c6598cc715e493ec83c5d8351d",
+      "site_url": "https://arxiv.org/html/2608.21709v1/fig_fixed_library_contrasts.svg",
+      "site_sha256": "9d721656163a051f7f8ffc9dc4921f6519aa12c6598cc715e493ec83c5d8351d"
+    },
+    {
+      "figure_id": "po-fig7-1",
+      "kind": "paper",
+      "caption": "原图7：固定理论窗口内联合样本高噪声能量的对数斜率。",
+      "source_url": "https://arxiv.org/html/2608.21709v1#A2.F7",
+      "source_sha256": "d58bd47fd4a3f02a0ab9fa9685117bad487ea7f8af47195b1483da57ec7e86e2",
+      "site_url": "https://arxiv.org/html/2608.21709v1/fig_app_joint_highnoise_scaling.svg",
+      "site_sha256": "d58bd47fd4a3f02a0ab9fa9685117bad487ea7f8af47195b1483da57ec7e86e2"
+    },
+    {
+      "figure_id": "po-fig8-1",
+      "kind": "paper",
+      "caption": "原图8：测量似然宽度改变索引剩余预算和静态类别概率。",
+      "source_url": "https://arxiv.org/html/2608.21709v1#A2.F8",
+      "source_sha256": "303a982529f90f196a743499086340f5331b50c3664547a864f4f35015ae3897",
+      "site_url": "https://arxiv.org/html/2608.21709v1/fig_app_mnist_likelihood_width_sweep.svg",
+      "site_sha256": "303a982529f90f196a743499086340f5331b50c3664547a864f4f35015ae3897"
+    },
+    {
+      "figure_id": "po-fig9-1",
+      "kind": "paper",
+      "caption": "原图9：16种相同测量谱的空间遮罩，黑色是缺失位置。",
+      "source_url": "https://arxiv.org/html/2608.21709v1#A2.F9",
+      "source_sha256": "68068d23d632c6068b08d58d65b9cb58833adffad13d242eaed890e3b1358998",
+      "site_url": "https://arxiv.org/html/2608.21709v1/fig_fixed_spectrum_mask_library.png",
+      "site_sha256": "68068d23d632c6068b08d58d65b9cb58833adffad13d242eaed890e3b1358998"
+    },
+    {
+      "figure_id": "po-eq-score",
+      "kind": "equation",
+      "caption": "条件Tweedie：后验与先验score之差取决于clean条件均值的差。",
+      "source_url": "https://arxiv.org/pdf/2608.21709v1",
+      "source_sha256": "751e823dbe3fbe80af8b49b645851bc6ad626a33c4004db4ae0be6cce4ce6277",
+      "site_sha256": "751e823dbe3fbe80af8b49b645851bc6ad626a33c4004db4ae0be6cce4ce6277"
+    },
+    {
+      "figure_id": "po-eq-kl",
+      "kind": "equation",
+      "caption": "固定r的KL耗散与反向路径KL账本（精确密度、真实末端分布及固定边界条件）。",
+      "source_url": "https://arxiv.org/pdf/2608.21709v1",
+      "source_sha256": "02bb0b40902a42501ab761c221ef4d66995218aaa9ec617d903f36ced76492a4",
+      "site_sha256": "02bb0b40902a42501ab761c221ef4d66995218aaa9ec617d903f36ced76492a4"
+    },
+    {
+      "figure_id": "po-eq-im",
+      "kind": "equation",
+      "caption": "测量平均信息增长率，不能混同固定r的剩余索引熵。",
+      "source_url": "https://arxiv.org/pdf/2608.21709v1",
+      "source_sha256": "7932a98c9636014d3d64d1f95dd50caecbf61f946cb117cab49d141c62314ac7",
+      "site_sha256": "7932a98c9636014d3d64d1f95dd50caecbf61f946cb117cab49d141c62314ac7"
+    },
+    {
+      "figure_id": "po-eq-gauss",
+      "kind": "equation",
+      "caption": "高斯精确引导：分母同时包括当前clean估计的条件方差和测量噪声。",
+      "source_url": "https://arxiv.org/pdf/2608.21709v1",
+      "source_sha256": "90fa0216e292ce92b23781d27f8cdbe636c1f298401b8febf88170bf4252af3a",
+      "site_sha256": "90fa0216e292ce92b23781d27f8cdbe636c1f298401b8febf88170bf4252af3a"
+    },
+    {
+      "figure_id": "po-eq-entropy",
+      "kind": "equation",
+      "caption": "有限支持索引的熵账本，将测量已知的约束与去噪分辨区分。",
+      "source_url": "https://arxiv.org/pdf/2608.21709v1",
+      "source_sha256": "a32be68fe1ac32337a83477623af17ed0c34de74262f50239dc64b66475d9d0f",
+      "site_sha256": "a32be68fe1ac32337a83477623af17ed0c34de74262f50239dc64b66475d9d0f"
+    },
+    {
+      "figure_id": "po-eq-cov",
+      "kind": "equation",
+      "caption": "总协方差：剩余条件不确定性与均值跨状态已分辨部分互补。",
+      "source_url": "https://arxiv.org/pdf/2608.21709v1",
+      "source_sha256": "08a567fda4c77b62b05870ae979a21836a6128d58507dab3d2f111d7fb2ff9f3",
+      "site_sha256": "08a567fda4c77b62b05870ae979a21836a6128d58507dab3d2f111d7fb2ff9f3"
+    },
+    {
+      "figure_id": "po-teaching",
+      "kind": "teaching",
+      "caption": "自绘标量高斯算例：精确引导分母是1，plug-in仅取.25，其他量相同时会夸大四倍。",
+      "source_url": "https://arxiv.org/pdf/2608.21709v1",
+      "source_sha256": "640e8599c8b0c6eaa17f14c27633043586583e947dbccde297f3c280882c3e91",
+      "site_sha256": "640e8599c8b0c6eaa17f14c27633043586583e947dbccde297f3c280882c3e91"
+    }
+  ]
+}

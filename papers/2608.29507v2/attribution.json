@@ -1,0 +1,486 @@
+{
+  "title": "Denoising as Projection: Constrained Optimization with Gradient-Guided Diffusion",
+  "authors": [
+    "Runyu Zhang",
+    "Jiawei Zhang",
+    "Gioele Zardini",
+    "Saurabh Amin",
+    "Asuman Ozdaglar"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2608.29507v2",
+  "source_version": "arxiv:2608.29507v2",
+  "policy": "作者原图固定arXiv直链，不重新公开上传；仓库仅自绘教学图和公式、来源索引。",
+  "assets": [
+    {
+      "figure_id": "pr-fig1-1",
+      "kind": "paper",
+      "caption": "原图1：心形计划、实际rollout和参考线比较。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F1",
+      "source_sha256": "7120d3b478796217ae455d92bbe885f2139b6273d092bc5b4d1c452aca3e6e6b",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/paper_heart_trajectory_comparison.png",
+      "site_sha256": "7120d3b478796217ae455d92bbe885f2139b6273d092bc5b4d1c452aca3e6e6b"
+    },
+    {
+      "figure_id": "pr-fig1-2",
+      "kind": "paper",
+      "caption": "原图1：心形目标与约束误差的逆扩散收敛曲线。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F1",
+      "source_sha256": "05e6c9c75e2316ba92c8914258eccb98dce71ee366f9eecbc0f8be10b09fac69",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/paper_heart_convergence.png",
+      "site_sha256": "05e6c9c75e2316ba92c8914258eccb98dce71ee366f9eecbc0f8be10b09fac69"
+    },
+    {
+      "figure_id": "pr-fig1-3",
+      "kind": "paper",
+      "caption": "原图1：正弦计划、实际rollout和参考线比较。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F1",
+      "source_sha256": "0b3651d5dfe83c9907e446feb4d3ee7fc4847376e9ebd4f3f42a3b8d93ed5710",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/paper_sinusoidal_trajectory_comparison.png",
+      "site_sha256": "0b3651d5dfe83c9907e446feb4d3ee7fc4847376e9ebd4f3f42a3b8d93ed5710"
+    },
+    {
+      "figure_id": "pr-fig1-4",
+      "kind": "paper",
+      "caption": "原图1：正弦目标与约束误差的逆扩散收敛曲线。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F1",
+      "source_sha256": "9feffb4eaa9e82de24ca6478091a1b0ee5c158b8aa059731971a4447266a7993",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/paper_sinusoidal_convergence.png",
+      "site_sha256": "9feffb4eaa9e82de24ca6478091a1b0ee5c158b8aa059731971a4447266a7993"
+    },
+    {
+      "figure_id": "pr-fig1-5",
+      "kind": "paper",
+      "caption": "原图1：复杂曲线计划、实际rollout和参考线比较。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F1",
+      "source_sha256": "a9baa680ff19a43ba09554b47fe4d99dcf9c5cbf68080b6829974a157d3562ae",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/paper_hard_trajectory_comparison.png",
+      "site_sha256": "a9baa680ff19a43ba09554b47fe4d99dcf9c5cbf68080b6829974a157d3562ae"
+    },
+    {
+      "figure_id": "pr-fig1-6",
+      "kind": "paper",
+      "caption": "原图1：复杂曲线目标与约束误差的逆扩散收敛曲线。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F1",
+      "source_sha256": "fdbed04735e1c2ceeceeb58334fba2a84f5ab2460de9cfcf285a9a178bed98ee",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/paper_hard_convergence.png",
+      "site_sha256": "fdbed04735e1c2ceeceeb58334fba2a84f5ab2460de9cfcf285a9a178bed98ee"
+    },
+    {
+      "figure_id": "pr-fig2-1",
+      "kind": "paper",
+      "caption": "原图2：方盒的二维投影路径。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F2",
+      "source_sha256": "d9a2ef183b9b3c9405d9fae83f9ae81ef98f9b6062fbd37c37ce3e27a0748734",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/test_a_guidance_paper_s50_last50.png",
+      "site_sha256": "d9a2ef183b9b3c9405d9fae83f9ae81ef98f9b6062fbd37c37ce3e27a0748734"
+    },
+    {
+      "figure_id": "pr-fig2-2",
+      "kind": "paper",
+      "caption": "原图2：方盒目标和约束违反的均值及标准差。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F2",
+      "source_sha256": "a4f19a0ea96bf6d3dac6950e678d9a1c20a3724d9b2c8227a8de91e4ab4f301d",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/test_a_guidance_paper_s50_last50_convergence.png",
+      "site_sha256": "a4f19a0ea96bf6d3dac6950e678d9a1c20a3724d9b2c8227a8de91e4ab4f301d"
+    },
+    {
+      "figure_id": "pr-fig2-3",
+      "kind": "paper",
+      "caption": "原图2：椭球的二维投影路径。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F2",
+      "source_sha256": "fe21c72ef0df3f9a356dc84f7f8dab7b3c4663656cd82a9257b8943fb045b93d",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/test_b_guidance_paper_s50_last50.png",
+      "site_sha256": "fe21c72ef0df3f9a356dc84f7f8dab7b3c4663656cd82a9257b8943fb045b93d"
+    },
+    {
+      "figure_id": "pr-fig2-4",
+      "kind": "paper",
+      "caption": "原图2：椭球目标和约束违反的均值及标准差。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F2",
+      "source_sha256": "7aa0127418b35b792b75ec7fb2dcad0bf991929a299978ad7d732154e1dc1e4e",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/test_b_guidance_paper_s50_last50_convergence.png",
+      "site_sha256": "7aa0127418b35b792b75ec7fb2dcad0bf991929a299978ad7d732154e1dc1e4e"
+    },
+    {
+      "figure_id": "pr-fig3-1",
+      "kind": "paper",
+      "caption": "原图3图例：黑虚线参考、蓝计划、橙实际执行，黑星起点。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "6b218dd666727cf71eca669f9bcfa21afc146e6dc182d6c612634262644afaa0",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/reference_plan_legend.png",
+      "site_sha256": "6b218dd666727cf71eca669f9bcfa21afc146e6dc182d6c612634262644afaa0"
+    },
+    {
+      "figure_id": "pr-fig3-2",
+      "kind": "paper",
+      "caption": "原图3：圆形参考，PDG展示样例1。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "a4cdf2410610da5ce1f3619d2ae7ec2950e01066731660df83fcd8292076ac23",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_circle_standard_w_cg30_rank01_cand74.png",
+      "site_sha256": "a4cdf2410610da5ce1f3619d2ae7ec2950e01066731660df83fcd8292076ac23"
+    },
+    {
+      "figure_id": "pr-fig3-3",
+      "kind": "paper",
+      "caption": "原图3：圆形参考，PDG展示样例2。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "932ffa9dcc23cc4a02b29f768998321da9a49d39352e7f65a46491611fa400ab",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_circle_standard_w_cg30_rank02_cand53.png",
+      "site_sha256": "932ffa9dcc23cc4a02b29f768998321da9a49d39352e7f65a46491611fa400ab"
+    },
+    {
+      "figure_id": "pr-fig3-4",
+      "kind": "paper",
+      "caption": "原图3：圆形参考，PDG展示样例3。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "eee7eab09898c59caabf9d78ae8cc0ac6fe9a6e292d8b81b1b603491acc0f012",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_circle_standard_w_cg30_rank03_cand51.png",
+      "site_sha256": "eee7eab09898c59caabf9d78ae8cc0ac6fe9a6e292d8b81b1b603491acc0f012"
+    },
+    {
+      "figure_id": "pr-fig3-5",
+      "kind": "paper",
+      "caption": "原图3：圆形参考，PDG展示样例4。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "922f767e257e2ba0d65f3509d1e21705e05f3d467ef105c930a3720a9cda7e82",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_circle_standard_w_cg30_rank04_cand5.png",
+      "site_sha256": "922f767e257e2ba0d65f3509d1e21705e05f3d467ef105c930a3720a9cda7e82"
+    },
+    {
+      "figure_id": "pr-fig3-6",
+      "kind": "paper",
+      "caption": "原图3：圆形参考，DRGD展示样例1。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "7491282a5a790242de6a19d2b25d2038482eb8766749d5bfe10381829119c013",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_circle_drgd_rank01_cand7.png",
+      "site_sha256": "7491282a5a790242de6a19d2b25d2038482eb8766749d5bfe10381829119c013"
+    },
+    {
+      "figure_id": "pr-fig3-7",
+      "kind": "paper",
+      "caption": "原图3：圆形参考，DRGD展示样例2。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "8bb0d515f56823ac79f53544c22fcbc565a71e6fcb2b3a062d7bea3f2ab0c2f4",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_circle_drgd_rank02_cand56.png",
+      "site_sha256": "8bb0d515f56823ac79f53544c22fcbc565a71e6fcb2b3a062d7bea3f2ab0c2f4"
+    },
+    {
+      "figure_id": "pr-fig3-8",
+      "kind": "paper",
+      "caption": "原图3：圆形参考，DRGD展示样例3。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "551091cdcd0e1c7013f4f3e267f18bb4604bdc96ec42eadb8964d3a06fe724f6",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_circle_drgd_rank03_cand88.png",
+      "site_sha256": "551091cdcd0e1c7013f4f3e267f18bb4604bdc96ec42eadb8964d3a06fe724f6"
+    },
+    {
+      "figure_id": "pr-fig3-9",
+      "kind": "paper",
+      "caption": "原图3：圆形参考，DRGD展示样例4。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "74835b928b54c7fac90c96b026b0f1719c83637ffa991003a0d856b5dbdacfa4",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_circle_drgd_rank04_cand37.png",
+      "site_sha256": "74835b928b54c7fac90c96b026b0f1719c83637ffa991003a0d856b5dbdacfa4"
+    },
+    {
+      "figure_id": "pr-fig3-10",
+      "kind": "paper",
+      "caption": "原图3：圆形参考，DCG展示样例1。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "a49cea8ec7c8a978c14f10652fadfb8b4b53d4756bc54f596118818e66749693",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_circle_optimization_scale_30_rank01_cand37.png",
+      "site_sha256": "a49cea8ec7c8a978c14f10652fadfb8b4b53d4756bc54f596118818e66749693"
+    },
+    {
+      "figure_id": "pr-fig3-11",
+      "kind": "paper",
+      "caption": "原图3：圆形参考，DCG展示样例2。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "84578db647747184652f07a1936d7c86c529bde693368cad2e9075549e1261c9",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_circle_optimization_scale_30_rank02_cand69.png",
+      "site_sha256": "84578db647747184652f07a1936d7c86c529bde693368cad2e9075549e1261c9"
+    },
+    {
+      "figure_id": "pr-fig3-12",
+      "kind": "paper",
+      "caption": "原图3：圆形参考，DCG展示样例3。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "f4b0be25f76d2573457270aa879b33cc89a50ebbfe00ec57a96a044547db5c74",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_circle_optimization_scale_30_rank03_cand19.png",
+      "site_sha256": "f4b0be25f76d2573457270aa879b33cc89a50ebbfe00ec57a96a044547db5c74"
+    },
+    {
+      "figure_id": "pr-fig3-13",
+      "kind": "paper",
+      "caption": "原图3：圆形参考，DCG展示样例4。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "ce71d2245a7a4bfef9912737058cbc406e5edd3c7807e91c4089152345c5ec88",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_circle_optimization_scale_30_rank04_cand61.png",
+      "site_sha256": "ce71d2245a7a4bfef9912737058cbc406e5edd3c7807e91c4089152345c5ec88"
+    },
+    {
+      "figure_id": "pr-fig3-14",
+      "kind": "paper",
+      "caption": "原图3：随机参考1，PDG展示样例1。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "2b6e8e76e0aaf8dc33998b41bba8718eefd6708d3e464bd8c7a332a8bc53404e",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_1_standard_w_cg30_rank01_cand15.png",
+      "site_sha256": "2b6e8e76e0aaf8dc33998b41bba8718eefd6708d3e464bd8c7a332a8bc53404e"
+    },
+    {
+      "figure_id": "pr-fig3-15",
+      "kind": "paper",
+      "caption": "原图3：随机参考1，PDG展示样例2。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "e14e7b27f30c58d91453d3b4b8e729f1c703f3a4147e587979594ce22e7fb58d",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_1_standard_w_cg30_rank02_cand70.png",
+      "site_sha256": "e14e7b27f30c58d91453d3b4b8e729f1c703f3a4147e587979594ce22e7fb58d"
+    },
+    {
+      "figure_id": "pr-fig3-16",
+      "kind": "paper",
+      "caption": "原图3：随机参考1，PDG展示样例3。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "20a11f5619956436e4ed43f22e755a20f865df3c6183f695f3ba33e57e652323",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_1_standard_w_cg30_rank03_cand99.png",
+      "site_sha256": "20a11f5619956436e4ed43f22e755a20f865df3c6183f695f3ba33e57e652323"
+    },
+    {
+      "figure_id": "pr-fig3-17",
+      "kind": "paper",
+      "caption": "原图3：随机参考1，PDG展示样例4。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "c07896a6eb55c4341e06781dfcef0605f752a056fa7ca436819bf35d3f86c1b9",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_1_standard_w_cg30_rank04_cand31.png",
+      "site_sha256": "c07896a6eb55c4341e06781dfcef0605f752a056fa7ca436819bf35d3f86c1b9"
+    },
+    {
+      "figure_id": "pr-fig3-18",
+      "kind": "paper",
+      "caption": "原图3：随机参考1，DRGD展示样例1。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "36e8b293eac35ffd00f8e4209d8ece278f4d896ecec75977af88f30e738d48fc",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_1_drgd_rank01_cand8.png",
+      "site_sha256": "36e8b293eac35ffd00f8e4209d8ece278f4d896ecec75977af88f30e738d48fc"
+    },
+    {
+      "figure_id": "pr-fig3-19",
+      "kind": "paper",
+      "caption": "原图3：随机参考1，DRGD展示样例2。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "3965d231e22f955dd011ae13fa328cfcd46152b8057501b7697f6f4548886e48",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_1_drgd_rank02_cand66.png",
+      "site_sha256": "3965d231e22f955dd011ae13fa328cfcd46152b8057501b7697f6f4548886e48"
+    },
+    {
+      "figure_id": "pr-fig3-20",
+      "kind": "paper",
+      "caption": "原图3：随机参考1，DRGD展示样例3。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "22427dbb69c52927180bcde1b1834ef364219a7c74d6d41aee0f548406acdd63",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_1_drgd_rank03_cand38.png",
+      "site_sha256": "22427dbb69c52927180bcde1b1834ef364219a7c74d6d41aee0f548406acdd63"
+    },
+    {
+      "figure_id": "pr-fig3-21",
+      "kind": "paper",
+      "caption": "原图3：随机参考1，DRGD展示样例4。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "44b964535f0586b3ae0b040473ce869f27d0c0864ee2d307b87acc793a1dc57c",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_1_drgd_rank04_cand30.png",
+      "site_sha256": "44b964535f0586b3ae0b040473ce869f27d0c0864ee2d307b87acc793a1dc57c"
+    },
+    {
+      "figure_id": "pr-fig3-22",
+      "kind": "paper",
+      "caption": "原图3：随机参考1，DCG展示样例1。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "1e1b06d90743ec03827805a142833a214bca8696a471533223b231cf3ab10314",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_1_optimization_scale_30_rank01_cand86.png",
+      "site_sha256": "1e1b06d90743ec03827805a142833a214bca8696a471533223b231cf3ab10314"
+    },
+    {
+      "figure_id": "pr-fig3-23",
+      "kind": "paper",
+      "caption": "原图3：随机参考1，DCG展示样例2。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "8d0046d73c2e54684f650343a8d31924c425ed9c8ba89b2d2603beefc8d383a6",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_1_optimization_scale_30_rank02_cand26.png",
+      "site_sha256": "8d0046d73c2e54684f650343a8d31924c425ed9c8ba89b2d2603beefc8d383a6"
+    },
+    {
+      "figure_id": "pr-fig3-24",
+      "kind": "paper",
+      "caption": "原图3：随机参考1，DCG展示样例3。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "b3ec159e0f84bd3c30e335de3a98c53f82a97850c81859b6ebf4783caa43659e",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_1_optimization_scale_30_rank03_cand96.png",
+      "site_sha256": "b3ec159e0f84bd3c30e335de3a98c53f82a97850c81859b6ebf4783caa43659e"
+    },
+    {
+      "figure_id": "pr-fig3-25",
+      "kind": "paper",
+      "caption": "原图3：随机参考1，DCG展示样例4。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "d8a0342b77dd342fe3c8c354c31a9f21634361a6103523c5029f52dcd8870202",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_1_optimization_scale_30_rank04_cand83.png",
+      "site_sha256": "d8a0342b77dd342fe3c8c354c31a9f21634361a6103523c5029f52dcd8870202"
+    },
+    {
+      "figure_id": "pr-fig3-26",
+      "kind": "paper",
+      "caption": "原图3：随机参考2，PDG展示样例1。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "3499d15188ff3ea00d4d9d780093dd9f2aea50136c86f2d1459366c5d8579da3",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_7_standard_w_cg30_rank01_cand94.png",
+      "site_sha256": "3499d15188ff3ea00d4d9d780093dd9f2aea50136c86f2d1459366c5d8579da3"
+    },
+    {
+      "figure_id": "pr-fig3-27",
+      "kind": "paper",
+      "caption": "原图3：随机参考2，PDG展示样例2。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "ec62cba99fba667e098df18e83c0f547ab1ba24d706f2ac2c95a341372343a74",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_7_standard_w_cg30_rank02_cand70.png",
+      "site_sha256": "ec62cba99fba667e098df18e83c0f547ab1ba24d706f2ac2c95a341372343a74"
+    },
+    {
+      "figure_id": "pr-fig3-28",
+      "kind": "paper",
+      "caption": "原图3：随机参考2，PDG展示样例3。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "98ea6bb2f185ae95fd3edfdafb5cf0630c1da68d5193d5a662b91774c73340e2",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_7_standard_w_cg30_rank03_cand58.png",
+      "site_sha256": "98ea6bb2f185ae95fd3edfdafb5cf0630c1da68d5193d5a662b91774c73340e2"
+    },
+    {
+      "figure_id": "pr-fig3-29",
+      "kind": "paper",
+      "caption": "原图3：随机参考2，PDG展示样例4。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "cec57655c9784a27c16fe0c550140d39e2a269cd3298c663f3bddc5c403e0234",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_7_standard_w_cg30_rank04_cand86.png",
+      "site_sha256": "cec57655c9784a27c16fe0c550140d39e2a269cd3298c663f3bddc5c403e0234"
+    },
+    {
+      "figure_id": "pr-fig3-30",
+      "kind": "paper",
+      "caption": "原图3：随机参考2，DRGD展示样例1。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "70f100afd73010a9fd7135d7b13ae96467f146c78076f7cdd2ad9def6030aa4f",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_7_drgd_rank01_cand56.png",
+      "site_sha256": "70f100afd73010a9fd7135d7b13ae96467f146c78076f7cdd2ad9def6030aa4f"
+    },
+    {
+      "figure_id": "pr-fig3-31",
+      "kind": "paper",
+      "caption": "原图3：随机参考2，DRGD展示样例2。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "1ec79740b9c4710449bbde24b25541caf715730034d7e75f27492bfad48d5190",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_7_drgd_rank02_cand17.png",
+      "site_sha256": "1ec79740b9c4710449bbde24b25541caf715730034d7e75f27492bfad48d5190"
+    },
+    {
+      "figure_id": "pr-fig3-32",
+      "kind": "paper",
+      "caption": "原图3：随机参考2，DRGD展示样例3。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "f6f26176b5356ec891dc148c3c5492ecc3fc9fb11f17115f7926ac27133097ae",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_7_drgd_rank03_cand29.png",
+      "site_sha256": "f6f26176b5356ec891dc148c3c5492ecc3fc9fb11f17115f7926ac27133097ae"
+    },
+    {
+      "figure_id": "pr-fig3-33",
+      "kind": "paper",
+      "caption": "原图3：随机参考2，DRGD展示样例4。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "1e150c004968338e0dbf36593bf9c2115a02ddc8ad69c86e77c59e24f6d841c0",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_7_drgd_rank04_cand11.png",
+      "site_sha256": "1e150c004968338e0dbf36593bf9c2115a02ddc8ad69c86e77c59e24f6d841c0"
+    },
+    {
+      "figure_id": "pr-fig3-34",
+      "kind": "paper",
+      "caption": "原图3：随机参考2，DCG展示样例1。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "afcde1c74d772ed411e1051cc2acf00bd91cff031d75ed7efee3a7ea5ef4f939",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_7_optimization_scale_30_rank01_cand10.png",
+      "site_sha256": "afcde1c74d772ed411e1051cc2acf00bd91cff031d75ed7efee3a7ea5ef4f939"
+    },
+    {
+      "figure_id": "pr-fig3-35",
+      "kind": "paper",
+      "caption": "原图3：随机参考2，DCG展示样例2。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "2b0433aee6c2138f90b7f795a407f14d4dd6eabe393961eb1e747d282a96b8f8",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_7_optimization_scale_30_rank02_cand13.png",
+      "site_sha256": "2b0433aee6c2138f90b7f795a407f14d4dd6eabe393961eb1e747d282a96b8f8"
+    },
+    {
+      "figure_id": "pr-fig3-36",
+      "kind": "paper",
+      "caption": "原图3：随机参考2，DCG展示样例3。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "485a899abab20e1d964334b6101b0644bbcd91c8a8d84512639fce646a892771",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_7_optimization_scale_30_rank03_cand85.png",
+      "site_sha256": "485a899abab20e1d964334b6101b0644bbcd91c8a8d84512639fce646a892771"
+    },
+    {
+      "figure_id": "pr-fig3-37",
+      "kind": "paper",
+      "caption": "原图3：随机参考2，DCG展示样例4。",
+      "source_url": "https://arxiv.org/html/2608.29507v2#A2.F3",
+      "source_sha256": "c724e04c30756c383ab8fc58a9be1fa8262d45515eb8b1ad7152b2b10d8c346e",
+      "site_url": "https://arxiv.org/html/2608.29507v2/figures/plan_random_smooth_7_optimization_scale_30_rank04_cand17.png",
+      "site_sha256": "c724e04c30756c383ab8fc58a9be1fa8262d45515eb8b1ad7152b2b10d8c346e"
+    },
+    {
+      "figure_id": "pr-eq-update",
+      "kind": "equation",
+      "caption": "Algorithm1：先移动，再去噪，最后与原xₜ松弛融合。",
+      "source_url": "https://arxiv.org/pdf/2608.29507v2",
+      "source_sha256": "c0255406c16b034b99b16212eb2902eba6387b39ff2f21196adb730450c6abef",
+      "site_sha256": "c0255406c16b034b99b16212eb2902eba6387b39ff2f21196adb730450c6abef"
+    },
+    {
+      "figure_id": "pr-eq-pdg",
+      "kind": "equation",
+      "caption": "式6：PDG把梯度修正放在去噪之后。",
+      "source_url": "https://arxiv.org/pdf/2608.29507v2",
+      "source_sha256": "bb167fa8aa22a5b48ea443841320cb9dbda1e0656e8cb67a756f01529a45ccb8",
+      "site_sha256": "bb167fa8aa22a5b48ea443841320cb9dbda1e0656e8cb67a756f01529a45ccb8"
+    },
+    {
+      "figure_id": "pr-eq-tweedie",
+      "kind": "equation",
+      "caption": "Tweedie恒等式：精确加性高斯去噪是条件均值。",
+      "source_url": "https://arxiv.org/pdf/2608.29507v2",
+      "source_sha256": "76d5899e27521b5f676a5ff9228b1664b2d026f83c6a6746e8a0eeb607ec3d8b",
+      "site_sha256": "76d5899e27521b5f676a5ff9228b1664b2d026f83c6a6746e8a0eeb607ec3d8b"
+    },
+    {
+      "figure_id": "pr-eq-gauss",
+      "kind": "equation",
+      "caption": "线性高斯支撑：法向消除、切向收缩，只有低噪极限趋投影。",
+      "source_url": "https://arxiv.org/pdf/2608.29507v2",
+      "source_sha256": "cf4c40d8b48835735c01528eb41eaec7943ae8cf2081251987d6c04fbab18f9b",
+      "site_sha256": "cf4c40d8b48835735c01528eb41eaec7943ae8cf2081251987d6c04fbab18f9b"
+    },
+    {
+      "figure_id": "pr-eq-stationary",
+      "kind": "equation",
+      "caption": "论文紧凸集非凸目标结论：最佳迭代的一阶平方残差，不是末步全局最优。",
+      "source_url": "https://arxiv.org/pdf/2608.29507v2",
+      "source_sha256": "c81de38f69f97e310eab3ddd677ffd643f0948681a4645c1c02944d64e1d59f3",
+      "site_sha256": "c81de38f69f97e310eab3ddd677ffd643f0948681a4645c1c02944d64e1d59f3"
+    },
+    {
+      "figure_id": "pr-teaching",
+      "kind": "teaching",
+      "caption": "自绘二维教学：在横轴约束下，匹配有效尺度仍能看出先修正与后修正的法向误差差别。",
+      "source_url": "https://arxiv.org/pdf/2608.29507v2",
+      "source_sha256": "c267a85e95496867eb6b438849bdc9dcf51226e7a53018f6dd61cd4aec54b8e0",
+      "site_sha256": "c267a85e95496867eb6b438849bdc9dcf51226e7a53018f6dd61cd4aec54b8e0"
+    }
+  ]
+}
