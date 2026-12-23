@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="318" viewBox="0 0 1120 318"><rect width="1120" height="318" fill="#fcfcfa"/><g font-family="Noto Sans CJK SC, sans-serif">
+<text x="30" y="35" font-size="23" fill="#33434a">测试时去掉真值支路，反复调用同一张速度网络</text>
+<rect x="30" y="75" width="230" height="76" rx="9" fill="#fff2de" stroke="#bd761d" stroke-width="1.5"/>
+<text x="145.0" y="103" text-anchor="middle" font-size="20" fill="#bd761d">初态 z=f(y)+σₛε</text>
+<text x="145.0" y="131" text-anchor="middle" font-size="20" fill="#bd761d">t=0</text>
+<path d="M266 113 L310 113" stroke="#758b89" fill="none" stroke-width="2"/>
+<polygon points="310,113 300.0,118.0 300.0,108.0" fill="#758b89"/>
+<rect x="316" y="75" width="216" height="76" rx="9" fill="#eaf0f5" stroke="#426c83" stroke-width="1.5"/>
+<text x="424.0" y="103" text-anchor="middle" font-size="20" fill="#426c83">vθ(z,t)</text>
+<text x="424.0" y="131" text-anchor="middle" font-size="20" fill="#426c83">预测当前速度</text>
+<path d="M538 113 L579 113" stroke="#758b89" fill="none" stroke-width="2"/>
+<polygon points="579,113 569.0,118.0 569.0,108.0" fill="#758b89"/>
+<rect x="585" y="75" width="271" height="76" rx="9" fill="#eaf6f1" stroke="#278b7e" stroke-width="1.5"/>
+<text x="720.5" y="103" text-anchor="middle" font-size="20" fill="#278b7e">z ← z+Δt·vθ(z,t)</text>
+<text x="720.5" y="131" text-anchor="middle" font-size="20" fill="#278b7e">t ← t+Δt</text>
+<path d="M862 113 L902 113" stroke="#758b89" fill="none" stroke-width="2"/>
+<polygon points="902,113 892.0,118.0 892.0,108.0" fill="#758b89"/>
+<rect x="908" y="75" width="180" height="76" rx="9" fill="#eaf6f1" stroke="#278b7e" stroke-width="1.5"/>
+<text x="998.0" y="103" text-anchor="middle" font-size="20" fill="#278b7e">t 到 1</text>
+<text x="998.0" y="131" text-anchor="middle" font-size="20" fill="#278b7e">输出 z</text>
+<path d="M721 157 L721 216 L424 216 L424 157" fill="none" stroke="#758b89" stroke-width="2"/>
+<path d="M424 179 L424 157" stroke="#758b89" fill="none" stroke-width="2"/>
+<polygon points="424,157 429.0,167.0 419.0,167.0" fill="#758b89"/>
+<text x="459" y="248" font-size="19" fill="#33434a">未到终点就继续；K 次调用共享 θ</text>
+<text x="30" y="291" font-size="19" fill="#33434a">Δt=1/K；没有 x，没有推理期反向传播，也没有每步重新抽取一张真值</text>
+</g></svg>

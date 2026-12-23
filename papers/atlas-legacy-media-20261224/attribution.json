@@ -1,0 +1,2861 @@
+{
+  "scope": "Legacy Atlas explanatory media: historical displayed paper figures and authored teaching diagrams associated with published papers, with source attribution. Images are exact reviewed historical portable-display bytes, not necessarily an identical encoding of the original PDF figure. No full PDF, private notes, code, credentials or private experiments included.",
+  "assets": [
+    {
+      "file": "papers/atlas-legacy-media-20261224/7a1aa3407e06dc0f8a5bebad1ca0b5645d0b3333eef410eb3f0cc70f696a61c7.webp",
+      "sha256": "7a1aa3407e06dc0f8a5bebad1ca0b5645d0b3333eef410eb3f0cc70f696a61c7",
+      "bytes": 923200,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "figure_locator": "Figure 4，PDF 第 9 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/paper-figure4-controlled.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/fa2ca6e2e2a277c7a680930ff6a96c080fe42df205caffb7e9e63f6ad41e1c2f.png",
+      "sha256": "fa2ca6e2e2a277c7a680930ff6a96c080fe42df205caffb7e9e63f6ad41e1c2f",
+      "bytes": 70746,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "figure_locator": "Algorithm 1，PDF 第 5 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/paper-algorithm1.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/3ca812ab64d95d57a810015727e6fb6328ed9c6c1e909649974d7d8e7ff8cf57.png",
+      "sha256": "3ca812ab64d95d57a810015727e6fb6328ed9c6c1e909649974d7d8e7ff8cf57",
+      "bytes": 59848,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "figure_locator": "Figure 1，PDF 第 1 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/figure1_distortion_perception.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/9d271480738605a176f87191572083f6d5900a82b833e37748e9deca038b19e4.svg",
+      "sha256": "9d271480738605a176f87191572083f6d5900a82b833e37748e9deca038b19e4",
+      "bytes": 2534,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://arxiv.org/abs/2410.00418",
+      "figure_locator": null,
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/05a-where-transport-begins.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/7accc8b803da415d2d7c79d289105dc1fc56f14f55523c7706ad0db4fdc951b7.svg",
+      "sha256": "7accc8b803da415d2d7c79d289105dc1fc56f14f55523c7706ad0db4fdc951b7",
+      "bytes": 3627,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://arxiv.org/abs/2410.00418",
+      "figure_locator": null,
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/05b-learn-local-velocity.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/8eaef49d76efa3e7f9a7b2cab854d24dfdb9833553c627331908800628d860ab.svg",
+      "sha256": "8eaef49d76efa3e7f9a7b2cab854d24dfdb9833553c627331908800628d860ab",
+      "bytes": 221249,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://arxiv.org/abs/2410.00418",
+      "figure_locator": null,
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/02-natural-is-not-posterior.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/07224ffc2956d038571ada1d80598916e27b8505da7b9a0c734c7358f058afdc.svg",
+      "sha256": "07224ffc2956d038571ada1d80598916e27b8505da7b9a0c734c7358f058afdc",
+      "bytes": 2414,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://arxiv.org/abs/2410.00418",
+      "figure_locator": null,
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/05c-run-shared-velocity.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/f6adc9a39935188d26daaf2dee18f7bb91e30c96b2767210771ae35cea65a0e4.svg",
+      "sha256": "f6adc9a39935188d26daaf2dee18f7bb91e30c96b2767210771ae35cea65a0e4",
+      "bytes": 104801,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "figure_locator": "Appendix B.2，Table 2",
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/06-step-tradeoff.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/859dc7301038379c61f88e53c7fa8517af4fc4c4a683eb6dac6f805496bd2079.png",
+      "sha256": "859dc7301038379c61f88e53c7fa8517af4fc4c4a683eb6dac6f805496bd2079",
+      "bytes": 130404,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "figure_locator": "Table 1，PDF 第 2 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/paper-table1.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/bf39e0b30c6540d863b7ab12bf6e9d3e5dfc051e00da0af06d99b7aa521a22fb.webp",
+      "sha256": "bf39e0b30c6540d863b7ab12bf6e9d3e5dfc051e00da0af06d99b7aa521a22fb",
+      "bytes": 347318,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "figure_locator": "Figure 2，PDF 第 2 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/paper-figure2-celeba.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/be43ad8eb26a379d67d1a9cc842f2df9c7fd23c6d846ccdff2f157db60681790.svg",
+      "sha256": "be43ad8eb26a379d67d1a9cc842f2df9c7fd23c6d846ccdff2f157db60681790",
+      "bytes": 197308,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://arxiv.org/abs/2410.00418",
+      "figure_locator": null,
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/02a-posterior-extra-cost.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/4e6de6479291b173e9e5425202ad102cf39aaf997fb4723227fb797ee359b2a8.svg",
+      "sha256": "4e6de6479291b173e9e5425202ad102cf39aaf997fb4723227fb797ee359b2a8",
+      "bytes": 153049,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://arxiv.org/abs/2410.00418",
+      "figure_locator": null,
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/01-mean-is-narrow.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/d3b16b52ea030a21f2329cee01037b7942cb9675a63b2bf860323ec0d011cf34.webp",
+      "sha256": "d3b16b52ea030a21f2329cee01037b7942cb9675a63b2bf860323ec0d011cf34",
+      "bytes": 629526,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "figure_locator": "Figure 6，PDF 第 32 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/paper-figure6-comparison.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/50451bc8a66a2a78f04418185a4bbbfd56eda4a2c08a24ae3ee35c641eaf273d.svg",
+      "sha256": "50451bc8a66a2a78f04418185a4bbbfd56eda4a2c08a24ae3ee35c641eaf273d",
+      "bytes": 103995,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://arxiv.org/abs/2410.00418",
+      "figure_locator": null,
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/03-gaussian-frontier.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/754ba02b8e3bb2b8b382954453f80f200bc1f31a3987ebac22c13c55ba1897c0.svg",
+      "sha256": "754ba02b8e3bb2b8b382954453f80f200bc1f31a3987ebac22c13c55ba1897c0",
+      "bytes": 126959,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://arxiv.org/abs/2410.00418",
+      "figure_locator": null,
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/04-paths-are-recoupled.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/b84e32fd1941a4bc126eb42788b7f51b423e078b00632f8dd5919cb2ab80aeb2.webp",
+      "sha256": "b84e32fd1941a4bc126eb42788b7f51b423e078b00632f8dd5919cb2ab80aeb2",
+      "bytes": 763552,
+      "original_publication": "Posterior-Mean Rectified Flow: Towards Minimum MSE Photo-Realistic Image Restoration",
+      "authors": [
+        "Ohayon, Guy",
+        "Michaeli, Tomer",
+        "Elad, Michael"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2410.00418",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9de62e421d58234dbf773abf43268630-Paper-Conference.pdf",
+      "figure_locator": "Figure 7，PDF 第 32 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/pmrf-pilot/paper-figure7-realworld.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/007c202aec81e10a767e349888afac94602617937acaf7b5d2859c892744b4e2.jpg",
+      "sha256": "007c202aec81e10a767e349888afac94602617937acaf7b5d2859c892744b4e2",
+      "bytes": 2842614,
+      "original_publication": "VOSR: A Vision-Only Generative Model for Image Super-Resolution",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Zhang, Zhengqiang",
+        "Kong, Xiangtao",
+        "Zhao, Jixin",
+        "Wang, Shihao",
+        "Zhang, Lei"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2604.03225",
+      "source": "https://arxiv.org/html/2604.03225v1#S3.F2",
+      "figure_locator": "Figure 2",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/tutorials/vosr-authored/paper-figure2.jpg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/07d0c1149bb0defc2be5095fbe50c12a193307d9cd17fd1d3942994b2fcc70ea.webp",
+      "sha256": "07d0c1149bb0defc2be5095fbe50c12a193307d9cd17fd1d3942994b2fcc70ea",
+      "bytes": 76262,
+      "original_publication": "VOSR: A Vision-Only Generative Model for Image Super-Resolution",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Zhang, Zhengqiang",
+        "Kong, Xiangtao",
+        "Zhao, Jixin",
+        "Wang, Shihao",
+        "Zhang, Lei"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2604.03225",
+      "source": "https://arxiv.org/html/2604.03225v1#S4.F4",
+      "figure_locator": "Figure 4",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/tutorials/vosr-authored/paper-figure4.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/623d510d1883f6f2aef746c639a523678ff721fd225e3034c55d0edf1fd77255.jpg",
+      "sha256": "623d510d1883f6f2aef746c639a523678ff721fd225e3034c55d0edf1fd77255",
+      "bytes": 1780376,
+      "original_publication": "VOSR: A Vision-Only Generative Model for Image Super-Resolution",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Zhang, Zhengqiang",
+        "Kong, Xiangtao",
+        "Zhao, Jixin",
+        "Wang, Shihao",
+        "Zhang, Lei"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2604.03225",
+      "source": "https://arxiv.org/html/2604.03225v1#S4.F3",
+      "figure_locator": "Figure 3",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/tutorials/vosr-authored/paper-figure3.jpg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/ffeda5beac8589af909d00e8d3c3b50c6b2ab36e23ffe2f488244d619c910c89.webp",
+      "sha256": "ffeda5beac8589af909d00e8d3c3b50c6b2ab36e23ffe2f488244d619c910c89",
+      "bytes": 78118,
+      "original_publication": "VOSR: A Vision-Only Generative Model for Image Super-Resolution",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Zhang, Zhengqiang",
+        "Kong, Xiangtao",
+        "Zhao, Jixin",
+        "Wang, Shihao",
+        "Zhang, Lei"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2604.03225",
+      "source": "https://arxiv.org/html/2604.03225v1#S0.F1",
+      "figure_locator": "Figure 1",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/tutorials/vosr-authored/paper-figure1.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/3fd4bef6a6bfda703c050efc473ad1c1489a019840e99b20ab1c1a8303e5deb6.png",
+      "sha256": "3fd4bef6a6bfda703c050efc473ad1c1489a019840e99b20ab1c1a8303e5deb6",
+      "bytes": 114805,
+      "original_publication": "Diversity-Preserved Distribution Matching Distillation for Fast Visual Synthesis",
+      "authors": [
+        "Wu, Tianhe",
+        "Li, Ruibin",
+        "Zhang, Lei",
+        "Ma, Kede"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2602.03139",
+      "source": "https://arxiv.org/html/2602.03139v1#S5.F3",
+      "figure_locator": "Figure 3",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/tutorials/dpdmd-authored/paper-figure3.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/3515b1c63050ebec715d36745029afddd7ccc41b7d25b4e552605c270259ef8e.webp",
+      "sha256": "3515b1c63050ebec715d36745029afddd7ccc41b7d25b4e552605c270259ef8e",
+      "bytes": 1763522,
+      "original_publication": "Diversity-Preserved Distribution Matching Distillation for Fast Visual Synthesis",
+      "authors": [
+        "Wu, Tianhe",
+        "Li, Ruibin",
+        "Zhang, Lei",
+        "Ma, Kede"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2602.03139",
+      "source": "https://arxiv.org/html/2602.03139v1#S5.F4",
+      "figure_locator": "Figure 4",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/tutorials/dpdmd-authored/paper-figure4.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/96a60d80772204ccc670269cf830744fd60876aac28ed8b0697ed51f73a22b5c.webp",
+      "sha256": "96a60d80772204ccc670269cf830744fd60876aac28ed8b0697ed51f73a22b5c",
+      "bytes": 196588,
+      "original_publication": "Diversity-Preserved Distribution Matching Distillation for Fast Visual Synthesis",
+      "authors": [
+        "Wu, Tianhe",
+        "Li, Ruibin",
+        "Zhang, Lei",
+        "Ma, Kede"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2602.03139",
+      "source": "https://arxiv.org/html/2602.03139v1#S2.F2",
+      "figure_locator": "Figure 2",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/tutorials/dpdmd-authored/paper-figure2.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/78197c53543f36d0b97767427a63bd9866abce00c1710913b2e920bd58919b39.png",
+      "sha256": "78197c53543f36d0b97767427a63bd9866abce00c1710913b2e920bd58919b39",
+      "bytes": 157703,
+      "original_publication": "SNaP: One-Step Posterior Sampling for Noisy Inverse Problems",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2609.34071",
+      "source": "https://arxiv.org/html/2609.34071v1#A2.F13",
+      "figure_locator": "Figure 13",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/tutorials/snap-authored/paper-figure13.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/ba72d6d04dd950cd29bd01ea38924173e069e17428a2bd666198857de30cea5f.webp",
+      "sha256": "ba72d6d04dd950cd29bd01ea38924173e069e17428a2bd666198857de30cea5f",
+      "bytes": 178874,
+      "original_publication": "SNaP: One-Step Posterior Sampling for Noisy Inverse Problems",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2609.34071",
+      "source": "https://arxiv.org/html/2609.34071v1#A2.F16",
+      "figure_locator": "Figure 16",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/tutorials/snap-authored/paper-figure16.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/e452b30b3e97b8e7ff955352b2dd9872c9d27c3690227688e7612515b1ea399f.webp",
+      "sha256": "e452b30b3e97b8e7ff955352b2dd9872c9d27c3690227688e7612515b1ea399f",
+      "bytes": 958876,
+      "original_publication": "SNaP: One-Step Posterior Sampling for Noisy Inverse Problems",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2609.34071",
+      "source": "https://arxiv.org/html/2609.34071v1#A2.F12",
+      "figure_locator": "Figure 12",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/tutorials/snap-authored/paper-figure12.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/709d0b77913ff73aa4f3bc2c6baeaebfd6087df3c0dd3a1f6507125bb9133dde.webp",
+      "sha256": "709d0b77913ff73aa4f3bc2c6baeaebfd6087df3c0dd3a1f6507125bb9133dde",
+      "bytes": 376244,
+      "original_publication": "SNaP: One-Step Posterior Sampling for Noisy Inverse Problems",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2609.34071",
+      "source": "https://arxiv.org/html/2609.34071v1#S3.F2",
+      "figure_locator": "Figure 2",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/tutorials/snap-authored/paper-figure2.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/478b9309b17689b56de71ce9207b1195f3900d4395950c855c43bd8a766c5615.webp",
+      "sha256": "478b9309b17689b56de71ce9207b1195f3900d4395950c855c43bd8a766c5615",
+      "bytes": 513676,
+      "original_publication": "SNaP: One-Step Posterior Sampling for Noisy Inverse Problems",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2609.34071",
+      "source": "https://arxiv.org/html/2609.34071v1#S1.F1",
+      "figure_locator": "Figure 1",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/tutorials/snap-authored/paper-figure1.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/0c90aa828ce4d042608fc5958ee23ee75fc9a9c21cb1749d851ffc54bf064177.svg",
+      "sha256": "0c90aa828ce4d042608fc5958ee23ee75fc9a9c21cb1749d851ffc54bf064177",
+      "bytes": 35555,
+      "original_publication": "SNaP: One-Step Posterior Sampling for Noisy Inverse Problems",
+      "authors": [
+        "Shoushtari, Shirin",
+        "Chandler, Edward P.",
+        "Shi, Xiao",
+        "Kamilov, Ulugbek S."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2609.34071",
+      "source": "https://arxiv.org/abs/2609.34071",
+      "figure_locator": null,
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/tutorials/snap-authored/direction-variance.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/a21f4b4a444262231c1673f62f8bc7bcfe0aabe9078f49be7aabb4b5628f3ad1.png",
+      "sha256": "a21f4b4a444262231c1673f62f8bc7bcfe0aabe9078f49be7aabb4b5628f3ad1",
+      "bytes": 110227,
+      "original_publication": "One-Step Effective Diffusion Network for Real-World Image Super-Resolution",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Ma, Zhiyuan",
+        "Zhang, Lei"
+      ],
+      "author_metadata_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a8223b0ad64007423ffb308b0dd92298-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a8223b0ad64007423ffb308b0dd92298-Paper-Conference.pdf#page=9",
+      "figure_locator": "Tables 3–7，p9",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/osediff-tables3-7.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/755f6b20164a27250355024bdc1fc7755f61fc08f7fa8a44338e437a888859ad.png",
+      "sha256": "755f6b20164a27250355024bdc1fc7755f61fc08f7fa8a44338e437a888859ad",
+      "bytes": 63587,
+      "original_publication": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2412.09013",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yue_Arbitrary-steps_Image_Super-resolution_via_Diffusion_Inversion_CVPR_2025_paper.pdf#page=6",
+      "figure_locator": "Table1，p6",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/invsr-table1.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/e58e9ddd6ffca2321b95b7ce27ea455c0afacbacd219658eedb0ebb84d82aba5.webp",
+      "sha256": "e58e9ddd6ffca2321b95b7ce27ea455c0afacbacd219658eedb0ebb84d82aba5",
+      "bytes": 191076,
+      "original_publication": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2412.09013",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Yue_Arbitrary-steps_Image_Super-resolution_CVPR_2025_supplemental.pdf#page=3",
+      "figure_locator": "Supplement FigureIII，p3",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/invsr-supp-figIII.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/26a66fe3bfdb54b900f2f9e57cf8a4f75170f68acabfebb44ea49f18781c6021.webp",
+      "sha256": "26a66fe3bfdb54b900f2f9e57cf8a4f75170f68acabfebb44ea49f18781c6021",
+      "bytes": 1092122,
+      "original_publication": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2412.09013",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Yue_Arbitrary-steps_Image_Super-resolution_CVPR_2025_supplemental.pdf#page=4",
+      "figure_locator": "Supplement FigureIV，p4",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/invsr-supp-figIV.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/dc2da5564f44addab6ae0ad62e3dc9b6c99dc54ede5e70aa9d22475527b465bc.png",
+      "sha256": "dc2da5564f44addab6ae0ad62e3dc9b6c99dc54ede5e70aa9d22475527b465bc",
+      "bytes": 161184,
+      "original_publication": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2412.09013",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yue_Arbitrary-steps_Image_Super-resolution_via_Diffusion_Inversion_CVPR_2025_paper.pdf#page=7",
+      "figure_locator": "Table2，p7",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/invsr-table2.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/886e2de60f1aad3a42086228d534c370c008d075b3c1db34f8a4b333eedf9046.webp",
+      "sha256": "886e2de60f1aad3a42086228d534c370c008d075b3c1db34f8a4b333eedf9046",
+      "bytes": 386974,
+      "original_publication": "One-Step Effective Diffusion Network for Real-World Image Super-Resolution",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Ma, Zhiyuan",
+        "Zhang, Lei"
+      ],
+      "author_metadata_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a8223b0ad64007423ffb308b0dd92298-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a8223b0ad64007423ffb308b0dd92298-Paper-Conference.pdf#page=8",
+      "figure_locator": "Figure 3，p8",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/osediff-fig3.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/c0eec63f20dc5f767954b1c281a97a2dcf69a87da33608d5fea70f74e7b93055.webp",
+      "sha256": "c0eec63f20dc5f767954b1c281a97a2dcf69a87da33608d5fea70f74e7b93055",
+      "bytes": 313898,
+      "original_publication": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2412.09013",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Yue_Arbitrary-steps_Image_Super-resolution_CVPR_2025_supplemental.pdf#page=1",
+      "figure_locator": "Supplement FigureI，p1",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/invsr-supp-figI-432dpi.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/805ffa961b6bf04fdc279c7004911d0b896d48af9351ef9845d71a685fae0bf8.webp",
+      "sha256": "805ffa961b6bf04fdc279c7004911d0b896d48af9351ef9845d71a685fae0bf8",
+      "bytes": 64154,
+      "original_publication": "One-Step Effective Diffusion Network for Real-World Image Super-Resolution",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Ma, Zhiyuan",
+        "Zhang, Lei"
+      ],
+      "author_metadata_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a8223b0ad64007423ffb308b0dd92298-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a8223b0ad64007423ffb308b0dd92298-Paper-Conference.pdf#page=7",
+      "figure_locator": "Tables 1–2，p7",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/osediff-tables1-2.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/f2fa91cebc96dfa2b521473eb9cc6e515fea60d49dc8f8d7af708a6067868f51.webp",
+      "sha256": "f2fa91cebc96dfa2b521473eb9cc6e515fea60d49dc8f8d7af708a6067868f51",
+      "bytes": 1459992,
+      "original_publication": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2412.09013",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Yue_Arbitrary-steps_Image_Super-resolution_CVPR_2025_supplemental.pdf#page=5",
+      "figure_locator": "Supplement FigureV，p5",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/invsr-supp-figV.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/a082118fffd76752956ab4d01d874ecee6b93a22004ecb2b510df17abc67df03.webp",
+      "sha256": "a082118fffd76752956ab4d01d874ecee6b93a22004ecb2b510df17abc67df03",
+      "bytes": 1002544,
+      "original_publication": "One-Step Effective Diffusion Network for Real-World Image Super-Resolution",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Ma, Zhiyuan",
+        "Zhang, Lei"
+      ],
+      "author_metadata_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a8223b0ad64007423ffb308b0dd92298-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a8223b0ad64007423ffb308b0dd92298-Paper-Conference.pdf#page=18",
+      "figure_locator": "Appendix A.3 / Figure 7，p18",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/osediff-fig7.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/f0b89096a2b9da9d8af8aa5947b50ff636bb4fe41a0b109f2a1c9e81390dccd0.webp",
+      "sha256": "f0b89096a2b9da9d8af8aa5947b50ff636bb4fe41a0b109f2a1c9e81390dccd0",
+      "bytes": 625986,
+      "original_publication": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2412.09013",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yue_Arbitrary-steps_Image_Super-resolution_via_Diffusion_Inversion_CVPR_2025_paper.pdf#page=8",
+      "figure_locator": "Figure4，p8",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/invsr-fig4.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/7a4a49c58fbdcf1c8ac2cf1a186881a41fc7f2547bd1a7733a4dc92e2a67e132.webp",
+      "sha256": "7a4a49c58fbdcf1c8ac2cf1a186881a41fc7f2547bd1a7733a4dc92e2a67e132",
+      "bytes": 62724,
+      "original_publication": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2412.09013",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yue_Arbitrary-steps_Image_Super-resolution_via_Diffusion_Inversion_CVPR_2025_paper.pdf#page=7",
+      "figure_locator": "Table3，p7",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/invsr-table3-432dpi.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/1cce9ee717c66edf87558d8b2582c174fcd1872f1e166ad218397d5aa05bdc96.webp",
+      "sha256": "1cce9ee717c66edf87558d8b2582c174fcd1872f1e166ad218397d5aa05bdc96",
+      "bytes": 566480,
+      "original_publication": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2412.09013",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Yue_Arbitrary-steps_Image_Super-resolution_CVPR_2025_supplemental.pdf#page=3",
+      "figure_locator": "Supplement FigureII，p3",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/invsr-supp-figII.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/cb2fe61f678292bc5c748ff057fb170583b6cb71abd2f40af3b54bc6ba5c5318.webp",
+      "sha256": "cb2fe61f678292bc5c748ff057fb170583b6cb71abd2f40af3b54bc6ba5c5318",
+      "bytes": 54684,
+      "original_publication": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2412.09013",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Yue_Arbitrary-steps_Image_Super-resolution_CVPR_2025_supplemental.pdf#page=2",
+      "figure_locator": "Supplement Tables I–IV，p2",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/invsr-supp-tables.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/c8bb2d0f9204d102d7af2edb2201f2fb1e5f49dd5ab1b802abb9fe6126cff861.webp",
+      "sha256": "c8bb2d0f9204d102d7af2edb2201f2fb1e5f49dd5ab1b802abb9fe6126cff861",
+      "bytes": 219712,
+      "original_publication": "One-Step Effective Diffusion Network for Real-World Image Super-Resolution",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Ma, Zhiyuan",
+        "Zhang, Lei"
+      ],
+      "author_metadata_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a8223b0ad64007423ffb308b0dd92298-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a8223b0ad64007423ffb308b0dd92298-Paper-Conference.pdf#page=10",
+      "figure_locator": "Figure 4，p10",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/osediff-fig4.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/33631d3214597e68aa08452c8137fcbdd2e06fc87513b4cfc9c05038ed53b8ff.webp",
+      "sha256": "33631d3214597e68aa08452c8137fcbdd2e06fc87513b4cfc9c05038ed53b8ff",
+      "bytes": 788110,
+      "original_publication": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2412.09013",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yue_Arbitrary-steps_Image_Super-resolution_via_Diffusion_Inversion_CVPR_2025_paper.pdf#page=1",
+      "figure_locator": "Figure1，p1",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/invsr-fig1.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/e28adefbd47858558ab0139743df776b896e9f1ff9fbba2eaee0408e1d257ff4.png",
+      "sha256": "e28adefbd47858558ab0139743df776b896e9f1ff9fbba2eaee0408e1d257ff4",
+      "bytes": 96134,
+      "original_publication": "One-Step Effective Diffusion Network for Real-World Image Super-Resolution",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Ma, Zhiyuan",
+        "Zhang, Lei"
+      ],
+      "author_metadata_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a8223b0ad64007423ffb308b0dd92298-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a8223b0ad64007423ffb308b0dd92298-Paper-Conference.pdf",
+      "figure_locator": "两文方法对照",
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/lq-initialization-teaching.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/32b17c11a5accf4e24c35ac307431de9981e8d839ca80b05decc5dc742485620.png",
+      "sha256": "32b17c11a5accf4e24c35ac307431de9981e8d839ca80b05decc5dc742485620",
+      "bytes": 119056,
+      "original_publication": "One-Step Effective Diffusion Network for Real-World Image Super-Resolution",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Ma, Zhiyuan",
+        "Zhang, Lei"
+      ],
+      "author_metadata_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a8223b0ad64007423ffb308b0dd92298-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a8223b0ad64007423ffb308b0dd92298-Paper-Conference.pdf#page=16",
+      "figure_locator": "Appendix A.4，p16",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/osediff-algorithm.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/866455310403672287d5d4c746f5a92914441e6f40e65e2026997091ffc56eee.webp",
+      "sha256": "866455310403672287d5d4c746f5a92914441e6f40e65e2026997091ffc56eee",
+      "bytes": 184046,
+      "original_publication": "One-Step Effective Diffusion Network for Real-World Image Super-Resolution",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Ma, Zhiyuan",
+        "Zhang, Lei"
+      ],
+      "author_metadata_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a8223b0ad64007423ffb308b0dd92298-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a8223b0ad64007423ffb308b0dd92298-Paper-Conference.pdf#page=4",
+      "figure_locator": "Figure 2，p4",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/osediff-fig2.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/0619c2d6f6c167c08562fcae28d41fc99357c03c9d54dd52ce49a71134cefc26.webp",
+      "sha256": "0619c2d6f6c167c08562fcae28d41fc99357c03c9d54dd52ce49a71134cefc26",
+      "bytes": 462166,
+      "original_publication": "One-Step Effective Diffusion Network for Real-World Image Super-Resolution",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Ma, Zhiyuan",
+        "Zhang, Lei"
+      ],
+      "author_metadata_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a8223b0ad64007423ffb308b0dd92298-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a8223b0ad64007423ffb308b0dd92298-Paper-Conference.pdf#page=17",
+      "figure_locator": "Appendix A.1 / Figure 5，p17",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/osediff-fig5.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/26633da3b01fae84b2796743fa4a1d4c78932f404830501b296775e65f693353.webp",
+      "sha256": "26633da3b01fae84b2796743fa4a1d4c78932f404830501b296775e65f693353",
+      "bytes": 253030,
+      "original_publication": "One-Step Effective Diffusion Network for Real-World Image Super-Resolution",
+      "authors": [
+        "Wu, Rongyuan",
+        "Sun, Lingchen",
+        "Ma, Zhiyuan",
+        "Zhang, Lei"
+      ],
+      "author_metadata_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a8223b0ad64007423ffb308b0dd92298-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a8223b0ad64007423ffb308b0dd92298-Paper-Conference.pdf#page=17",
+      "figure_locator": "Appendix A.2 / Figure 6，p17",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/osediff-fig6.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/2b7a4918da649c7589e86a9ddd11c4ac029ef56bb380845d14699172833c60e8.png",
+      "sha256": "2b7a4918da649c7589e86a9ddd11c4ac029ef56bb380845d14699172833c60e8",
+      "bytes": 169302,
+      "original_publication": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2412.09013",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yue_Arbitrary-steps_Image_Super-resolution_via_Diffusion_Inversion_CVPR_2025_paper.pdf#page=5",
+      "figure_locator": "Figure2，p5",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/invsr-fig2-432dpi.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/8874b78c177e7cee340237a338898d94294d1a44fc9a48492f98621bf30dbfcc.png",
+      "sha256": "8874b78c177e7cee340237a338898d94294d1a44fc9a48492f98621bf30dbfcc",
+      "bytes": 107045,
+      "original_publication": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2412.09013",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yue_Arbitrary-steps_Image_Super-resolution_via_Diffusion_Inversion_CVPR_2025_paper.pdf#page=5",
+      "figure_locator": "Algorithm1，p5",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/invsr-algorithm-432dpi.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/071ca79294356042e1252d462dcd791aa3f0cbb1e4460445c4376bc6fa5e5bf2.webp",
+      "sha256": "071ca79294356042e1252d462dcd791aa3f0cbb1e4460445c4376bc6fa5e5bf2",
+      "bytes": 930126,
+      "original_publication": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "authors": [
+        "Yue, Zongsheng",
+        "Liao, Kang",
+        "Loy, Chen Change"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2412.09013",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yue_Arbitrary-steps_Image_Super-resolution_via_Diffusion_Inversion_CVPR_2025_paper.pdf#page=6",
+      "figure_locator": "Figure3，p6",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch7/lq_initialization/invsr-fig3-432dpi.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/003cd945083acb78a58b30e383e2fc630a2b37307a9715e5bb64528de8d212f0.png",
+      "sha256": "003cd945083acb78a58b30e383e2fc630a2b37307a9715e5bb64528de8d212f0",
+      "bytes": 71157,
+      "original_publication": "One-step Diffusion with Distribution Matching Distillation",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2311.18828",
+      "source": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "figure_locator": "Table 1",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd-2024/dmd-table1.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/d3d5f8623269ac65a34a343ba74f034aecb61ea9ead5ba40310cf8fef9bac0a6.png",
+      "sha256": "d3d5f8623269ac65a34a343ba74f034aecb61ea9ead5ba40310cf8fef9bac0a6",
+      "bytes": 62565,
+      "original_publication": "One-step Diffusion with Distribution Matching Distillation",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2311.18828",
+      "source": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "figure_locator": "Algorithm 1",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd-2024/dmd-algorithm1.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/763e4e8cd6621d0adbded001bc87da1523965d37a9962e662f88637b72f6c841.png",
+      "sha256": "763e4e8cd6621d0adbded001bc87da1523965d37a9962e662f88637b72f6c841",
+      "bytes": 82932,
+      "original_publication": "One-step Diffusion with Distribution Matching Distillation",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2311.18828",
+      "source": "https://arxiv.org/pdf/2311.18828v4",
+      "figure_locator": "Algorithms 2–3",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd-2024/dmd-algorithms2-3.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/75757bd597f6eb4142b9fdbf5b9ab34ace371e74f5d6ef1b22b395d60cc523cb.webp",
+      "sha256": "75757bd597f6eb4142b9fdbf5b9ab34ace371e74f5d6ef1b22b395d60cc523cb",
+      "bytes": 1248852,
+      "original_publication": "One-step Diffusion with Distribution Matching Distillation",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2311.18828",
+      "source": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "figure_locator": "Figure 6",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd-2024/dmd-figure6.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/a3b4a9dc8beb8ea3ecfec55c88fc3e2f800311e5ab82693772f0a1e94d522b69.svg",
+      "sha256": "a3b4a9dc8beb8ea3ecfec55c88fc3e2f800311e5ab82693772f0a1e94d522b69",
+      "bytes": 1651,
+      "original_publication": "One-step Diffusion with Distribution Matching Distillation",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2311.18828",
+      "source": "https://arxiv.org/abs/2311.18828",
+      "figure_locator": "教学示意",
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd-2024/dmd-teaching-ownership.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/49dfaa3deae69ee1f3431dcb8f9c81cdd9b45c475fee3d91e3ad83f7e553b10a.png",
+      "sha256": "49dfaa3deae69ee1f3431dcb8f9c81cdd9b45c475fee3d91e3ad83f7e553b10a",
+      "bytes": 98003,
+      "original_publication": "One-step Diffusion with Distribution Matching Distillation",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2311.18828",
+      "source": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "figure_locator": "Table 3",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd-2024/dmd-table3.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/4281e22147fdab01aec80101fa18e019c8ba56af7b2e6747aad80be6e3d76aa1.webp",
+      "sha256": "4281e22147fdab01aec80101fa18e019c8ba56af7b2e6747aad80be6e3d76aa1",
+      "bytes": 332770,
+      "original_publication": "One-step Diffusion with Distribution Matching Distillation",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2311.18828",
+      "source": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "figure_locator": "Figure 5 / Table 2",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd-2024/dmd-figure5-table2.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/a84d5d886073819f2fb17bf6da36beea27e9ff6da41d14445a1168581bc2eb17.png",
+      "sha256": "a84d5d886073819f2fb17bf6da36beea27e9ff6da41d14445a1168581bc2eb17",
+      "bytes": 77952,
+      "original_publication": "One-step Diffusion with Distribution Matching Distillation",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2311.18828",
+      "source": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "figure_locator": "Figure 4",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd-2024/dmd-figure4.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/a2876a5ad05b2e22f25641ceb004c9e3a2920b90ba18728b2ab2870d7ffc43a2.png",
+      "sha256": "a2876a5ad05b2e22f25641ceb004c9e3a2920b90ba18728b2ab2870d7ffc43a2",
+      "bytes": 85523,
+      "original_publication": "One-step Diffusion with Distribution Matching Distillation",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2311.18828",
+      "source": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "figure_locator": "Figure 3",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd-2024/dmd-figure3.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/527eca6241ced398784f21a58a1af1df83b2823a96e8d5cfa4798f2e1b36c783.webp",
+      "sha256": "527eca6241ced398784f21a58a1af1df83b2823a96e8d5cfa4798f2e1b36c783",
+      "bytes": 699320,
+      "original_publication": "One-step Diffusion with Distribution Matching Distillation",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2311.18828",
+      "source": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "figure_locator": "Figure 1",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd-2024/dmd-figure1.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/487d98ba6b70df18f2c6cb89d5c6e03fd21c03251a610295453a5c28c10a3814.webp",
+      "sha256": "487d98ba6b70df18f2c6cb89d5c6e03fd21c03251a610295453a5c28c10a3814",
+      "bytes": 232378,
+      "original_publication": "One-step Diffusion with Distribution Matching Distillation",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T.",
+        "Park, Taesung"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2311.18828",
+      "source": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.pdf",
+      "figure_locator": "Figure 2",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd-2024/dmd-figure2.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/aa1e7feb96a5262cca742676bbffa61e6622a0cb66f7ce73e7eefb690a4710b3.webp",
+      "sha256": "aa1e7feb96a5262cca742676bbffa61e6622a0cb66f7ce73e7eefb690a4710b3",
+      "bytes": 1293118,
+      "original_publication": "Consistency Models",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2303.01469",
+      "source": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=8",
+      "figure_locator": "Figure 5，PDF 第 8 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/consistency-models-2023/cm-figure5-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/cc284e0ea0bd525b96ac69781282ab276805eb30c0628380115d865ffc676b64.webp",
+      "sha256": "cc284e0ea0bd525b96ac69781282ab276805eb30c0628380115d865ffc676b64",
+      "bytes": 243892,
+      "original_publication": "Consistency Models",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2303.01469",
+      "source": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=7",
+      "figure_locator": "Figure 3，PDF 第 7 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/consistency-models-2023/cm-figure3-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/cddb46c69a003fc12879acdac0ae175791a4b5ca8d76745840ecb4552888ffd1.png",
+      "sha256": "cddb46c69a003fc12879acdac0ae175791a4b5ca8d76745840ecb4552888ffd1",
+      "bytes": 152340,
+      "original_publication": "Consistency Models",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2303.01469",
+      "source": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=7",
+      "figure_locator": "Figure 4，PDF 第 7 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/consistency-models-2023/cm-figure4-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/4293465b8b6125a5e58ecc7958fd3615107d27ab4e86dd3bf0eeac5f187d9818.png",
+      "sha256": "4293465b8b6125a5e58ecc7958fd3615107d27ab4e86dd3bf0eeac5f187d9818",
+      "bytes": 157802,
+      "original_publication": "Consistency Models",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2303.01469",
+      "source": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=5",
+      "figure_locator": "Algorithms 2–3，PDF 第 5 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/consistency-models-2023/cm-algorithms2-3-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/a7c6fa8a62d5220bc7ebcc6c8d363531e5f8096b3451641ee92bdfb861aff558.webp",
+      "sha256": "a7c6fa8a62d5220bc7ebcc6c8d363531e5f8096b3451641ee92bdfb861aff558",
+      "bytes": 137520,
+      "original_publication": "Consistency Models",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2303.01469",
+      "source": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=8",
+      "figure_locator": "Tables 1–2，PDF 第 8 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/consistency-models-2023/cm-tables1-2-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/dd64d71b0d6b3dd9f33bbdbc8e84ae18aa43d802157830c7bee8688b4b40fd8c.svg",
+      "sha256": "dd64d71b0d6b3dd9f33bbdbc8e84ae18aa43d802157830c7bee8688b4b40fd8c",
+      "bytes": 2621,
+      "original_publication": "Consistency Models",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2303.01469",
+      "source": "https://arxiv.org/abs/2303.01469",
+      "figure_locator": "Author-created exact arithmetic, not a paper experiment",
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/promoted/consistency-models-2023/shared-three-objects.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/c729173861f15007a04f319834a6426b6d29de9c42a6a4eae2b758de9b402c33.webp",
+      "sha256": "c729173861f15007a04f319834a6426b6d29de9c42a6a4eae2b758de9b402c33",
+      "bytes": 248490,
+      "original_publication": "Consistency Models",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2303.01469",
+      "source": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=24",
+      "figure_locator": "Figure 7，PDF 第 24 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/consistency-models-2023/cm-figure7-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/33c5481ba7945d4dbcc991596103cd9a3bac97efba4f15f9b782104211600a02.png",
+      "sha256": "33c5481ba7945d4dbcc991596103cd9a3bac97efba4f15f9b782104211600a02",
+      "bytes": 106999,
+      "original_publication": "Consistency Models",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2303.01469",
+      "source": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=27",
+      "figure_locator": "Algorithm 4，PDF 第 27 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/consistency-models-2023/cm-algorithm4-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/e32d1c891fce7c1288d52da89b2befe77e6fbba678c9a85cbce1633e7eefb957.webp",
+      "sha256": "e32d1c891fce7c1288d52da89b2befe77e6fbba678c9a85cbce1633e7eefb957",
+      "bytes": 903158,
+      "original_publication": "Consistency Models",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2303.01469",
+      "source": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=9",
+      "figure_locator": "Figure 6，PDF 第 9 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/consistency-models-2023/cm-figure6-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/b889594edde7f2307591f03aae55693cd76ba404dddc9088cb31ac741c5f936c.png",
+      "sha256": "b889594edde7f2307591f03aae55693cd76ba404dddc9088cb31ac741c5f936c",
+      "bytes": 86652,
+      "original_publication": "Consistency Models",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2303.01469",
+      "source": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=4",
+      "figure_locator": "Algorithm 1，PDF 第 4 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/consistency-models-2023/cm-algorithm1-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/8702ffeadfa58c2eb6edec9586f7a4553a5568869c06c71af16ed47545b5f509.webp",
+      "sha256": "8702ffeadfa58c2eb6edec9586f7a4553a5568869c06c71af16ed47545b5f509",
+      "bytes": 222164,
+      "original_publication": "Consistency Models",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2303.01469",
+      "source": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=3",
+      "figure_locator": "Figure 2，PDF 第 3 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/consistency-models-2023/cm-figure2-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/b49dbf1b73bb5e6745f1ca3ffb8816725bbe59143f910bd8142393087665ba3d.png",
+      "sha256": "b49dbf1b73bb5e6745f1ca3ffb8816725bbe59143f910bd8142393087665ba3d",
+      "bytes": 121011,
+      "original_publication": "Consistency Models",
+      "authors": [
+        "Song, Yang",
+        "Dhariwal, Prafulla",
+        "Chen, Mark",
+        "Sutskever, Ilya"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2303.01469",
+      "source": "https://proceedings.mlr.press/v202/song23a/song23a.pdf#page=25",
+      "figure_locator": "Table 3，PDF 第 25 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/consistency-models-2023/cm-table3-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/1ffd05cba72645f53e1be0d75d845fb6b830ddbaa84b0201fcb68868f7e94100.png",
+      "sha256": "1ffd05cba72645f53e1be0d75d845fb6b830ddbaa84b0201fcb68868f7e94100",
+      "bytes": 107856,
+      "original_publication": "Diffusion Posterior Sampling is Computationally Intractable",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "author_metadata_url": "https://proceedings.mlr.press/v235/gupta24a.html",
+      "source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "figure_locator": "Definitions1.2–1.3；Theorem1.4；PDF p2",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/posterior-hardness-2024/hardness-accuracy.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/9b66c4bef0a0a786f5f1843cff0cbe56ec55d5186020406fbe15cd3fe3bd4647.svg",
+      "sha256": "9b66c4bef0a0a786f5f1843cff0cbe56ec55d5186020406fbe15cd3fe3bd4647",
+      "bytes": 1538,
+      "original_publication": "Diffusion Posterior Sampling is Computationally Intractable",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "author_metadata_url": "https://proceedings.mlr.press/v235/gupta24a.html",
+      "source": "https://proceedings.mlr.press/v235/gupta24a.html",
+      "figure_locator": null,
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/promoted/posterior-hardness-2024/hardness-conditioning.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/f6fefecce11c496883efd626ad81707bb51f73c739e927a3afe1b20005ebb1e0.png",
+      "sha256": "f6fefecce11c496883efd626ad81707bb51f73c739e927a3afe1b20005ebb1e0",
+      "bytes": 126719,
+      "original_publication": "Diffusion Posterior Sampling is Computationally Intractable",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "author_metadata_url": "https://proceedings.mlr.press/v235/gupta24a.html",
+      "source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "figure_locator": "Theorems1.8–1.9；PDF p3",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/posterior-hardness-2024/hardness-theorems.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/6e7c9a01f22174ef7f902242b32a309a20d3e81073d624b4648408378dc95e5b.png",
+      "sha256": "6e7c9a01f22174ef7f902242b32a309a20d3e81073d624b4648408378dc95e5b",
+      "bytes": 68084,
+      "original_publication": "Diffusion Posterior Sampling is Computationally Intractable",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "author_metadata_url": "https://proceedings.mlr.press/v235/gupta24a.html",
+      "source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "figure_locator": "Definition1.1；PDF p2",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/posterior-hardness-2024/hardness-wellmodeled.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/1c1bb4cb4a3ee9cb52e39c2f8922944ceb159034c8554e33f66c82f014ba6e9e.webp",
+      "sha256": "1c1bb4cb4a3ee9cb52e39c2f8922944ceb159034c8554e33f66c82f014ba6e9e",
+      "bytes": 73044,
+      "original_publication": "Diffusion Posterior Sampling is Computationally Intractable",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "author_metadata_url": "https://proceedings.mlr.press/v235/gupta24a.html",
+      "source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "figure_locator": "AppendixD；PDF p31",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/posterior-hardness-2024/hardness-appendix-theorems.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/a706719ed668c714a60f162182961bd49c49161da424bb647065743152ccd75a.png",
+      "sha256": "a706719ed668c714a60f162182961bd49c49161da424bb647065743152ccd75a",
+      "bytes": 58103,
+      "original_publication": "Diffusion Posterior Sampling is Computationally Intractable",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "author_metadata_url": "https://proceedings.mlr.press/v235/gupta24a.html",
+      "source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "figure_locator": "Figure1；PDF p5",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/posterior-hardness-2024/hardness-construction.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/adef5f3bfca3203de50b1297fbe1f6b8580919b87ffdb874175ae74bb81a6a40.png",
+      "sha256": "adef5f3bfca3203de50b1297fbe1f6b8580919b87ffdb874175ae74bb81a6a40",
+      "bytes": 74121,
+      "original_publication": "Diffusion Posterior Sampling is Computationally Intractable",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "author_metadata_url": "https://proceedings.mlr.press/v235/gupta24a.html",
+      "source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "figure_locator": "Definitions1.5–1.6；PDF p2",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/posterior-hardness-2024/hardness-posterior-definition.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/a4c6198c3b1f2bac535d72880cd29df436add287780648d7ef271f5edd0a61b6.png",
+      "sha256": "a4c6198c3b1f2bac535d72880cd29df436add287780648d7ef271f5edd0a61b6",
+      "bytes": 65487,
+      "original_publication": "Diffusion Posterior Sampling is Computationally Intractable",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "author_metadata_url": "https://proceedings.mlr.press/v235/gupta24a.html",
+      "source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "figure_locator": "Figure2；PDF p6",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/posterior-hardness-2024/hardness-relu.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/2df5e6a53fa27511fd69ac96b210facdf193aa16453290465a62491eb5cae1cc.png",
+      "sha256": "2df5e6a53fa27511fd69ac96b210facdf193aa16453290465a62491eb5cae1cc",
+      "bytes": 31797,
+      "original_publication": "Diffusion Posterior Sampling is Computationally Intractable",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "author_metadata_url": "https://proceedings.mlr.press/v235/gupta24a.html",
+      "source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "figure_locator": "Algorithm1；PDF p8",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/posterior-hardness-2024/hardness-rejection.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/32f0ccfd49bf08b395c3644e92ffb9eba8ad55e2c12fb0bb50adf987ab53af4c.png",
+      "sha256": "32f0ccfd49bf08b395c3644e92ffb9eba8ad55e2c12fb0bb50adf987ab53af4c",
+      "bytes": 32859,
+      "original_publication": "Diffusion Posterior Sampling is Computationally Intractable",
+      "authors": [
+        "Shivam Gupta",
+        "Ajil Jalal",
+        "Aditya Parulekar",
+        "Eric Price",
+        "Zhiyang Xun"
+      ],
+      "author_metadata_url": "https://proceedings.mlr.press/v235/gupta24a.html",
+      "source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/gupta24a/gupta24a.pdf",
+      "figure_locator": "Figure3；PDF p7",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/posterior-hardness-2024/hardness-smoothing.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/a17fea356c547e214641cf4eb6ea69bc044f2b5353781c5b493b6fd6174100a6.png",
+      "sha256": "a17fea356c547e214641cf4eb6ea69bc044f2b5353781c5b493b6fd6174100a6",
+      "bytes": 50144,
+      "original_publication": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "authors": [
+        "Rombach, Robin",
+        "Blattmann, Andreas",
+        "Lorenz, Dominik",
+        "Esser, Patrick",
+        "Ommer, Björn"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2112.10752",
+      "source": "https://arxiv.org/pdf/2112.10752v2#page=4",
+      "figure_locator": "原论文 Figure 3（裁图）",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ldm/ldm-figure3.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/0ff5c7ac8d6c3b8383f922aa9d968da6d4c5d015c6999cfd5294fdca608d5bdd.png",
+      "sha256": "0ff5c7ac8d6c3b8383f922aa9d968da6d4c5d015c6999cfd5294fdca608d5bdd",
+      "bytes": 114990,
+      "original_publication": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "authors": [
+        "Rombach, Robin",
+        "Blattmann, Andreas",
+        "Lorenz, Dominik",
+        "Esser, Patrick",
+        "Ommer, Björn"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2112.10752",
+      "source": "https://arxiv.org/pdf/2112.10752v2#page=21",
+      "figure_locator": "原论文 Table 8",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ldm/ldm-table8.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/322ba09f5cfdb64a0ef4bde0cce9bfc92f4bf3eadbc2dbab4d07b1bb55c7b124.webp",
+      "sha256": "322ba09f5cfdb64a0ef4bde0cce9bfc92f4bf3eadbc2dbab4d07b1bb55c7b124",
+      "bytes": 282450,
+      "original_publication": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "authors": [
+        "Rombach, Robin",
+        "Blattmann, Andreas",
+        "Lorenz, Dominik",
+        "Esser, Patrick",
+        "Ommer, Björn"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2112.10752",
+      "source": "https://arxiv.org/pdf/2112.10752v2#page=8",
+      "figure_locator": "原论文 Figure 10（裁图）",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ldm/ldm-figure10.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/b970110fd905ea42f32bbca8edcbd0a72e790f94a1c7418cd0e2587211efbb4e.png",
+      "sha256": "b970110fd905ea42f32bbca8edcbd0a72e790f94a1c7418cd0e2587211efbb4e",
+      "bytes": 81246,
+      "original_publication": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "authors": [
+        "Rombach, Robin",
+        "Blattmann, Andreas",
+        "Lorenz, Dominik",
+        "Esser, Patrick",
+        "Ommer, Björn"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2112.10752",
+      "source": "https://arxiv.org/pdf/2112.10752v2#page=6",
+      "figure_locator": "原论文 Figure 6（裁图）",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ldm/ldm-figure6.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/5637355710e596b2bfc63ba738c4542fae23dc805372932018ea8b291bc8af35.svg",
+      "sha256": "5637355710e596b2bfc63ba738c4542fae23dc805372932018ea8b291bc8af35",
+      "bytes": 3705,
+      "original_publication": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "authors": [
+        "Rombach, Robin",
+        "Blattmann, Andreas",
+        "Lorenz, Dominik",
+        "Esser, Patrick",
+        "Ommer, Björn"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2112.10752",
+      "source": "https://arxiv.org/pdf/2112.10752v2",
+      "figure_locator": "自绘教学图",
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ldm/ldm-journey.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/85f117db2b814753e49198c2e84f2ef14425cb668ad9c4bbf8769e2fed49c657.png",
+      "sha256": "85f117db2b814753e49198c2e84f2ef14425cb668ad9c4bbf8769e2fed49c657",
+      "bytes": 59214,
+      "original_publication": "Denoising Diffusion Bridge Models",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2309.16948",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/20e45668fefa793bd9f2edf19be12c4b-Supplementary-Conference.pdf",
+      "figure_locator": "Appendix B Sampling，印刷p21（补充PDF第9页）",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ddbm-2024/ddbm-paper-settings.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/ec60fd6a75059d28b3a20f9cf6c77f641730f30cfdd4eeb0310981cb526ed861.webp",
+      "sha256": "ec60fd6a75059d28b3a20f9cf6c77f641730f30cfdd4eeb0310981cb526ed861",
+      "bytes": 176798,
+      "original_publication": "Denoising Diffusion Bridge Models",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2309.16948",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/20e45668fefa793bd9f2edf19be12c4b-Paper-Conference.pdf",
+      "figure_locator": "Figure1，正文p3",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ddbm-2024/ddbm-paper-process.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/cfcf03de16f9aa37a816064aeb3c8facabb1176b6a6c456e169f56fdd384acb8.png",
+      "sha256": "cfcf03de16f9aa37a816064aeb3c8facabb1176b6a6c456e169f56fdd384acb8",
+      "bytes": 53249,
+      "original_publication": "Denoising Diffusion Bridge Models",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2309.16948",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/20e45668fefa793bd9f2edf19be12c4b-Paper-Conference.pdf",
+      "figure_locator": "Table2，正文p8",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ddbm-2024/ddbm-paper-results.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/3610ac896ef2ed5614daf448355dbe0844824bf1230622eae5902b2583eac5d7.svg",
+      "sha256": "3610ac896ef2ed5614daf448355dbe0844824bf1230622eae5902b2583eac5d7",
+      "bytes": 1926,
+      "original_publication": "Denoising Diffusion Bridge Models",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2309.16948",
+      "source": "https://arxiv.org/abs/2309.16948",
+      "figure_locator": null,
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ddbm-2024/ddbm-teaching-source-condition.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/5c022031cf3a7d4c4ee4dcd8d01ac2439dffe024bb392a9634393c7b03d1c517.webp",
+      "sha256": "5c022031cf3a7d4c4ee4dcd8d01ac2439dffe024bb392a9634393c7b03d1c517",
+      "bytes": 207126,
+      "original_publication": "Denoising Diffusion Bridge Models",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2309.16948",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/20e45668fefa793bd9f2edf19be12c4b-Paper-Conference.pdf",
+      "figure_locator": "Figure3，正文p8",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ddbm-2024/ddbm-paper-comparison.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/968c57127df3c313e0cd1ea6508d76a2eeeeb520b83039f1d8ef85b3ae65aa14.webp",
+      "sha256": "968c57127df3c313e0cd1ea6508d76a2eeeeb520b83039f1d8ef85b3ae65aa14",
+      "bytes": 168688,
+      "original_publication": "Denoising Diffusion Bridge Models",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2309.16948",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/20e45668fefa793bd9f2edf19be12c4b-Paper-Conference.pdf",
+      "figure_locator": "Figure5 / Table4，正文p9",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ddbm-2024/ddbm-paper-generation.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/d20e60def3618b6efda21155aaff67fec8e8236bdd12db02c78f23965cac41e5.png",
+      "sha256": "d20e60def3618b6efda21155aaff67fec8e8236bdd12db02c78f23965cac41e5",
+      "bytes": 168293,
+      "original_publication": "Denoising Diffusion Bridge Models",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2309.16948",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/20e45668fefa793bd9f2edf19be12c4b-Paper-Conference.pdf",
+      "figure_locator": "Figure2，正文p4",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ddbm-2024/ddbm-paper-paths.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/72121c472905272bc3182f593029a54fe1eb6584d5ad352af6e142315b99852e.png",
+      "sha256": "72121c472905272bc3182f593029a54fe1eb6584d5ad352af6e142315b99852e",
+      "bytes": 97547,
+      "original_publication": "Denoising Diffusion Bridge Models",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2309.16948",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/20e45668fefa793bd9f2edf19be12c4b-Paper-Conference.pdf",
+      "figure_locator": "Figure4 / Table3，正文p9",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ddbm-2024/ddbm-paper-ablation.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/4c065407ee2085fd72ed4e78976b5e93af0d89b52d72a0f6d934cdd599ced409.webp",
+      "sha256": "4c065407ee2085fd72ed4e78976b5e93af0d89b52d72a0f6d934cdd599ced409",
+      "bytes": 1381976,
+      "original_publication": "Denoising Diffusion Bridge Models",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2309.16948",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/20e45668fefa793bd9f2edf19be12c4b-Supplementary-Conference.pdf",
+      "figure_locator": "Appendix Figure7，印刷p23",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ddbm-2024/ddbm-paper-more-diode.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/2c69fdcaf9de06c9cb4cffdeaca2be9154fac0b2c4ee3a3ad9dd335c67bfea74.png",
+      "sha256": "2c69fdcaf9de06c9cb4cffdeaca2be9154fac0b2c4ee3a3ad9dd335c67bfea74",
+      "bytes": 60063,
+      "original_publication": "Denoising Diffusion Bridge Models",
+      "authors": [
+        "Zhou, Linqi",
+        "Lou, Aaron",
+        "Khanna, Samar",
+        "Ermon, Stefano"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2309.16948",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/20e45668fefa793bd9f2edf19be12c4b-Supplementary-Conference.pdf",
+      "figure_locator": "Appendix B Algorithm1，印刷p21（补充PDF第9页）",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/ddbm-2024/ddbm-paper-algorithm.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/80d505248733e7c9be303144fea96ecdee54eb97814f550f4a5fd45445bacf10.svg",
+      "sha256": "80d505248733e7c9be303144fea96ecdee54eb97814f550f4a5fd45445bacf10",
+      "bytes": 3470,
+      "original_publication": "Scalable Diffusion Models with Transformers",
+      "authors": [
+        "Peebles, William",
+        "Xie, Saining"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2212.09748",
+      "source": "https://arxiv.org/pdf/2212.09748v2",
+      "figure_locator": "自绘形状旅程",
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dit/dit-shape-journey.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/fdb47ce3248f800b47998de2df57e410f43f5e74b7505a854dbf1f0beccb1ceb.png",
+      "sha256": "fdb47ce3248f800b47998de2df57e410f43f5e74b7505a854dbf1f0beccb1ceb",
+      "bytes": 98993,
+      "original_publication": "Scalable Diffusion Models with Transformers",
+      "authors": [
+        "Peebles, William",
+        "Xie, Saining"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2212.09748",
+      "source": "https://arxiv.org/pdf/2212.09748v2#page=3",
+      "figure_locator": "原论文 Figure 3（去除图注的裁图）",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dit/dit-figure3.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/621efd77f0fa392e09f9e3ce622cd6b2fb93f8fd85287b4f5b97ba014770a723.png",
+      "sha256": "621efd77f0fa392e09f9e3ce622cd6b2fb93f8fd85287b4f5b97ba014770a723",
+      "bytes": 89695,
+      "original_publication": "Scalable Diffusion Models with Transformers",
+      "authors": [
+        "Peebles, William",
+        "Xie, Saining"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2212.09748",
+      "source": "https://arxiv.org/pdf/2212.09748v2#page=8",
+      "figure_locator": "原论文 Figures 8–9",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dit/dit-figures8-9.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/91b9212c4c7b592e91396ba03c86c83df7fb8bf4748e9789bdb117bebac2bb60.svg",
+      "sha256": "91b9212c4c7b592e91396ba03c86c83df7fb8bf4748e9789bdb117bebac2bb60",
+      "bytes": 3192,
+      "original_publication": "Scalable Diffusion Models with Transformers",
+      "authors": [
+        "Peebles, William",
+        "Xie, Saining"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2212.09748",
+      "source": "https://arxiv.org/pdf/2212.09748v2",
+      "figure_locator": "自绘局部放大图",
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dit/dit-adaln-zoom.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/db79fc6adf2f4ebda481bdaa75846a0283f8fe369056cdcce7f68b9ca48dc831.png",
+      "sha256": "db79fc6adf2f4ebda481bdaa75846a0283f8fe369056cdcce7f68b9ca48dc831",
+      "bytes": 113463,
+      "original_publication": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2405.14867",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "figure_locator": "Tables 1–2",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd2-2024/dmd2-tables1-2.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/5033f378fa03f49062e3f700b5b8445bd818709d35b204d8d7fd3fc70515d71c.png",
+      "sha256": "5033f378fa03f49062e3f700b5b8445bd818709d35b204d8d7fd3fc70515d71c",
+      "bytes": 62775,
+      "original_publication": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2405.14867",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "figure_locator": "Figure 5",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd2-2024/dmd2-figure5.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/1e1ff74b633d78626227a16b6ee42eb2cec79395154abc937d80e10d9114363c.webp",
+      "sha256": "1e1ff74b633d78626227a16b6ee42eb2cec79395154abc937d80e10d9114363c",
+      "bytes": 385762,
+      "original_publication": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2405.14867",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "figure_locator": "Appendix G / Figures 9–10",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd2-2024/dmd2-figures9-10.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/d400442183b25aceb490f69c1cab9905411bf05f8959561f61508e474fae6856.png",
+      "sha256": "d400442183b25aceb490f69c1cab9905411bf05f8959561f61508e474fae6856",
+      "bytes": 52593,
+      "original_publication": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2405.14867",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "figure_locator": "Tables 3–4",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd2-2024/dmd2-tables3-4.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/00e26acb217b21127f00548ff656dcb5f75b283d97936568f8baea143b77b1fd.webp",
+      "sha256": "00e26acb217b21127f00548ff656dcb5f75b283d97936568f8baea143b77b1fd",
+      "bytes": 156082,
+      "original_publication": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2405.14867",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "figure_locator": "Figure 4",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd2-2024/dmd2-figure4.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/99096be2ff0035177410bb2de030ce0c9657a03e22a2d370e21dd9a1b1fe8d7d.webp",
+      "sha256": "99096be2ff0035177410bb2de030ce0c9657a03e22a2d370e21dd9a1b1fe8d7d",
+      "bytes": 1164108,
+      "original_publication": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2405.14867",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "figure_locator": "Appendix F / Figure 8",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd2-2024/dmd2-figure8.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/11fffe7ac6baf12818f1eb0bc8196db58e1dec4bce31544d00c188873ca27f7b.webp",
+      "sha256": "11fffe7ac6baf12818f1eb0bc8196db58e1dec4bce31544d00c188873ca27f7b",
+      "bytes": 844912,
+      "original_publication": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2405.14867",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "figure_locator": "Figure 6",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd2-2024/dmd2-figure6.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/e51fb6064a7ff51651086159868b54c29c197810665e24d613593b993741d206.webp",
+      "sha256": "e51fb6064a7ff51651086159868b54c29c197810665e24d613593b993741d206",
+      "bytes": 63046,
+      "original_publication": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2405.14867",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "figure_locator": "Appendix E / Figure 7",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd2-2024/dmd2-figure7.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/124495c50a4c5ad2bf5206d5220ac0f72fc3e513b2aeaa470cbb13ae53b1688a.webp",
+      "sha256": "124495c50a4c5ad2bf5206d5220ac0f72fc3e513b2aeaa470cbb13ae53b1688a",
+      "bytes": 204036,
+      "original_publication": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2405.14867",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "figure_locator": "Figure 3",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd2-2024/dmd2-figure3.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/75561c63fd41775050c421f5bcbbd50ad0b7f0485395601a959580f80dba3816.png",
+      "sha256": "75561c63fd41775050c421f5bcbbd50ad0b7f0485395601a959580f80dba3816",
+      "bytes": 69372,
+      "original_publication": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2405.14867",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "figure_locator": "Appendix F / Tables 6–7",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd2-2024/dmd2-tables6-7.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/1884954114083245655fcf32d59d5c4293230b9edb647ca518b2c563bd5e3cde.png",
+      "sha256": "1884954114083245655fcf32d59d5c4293230b9edb647ca518b2c563bd5e3cde",
+      "bytes": 120398,
+      "original_publication": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2405.14867",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54dcf25318f9de5a7a01f0a4125c541e-Paper-Conference.pdf",
+      "figure_locator": "Appendix D / Table 5",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd2-2024/dmd2-table5.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/22b41fca742e885663c83b4d5c2f6b589034ecad4ef7ee79c1d2e3a5af528af4.svg",
+      "sha256": "22b41fca742e885663c83b4d5c2f6b589034ecad4ef7ee79c1d2e3a5af528af4",
+      "bytes": 1914,
+      "original_publication": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+      "authors": [
+        "Yin, Tianwei",
+        "Gharbi, Michaël",
+        "Park, Taesung",
+        "Zhang, Richard",
+        "Shechtman, Eli",
+        "Durand, Fredo",
+        "Freeman, William T."
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2405.14867",
+      "source": "https://arxiv.org/abs/2405.14867",
+      "figure_locator": "教学示意 / pinned code",
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dmd2-2024/dmd2-teaching-rollout.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/74c969cc1bda07c8a12e2cc5ce11474a218e436f7060c8bc32c66e2db5ced700.png",
+      "sha256": "74c969cc1bda07c8a12e2cc5ce11474a218e436f7060c8bc32c66e2db5ced700",
+      "bytes": 109571,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "AppendixA；PDF p14",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-printed-lemma.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/c3177591776f9914281cf822d8a61b5b164706f3f361f3c45d5904ad5bf3a18d.webp",
+      "sha256": "c3177591776f9914281cf822d8a61b5b164706f3f361f3c45d5904ad5bf3a18d",
+      "bytes": 558224,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "Figure10；PDF p19",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-poisson.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/a6c0bf9f9e7a7f4e8fc1bc7fea47ad0983e650c6636aa7d0be50df4b4d643702.png",
+      "sha256": "a6c0bf9f9e7a7f4e8fc1bc7fea47ad0983e650c6636aa7d0be50df4b4d643702",
+      "bytes": 105119,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "Tables6–7；PDF p22",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-distortion.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/5acf913b673174bbb8b54c6c35777ea7e84ee8c2acb8b70e71c5d00378cb5c49.png",
+      "sha256": "5acf913b673174bbb8b54c6c35777ea7e84ee8c2acb8b70e71c5d00378cb5c49",
+      "bytes": 44001,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "Table2；PDF p8",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-imagenet-table.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/24d63f00536413a5a90127ca28593f8090d80fa7af40fdb22c942a400adf676c.webp",
+      "sha256": "24d63f00536413a5a90127ca28593f8090d80fa7af40fdb22c942a400adf676c",
+      "bytes": 1071042,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "Figure13；PDF p24",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-diversity.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/4a14bd89a7ddfa4a14940ced97a967cbbe6a3ee84198a42ffdb3e18e9336f28a.webp",
+      "sha256": "4a14bd89a7ddfa4a14940ced97a967cbbe6a3ee84198a42ffdb3e18e9336f28a",
+      "bytes": 263450,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "Figure6；PDF p9",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-nonlinear.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/5bb4fbb6991b6111fea58a629b9360e8d2852f5e7de3210bc2b85b4a3b939f98.webp",
+      "sha256": "5bb4fbb6991b6111fea58a629b9360e8d2852f5e7de3210bc2b85b4a3b939f98",
+      "bytes": 290906,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "Figure8；PDF p17",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-stepsize.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/c7e14078ba57808305436bc9249fc1b52e2e9faf2fd0854eba611fa686ffea1e.png",
+      "sha256": "c7e14078ba57808305436bc9249fc1b52e2e9faf2fd0854eba611fa686ffea1e",
+      "bytes": 69096,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "Figure11；PDF p20",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-speed.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/4160dd96748832c46ca95774e22a68203c58781b18cb45bde0a5c90e8f6c0314.png",
+      "sha256": "4160dd96748832c46ca95774e22a68203c58781b18cb45bde0a5c90e8f6c0314",
+      "bytes": 113376,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "Figure3；PDF p6",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-geometry.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/5fd780d3464e48dd8dd2f45e011e7c92ddd5d0c7714e5450bc74cc20c220c142.png",
+      "sha256": "5fd780d3464e48dd8dd2f45e011e7c92ddd5d0c7714e5450bc74cc20c220c142",
+      "bytes": 12040,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "Figure2；PDF p4",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-graph.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/fb557588d26f1e0c9d3dd5532896b0ac7828c827cc1aa638116d3e9566706f56.webp",
+      "sha256": "fb557588d26f1e0c9d3dd5532896b0ac7828c827cc1aa638116d3e9566706f56",
+      "bytes": 346842,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "Figure1；PDF p2",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-examples.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/20e1011c871c39ddc8852d2a0db43f1107799734fb6f61d9f3df2922cf5a1c97.png",
+      "sha256": "20e1011c871c39ddc8852d2a0db43f1107799734fb6f61d9f3df2922cf5a1c97",
+      "bytes": 54869,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "Table1；PDF p7",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-ffhq-table.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/6967e0bc3d8a29b8d9e8382138d88ee423148e309fb3a550cba80c1acd989279.png",
+      "sha256": "6967e0bc3d8a29b8d9e8382138d88ee423148e309fb3a550cba80c1acd989279",
+      "bytes": 38705,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "Algorithms1–2；PDF p5",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-algorithms.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/262bed8362d34031da0b9e1575556c06078d958e19b251bc33f19f783911d904.svg",
+      "sha256": "262bed8362d34031da0b9e1575556c06078d958e19b251bc33f19f783911d904",
+      "bytes": 1454,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/abs/2209.14687",
+      "figure_locator": null,
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-gradient-path.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/c58bb5e95b1623c692bc966cd56d525a5a9ff56898b0ac48835368d9d72f28f8.webp",
+      "sha256": "c58bb5e95b1623c692bc966cd56d525a5a9ff56898b0ac48835368d9d72f28f8",
+      "bytes": 409886,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "Figure4；PDF p8",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-linear-results.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/c849eb9aa949ec902ad9957f04acae80a983a1c3b75e9023b7c97336efad6245.webp",
+      "sha256": "c849eb9aa949ec902ad9957f04acae80a983a1c3b75e9023b7c97336efad6245",
+      "bytes": 372822,
+      "original_publication": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+      "authors": [
+        "Chung, Hyungjin",
+        "Kim, Jeongsol",
+        "Mccann, Michael T.",
+        "Klasky, Marc L.",
+        "Ye, Jong Chul"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2209.14687",
+      "source": "https://arxiv.org/pdf/2209.14687v4",
+      "figure_locator": "Figure9 / Table5；PDF p18",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/dps-2023/dps-schedule.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/30b0974a59433100b5b1ff90ea83b0031bc954bad808b0c6aa06c63954188d80.webp",
+      "sha256": "30b0974a59433100b5b1ff90ea83b0031bc954bad808b0c6aa06c63954188d80",
+      "bytes": 240388,
+      "original_publication": "Mean Flows for One-step Generative Modeling",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2505.13447",
+      "source": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=3",
+      "figure_locator": "Figure 2，PDF 第 3 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/meanflow-2025/mf-figure2-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/d0aaf9f54d1b51976c83dfb839346031e56e3371da971fb39b417c4e675342e3.png",
+      "sha256": "d0aaf9f54d1b51976c83dfb839346031e56e3371da971fb39b417c4e675342e3",
+      "bytes": 128045,
+      "original_publication": "Mean Flows for One-step Generative Modeling",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2505.13447",
+      "source": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=5",
+      "figure_locator": "Algorithms 1–2，PDF 第 5 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/meanflow-2025/mf-algorithms1-2-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/c17a636a8e7970841863ff93637d2c9ee0bff9e3d829945a74d4070f83051860.webp",
+      "sha256": "c17a636a8e7970841863ff93637d2c9ee0bff9e3d829945a74d4070f83051860",
+      "bytes": 84020,
+      "original_publication": "Mean Flows for One-step Generative Modeling",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2505.13447",
+      "source": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=8",
+      "figure_locator": "Table 1，PDF 第 8 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/meanflow-2025/mf-table1-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/d3e92e601628965b5d74473a33993f25ff686098c8b8c22b428f302aa5789163.webp",
+      "sha256": "d3e92e601628965b5d74473a33993f25ff686098c8b8c22b428f302aa5789163",
+      "bytes": 100350,
+      "original_publication": "Mean Flows for One-step Generative Modeling",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2505.13447",
+      "source": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=9",
+      "figure_locator": "Table 2，PDF 第 9 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/meanflow-2025/mf-table2-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/dd64d71b0d6b3dd9f33bbdbc8e84ae18aa43d802157830c7bee8688b4b40fd8c.svg",
+      "sha256": "dd64d71b0d6b3dd9f33bbdbc8e84ae18aa43d802157830c7bee8688b4b40fd8c",
+      "bytes": 2621,
+      "original_publication": "Mean Flows for One-step Generative Modeling",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2505.13447",
+      "source": "https://arxiv.org/abs/2505.13447",
+      "figure_locator": "Author-created exact arithmetic, not a paper experiment",
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/promoted/meanflow-2025/shared-three-objects.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/540339d9dd51263443e43ef8d688bc6187879149be1b6c9d13ace1a5626ea17a.png",
+      "sha256": "540339d9dd51263443e43ef8d688bc6187879149be1b6c9d13ace1a5626ea17a",
+      "bytes": 125312,
+      "original_publication": "Mean Flows for One-step Generative Modeling",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2505.13447",
+      "source": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=22",
+      "figure_locator": "Table 5，PDF 第 22 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/meanflow-2025/mf-table5-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/ad8c16114c66c302d8bb77298b3099e93b4b3e2b80458106284f16af38c32f63.webp",
+      "sha256": "ad8c16114c66c302d8bb77298b3099e93b4b3e2b80458106284f16af38c32f63",
+      "bytes": 1246218,
+      "original_publication": "Mean Flows for One-step Generative Modeling",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2505.13447",
+      "source": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=23",
+      "figure_locator": "Figure 5，PDF 第 23 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/meanflow-2025/mf-figure5-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/e46f31d6a08f2014604cc42d16479b023acc22f449daa6ae945a0eb406d5c38b.webp",
+      "sha256": "e46f31d6a08f2014604cc42d16479b023acc22f449daa6ae945a0eb406d5c38b",
+      "bytes": 54386,
+      "original_publication": "Mean Flows for One-step Generative Modeling",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2505.13447",
+      "source": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=21",
+      "figure_locator": "Table 4，PDF 第 21 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/meanflow-2025/mf-table4-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/2a5d2a3679c0e6ae84183eeabb6f5e6c3dd8da6dc086c5f888a03ca15d315cd5.png",
+      "sha256": "2a5d2a3679c0e6ae84183eeabb6f5e6c3dd8da6dc086c5f888a03ca15d315cd5",
+      "bytes": 115259,
+      "original_publication": "Mean Flows for One-step Generative Modeling",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2505.13447",
+      "source": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=9",
+      "figure_locator": "Figure 4，PDF 第 9 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/meanflow-2025/mf-figure4-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/31398bdf792fa5a0c4c78a0fe69204c1cc2a42d812459c98f0545526a29a3039.png",
+      "sha256": "31398bdf792fa5a0c4c78a0fe69204c1cc2a42d812459c98f0545526a29a3039",
+      "bytes": 143271,
+      "original_publication": "Mean Flows for One-step Generative Modeling",
+      "authors": [
+        "Geng, Zhengyang",
+        "Deng, Mingyang",
+        "Bai, Xingjian",
+        "Kolter, J. Zico",
+        "He, Kaiming"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2505.13447",
+      "source": "https://papers.nips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf#page=4",
+      "figure_locator": "Figure 3，PDF 第 4 页",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/promoted/meanflow-2025/mf-figure3-hires.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/263ecd8fe99969b59fc2c70bebcc9e8e4a2ab8f148c3714a469705ee7fab5f85.png",
+      "sha256": "263ecd8fe99969b59fc2c70bebcc9e8e4a2ab8f148c3714a469705ee7fab5f85",
+      "bytes": 46141,
+      "original_publication": "BBDM: Image-to-Image Translation With Brownian Bridge Diffusion Models",
+      "authors": [
+        "Li, Bo",
+        "Xue, Kaitao",
+        "Liu, Bin",
+        "Lai, Yu-Kun"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2205.07680",
+      "source": "https://openaccess.thecvf.com/content/CVPR2023/papers/Li_BBDM_Image-to-Image_Translation_With_Brownian_Bridge_Diffusion_Models_CVPR_2023_paper.pdf",
+      "figure_locator": "Algorithms1–2；印刷页1956",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch6/bridges/bbdm-paper-algorithm.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/d898cba71b3fefcf1f5f328ca3054ed42d7366cf9fc372513ef593e7092462e6.webp",
+      "sha256": "d898cba71b3fefcf1f5f328ca3054ed42d7366cf9fc372513ef593e7092462e6",
+      "bytes": 146682,
+      "original_publication": "BBDM: Image-to-Image Translation With Brownian Bridge Diffusion Models",
+      "authors": [
+        "Li, Bo",
+        "Xue, Kaitao",
+        "Liu, Bin",
+        "Lai, Yu-Kun"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2205.07680",
+      "source": "https://openaccess.thecvf.com/content/CVPR2023/papers/Li_BBDM_Image-to-Image_Translation_With_Brownian_Bridge_Diffusion_Models_CVPR_2023_paper.pdf",
+      "figure_locator": "Figure 1；印刷页1952",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch6/bridges/bbdm-paper-graph-432dpi.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/cd9cea25f3dabd8ea88831c49ce190541ba9d94f6457ff973e53c3f46394b8eb.png",
+      "sha256": "cd9cea25f3dabd8ea88831c49ce190541ba9d94f6457ff973e53c3f46394b8eb",
+      "bytes": 26812,
+      "original_publication": "BBDM: Image-to-Image Translation With Brownian Bridge Diffusion Models",
+      "authors": [
+        "Li, Bo",
+        "Xue, Kaitao",
+        "Liu, Bin",
+        "Lai, Yu-Kun"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2205.07680",
+      "source": "https://openaccess.thecvf.com/content/CVPR2023/supplemental/Li_BBDM_Image-to-Image_Translation_CVPR_2023_supplemental.pdf",
+      "figure_locator": "Supplement §3 / Figure1",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch6/bridges/bbdm-paper-supp-study.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/a4e460aae84c45ecf4a49068b668e8a98a08e537e1e1ad136e142d7d6f87de49.png",
+      "sha256": "a4e460aae84c45ecf4a49068b668e8a98a08e537e1e1ad136e142d7d6f87de49",
+      "bytes": 35946,
+      "original_publication": "BBDM: Image-to-Image Translation With Brownian Bridge Diffusion Models",
+      "authors": [
+        "Li, Bo",
+        "Xue, Kaitao",
+        "Liu, Bin",
+        "Lai, Yu-Kun"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2205.07680",
+      "source": "https://openaccess.thecvf.com/content/CVPR2023/papers/Li_BBDM_Image-to-Image_Translation_With_Brownian_Bridge_Diffusion_Models_CVPR_2023_paper.pdf",
+      "figure_locator": "Table1；印刷页1958",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch6/bridges/bbdm-paper-table1.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/ca4678acdbdaa00015ccb7b484bb949f072857e4fe03d1f3b29e334ad94736c2.svg",
+      "sha256": "ca4678acdbdaa00015ccb7b484bb949f072857e4fe03d1f3b29e334ad94736c2",
+      "bytes": 1251,
+      "original_publication": "BBDM: Image-to-Image Translation With Brownian Bridge Diffusion Models",
+      "authors": [
+        "Li, Bo",
+        "Xue, Kaitao",
+        "Liu, Bin",
+        "Lai, Yu-Kun"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2205.07680",
+      "source": "https://arxiv.org/abs/2205.07680",
+      "figure_locator": null,
+      "type": "teaching",
+      "display_copy": true,
+      "historical_path": "assets/batch6/bridges/bbdm-teaching-bridge.svg"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/f563fb8f9b08536a060f38c1f52d7dc693069553ccadf41d475c3ab65da0f202.png",
+      "sha256": "f563fb8f9b08536a060f38c1f52d7dc693069553ccadf41d475c3ab65da0f202",
+      "bytes": 28892,
+      "original_publication": "BBDM: Image-to-Image Translation With Brownian Bridge Diffusion Models",
+      "authors": [
+        "Li, Bo",
+        "Xue, Kaitao",
+        "Liu, Bin",
+        "Lai, Yu-Kun"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2205.07680",
+      "source": "https://openaccess.thecvf.com/content/CVPR2023/papers/Li_BBDM_Image-to-Image_Translation_With_Brownian_Bridge_Diffusion_Models_CVPR_2023_paper.pdf",
+      "figure_locator": "Table4；印刷页1959",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch6/bridges/bbdm-paper-step-table.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/e324a3304ca3e03457818543fbe9feb49b09766253cf2f1b9ae8edd4485db44a.png",
+      "sha256": "e324a3304ca3e03457818543fbe9feb49b09766253cf2f1b9ae8edd4485db44a",
+      "bytes": 56991,
+      "original_publication": "BBDM: Image-to-Image Translation With Brownian Bridge Diffusion Models",
+      "authors": [
+        "Li, Bo",
+        "Xue, Kaitao",
+        "Liu, Bin",
+        "Lai, Yu-Kun"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2205.07680",
+      "source": "https://openaccess.thecvf.com/content/CVPR2023/papers/Li_BBDM_Image-to-Image_Translation_With_Brownian_Bridge_Diffusion_Models_CVPR_2023_paper.pdf",
+      "figure_locator": "Table2；印刷页1959",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch6/bridges/bbdm-paper-table2.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/31c59ac1ff7eb36eabd0c14fa1b6a4fe6f393cddb322ed71177b2ce5c76c6712.png",
+      "sha256": "31c59ac1ff7eb36eabd0c14fa1b6a4fe6f393cddb322ed71177b2ce5c76c6712",
+      "bytes": 20666,
+      "original_publication": "BBDM: Image-to-Image Translation With Brownian Bridge Diffusion Models",
+      "authors": [
+        "Li, Bo",
+        "Xue, Kaitao",
+        "Liu, Bin",
+        "Lai, Yu-Kun"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2205.07680",
+      "source": "https://openaccess.thecvf.com/content/CVPR2023/papers/Li_BBDM_Image-to-Image_Translation_With_Brownian_Bridge_Diffusion_Models_CVPR_2023_paper.pdf",
+      "figure_locator": "Table5；印刷页1959",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch6/bridges/bbdm-paper-variance-table.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/419db713ae678143f97a65d1c00209db0245fead51a52f0e73c6e723fbf81710.webp",
+      "sha256": "419db713ae678143f97a65d1c00209db0245fead51a52f0e73c6e723fbf81710",
+      "bytes": 175174,
+      "original_publication": "BBDM: Image-to-Image Translation With Brownian Bridge Diffusion Models",
+      "authors": [
+        "Li, Bo",
+        "Xue, Kaitao",
+        "Liu, Bin",
+        "Lai, Yu-Kun"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2205.07680",
+      "source": "https://openaccess.thecvf.com/content/CVPR2023/papers/Li_BBDM_Image-to-Image_Translation_With_Brownian_Bridge_Diffusion_Models_CVPR_2023_paper.pdf",
+      "figure_locator": "Figure 5；印刷页1958",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch6/bridges/bbdm-paper-diversity.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/b7b15bffbd78c3067b79b90a74e1d70d316edd30fc5271ae9e067e7dfcce003e.png",
+      "sha256": "b7b15bffbd78c3067b79b90a74e1d70d316edd30fc5271ae9e067e7dfcce003e",
+      "bytes": 117443,
+      "original_publication": "BBDM: Image-to-Image Translation With Brownian Bridge Diffusion Models",
+      "authors": [
+        "Li, Bo",
+        "Xue, Kaitao",
+        "Liu, Bin",
+        "Lai, Yu-Kun"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2205.07680",
+      "source": "https://openaccess.thecvf.com/content/CVPR2023/papers/Li_BBDM_Image-to-Image_Translation_With_Brownian_Bridge_Diffusion_Models_CVPR_2023_paper.pdf",
+      "figure_locator": "Figure 2；印刷页1953",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch6/bridges/bbdm-paper-architecture.png"
+    },
+    {
+      "file": "papers/atlas-legacy-media-20261224/79e4565130dadf3f8d626af0343f36a8c885f952f624a26aaaee3615b9bd330f.webp",
+      "sha256": "79e4565130dadf3f8d626af0343f36a8c885f952f624a26aaaee3615b9bd330f",
+      "bytes": 131302,
+      "original_publication": "BBDM: Image-to-Image Translation With Brownian Bridge Diffusion Models",
+      "authors": [
+        "Li, Bo",
+        "Xue, Kaitao",
+        "Liu, Bin",
+        "Lai, Yu-Kun"
+      ],
+      "author_metadata_url": "https://arxiv.org/abs/2205.07680",
+      "source": "https://openaccess.thecvf.com/content/CVPR2023/papers/Li_BBDM_Image-to-Image_Translation_With_Brownian_Bridge_Diffusion_Models_CVPR_2023_paper.pdf",
+      "figure_locator": "Figure 3；印刷页1957",
+      "type": "paper",
+      "display_copy": true,
+      "historical_path": "assets/batch6/bridges/bbdm-paper-faces.png"
+    }
+  ]
+}

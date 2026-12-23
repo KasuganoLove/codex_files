@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="214" viewBox="0 0 1120 214"><rect width="1120" height="214" fill="#fcfcfa"/><g font-family="Noto Sans CJK SC, sans-serif">
+<text x="30" y="35" font-size="23" fill="#33434a">先只画已经理解的部分：低误差起点 → 尽量小的运输</text>
+<rect x="30" y="72" width="140" height="72" rx="9" fill="#eff2f2" stroke="#33434a" stroke-width="1.5"/>
+<text x="100.0" y="100" text-anchor="middle" font-size="20" fill="#33434a">观测 y</text>
+<text x="100.0" y="128" text-anchor="middle" font-size="20" fill="#33434a">退化图像</text>
+<path d="M176 108 L215 108" stroke="#758b89" fill="none" stroke-width="2"/>
+<polygon points="215,108 205.0,113.0 205.0,103.0" fill="#758b89"/>
+<rect x="220" y="72" width="176" height="72" rx="9" fill="#fff2de" stroke="#bd761d" stroke-width="1.5"/>
+<text x="308.0" y="100" text-anchor="middle" font-size="20" fill="#bd761d">复原器 f</text>
+<text x="308.0" y="128" text-anchor="middle" font-size="20" fill="#bd761d">先学均值</text>
+<path d="M402 108 L441 108" stroke="#758b89" fill="none" stroke-width="2"/>
+<polygon points="441,108 431.0,113.0 431.0,103.0" fill="#758b89"/>
+<rect x="446" y="72" width="160" height="72" rx="9" fill="#fff2de" stroke="#bd761d" stroke-width="1.5"/>
+<text x="526.0" y="100" text-anchor="middle" font-size="20" fill="#bd761d">m=f(y)</text>
+<text x="526.0" y="128" text-anchor="middle" font-size="20" fill="#bd761d">像素空间</text>
+<path d="M612 108 L657 108" stroke="#758b89" fill="none" stroke-width="2"/>
+<polygon points="657,108 647.0,113.0 647.0,103.0" fill="#758b89"/>
+<rect x="663" y="72" width="202" height="72" rx="9" fill="#eaf6f1" stroke="#278b7e" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="764.0" y="100" text-anchor="middle" font-size="20" fill="#278b7e">怎样学这一步？</text>
+<text x="764.0" y="128" text-anchor="middle" font-size="20" fill="#278b7e">运输 T</text>
+<path d="M871 108 L910 108" stroke="#758b89" fill="none" stroke-width="2"/>
+<polygon points="910,108 900.0,113.0 900.0,103.0" fill="#758b89"/>
+<rect x="916" y="72" width="174" height="72" rx="9" fill="#eaf6f1" stroke="#278b7e" stroke-width="1.5"/>
+<text x="1003.0" y="100" text-anchor="middle" font-size="20" fill="#278b7e">输出</text>
+<text x="1003.0" y="128" text-anchor="middle" font-size="20" fill="#278b7e">自然图像</text>
+<text x="30" y="187" font-size="20" fill="#33434a">第一步减少可避免的平方误差；第二步改变分布，同时尽量少移动均值</text>
+</g></svg>
