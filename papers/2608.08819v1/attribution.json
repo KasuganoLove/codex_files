@@ -1,0 +1,205 @@
+{
+  "title": [
+    "MRI super-resolution in ten sampling steps using a diffusion bridge model"
+  ],
+  "authors": [
+    "Mojtaba Safari",
+    "Hang Yu",
+    "Zach Eidex",
+    "Mingzhe Hu",
+    "Ryan J. Sanford",
+    "Alexandru Florea",
+    "Shansong Wang",
+    "Chih-Wei Chang",
+    "Erik H Middlebrooks",
+    "Aditya Juloori",
+    "Stanley L. Liauw",
+    "Ralph Weichselbaum",
+    "Xiaofeng Yang"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2608.08819v1",
+  "assets": [
+    {
+      "index": 0,
+      "caption": "教学图：训练和推理的信息流。HR只在训练中提供监督，推理每步使用网络估计。",
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "e8b69929f033a4a7e623491df57ccb9fa3eccf9ad18cbf8ec84dfe756b5794c5",
+      "source_bytes": 2608,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 1,
+      "caption": "Eq1 基础 OU 过程，t 前进方向为 HR→LR。",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "bf39e2de6a96214db2b4c7ab115d9866a9c11df21f2a710495263cc21b3e2943",
+      "source_bytes": 8590,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 2,
+      "caption": "Eq2 两个标量系数。后面的均值与方差都由它们决定。",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "7ecd4c53c304b6c6e2ada65d9be27a8a9609f433ddf21948120ba21a906cec74",
+      "source_bytes": 12416,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 3,
+      "caption": "Eq4：同网格 LR、HR残差与少量噪声。",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "3ffc69c2698c7b8e9b8d8c70321b69787291ae2fd850aac8058da7c4d0798c12",
+      "source_bytes": 10651,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 4,
+      "caption": "教学核算：按正文T=100、ν=10⁻⁴计算。S_T=7.878897，整数t峰值=92；非模型实验。",
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "e9bcf34d65470f308a7a37f9ede48d8361ff5725e0c69c8fc9c5c4909da0075e",
+      "source_bytes": 47227,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 5,
+      "caption": "最大噪声上界，来自双曲函数恒等式。",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "de502f787262e70a8ccf66a6f29340d03ed177c9ba2ad917bab622f9f42afaa9",
+      "source_bytes": 9897,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 6,
+      "caption": "Eq6：网络输出残差，再加回LR。",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "47cf84264938a067187e16ddb199d3fc81e742ab7f7a6e01dec6c77fbd1a69fd",
+      "source_bytes": 8974,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 7,
+      "caption": "Eq7：实际训练目标已含LPIPS，不能说本文未使用感知损失。",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "b7fce98ce8eb462bb9efdd71a0810f1eb285001628b6edec021b1d78eab60067",
+      "source_bytes": 9182,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 8,
+      "caption": "内部时刻才可由ω_t除出估计噪声。",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "bc6af51fbf26a0db68dcab0d71decea04b5e19e11f7eee720874438234a17c54",
+      "source_bytes": 9360,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 9,
+      "caption": "Eq8：保持当前估计噪声坐标、跳到更早s。",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "8c2b9b11627c825afcb85e24ca75a91a561a9c2ca43062dad47740f4356e00f7",
+      "source_bytes": 10327,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 10,
+      "caption": "首步单独规定，避免ω_T=0的除零。",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "2b653bb68a6d3091ffdae657520163d07e5d2bf400b5d53495d1efb469a853d1",
+      "source_bytes": 9547,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 11,
+      "caption": "最后一步返回预测，不是额外读到真实HR。",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "b7991ac9ae060bbd92edea6db737bd652d2e3f9edd19ccfee49d8c85c058d4a7",
+      "source_bytes": 5323,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 12,
+      "caption": "Table1原文扫描参数。不能由合成降采样实验推定实际快速扫描的时间或诊断效果。",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "3409ad0aebae267ed608220d89a6470c70425c4dd35b8b2f80d3593b51e50d5f",
+      "source_bytes": 230481,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 13,
+      "caption": "Table2原文定位。GMSD标准差冲突保留；此为原表而非重算。",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "bbf87381dc203020a0724a972516effc0f931d907ff71edd17310eee3496993f",
+      "source_bytes": 313807,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 14,
+      "caption": "Table3原文定位。SSIM[-]表头与约100倍数值同时保留。",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "1c4b5f95b11a778f2e7528a04bf35032f92c72b8dd540fa964828db90f98d87a",
+      "source_bytes": 300297,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 15,
+      "caption": "原论文Figure1，PDF p8。原始7638×3144 JPEG字节原样嵌入；显示缩放不改原字节。图中简写歧义见相邻解释。",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "273c9e0c92622bedbe6f953f530fc0843086ffcc04bb5232fb4ffb57289f9f7c",
+      "source_bytes": 7400995,
+      "mime": "image/jpeg"
+    },
+    {
+      "index": 16,
+      "caption": "原论文Figure2，PDF p18。4200×3938原图；差图[s]与箭头均保留。",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "470a400727bebbd7c136f5f95afbd03f67f3cec3f44bdb67afecaf32e78adb39",
+      "source_bytes": 7828460,
+      "mime": "image/jpeg"
+    },
+    {
+      "index": 17,
+      "caption": "原论文Figure3，PDF p20上部矢量区域。虚线是本文中位数；不是显著性阈值。",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "5e0bf4a1207537987f27e1fa1e49571656e897cc53bf925e23d8bc570b76414d",
+      "source_bytes": 2985696,
+      "mime": "image/svg+xml"
+    },
+    {
+      "index": 18,
+      "caption": "原论文Figure4，PDF p21。5038×4313原图；代表切片29.63 dB不能替代总体均值。",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "b9f1a297e3a901dd741277327ebb489a953a6e73cb300c5d93e4ca4f37ae525a",
+      "source_bytes": 12091309,
+      "mime": "image/jpeg"
+    },
+    {
+      "index": 19,
+      "caption": "原论文Figure5，PDF p23上部矢量区域。SSIM轴为0–1，LPIPS显示本文并非最优。",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.08819v1",
+      "source_sha256": "800094af583c7cc136a9f355e460c7f5d26a0f8076aeabbf94f5f4a2daf5c309",
+      "source_bytes": 2979849,
+      "mime": "image/svg+xml"
+    }
+  ],
+  "source_license": "CC BY 4.0 (versioned arXiv HTML)",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/"
+}

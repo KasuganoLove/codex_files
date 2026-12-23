@@ -1,0 +1,366 @@
+{
+  "work": "BlurDM: A Blur Diffusion Model for Image Deblurring",
+  "authors": [
+    "Jin-Ting He",
+    "Fu-Jen Tsai",
+    "Yan-Tsung Peng",
+    "Min-Hung Chen",
+    "Chia-Wen Lin",
+    "Yen-Yu Lin"
+  ],
+  "source_version": "neurips:2025:4b43f14df70be3b93e8c415d46df0598",
+  "source_pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+  "purpose": "Paper figure crops, teaching figures and formula displays for research interpretation.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf#page=2",
+      "source_locator": "NeurIPS 2025 固定32页版 p2, Figure 1",
+      "source_sha256": "a83fc98c24684a58b09ef15619c30983ee03afa8503294581e96e12ef9567962",
+      "site_sha256": "a83fc98c24684a58b09ef15619c30983ee03afa8503294581e96e12ef9567962",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/a83fc98c24684a58b09ef15619c30983ee03afa8503294581e96e12ef9567962.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf#page=4",
+      "source_locator": "NeurIPS 2025 固定32页版 p4, Figure 2",
+      "source_sha256": "3ef60cab46e6ea016bd4f353ef1f4a17c618427054a6db63a93df9106bfac689",
+      "site_sha256": "3ef60cab46e6ea016bd4f353ef1f4a17c618427054a6db63a93df9106bfac689",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/3ef60cab46e6ea016bd4f353ef1f4a17c618427054a6db63a93df9106bfac689.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf#page=6",
+      "source_locator": "NeurIPS 2025 固定32页版 p6, Figure 3",
+      "source_sha256": "4cdb0bd73337678174a0b1c1eaa0730bc7724ee1feb55880142ba22b8cf7c266",
+      "site_sha256": "4cdb0bd73337678174a0b1c1eaa0730bc7724ee1feb55880142ba22b8cf7c266",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/4cdb0bd73337678174a0b1c1eaa0730bc7724ee1feb55880142ba22b8cf7c266.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf#page=8",
+      "source_locator": "NeurIPS 2025 固定32页版 p8, Figure 4",
+      "source_sha256": "3a2d1b71df5189131356b53da5211bfd21847ad5d9d416335291e1c5bafec247",
+      "site_sha256": "3a2d1b71df5189131356b53da5211bfd21847ad5d9d416335291e1c5bafec247",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/3a2d1b71df5189131356b53da5211bfd21847ad5d9d416335291e1c5bafec247.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf#page=8",
+      "source_locator": "NeurIPS 2025 固定32页版 p8, Figure 5",
+      "source_sha256": "2d07d3d0eaef34a3d76b83af892559f37d4aecbdc6cdfeab070441592ba071ab",
+      "site_sha256": "2d07d3d0eaef34a3d76b83af892559f37d4aecbdc6cdfeab070441592ba071ab",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/2d07d3d0eaef34a3d76b83af892559f37d4aecbdc6cdfeab070441592ba071ab.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf#page=8",
+      "source_locator": "NeurIPS 2025 固定32页版 p8, Figure 6",
+      "source_sha256": "5d91d2c76898ecaaf82adcbb99a2530e9eeaf27e8840356c7ff786e1b4e76c88",
+      "site_sha256": "5d91d2c76898ecaaf82adcbb99a2530e9eeaf27e8840356c7ff786e1b4e76c88",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/5d91d2c76898ecaaf82adcbb99a2530e9eeaf27e8840356c7ff786e1b4e76c88.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf#page=10",
+      "source_locator": "NeurIPS 2025 固定32页版 p10, Figure 7",
+      "source_sha256": "75a2da8502fedb650090054bfb65ebe23014a150ec36b877bc14049b3d3af48f",
+      "site_sha256": "75a2da8502fedb650090054bfb65ebe23014a150ec36b877bc14049b3d3af48f",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/75a2da8502fedb650090054bfb65ebe23014a150ec36b877bc14049b3d3af48f.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf#page=27",
+      "source_locator": "NeurIPS 2025 固定32页版 p27, Figure 8",
+      "source_sha256": "65c0d75605fc97b5708c0279403c3ae1d1d789e976eb71f4b12cbe0e2d158c04",
+      "site_sha256": "65c0d75605fc97b5708c0279403c3ae1d1d789e976eb71f4b12cbe0e2d158c04",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/65c0d75605fc97b5708c0279403c3ae1d1d789e976eb71f4b12cbe0e2d158c04.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "fig9",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf#page=28",
+      "source_locator": "NeurIPS 2025 固定32页版 p28, Figure 9",
+      "source_sha256": "950365445590427003535f2ea953531474a2a3df249c8a9daa0bf1f6c17e8c85",
+      "site_sha256": "950365445590427003535f2ea953531474a2a3df249c8a9daa0bf1f6c17e8c85",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/950365445590427003535f2ea953531474a2a3df249c8a9daa0bf1f6c17e8c85.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "fig10",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf#page=29",
+      "source_locator": "NeurIPS 2025 固定32页版 p29, Figure 10",
+      "source_sha256": "2face1e9c2da418c68c0b0703c714509479cf0c7083e23e666d1b4de2b943196",
+      "site_sha256": "2face1e9c2da418c68c0b0703c714509479cf0c7083e23e666d1b4de2b943196",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/2face1e9c2da418c68c0b0703c714509479cf0c7083e23e666d1b4de2b943196.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "fig11",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf#page=30",
+      "source_locator": "NeurIPS 2025 固定32页版 p30, Figure 11",
+      "source_sha256": "b990560945759b489cf841c6fea597dd6914a3fe6bdba396e74619b2aa224108",
+      "site_sha256": "b990560945759b489cf841c6fea597dd6914a3fe6bdba396e74619b2aa224108",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/b990560945759b489cf841c6fea597dd6914a3fe6bdba396e74619b2aa224108.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "fig12",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf#page=31",
+      "source_locator": "NeurIPS 2025 固定32页版 p31, Figure 12",
+      "source_sha256": "e7a0f6480c87c84eb13584c41e6357c3719a42b339b6f09bfa858482b7c56f9c",
+      "site_sha256": "e7a0f6480c87c84eb13584c41e6357c3719a42b339b6f09bfa858482b7c56f9c",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/e7a0f6480c87c84eb13584c41e6357c3719a42b339b6f09bfa858482b7c56f9c.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "fig13",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf#page=32",
+      "source_locator": "NeurIPS 2025 固定32页版 p32, Figure 13",
+      "source_sha256": "f406821f01818339d03ab0ef34b9d6fa9587734dfeb56ab2d953377ca18b043e",
+      "site_sha256": "f406821f01818339d03ab0ef34b9d6fa9587734dfeb56ab2d953377ca18b043e",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/f406821f01818339d03ab0ef34b9d6fa9587734dfeb56ab2d953377ca18b043e.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "teaching-system",
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "依据 pp4、6 Figure2–3 的独立信息流重画",
+      "source_sha256": "3dce668513047675b4f0d8d97c8595e37ad42e0d1beb21a842c4ceb679bf8092",
+      "site_sha256": "21f216590ad0bd79e00598eb33ffd74a5a6f0de019af041f119319234c489765",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/21f216590ad0bd79e00598eb33ffd74a5a6f0de019af041f119319234c489765.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "teaching-exposure",
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "依据 p4 Eq3；独立两像素示例",
+      "source_sha256": "1b898cc27ec72d403d2e1044f01cf1d2d008aaf84005faee14dc8fe0a74cc1dc",
+      "site_sha256": "40a70243623d736569be70892bce7c9b583007040082ac81a217fa5027544f32",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/40a70243623d736569be70892bce7c9b583007040082ac81a217fa5027544f32.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "teaching-training",
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "依据 pp4、6 Figure2与Stage1–3；独立训练信息流图",
+      "source_sha256": "d73757ba7d7283b2e167fccbfdd86dd5fb56923ca699b004cabd23f13d5fcbc5",
+      "site_sha256": "9b6418727aadfbe65a4b7ecd4d564cb21902e104f5292af8c22057ae3cf1c765",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/9b6418727aadfbe65a4b7ecd4d564cb21902e104f5292af8c22057ae3cf1c765.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "teaching-reverse",
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "依据 p5 Eq10、p6 Eq12；独立更新图",
+      "source_sha256": "eaac737acd9054bc26c4ce4577e686cc30122f1ec7539a5fd6b703403015b218",
+      "site_sha256": "a2887fd9c85d40cc6180c3c1fb25cad46f06490c518ffaf0d7cc6286bfde2cfb",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/a2887fd9c85d40cc6180c3c1fb25cad46f06490c518ffaf0d7cc6286bfde2cfb.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "teaching-cost",
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p26 Table7；忠实重画作者数据，未运行模型",
+      "source_sha256": "0df930afe71a6c9ea11f02c238e6b25efb22c5985f49cad71d8e78a13271959b",
+      "site_sha256": "77dee5216f7e3f3b9683f6674dbde6e020aa293f312b5f70ffb927012a17f0bb",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/77dee5216f7e3f3b9683f6674dbde6e020aa293f312b5f70ffb927012a17f0bb.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f01-exposure",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p4; Eq1–3；本文采用 α₀>0 的明确前提",
+      "source_sha256": "6ed7fcb62645a5d6999e8315605c07713a225afbc6b63e0f6d82460a4cfb15cc",
+      "site_sha256": "15a26aaf7d553915a0a3ab083cbc3e9f66e5547d29c0fb33fb96c6ee13a8a03a",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/15a26aaf7d553915a0a3ab083cbc3e9f66e5547d29c0fb33fb96c6ee13a8a03a.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f02-toy",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p4; Eq3 的独立手算例",
+      "source_sha256": "e212ffbbb65753945b77ce0524a06a2fdbefe8753a78d8d555c5b588a82388a7",
+      "site_sha256": "b8848b60575bff637d639712d669c971c1bba55910fe77c0cd65e33076f0aa18",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/b8848b60575bff637d639712d669c971c1bba55910fe77c0cd65e33076f0aa18.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f03-marginals",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p5; Eq6；A.1 Eq14–15",
+      "source_sha256": "a7fd0cc5d208bac0daffec80e04dbf614771c127f2ca03a3463e4d04dc752a41",
+      "site_sha256": "b2c4f503da8dcc456bcc0180faeb560560773e16d2030099425c12b09ad3773c",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/b2c4f503da8dcc456bcc0180faeb560560773e16d2030099425c12b09ad3773c.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f04-terminal",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p5; Eq6–7",
+      "source_sha256": "1b125aac62c4fbde1b4c3112ab149de523152e7bdf9bf7f22d1284b4ae6a7bc8",
+      "site_sha256": "ff7e31ccef0aa7db869bcc13e7b550972cd23ee9e0d8c7b72e6c3f699bc9702b",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/ff7e31ccef0aa7db869bcc13e7b550972cd23ee9e0d8c7b72e6c3f699bc9702b.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f05-stage1",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p6; §3.3 Stage 1；本讲统一符号",
+      "source_sha256": "59fa18bfbd8a04b44b4b230893c5022c6ef5f5b6bbe84daf4eeec05445b8200f",
+      "site_sha256": "1fec74d6371601542edc4c0ede7d3fc168701249532fc9710cb66e22eec335ad",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/1fec74d6371601542edc4c0ede7d3fc168701249532fc9710cb66e22eec335ad.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f06-stage2",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p6; Eq12；Stage 2；stopgrad 为显式教学记号",
+      "source_sha256": "ee4d708eb3459e00a043fc0f374289983c9e36f8d939aa86cb3e59ff4385d28c",
+      "site_sha256": "ad8c66cdac961a4f8a10ce2d5d8a88997fdfe959a8c1453a3ee8556bea722257",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/ad8c66cdac961a4f8a10ce2d5d8a88997fdfe959a8c1453a3ee8556bea722257.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f07-ddim-bridge",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p5; Eq8–10；A.3 Eq52；本讲三步展开",
+      "source_sha256": "1cd0e8c61d46c687c696d2b5999c29ce402d6692b0b60fa321033bd2c0a8e14e",
+      "site_sha256": "e551d757d8b4565545f0e92938c2dc665fbe207ad6add42fde32e33edf708879",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/e551d757d8b4565545f0e92938c2dc665fbe207ad6add42fde32e33edf708879.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f08-learned-step",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p5; Eq10；p6 Eq12；本讲统一记号",
+      "source_sha256": "1427e52ed934f4848e43f525f6e8cb5a93e87c24bc7987779e5611e3838cc267",
+      "site_sha256": "90a5388d1496006b064be2a087e334ef0e7369cb1616139a0d9b1e39dd06d2d0",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/90a5388d1496006b064be2a087e334ef0e7369cb1616139a0d9b1e39dd06d2d0.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f09-fusion",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p6; Eq11；官方 MIMOUNet_prior.py L21–38",
+      "source_sha256": "26c2dd0ab101876c72eccaeab2c3e800295ddf1a5db7225aa920c7c14a4bec48",
+      "site_sha256": "c5a8ec6e75a5eb570da94a13a4e4883d17ddd641a20582df3a68d6bb2fa85cbf",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/c5a8ec6e75a5eb570da94a13a4e4883d17ddd641a20582df3a68d6bb2fa85cbf.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f10-ddim-general",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p24; A.3 Eq41–48；纠正混入预测均值的记号",
+      "source_sha256": "57c9757131eb1cee49d19e1392ac3730c4df2a5d25d483000296ac4076b67a39",
+      "site_sha256": "e67b0b5e9ae558c488bc025ed0368f53377d165c30824049bd1fff10b5c0984e",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/e67b0b5e9ae558c488bc025ed0368f53377d165c30824049bd1fff10b5c0984e.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f11-gauge",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p24; 对 Eq36–40 的独立分析",
+      "source_sha256": "1bc486894548517c1daf89117a0ead1c2dcc803a564da93642c764a7799e41d6",
+      "site_sha256": "2215d59a1140a9adcc2ac2b86d1996553cff9fa1402518846b8557a6edd0aa6e",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/2215d59a1140a9adcc2ac2b86d1996553cff9fa1402518846b8557a6edd0aa6e.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f12-latent",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p26; A.4 Eq53–56；协方差为独立推论",
+      "source_sha256": "5ae946fa71075083185117c00e07e75641189f69b179fc0ec0d2557cd42e7ac2",
+      "site_sha256": "ed574f64a1cd10c7458cf289d2c7b54edbf355dbb639c21939724fccf9350d32",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/ed574f64a1cd10c7458cf289d2c7b54edbf355dbb639c21939724fccf9350d32.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f13-posterior",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p23; Eq31–32 的独立纠正式",
+      "source_sha256": "be22bf6625825588bfe6290c3168129005902dcb107bdf0da9e09e7c646683d5",
+      "site_sha256": "737e84437437d219dad91138448590aabc6cd8ce601bd3df9e094bbaaae2b305",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/737e84437437d219dad91138448590aabc6cd8ce601bd3df9e094bbaaae2b305.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f14-elbo",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p22; Eq17–25 的独立纠正梳理",
+      "source_sha256": "7bf814f00b079457262d65f492f3361aabeb2608e734173b6a436fa55b9df895",
+      "site_sha256": "385b260f9b946a2210da99f9bf0a71d02c6e13a3813152346a4191144073a392",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/385b260f9b946a2210da99f9bf0a71d02c6e13a3813152346a4191144073a392.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f15-kl-cross",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p23; Eq33–35 的独立纠正式",
+      "source_sha256": "31ed5430c31d6871abda977fd137ef3988d4deea313d2731ccc9689ab9f1135a",
+      "site_sha256": "15a46a134e2b4f5531819941ae34e4e1ce831a5b5cf303c1b6f5fdce7addf504",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/15a46a134e2b4f5531819941ae34e4e1ce831a5b5cf303c1b6f5fdce7addf504.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f16-latent-remainder",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p26; Eq53–56 的独立展开",
+      "source_sha256": "db22418ee6fc9b692a83a4f7f407fa7dd7ec25a11987db23f699af955c2b30ba",
+      "site_sha256": "ba39df9c7d27dd911578bcb124ba9d05aef3c1c210f4cafa58158b8a3df3d4f8",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/ba39df9c7d27dd911578bcb124ba9d05aef3c1c210f4cafa58158b8a3df3d4f8.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f17-default-schedule",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4b43f14df70be3b93e8c415d46df0598-Paper-Conference.pdf",
+      "source_locator": "p5; Eq6；官方 arch L131–138",
+      "source_sha256": "c4746743baae7a95d5e3c977278cddb762e39a9be810a7c47cd53db483d0268f",
+      "site_sha256": "afee5da5ba84ad55c44d522ef4b7dd70801340337fb0f46c7467f27bc4d09e08",
+      "site_repo_file": "papers/blurdm-4b43f14df70be3b93e8c415d46df0598/afee5da5ba84ad55c44d522ef4b7dd70801340337fb0f46c7467f27bc4d09e08.png",
+      "rasterized_svg": true
+    }
+  ]
+}

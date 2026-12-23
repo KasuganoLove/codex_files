@@ -1,0 +1,278 @@
+{
+  "work": "DeblurDiff: Real-World Image Deblurring with Generative Diffusion Models",
+  "authors": [
+    "Lingshun Kong",
+    "Jiawei Zhang",
+    "Dongqing Zou",
+    "Fu Lee Wang",
+    "Jimmy S. REN",
+    "Xiaohe Wu",
+    "Jiangxin Dong",
+    "Jinshan Pan"
+  ],
+  "source_version": "neurips:2025:e393677793767624f2821cec8bdd02f1",
+  "source_pdf": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf",
+  "purpose": "Paper figure crops, teaching figures and formula displays for research interpretation.",
+  "assets": [
+    {
+      "id": "main-fig2",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf#page=3",
+      "source_locator": "主文 p.3 Figure 2",
+      "source_sha256": "6095c8850d6b79e19c9cd647b4ad6a142b40151ea24e1351829560a616b333c1",
+      "site_sha256": "6095c8850d6b79e19c9cd647b4ad6a142b40151ea24e1351829560a616b333c1",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/6095c8850d6b79e19c9cd647b4ad6a142b40151ea24e1351829560a616b333c1.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "main-fig3",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf#page=5",
+      "source_locator": "主文 p.5 Figure 3",
+      "source_sha256": "e1779d80f938a1b82ea2de29e602961e85ac251f58d006f052186ced29bfc54e",
+      "site_sha256": "e1779d80f938a1b82ea2de29e602961e85ac251f58d006f052186ced29bfc54e",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/e1779d80f938a1b82ea2de29e602961e85ac251f58d006f052186ced29bfc54e.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "main-fig1",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf#page=2",
+      "source_locator": "主文 p.2 Figure 1",
+      "source_sha256": "106526f24318b004f8f5e5240df1de0b7ed307c1d248b524a2d6c96f35154db5",
+      "site_sha256": "106526f24318b004f8f5e5240df1de0b7ed307c1d248b524a2d6c96f35154db5",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/106526f24318b004f8f5e5240df1de0b7ed307c1d248b524a2d6c96f35154db5.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "main-table1",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf#page=6",
+      "source_locator": "主文 p.6 Table 1",
+      "source_sha256": "185372353d2dd7cc7280565f63e3be6d76907d9534f97ad0dc9ca2d4ed036c7d",
+      "site_sha256": "185372353d2dd7cc7280565f63e3be6d76907d9534f97ad0dc9ca2d4ed036c7d",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/185372353d2dd7cc7280565f63e3be6d76907d9534f97ad0dc9ca2d4ed036c7d.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "main-table2",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf#page=9",
+      "source_locator": "主文 p.9 Table 2",
+      "source_sha256": "6b5b24c571b006e24d0886df265ee7c09cdfac9316c0ef5e504757f2fd59183d",
+      "site_sha256": "6b5b24c571b006e24d0886df265ee7c09cdfac9316c0ef5e504757f2fd59183d",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/6b5b24c571b006e24d0886df265ee7c09cdfac9316c0ef5e504757f2fd59183d.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "main-fig7",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf#page=9",
+      "source_locator": "主文 p.9 Figure 7",
+      "source_sha256": "d7e4da248295053f2bd369ed420ce70e0ab8f0df422d03ec98bd2d596479640d",
+      "site_sha256": "d7e4da248295053f2bd369ed420ce70e0ab8f0df422d03ec98bd2d596479640d",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/d7e4da248295053f2bd369ed420ce70e0ab8f0df422d03ec98bd2d596479640d.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "main-fig8",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf#page=10",
+      "source_locator": "主文 p.10 Figure 8",
+      "source_sha256": "fca94e7b86710fd832065a9a865e24b86fe6fe4925b4daedf1bbe9781ba1d6ad",
+      "site_sha256": "fca94e7b86710fd832065a9a865e24b86fe6fe4925b4daedf1bbe9781ba1d6ad",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/fca94e7b86710fd832065a9a865e24b86fe6fe4925b4daedf1bbe9781ba1d6ad.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "supp-figs1-5",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Supplemental-Conference.zip",
+      "source_locator": "补充 pp.1–3 Figures 1–5",
+      "source_sha256": "3be5f14e03045e86c003a645a62acd681672ecd079c201ac58973881a83eef23",
+      "site_sha256": "3be5f14e03045e86c003a645a62acd681672ecd079c201ac58973881a83eef23",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/3be5f14e03045e86c003a645a62acd681672ecd079c201ac58973881a83eef23.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "supp-fig9",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Supplemental-Conference.zip",
+      "source_locator": "补充 p.8 Figure 9",
+      "source_sha256": "09ec228cf7b0b93eda75db830cae08c8afd9b7ed8d0146ad1daad42baa17cbb1",
+      "site_sha256": "09ec228cf7b0b93eda75db830cae08c8afd9b7ed8d0146ad1daad42baa17cbb1",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/09ec228cf7b0b93eda75db830cae08c8afd9b7ed8d0146ad1daad42baa17cbb1.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "supp-table4",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Supplemental-Conference.zip",
+      "source_locator": "补充 pp.6–7 Table 4",
+      "source_sha256": "d4c45c881c910b3315d48e62bb9a469e14ee18bcda5e3de8c58777e68cc84adc",
+      "site_sha256": "d4c45c881c910b3315d48e62bb9a469e14ee18bcda5e3de8c58777e68cc84adc",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/d4c45c881c910b3315d48e62bb9a469e14ee18bcda5e3de8c58777e68cc84adc.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "supp-table5",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Supplemental-Conference.zip",
+      "source_locator": "补充 pp.7–8 Table 5",
+      "source_sha256": "3f1946d53dc222e502553e8883e37f71e540446d4b1660c6ae29647aa9353fd2",
+      "site_sha256": "3f1946d53dc222e502553e8883e37f71e540446d4b1660c6ae29647aa9353fd2",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/3f1946d53dc222e502553e8883e37f71e540446d4b1660c6ae29647aa9353fd2.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "supp-tables2-3",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Supplemental-Conference.zip",
+      "source_locator": "补充 p.6 Tables 2–3",
+      "source_sha256": "e477ce88259365cb03777ca19423a8c042fc5a2dadbee978fcdf0b4cf053dd4f",
+      "site_sha256": "e477ce88259365cb03777ca19423a8c042fc5a2dadbee978fcdf0b4cf053dd4f",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/e477ce88259365cb03777ca19423a8c042fc5a2dadbee978fcdf0b4cf053dd4f.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "supp-table1-rotated",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Supplemental-Conference.zip",
+      "source_locator": "补充 p.4 Table 1",
+      "source_sha256": "6379339fa3618f35ebd870b0f4e363af1fda0c546081ff8d11c8309fa3fcd517",
+      "site_sha256": "6379339fa3618f35ebd870b0f4e363af1fda0c546081ff8d11c8309fa3fcd517",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/6379339fa3618f35ebd870b0f4e363af1fda0c546081ff8d11c8309fa3fcd517.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "supp-algorithm1",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Supplemental-Conference.zip",
+      "source_locator": "补充 p.6 Algorithm 1",
+      "source_sha256": "48b8132a3048087338482fab45cf9c002cb49bcba5eeab176ba2fa6130e4a024",
+      "site_sha256": "48b8132a3048087338482fab45cf9c002cb49bcba5eeab176ba2fa6130e4a024",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/48b8132a3048087338482fab45cf9c002cb49bcba5eeab176ba2fa6130e4a024.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "supp-eac-eq1",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Supplemental-Conference.zip",
+      "source_locator": "补充 p.5 Equation 1",
+      "source_sha256": "7ec94667e59eab60141936bc3cfae96d87dd47bb24783c460bdc8875ac749444",
+      "site_sha256": "7ec94667e59eab60141936bc3cfae96d87dd47bb24783c460bdc8875ac749444",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/7ec94667e59eab60141936bc3cfae96d87dd47bb24783c460bdc8875ac749444.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "supp-figs11-12",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Supplemental-Conference.zip",
+      "source_locator": "补充 p.9 Figures 11–12",
+      "source_sha256": "5ebc11d7cbb6e4686c2e62b5eff21920779b5b179f265f5034f8e29246c16473",
+      "site_sha256": "5ebc11d7cbb6e4686c2e62b5eff21920779b5b179f265f5034f8e29246c16473",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/5ebc11d7cbb6e4686c2e62b5eff21920779b5b179f265f5034f8e29246c16473.png",
+      "rasterized_svg": false
+    },
+    {
+      "id": "teaching-kernel",
+      "kind": "teaching",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf",
+      "source_locator": "主文 Figure3(b)；补充 p5；固定lkpn.py尺寸的独立教学图",
+      "source_sha256": "1befde4ca1b13a9ac4bc36fd76c87138c25248b3da10a137c20bca82fb98d912",
+      "site_sha256": "1dff9cf66192b33feae7090f7b1beb21b7af1aef29dffcdcfe4106170b0d19c6",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/1dff9cf66192b33feae7090f7b1beb21b7af1aef29dffcdcfe4106170b0d19c6.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "teaching-loop",
+      "kind": "teaching",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf",
+      "source_locator": "主文 Figure3、Eq7；补充Algorithm1的信息流教学重画",
+      "source_sha256": "60788fbb80cbf317dda18be9aaccb9a7fd5022da35a3f398d4b93480f613851d",
+      "site_sha256": "dfcbd5eb37c5bc743654ea548772959d998484c9c5cd82651dbeb81938171196",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/dfcbd5eb37c5bc743654ea548772959d998484c9c5cd82651dbeb81938171196.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "teaching-training",
+      "kind": "teaching",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf",
+      "source_locator": "主文 Eqs1–2、5–6与Figure3；独立训练/推理区分图",
+      "source_sha256": "daaed2ad3f8cebfefebe3f6df0ece54a85bf29f20320354af042a6d45aa4ce96",
+      "site_sha256": "7de191b2287d76a72dc9f243e6756c95b63fa9109d95e7134ba62401ef867406",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/7de191b2287d76a72dc9f243e6756c95b63fa9109d95e7134ba62401ef867406.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f01-objects",
+      "kind": "equation",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf",
+      "source_locator": "p.5 §3.1；p.6 Eqs.3–4",
+      "source_sha256": "ddafae1dd0ab52ffee21b510d26c37d4a1aeda296ef052c5a1c55eb0998f8b8a",
+      "site_sha256": "a4afd026ee38a3a5cb62715da19a6f05e1238ff2e3361026ac7573c70ccc36f0",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/a4afd026ee38a3a5cb62715da19a6f05e1238ff2e3361026ac7573c70ccc36f0.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f02-shapes",
+      "kind": "equation",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf",
+      "source_locator": "补充 p.5 网络尺寸；静态代码 lkpn.py:278–307",
+      "source_sha256": "b461342965c50e01fcfd8282a09dca2aacab7c4e149ca63823918ec2d0879ef3",
+      "site_sha256": "a83fbe018af092766d6eb304eff3d21a0a84a852829ebc1b89b437ed73ab8922",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/a83fbe018af092766d6eb304eff3d21a0a84a852829ebc1b89b437ed73ab8922.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f03-eac",
+      "kind": "equation",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf",
+      "source_locator": "补充 p.5 Eq.1",
+      "source_sha256": "09f4c6300ac4d3b63f7e622bf83726f3eccb1cdf65f37f2c7498e596496e1c13",
+      "site_sha256": "8187b3cf77ef6de71c3e5596cd548aaca386d7111308e5460f89c51dba971484",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/8187b3cf77ef6de71c3e5596cd548aaca386d7111308e5460f89c51dba971484.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f04-toy",
+      "kind": "equation",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf",
+      "source_locator": "补充 p.5 Eq.1；独立教学算例",
+      "source_sha256": "4bebb50cb3e3e0a5746f5eee5e01217a9c25c52a385e784c3c7497cb8ba729d5",
+      "site_sha256": "948698ad68f23eaea5bd92936152d2d5b2878839c7de479408b1b2c8c9419548",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/948698ad68f23eaea5bd92936152d2d5b2878839c7de479408b1b2c8c9419548.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f05-code-residual",
+      "kind": "equation",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf",
+      "source_locator": "固定代码 model/lkpn.py:274–309",
+      "source_sha256": "617458ef2a74fb1a180e6ddca3f1d081780a7869cb46e23768f49b4590f5fc75",
+      "site_sha256": "f99985e6afaa4e792b94f816b3545ade553afd2d54b8941afdf65812f1b64e45",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/f99985e6afaa4e792b94f816b3545ade553afd2d54b8941afdf65812f1b64e45.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f06-loop",
+      "kind": "equation",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf",
+      "source_locator": "补充 p.6 Algorithm 1；主文 p.7 §3.3–3.4",
+      "source_sha256": "224ba44c0b993b9c9c4f3db570f0077ba054fb7333b6efa747f39e071cc1987e",
+      "site_sha256": "9e85009d27801c9279eac70ee6562f5421811a516de1b55c1f9cae1eaeac05a2",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/9e85009d27801c9279eac70ee6562f5421811a516de1b55c1f9cae1eaeac05a2.png",
+      "rasterized_svg": true
+    },
+    {
+      "id": "f07-training",
+      "kind": "equation",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/e393677793767624f2821cec8bdd02f1-Paper-Conference.pdf",
+      "source_locator": "p.4 Eq.1；p.5 Eq.2；pp.6–7 Eqs.5–6",
+      "source_sha256": "8ef71768d03943c7864d8bc27e1cad2d86c5305aac5ed7f57c302e990845744a",
+      "site_sha256": "a62dba0041b131eebbe6fd3963779d513cecb58bad0cdcdea4959a6f5277ff3f",
+      "site_repo_file": "papers/deblurdiff-e393677793767624f2821cec8bdd02f1/a62dba0041b131eebbe6fd3963779d513cecb58bad0cdcdea4959a6f5277ff3f.png",
+      "rasterized_svg": true
+    }
+  ]
+}
