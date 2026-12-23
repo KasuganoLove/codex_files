@@ -1,0 +1,415 @@
+{
+  "description": "Independent educational diagrams and formula typography from previously reviewed explanations of two public papers; exact source SVG visual render, no author experiments.",
+  "assets": [
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-0-f6e26b524e9b.png",
+      "kind": "teaching",
+      "source_sha256": "f6e26b524e9b49ca090183724edc24fd68ff4d6e93ef14fe89a4bf6d37e8ca31",
+      "source_bytes": 4835,
+      "sha256": "c70d811c4fb8ce6e7340b08219c6544aade99c93e0fdbae00b46ef8fb64fa601",
+      "bytes": 177886,
+      "width": 1667,
+      "height": 793,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "沿同一个教学块走一遍：先把 G₁ 与 G₂ 平均成 0.4，再得到三通道 [0.4, 0.4, 0.2]。若仅为演示采用 2v−1，则 c = [−0.2, −0.2, −0.6]。实际 RAW 标定不能由这三个数字推定。",
+      "latex_lines": []
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-1-890c616274b7.png",
+      "kind": "formula",
+      "source_sha256": "890c616274b7d3459aa99aafdd5c79dee3d4e5e81357b02c8cc0c449e0dc185a",
+      "source_bytes": 9393,
+      "sha256": "d5b0ce0d2efad60356884117d1b055df76b6c98f97c40e354c3f28eae51cc44d",
+      "bytes": 12072,
+      "width": 444,
+      "height": 96,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "一致性核查：只针对原文写出的整数边长列表。保留作者报告的 S = 10、L = 680，等待真正 schedule 消除歧义。",
+      "latex_lines": [
+        "\\sum_{s=1}^{10}s^2=\\frac{10\\cdot11\\cdot21}{6}=385\\ne680"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-3-eb7ba9706d81.png",
+      "kind": "formula",
+      "source_sha256": "eb7ba9706d813b4ae5ce12fd0db6ea27564a0e51280695a3c2235226fc7ae330",
+      "source_bytes": 15941,
+      "sha256": "1533f4ae6c4c26b223b47f3f1015f528eca9cf49199c97cf44999b7b0fc57da0",
+      "bytes": 16303,
+      "width": 616,
+      "height": 96,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "原文式 (1)，PDF p5。θ 是冻结参数，φ 是条件接口参数，c 是 RAW 条件。保留同尺度依赖记号的原文张力。",
+      "latex_lines": [
+        "\\mathcal{L}_{\\mathrm{AR}}=-\\sum_{s=1}^{S}\\sum_i\\log p_{\\theta,\\phi}(z_{s,i}\\mid z_{<s},z_{s,<i},c)"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-4-916a701cc6f6.png",
+      "kind": "formula",
+      "source_sha256": "916a701cc6f686bf315ec1d09603e4b8d5c3931196304cef149bc40b1876b5a4",
+      "source_bytes": 10767,
+      "sha256": "4a8092e169fda827d051a38e7e774d8eb9054155ed50f00f5d0fea0f1e0255fb",
+      "bytes": 14226,
+      "width": 611,
+      "height": 38,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "同一正确码被赋予更高概率时，其负对数损失降低。数值为教学演示。",
+      "latex_lines": [
+        "-\\log 0.2\\approx1.609,\\qquad-\\log0.8\\approx0.223"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-5-495674b61ae3.png",
+      "kind": "teaching",
+      "source_sha256": "495674b61ae3e31702e5c86a7c24af05520f2e401453bee06676a7d4418b2776",
+      "source_bytes": 6547,
+      "sha256": "66229af30bbfa7b32b8ca25a60d427efc7559f62d52efb81a8399d801291a5d4",
+      "bytes": 259998,
+      "width": 1667,
+      "height": 1133,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "图 A 的同一个条件 c 进入图 B。为能手算，把实际 4096×32 码本临时缩成两个二维向量码：训练用 (0.25,0.75)，推理硬选得到 (0,1)。红色箭头只表示梯度回传；蓝色模块的参数仍不更新。",
+      "latex_lines": []
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-6-c61657b14d2b.png",
+      "kind": "formula",
+      "source_sha256": "c61657b14d2b0e8256b571b4134b5052275daeec2415d9181862d60aca2d7f68",
+      "source_bytes": 17490,
+      "sha256": "1c87955eaae06a7b29e2b92492cf1aa4e48ea55228b5d7686d9caac7cbce0db9",
+      "bytes": 20930,
+      "width": 869,
+      "height": 42,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "类型展开：每个位置先预测 4096 个码的概率，再加权得到一个 32 维向量。实际还有多尺度累加。",
+      "latex_lines": [
+        "p=\\mathrm{softmax}(\\ell)\\in\\mathbb{R}^{4096},\\quad C\\in\\mathbb{R}^{4096\\times32},\\quad\\bar e=pC\\in\\mathbb{R}^{32}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-7-2f3e4c14b78f.png",
+      "kind": "formula",
+      "source_sha256": "2f3e4c14b78f87e17b2d69db5edd8d0564aefb4b8583d1b460ed008b33485bae",
+      "source_bytes": 14030,
+      "sha256": "a00654af0aebef7d19d49509494a031d004c9e81aa0bec761d8d9ce19fb33e6c",
+      "bytes": 14681,
+      "width": 313,
+      "height": 67,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "教学链式法则：中间 Jacobian 简写；固定 D、C、θ 的数值，仍可求对其输入的导数。这里没有对冻结权重做参数更新。",
+      "latex_lines": [
+        "\\frac{\\partial\\mathcal{L}_{\\mathrm{img}}}{\\partial\\phi}=\\frac{\\partial\\mathcal{L}_{\\mathrm{img}}}{\\partial\\hat{x}}\\frac{\\partial\\hat{x}}{\\partial\\bar e}\\frac{\\partial\\bar e}{\\partial p}\\frac{\\partial p}{\\partial\\ell}\\frac{\\partial\\ell}{\\partial\\phi}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-8-83466630c870.png",
+      "kind": "formula",
+      "source_sha256": "83466630c870ccaad4ff4d476957ddd86ed6d501aeb8d4c2050f8a9c6ca762b9",
+      "source_bytes": 5217,
+      "sha256": "bf962bacec0ea2a66985a85c3720432d7b51d9ab90f1da753ef832db4f6d209f",
+      "bytes": 7477,
+      "width": 291,
+      "height": 38,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "一般非线性解码器下不相等。因此软 embedding 解码不能被叫作“硬采样图的期望”。",
+      "latex_lines": [
+        "D(\\mathbb{E}[e])\\ne\\mathbb{E}[D(e)]"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-9-bb7e3b91c13a.png",
+      "kind": "teaching",
+      "source_sha256": "bb7e3b91c13a278c3d5d33225e0419cc2799c7d1d49f5d8d3dc7bdd3f07acd77",
+      "source_bytes": 4002,
+      "sha256": "31779c35724952d53e216b3b4796a3908a1b08fead5f29151f8b9797fdee7ab8",
+      "bytes": 159376,
+      "width": 1667,
+      "height": 787,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "原始 RAW 条件已经走入模型；这里处理的是软解码输出和 GT 的图像通道。平坦 2×2 块仅用于说明小波如何分出平均量与变化量，不是把 Bayer 四色测量直接做这次图像损失。",
+      "latex_lines": []
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-10-2f314637b62b.png",
+      "kind": "formula",
+      "source_sha256": "2f314637b62b4449f0efefeee4883ce32eda48bea9be162ced23b42319ff70ce",
+      "source_bytes": 11375,
+      "sha256": "7f7d1baeb1537246b1e4328b0fa3633a53682ba637736b8a711cbb459839d462",
+      "bytes": 10947,
+      "width": 424,
+      "height": 67,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "原文式 (2)，PDF p6。x̂ 为软解码图，x 为 GT；低频向量的具体展平与归约方式没有完整说明。",
+      "latex_lines": [
+        "\\mathcal{L}_{\\mathrm{LL}}=1-\\frac{\\langle\\mathrm{LL}(\\hat{x}),\\;\\mathrm{LL}(x)\\rangle}{\\|\\mathrm{LL}(\\hat{x})\\|_2\\,\\|\\mathrm{LL}(x)\\|_2+\\epsilon}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-11-856d8a099d13.png",
+      "kind": "formula",
+      "source_sha256": "856d8a099d130fe1718de3d68c0029160218ec8e2a6284e2d28c51a68be88196",
+      "source_bytes": 16731,
+      "sha256": "a1f2eb6cab0ecaf7887378e9faccc3d2dc63c6de4717012269eba45962fa6e79",
+      "bytes": 14469,
+      "width": 584,
+      "height": 76,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "原文式 (3)，PDF p6。μ = 0.1；三个细节频带的绝对差带有较低权重。",
+      "latex_lines": [
+        "\\mathcal{L}_{\\mathrm{detail}}=\\frac{\\mu}{3}\\sum_{d\\in\\{\\mathrm{LH,HL,HH}\\}}\\|d(\\hat{x})-d(x)\\|_1"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-12-eb0943f46efb.png",
+      "kind": "formula",
+      "source_sha256": "eb0943f46efbc88139802d35b43057cd257a744bc27a88e09005fd8e38a6abf7",
+      "source_bytes": 12335,
+      "sha256": "a0ffa37caaebfe281cf8d97ca4a6fdad0fabef9881e007a64bed6bc369043fbb",
+      "bytes": 9822,
+      "width": 462,
+      "height": 42,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "原文式 (4)，PDF p6。λfreq = 0.005。AR 码监督与图像域的频率监督共同更新条件接口。",
+      "latex_lines": [
+        "\\mathcal{L}=\\mathcal{L}_{\\mathrm{AR}}+\\lambda_{\\mathrm{freq}}(\\mathcal{L}_{\\mathrm{LL}}+\\mathcal{L}_{\\mathrm{detail}})"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-13-56a7f9eef809.png",
+      "kind": "formula",
+      "source_sha256": "56a7f9eef809fce8d901820f2db66515bfb163e11f0c17e9db98e1fb2955f386",
+      "source_bytes": 12654,
+      "sha256": "173367e440d4fae6c06dae217d0a0f6c33b2d47d5ede63cc47187d9b0412dfd4",
+      "bytes": 15860,
+      "width": 1011,
+      "height": 53,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "常见正交 Haar 教学约定。h₁、h₂、h₃ 暂不指定为作者实现中的 LH/HL/HH 名称。",
+      "latex_lines": [
+        "\\mathrm{LL}=\\frac{a+b+c+d}{2},\\quad h_1=\\frac{a+b-c-d}{2},\\quad h_2=\\frac{a-b+c-d}{2},\\quad h_3=\\frac{a-b-c+d}{2}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-14-5a729537b463.png",
+      "kind": "formula",
+      "source_sha256": "5a729537b4634ef822a02461c491ac3154cac6c333a1a4ae670044fed5b2e192",
+      "source_bytes": 7750,
+      "sha256": "4602d4abcd92ae213977a3557fb5ddb5fba860402ceb1ba40921795086f927bd",
+      "bytes": 8101,
+      "width": 269,
+      "height": 76,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "忽略 ε 时，两向量同方向，cosine 损失为 0；它们的绝对亮度仍相差一倍。",
+      "latex_lines": [
+        "\\frac{(1,2)\\cdot(2,4)}{\\sqrt{5}\\sqrt{20}}=\\frac{10}{10}=1"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-15-87b6bdc465d6.png",
+      "kind": "formula",
+      "source_sha256": "87b6bdc465d64d564fdfc4838f64eaa18a1d6ab086004270cd9e693d36a326b6",
+      "source_bytes": 10209,
+      "sha256": "3d971521ef0c1289604f80495ad0bc91a4c35717d44c788f06549d9a58b3ff00",
+      "bytes": 10030,
+      "width": 356,
+      "height": 53,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "只有在归约约定固定时，这个系数才有跨实现的可比较意义。",
+      "latex_lines": [
+        "\\lambda_{\\mathrm{freq}}\\frac{\\mu}{3}=0.005\\frac{0.1}{3}=\\frac{1}{6000}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-16-735d85eab808.png",
+      "kind": "formula",
+      "source_sha256": "735d85eab8087e841dd026ab808b6f53648cf8ca0913be9a579b78fff8ffb66c",
+      "source_bytes": 8712,
+      "sha256": "806528985ccbb75c67024aff5f081d9aab27f317d8f9102c7fd4e0dbdfb060cf",
+      "bytes": 13157,
+      "width": 376,
+      "height": 53,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "解释论文 2.99% 的数量关系。该分母没有覆盖额外 VQ-VAE，也不是完整系统算力占比。",
+      "latex_lines": [
+        "\\frac{32.93}{1100}\\times100\\%\\approx2.9936\\%"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-20-611f7358657f.png",
+      "kind": "teaching",
+      "source_sha256": "611f7358657fbd1aa3c2cbd1db040a6e86ecbad974b5034cfe1b79d43d153a5f",
+      "source_bytes": 3315,
+      "sha256": "ae3da9d05491f5191053fa2f092104264ec65d8c4e401b9d1b5c553f89f58bd9",
+      "bytes": 134835,
+      "width": 1667,
+      "height": 750,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "先看右侧紫色 GT 箭头：答案参与拟合，因而这不是部署算法。与其问“为什么不直接用 oracle”，更应问“能否仅从 RAW 与当前输出预测到可泛化的颜色状态”。后者仍是研究假设。",
+      "latex_lines": []
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-21-fbcfa6d02f33.png",
+      "kind": "formula",
+      "source_sha256": "fbcfa6d02f3371abcdade65301f0abb17ce96ae1507186e9f8abf2deec3e185a",
+      "source_bytes": 8978,
+      "sha256": "9e54d908c14c15a85282e1ef199dfaf2f0692eb0f170e54f4bdf0698fa0aa119",
+      "bytes": 14680,
+      "width": 707,
+      "height": 44,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "逐图 affine 的教学最小二乘写法。X 的一行为 [R,G,B,1]；W 是 4×3，与原文按列向量写的 3×4 矩阵互为转置。伪逆不要求 XᵀX 可逆。",
+      "latex_lines": [
+        "X\\in\\mathbb{R}^{N\\times4},\\quad T\\in\\mathbb{R}^{N\\times3},\\quad W=X^{+}T,\\quad\\hat{T}=XW"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-22-fb315a49e794.png",
+      "kind": "formula",
+      "source_sha256": "fb315a49e7943eb159495445d53be87fd266aff1396c6de2583f0c6b3cd6d05d",
+      "source_bytes": 12089,
+      "sha256": "f71c003ef97a6414b8b70be380ddc7b77d1ae9b6f37080caafe137bf2211a30a",
+      "bytes": 17232,
+      "width": 847,
+      "height": 42,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "左：学得平滑残差；右：学得逐图颜色矩阵。它们不同于测试时直接用 GT 拟合的 oracle。",
+      "latex_lines": [
+        "y^{\\prime}=y+\\Delta_{\\mathrm{low}}(y,c),\\qquad y^{\\prime}=Ay+b,\\quad A\\in\\mathbb{R}^{3\\times3},\\;b\\in\\mathbb{R}^{3}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/raw-isp/extra-23-26039628b964.png",
+      "kind": "formula",
+      "source_sha256": "26039628b9645d328e8ef7d9353198f268bffad3f47e34a0f86b4112f5d76f49",
+      "source_bytes": 6679,
+      "sha256": "dec406f018e2df7e437b8db3f2f3a6851a486b3e1e88e0fe70b4cb2286a84a4a",
+      "bytes": 6252,
+      "width": 251,
+      "height": 36,
+      "source_paper": "https://arxiv.org/pdf/2609.18302v1",
+      "caption": "条件换算：只有每图 PSNR 与聚合满足同一 MSE 定义时，3.821 dB 才对应约 2.41 倍的 MSE 比；不能直接当作总体像素 MSE 改善。",
+      "latex_lines": [
+        "10^{3.821/10}\\approx2.41"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/oraclezoom/extra-1-e0facc790131.png",
+      "kind": "teaching",
+      "source_sha256": "e0facc790131be32836b880c9db767568721ba269346dabee9fc363def0a6714",
+      "source_bytes": 2273,
+      "sha256": "1bae6a9a352d9db2d1afde54ca3e57f13a015a3f58812e78ca82ae09b273a4f3",
+      "bytes": 140035,
+      "width": 1567,
+      "height": 667,
+      "source_paper": "https://arxiv.org/pdf/2609.06490v1",
+      "caption": "教学示意：视场对齐和尺度对齐是两件事。左边从真值裁选参考，右边将深层预测降采样；不能直接比较两张不同视场的512²图。",
+      "latex_lines": []
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/oraclezoom/extra-2-89fd4c27ff41.png",
+      "kind": "formula",
+      "source_sha256": "89fd4c27ff41b83043708f6687afc0c1233fb659fc5115f93f2ad9cc7e905d62",
+      "source_bytes": 20676,
+      "sha256": "c9c240d1ed358094273749192c0b5555d65deb1a514c8fa6aefe4ad88f08ff93",
+      "bytes": 33795,
+      "width": 1028,
+      "height": 325,
+      "source_paper": "https://arxiv.org/pdf/2609.06490v1",
+      "caption": "式5–8的单个正式训练样本写法：m=1、K=2，所以各步平均只剩一项。帽子表示预测；R是真值裁片，Y是预测回投。",
+      "latex_lines": [
+        "\\mathcal{L}_{sup}=\\operatorname{LPIPS}(\\hat I_1,I_1^{gt})",
+        "R=A_{1\\to2}(I_1^{gt}),\\quad Y=P_{2\\to1}(\\hat I_2),\\quad\\mathcal{L}_{xscale}=\\operatorname{LPIPS}(Y,R)",
+        "\\mathcal{L}_{qual}=-Q(\\hat I_2)"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/oraclezoom/extra-3-f1977cf80830.png",
+      "kind": "teaching",
+      "source_sha256": "f1977cf80830281ca8d60df45874bb303b5b70f81857fa43a51a4594a4784beb",
+      "source_bytes": 1441,
+      "sha256": "bb9977c4e650dac9f396050c1656e7357e4d8cd0591a7121e6261a693dbbee05",
+      "bytes": 59941,
+      "width": 1567,
+      "height": 500,
+      "source_paper": "https://arxiv.org/pdf/2609.06490v1",
+      "caption": "教学手算，非论文实验：不同二像素细节平均后都是0.5。投影的多对一性使得缩回去一致也无法确定所有高频。",
+      "latex_lines": []
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/oraclezoom/extra-4-e1861e30fbe4.png",
+      "kind": "formula",
+      "source_sha256": "e1861e30fbe4c362681d72c19d0b718642dde0df5b1756967204b46b38966d1d",
+      "source_bytes": 13643,
+      "sha256": "aa0cff13f3550e0481be050cfcab6709fad4bcdd66017224250e47c35e5df8a7",
+      "bytes": 25185,
+      "width": 1108,
+      "height": 124,
+      "source_paper": "https://arxiv.org/pdf/2609.06490v1",
+      "caption": "附录A.3式22–27。一般高斯KL的协方差项在相等时相消，只剩均值平方差；每维平均MSE必须乘上d/(2σ²)。",
+      "latex_lines": [
+        "D_{KL}(\\mathcal{N}(z_\\theta,\\sigma^2I)\\Vert\\mathcal{N}(z_0,\\sigma^2I))=\\frac{\\|z_\\theta-z_0\\|_2^2}{2\\sigma^2}=\\frac{d}{2\\sigma^2}\\,\\mathrm{MSE}(z_\\theta,z_0)"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/oraclezoom/extra-5-b47154028b4b.png",
+      "kind": "formula",
+      "source_sha256": "b47154028b4b4f34d660931f68084e2948c7b3e7bf32c2e28f37fa684596dc93",
+      "source_bytes": 27655,
+      "sha256": "c7f3f16aed5594c44382e66fc0aa017d35be0a7bcdd9af8e677a77f3a584cb34",
+      "bytes": 46893,
+      "width": 1048,
+      "height": 321,
+      "source_paper": "https://arxiv.org/pdf/2609.06490v1",
+      "caption": "式10–12的训练目标。EMA适配器参数按0.95旧值+0.05新值更新；sg表示停止目标分支梯度。固定权重不等于硬约束满足证明。",
+      "latex_lines": [
+        "\\bar\\theta\\leftarrow0.95\\bar\\theta+0.05\\theta,\\qquad z^{ema}_1=\\operatorname{sg}[F_{\\bar\\theta}(I_1^{gt},p_1)]",
+        "\\mathcal{L}_{ema}=\\operatorname{MSE}(z_1^\\theta,z_1^{ema})",
+        "\\mathcal{L}=\\mathcal{L}_{sup}+1.0\\mathcal{L}_{xscale}+0.4\\mathcal{L}_{qual}+8.0\\mathcal{L}_{prior}+0.1\\mathcal{L}_{ema}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/oraclezoom/extra-6-6641a7364bef.png",
+      "kind": "formula",
+      "source_sha256": "6641a7364bef1c3fa9b43935c73a04e67d566d88fb55c3f74684648eb5781bf0",
+      "source_bytes": 9388,
+      "sha256": "c0f5a819ab33a02464cd110d08140d67783a26dd704dd30dd73b65e7a1dac6e9",
+      "bytes": 12640,
+      "width": 410,
+      "height": 145,
+      "source_paper": "https://arxiv.org/pdf/2609.06490v1",
+      "caption": "附录A.6链式求导。T是本步含选区/重采样、模型与解码的转移；文字提示视作固定条件。第二项是后一步经前一步图像传回的梯度。",
+      "latex_lines": [
+        "\\frac{d\\hat I_j}{d\\theta}=\\frac{\\partial T_\\theta^{(j)}}{\\partial\\theta}+\\frac{\\partial T_\\theta^{(j)}}{\\partial\\hat I_{j-1}}\\frac{d\\hat I_{j-1}}{d\\theta}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/oraclezoom/extra-7-68d2891a5dd4.png",
+      "kind": "formula",
+      "source_sha256": "68d2891a5dd4fa7d847ec963f9b37d83cb0baa15bc2b990033f44dc622787800",
+      "source_bytes": 10565,
+      "sha256": "bd711651d813703fc42fdabe1387586f4a09b8faff68659e78cf4b4dbbfb651e",
+      "bytes": 16092,
+      "width": 740,
+      "height": 109,
+      "source_paper": "https://arxiv.org/pdf/2609.06490v1",
+      "caption": "原文式13、附录A.4式28–36。绝对值约束的是质量分变化幅度，不是保证质量提高。",
+      "latex_lines": [
+        "|Q(D(z_\\theta))-Q(D(z_0))|\\leq L_q\\,\\sigma\\,\\sqrt{2\\epsilon/d}"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-recovery-raw-oraclezoom-20261223/oraclezoom/extra-8-607e8bf965c1.png",
+      "kind": "teaching",
+      "source_sha256": "607e8bf965c11b6e28f6a2930a174ed2c72caaee904a96c3a2b70ab7a32ef672",
+      "source_bytes": 1932,
+      "sha256": "6b00a2935449ef89fd66cf82dd28597bdcfc1c110a5452c80deb417bb50b2398",
+      "bytes": 104351,
+      "width": 1567,
+      "height": 500,
+      "source_paper": "https://arxiv.org/pdf/2609.06490v1",
+      "caption": "教学示意：蓝色是图像前向流，红色是连续图像反传路径。64×、256×是测试展开；训练辅助分支在推理去除。",
+      "latex_lines": []
+    }
+  ]
+}
