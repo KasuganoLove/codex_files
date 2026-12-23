@@ -1,0 +1,377 @@
+{
+  "paper": {
+    "paper_title": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+    "authors": [
+      "Matan Ben Chorin",
+      "Michael Elad"
+    ],
+    "url": "https://arxiv.org/pdf/2609.32742v1",
+    "version": "2609.32742v1"
+  },
+  "assets": [
+    {
+      "figure_id": "fig01",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=4",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "a21960e02370ad0cd658b0205ed948119ad80bd618e14bb57cfc66719704fffe",
+      "site_sha256": "a21960e02370ad0cd658b0205ed948119ad80bd618e14bb57cfc66719704fffe",
+      "site_repo_file": "papers/2609.32742v1/a21960e02370ad0cd658b0205ed948119ad80bd618e14bb57cfc66719704fffe.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "teaching-path",
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "df3f751ab3e8982374f8f1a3c1560f675bd3961be6123d0e03112d015f6282cd",
+      "site_sha256": "df3f751ab3e8982374f8f1a3c1560f675bd3961be6123d0e03112d015f6282cd",
+      "site_repo_file": "papers/2609.32742v1/df3f751ab3e8982374f8f1a3c1560f675bd3961be6123d0e03112d015f6282cd.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "eq-training",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "32e635055b10fdc6c110db4321aa049c3a9df3b7b59156015987aa5ca43353f8",
+      "site_sha256": "32e635055b10fdc6c110db4321aa049c3a9df3b7b59156015987aa5ca43353f8",
+      "site_repo_file": "papers/2609.32742v1/32e635055b10fdc6c110db4321aa049c3a9df3b7b59156015987aa5ca43353f8.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "algorithm01",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=5",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "36209581c13f6098f947ae2eb524e6d5376c7e2ea8f8ee3ed8af60134394f4ff",
+      "site_sha256": "36209581c13f6098f947ae2eb524e6d5376c7e2ea8f8ee3ed8af60134394f4ff",
+      "site_repo_file": "papers/2609.32742v1/36209581c13f6098f947ae2eb524e6d5376c7e2ea8f8ee3ed8af60134394f4ff.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "eq-score",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "40d31fd95f1d0f9b53dcc5cca0b4311b6bcbbbb75602c83208f5de3c7df45511",
+      "site_sha256": "40d31fd95f1d0f9b53dcc5cca0b4311b6bcbbbb75602c83208f5de3c7df45511",
+      "site_repo_file": "papers/2609.32742v1/40d31fd95f1d0f9b53dcc5cca0b4311b6bcbbbb75602c83208f5de3c7df45511.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "eq-gradient",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "f91a6e84d1bda41e193e3816bc56474ac38b538f6890b561c2c3d09740926b9d",
+      "site_sha256": "f91a6e84d1bda41e193e3816bc56474ac38b538f6890b561c2c3d09740926b9d",
+      "site_repo_file": "papers/2609.32742v1/f91a6e84d1bda41e193e3816bc56474ac38b538f6890b561c2c3d09740926b9d.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "teaching-gradient",
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "7b06d9582356c38fd557ea1adbc91bffa9a3ef79c76e1f08b4f96090a28763cc",
+      "site_sha256": "7b06d9582356c38fd557ea1adbc91bffa9a3ef79c76e1f08b4f96090a28763cc",
+      "site_repo_file": "papers/2609.32742v1/7b06d9582356c38fd557ea1adbc91bffa9a3ef79c76e1f08b4f96090a28763cc.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "fig10",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=19",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "cc3960be7de34bad5ac5022496661453fa63f3313c8a47ba0b8838f4e4522c4e",
+      "site_sha256": "cc3960be7de34bad5ac5022496661453fa63f3313c8a47ba0b8838f4e4522c4e",
+      "site_repo_file": "papers/2609.32742v1/cc3960be7de34bad5ac5022496661453fa63f3313c8a47ba0b8838f4e4522c4e.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "table04",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=12",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "08e375f2f42304ddcdf2d16b1ed340b9bb08f764cb074d50f2f5289c77d5b182",
+      "site_sha256": "08e375f2f42304ddcdf2d16b1ed340b9bb08f764cb074d50f2f5289c77d5b182",
+      "site_repo_file": "papers/2609.32742v1/08e375f2f42304ddcdf2d16b1ed340b9bb08f764cb074d50f2f5289c77d5b182.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "table01",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=7",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "611d704b60a3599a0332e9ac0b24de0536a6009419a5284e69bf9c52a38da2a9",
+      "site_sha256": "611d704b60a3599a0332e9ac0b24de0536a6009419a5284e69bf9c52a38da2a9",
+      "site_repo_file": "papers/2609.32742v1/611d704b60a3599a0332e9ac0b24de0536a6009419a5284e69bf9c52a38da2a9.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "table03",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=12",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "b6526c78e284bcd1d87d2ca359f83697bd6764689bf0c783aea1017f4b968684",
+      "site_sha256": "b6526c78e284bcd1d87d2ca359f83697bd6764689bf0c783aea1017f4b968684",
+      "site_repo_file": "papers/2609.32742v1/b6526c78e284bcd1d87d2ca359f83697bd6764689bf0c783aea1017f4b968684.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "fig02",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=6",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "421080cfc1d11deee66a14469028eebed7f1b41f3262ce2eea280eb93065895a",
+      "site_sha256": "421080cfc1d11deee66a14469028eebed7f1b41f3262ce2eea280eb93065895a",
+      "site_repo_file": "papers/2609.32742v1/421080cfc1d11deee66a14469028eebed7f1b41f3262ce2eea280eb93065895a.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "table02",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=8",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "063ef9ba0805dc562211d76228ae29544d9d3b955ee7bc996e745564d9ecf724",
+      "site_sha256": "063ef9ba0805dc562211d76228ae29544d9d3b955ee7bc996e745564d9ecf724",
+      "site_repo_file": "papers/2609.32742v1/063ef9ba0805dc562211d76228ae29544d9d3b955ee7bc996e745564d9ecf724.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "fig04",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=15",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "bb741d010f4c20e6d34fd9cd331751abf53a03b38c5f2699df3356d608bd637d",
+      "site_sha256": "bb741d010f4c20e6d34fd9cd331751abf53a03b38c5f2699df3356d608bd637d",
+      "site_repo_file": "papers/2609.32742v1/bb741d010f4c20e6d34fd9cd331751abf53a03b38c5f2699df3356d608bd637d.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "fig05",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=16",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "cee2709bbde7a22defaf6960f9924df859b286b2e0e3acde9178001391fc282f",
+      "site_sha256": "cee2709bbde7a22defaf6960f9924df859b286b2e0e3acde9178001391fc282f",
+      "site_repo_file": "papers/2609.32742v1/cee2709bbde7a22defaf6960f9924df859b286b2e0e3acde9178001391fc282f.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "fig06",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=16",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "4f8eefb4e8651ce71684d6a569150edf4b3b042b7660f050ef5aebecb61d955b",
+      "site_sha256": "4f8eefb4e8651ce71684d6a569150edf4b3b042b7660f050ef5aebecb61d955b",
+      "site_repo_file": "papers/2609.32742v1/4f8eefb4e8651ce71684d6a569150edf4b3b042b7660f050ef5aebecb61d955b.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "fig07",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=17",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "0d838e0be17a39a18274508eaba9f5f844fc8032a25551621a61b19fd3862b5a",
+      "site_sha256": "0d838e0be17a39a18274508eaba9f5f844fc8032a25551621a61b19fd3862b5a",
+      "site_repo_file": "papers/2609.32742v1/0d838e0be17a39a18274508eaba9f5f844fc8032a25551621a61b19fd3862b5a.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "fig08",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=17",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "f3e86630b75d0aad64a0f904bcca5d676d5056e7f4126ce922fd81fb48600c60",
+      "site_sha256": "f3e86630b75d0aad64a0f904bcca5d676d5056e7f4126ce922fd81fb48600c60",
+      "site_repo_file": "papers/2609.32742v1/f3e86630b75d0aad64a0f904bcca5d676d5056e7f4126ce922fd81fb48600c60.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "table06",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=18",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "1a3bff2cdf135d105c3607423a75d7df8a3bd3e653957e0137cc73e990ce52ff",
+      "site_sha256": "1a3bff2cdf135d105c3607423a75d7df8a3bd3e653957e0137cc73e990ce52ff",
+      "site_repo_file": "papers/2609.32742v1/1a3bff2cdf135d105c3607423a75d7df8a3bd3e653957e0137cc73e990ce52ff.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "fig09",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=19",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "aee63adace4744fdf6a2e54a9c9f6cb37167b8df42337b22f5f42bca3149f8b5",
+      "site_sha256": "aee63adace4744fdf6a2e54a9c9f6cb37167b8df42337b22f5f42bca3149f8b5",
+      "site_repo_file": "papers/2609.32742v1/aee63adace4744fdf6a2e54a9c9f6cb37167b8df42337b22f5f42bca3149f8b5.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "table05",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=14",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "d5cf0f4f3663beda94e6c43e0a4e11644e2afff4c28dd1d00fdb2b4b9fbda86c",
+      "site_sha256": "d5cf0f4f3663beda94e6c43e0a4e11644e2afff4c28dd1d00fdb2b4b9fbda86c",
+      "site_repo_file": "papers/2609.32742v1/d5cf0f4f3663beda94e6c43e0a4e11644e2afff4c28dd1d00fdb2b4b9fbda86c.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "fig03",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=14",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "48fb5b8f4e3e310ad8221628ea170412159a347c5820c446d635e5f338b04543",
+      "site_sha256": "48fb5b8f4e3e310ad8221628ea170412159a347c5820c446d635e5f338b04543",
+      "site_repo_file": "papers/2609.32742v1/48fb5b8f4e3e310ad8221628ea170412159a347c5820c446d635e5f338b04543.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "fig11",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=20",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "31f902ced5dbee3e5182d301739e7e4e174a6054994fa32dfd5b373d34ca0eb3",
+      "site_sha256": "31f902ced5dbee3e5182d301739e7e4e174a6054994fa32dfd5b373d34ca0eb3",
+      "site_repo_file": "papers/2609.32742v1/31f902ced5dbee3e5182d301739e7e4e174a6054994fa32dfd5b373d34ca0eb3.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "fig12",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=21",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "1cc73c70d087cb0819ea90d0d8bf985a5a24e0e12205dadc51d89ee2344240ac",
+      "site_sha256": "1cc73c70d087cb0819ea90d0d8bf985a5a24e0e12205dadc51d89ee2344240ac",
+      "site_repo_file": "papers/2609.32742v1/1cc73c70d087cb0819ea90d0d8bf985a5a24e0e12205dadc51d89ee2344240ac.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "fig13",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=22",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "2d19531a6ec6fec56d6abdc751f7dd833a95087b142a429eb42a14332fbc8573",
+      "site_sha256": "2d19531a6ec6fec56d6abdc751f7dd833a95087b142a429eb42a14332fbc8573",
+      "site_repo_file": "papers/2609.32742v1/2d19531a6ec6fec56d6abdc751f7dd833a95087b142a429eb42a14332fbc8573.png",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "fig14",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.32742v1#page=23",
+      "authors": [
+        "Matan Ben Chorin",
+        "Michael Elad"
+      ],
+      "original_publication": "LoCoVSR: Local Context Diffusion Posterior Sampling for Video Super-Resolution",
+      "sha256": "26496208eb7b24105c63d74f5eb46391bd41de124a0ffb78d1cc616c2fd65aba",
+      "site_sha256": "26496208eb7b24105c63d74f5eb46391bd41de124a0ffb78d1cc616c2fd65aba",
+      "site_repo_file": "papers/2609.32742v1/26496208eb7b24105c63d74f5eb46391bd41de124a0ffb78d1cc616c2fd65aba.png",
+      "rasterized_svg": false
+    }
+  ]
+}

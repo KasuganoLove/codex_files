@@ -1,0 +1,303 @@
+{
+  "paper": {
+    "paper_title": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+    "authors": [
+      "Zhenglin Cheng",
+      "Peng Sun",
+      "Jianguo Li",
+      "Tao Lin"
+    ],
+    "url": "https://arxiv.org/pdf/2512.05150v2",
+    "version": "2512.05150v2"
+  },
+  "assets": [
+    {
+      "figure_id": "twinflow-media-01",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "14ecaa5081d2c9dec6e99f730762f3def8403c0804a638c7503ab744fd65f715",
+      "site_sha256": "14ecaa5081d2c9dec6e99f730762f3def8403c0804a638c7503ab744fd65f715",
+      "site_repo_file": "papers/twinflow/arxiv-2512.05150v2/figure-01.webp",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "twinflow-media-02",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "dcf67176f2adb709afa8babb7f39566c6f1161690dd5dac72f6d875072c6901d",
+      "site_sha256": "dcf67176f2adb709afa8babb7f39566c6f1161690dd5dac72f6d875072c6901d",
+      "site_repo_file": "papers/twinflow/arxiv-2512.05150v2/figure-02.webp",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "twinflow-media-03",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "8b236d42acbbbb3c55c3cc9321ba8fdf2c9a7be1c51fd1ca331c5d4dc6e1e9c5",
+      "site_sha256": "353d9e50266619a5a992b1cfd1f57429fa1ffdf6b145cfe1abc808fb2a1e1fd8",
+      "site_repo_file": "papers/2512.05150v2/353d9e50266619a5a992b1cfd1f57429fa1ffdf6b145cfe1abc808fb2a1e1fd8.png",
+      "rasterized_svg": true
+    },
+    {
+      "figure_id": "twinflow-media-04",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "c442b98d4ed8f27d56fa0fb4cdc685a11bb6efc605f8ed612cdd5ee352659504",
+      "site_sha256": "723b05ff163a3b2bf189625a026de4cd4d75d21ee594e858b03262937520cdc8",
+      "site_repo_file": "papers/2512.05150v2/723b05ff163a3b2bf189625a026de4cd4d75d21ee594e858b03262937520cdc8.png",
+      "rasterized_svg": true
+    },
+    {
+      "figure_id": "twinflow-media-05",
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "b3bdb5a300e3b8c4e0bd2e05aceed625b6b5f40d4474cc1f9aed168c08c32a5d",
+      "site_sha256": "c0e4e92d33c44804abe657286ef9327a513d52fc7efb7e53af937f3a26ca8799",
+      "site_repo_file": "papers/2512.05150v2/c0e4e92d33c44804abe657286ef9327a513d52fc7efb7e53af937f3a26ca8799.png",
+      "rasterized_svg": true
+    },
+    {
+      "figure_id": "twinflow-media-06",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "682525c4895065fac6176f15fa5d25f296f4332261ddca4efc6cb471d8c2522f",
+      "site_sha256": "abe77f4892c055acc849893332fa9f44de9e731287c0634689ab65f075f463a3",
+      "site_repo_file": "papers/2512.05150v2/abe77f4892c055acc849893332fa9f44de9e731287c0634689ab65f075f463a3.png",
+      "rasterized_svg": true
+    },
+    {
+      "figure_id": "twinflow-media-07",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "c94f4d359f9e988dd56b0b05d2a233cc22dd462de765c4baaa3620195119db63",
+      "site_sha256": "11dd3a28fde123afb42c5ed56df9c11ea45e8e0479e668ac3073d88519c503b9",
+      "site_repo_file": "papers/2512.05150v2/11dd3a28fde123afb42c5ed56df9c11ea45e8e0479e668ac3073d88519c503b9.png",
+      "rasterized_svg": true
+    },
+    {
+      "figure_id": "twinflow-media-08",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "f3b57144844a270bc8869f97a59b7637b68e4c9757406c50fb5dcb5f8c67feb1",
+      "site_sha256": "28aeab5758cd637d09c869ac026162e82f5f48f9f332f4e924897394ed93481b",
+      "site_repo_file": "papers/2512.05150v2/28aeab5758cd637d09c869ac026162e82f5f48f9f332f4e924897394ed93481b.png",
+      "rasterized_svg": true
+    },
+    {
+      "figure_id": "twinflow-media-09",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "b76ddd8ac904f0b799f2e771627165f516138f25006a2435adc480a2da8cd69f",
+      "site_sha256": "b76ddd8ac904f0b799f2e771627165f516138f25006a2435adc480a2da8cd69f",
+      "site_repo_file": "papers/twinflow/arxiv-2512.05150v2/figure-03.webp",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "twinflow-media-10",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "b2a84e99895c44e8c01c3d4c45baaa92ac94674ffc861ab784226f574cb38481",
+      "site_sha256": "b2a84e99895c44e8c01c3d4c45baaa92ac94674ffc861ab784226f574cb38481",
+      "site_repo_file": "papers/twinflow/arxiv-2512.05150v2/figure-04.webp",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "twinflow-media-11",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "a20a6ed4e9bbaf1554dfdf03d4d9a9de107110ee98d44a2c7242e90d7b34a666",
+      "site_sha256": "a20a6ed4e9bbaf1554dfdf03d4d9a9de107110ee98d44a2c7242e90d7b34a666",
+      "site_repo_file": "papers/twinflow/arxiv-2512.05150v2/figure-05.webp",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "twinflow-media-12",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "968698cdf02900128b7d18e0e282cabb7fd417400b5be6c5f523eb106aaae8b9",
+      "site_sha256": "968698cdf02900128b7d18e0e282cabb7fd417400b5be6c5f523eb106aaae8b9",
+      "site_repo_file": "papers/twinflow/arxiv-2512.05150v2/figure-06.webp",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "twinflow-media-13",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "72bc5bd0c26720113fcbdc383f1e460d07d2cf11b3935cc0d1c35d03b2561189",
+      "site_sha256": "72bc5bd0c26720113fcbdc383f1e460d07d2cf11b3935cc0d1c35d03b2561189",
+      "site_repo_file": "papers/twinflow/arxiv-2512.05150v2/figure-12.webp",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "twinflow-media-14",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "dbf0a159fc25b247c789514a0d76565ff4c3f6d7d307e4050179d6251112b80a",
+      "site_sha256": "dbf0a159fc25b247c789514a0d76565ff4c3f6d7d307e4050179d6251112b80a",
+      "site_repo_file": "papers/twinflow/arxiv-2512.05150v2/figure-07.webp",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "twinflow-media-15",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "8133a7990c95f98b234bc85b27be959ab9b77bf2c0cd2700bd6c3181d2b665cd",
+      "site_sha256": "8133a7990c95f98b234bc85b27be959ab9b77bf2c0cd2700bd6c3181d2b665cd",
+      "site_repo_file": "papers/twinflow/arxiv-2512.05150v2/figure-08.webp",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "twinflow-media-16",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "bddc38f2b87975b91f524ddda2338099f2b4e865afed8e6ca952a8bd6bb6c58a",
+      "site_sha256": "bddc38f2b87975b91f524ddda2338099f2b4e865afed8e6ca952a8bd6bb6c58a",
+      "site_repo_file": "papers/twinflow/arxiv-2512.05150v2/figure-09.webp",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "twinflow-media-17",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "5decef5d235699b2f6b1f5025d13cfcee18811d13c3683a4c6a2de21c9a21c75",
+      "site_sha256": "5decef5d235699b2f6b1f5025d13cfcee18811d13c3683a4c6a2de21c9a21c75",
+      "site_repo_file": "papers/twinflow/arxiv-2512.05150v2/figure-10.webp",
+      "rasterized_svg": false
+    },
+    {
+      "figure_id": "twinflow-media-18",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2512.05150v2",
+      "authors": [
+        "Zhenglin Cheng",
+        "Peng Sun",
+        "Jianguo Li",
+        "Tao Lin"
+      ],
+      "original_publication": "TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows",
+      "sha256": "15c0d3690d9a9c3186c9a46d739dc9a326f4170b72e41993cbf476aad463897e",
+      "site_sha256": "15c0d3690d9a9c3186c9a46d739dc9a326f4170b72e41993cbf476aad463897e",
+      "site_repo_file": "papers/twinflow/arxiv-2512.05150v2/figure-11.webp",
+      "rasterized_svg": false
+    }
+  ]
+}
