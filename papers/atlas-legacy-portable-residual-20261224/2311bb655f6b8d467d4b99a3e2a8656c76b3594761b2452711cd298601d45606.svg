@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="110" viewBox="0 0 1100 110" role="img"><title>x̂ₜₙ = xₜₙ₊₁ + (tₙ−tₙ₊₁) Φ(xₜₙ₊₁,tₙ₊₁;φ)
+L_CD = E[ λ(tₙ) d( fθ(xₜₙ₊₁,tₙ₊₁), fθ⁻(x̂ₜₙ,tₙ) ) ]</title><rect width="1100" height="110" rx="12" fill="#f3f6fb"/><text x="24" y="36" font-size="24" fill="#12334c" font-family="DejaVu Sans, sans-serif">x̂ₜₙ = xₜₙ₊₁ + (tₙ−tₙ₊₁) Φ(xₜₙ₊₁,tₙ₊₁;φ)</text><text x="24" y="76" font-size="24" fill="#12334c" font-family="DejaVu Sans, sans-serif">L_CD = E[ λ(tₙ) d( fθ(xₜₙ₊₁,tₙ₊₁), fθ⁻(x̂ₜₙ,tₙ) ) ]</text></svg>

@@ -1,0 +1,3 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="247" height="150" viewBox="0 0 247 150" role="img"><ns0:title>(t−r)u = ∫ᵣᵗ v dτ
+u + (t−r)Dₜu = v
+u = v − (t−r)Dₜu</ns0:title><ns0:rect width="247" height="150" rx="12" fill="#f3f6fb" /><ns0:text x="24" y="36" font-size="24" fill="#12334c" font-family="DejaVu Sans, sans-serif" id="eqtext-0">(t−r)u = ∫ᵣᵗ v dτ</ns0:text><ns0:text x="24" y="76" font-size="24" fill="#12334c" font-family="DejaVu Sans, sans-serif" id="eqtext-1">u + (t−r)Dₜu = v</ns0:text><ns0:text x="24" y="116" font-size="24" fill="#12334c" font-family="DejaVu Sans, sans-serif" id="eqtext-2">u = v − (t−r)Dₜu</ns0:text></ns0:svg>

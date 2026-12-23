@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="110" viewBox="0 0 1100 110" role="img"><title>L_CT = E[ λ(tₙ) d( fθ(x+tₙ₊₁z,tₙ₊₁), fθ⁻(x+tₙz,tₙ) ) ]
+∇ₓₜ log pₜ(xₜ) = E[ −(xₜ−x)/t² | xₜ ]</title><rect width="1100" height="110" rx="12" fill="#f3f6fb"/><text x="24" y="36" font-size="24" fill="#12334c" font-family="DejaVu Sans, sans-serif">L_CT = E[ λ(tₙ) d( fθ(x+tₙ₊₁z,tₙ₊₁), fθ⁻(x+tₙz,tₙ) ) ]</text><text x="24" y="76" font-size="24" fill="#12334c" font-family="DejaVu Sans, sans-serif">∇ₓₜ log pₜ(xₜ) = E[ −(xₜ−x)/t² | xₜ ]</text></svg>
