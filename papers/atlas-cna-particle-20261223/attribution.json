@@ -1,0 +1,1477 @@
+{
+  "schema": "atlas-public-figure-attribution-v1",
+  "source": "Versioned public original paper citations and independently authored formula/teaching display assets; no private research notes.",
+  "files": [
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-0.png",
+      "alias": "cna",
+      "fig_index": 0,
+      "kind": "formula",
+      "sha256": "45505fef2d27752b435b61f9b1b551f318cb5df4d4b0c4c127c651ea915305fa",
+      "bytes": 22909,
+      "width": 731,
+      "height": 166,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "ec6b816a61f5dc1ee198d55989b339fb3661254a5e3eaf3806cbf6564c6bc287",
+        "550eb8248872a532aac2bbe4baf981af7f810a415afe88f7fef1bcfe2b3233e1",
+        "6db81a3c41ab33b41c125776f93bc8063c7c38111e088ef7ab900eb5c4b3970b"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/paper-1.png",
+      "alias": "cna",
+      "fig_index": 1,
+      "kind": "paper",
+      "sha256": "903e9753b499a0ebce05bc820db8436da19f47ffbdf03945ae9499a40fdda34a",
+      "bytes": 96495,
+      "width": 827,
+      "height": 262,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "previously audited PDF derived original figure rendered",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": "eec57e4316b18b09717b5ec5b650ae4d7a6ec761fdeb8d829467c962476e34dc"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/teaching-2.png",
+      "alias": "cna",
+      "fig_index": 2,
+      "kind": "teaching",
+      "sha256": "ded14500d17b26508381253a95bb4982f410105d999179e399a964a80087ef15",
+      "bytes": 135305,
+      "width": 1500,
+      "height": 637,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "source audited teaching figure rendered",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": "d20ffd1edbcfebcefccb14e458cabd49c0ad9d0fb0b06d2f39cb2e2e81675c24"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-3.png",
+      "alias": "cna",
+      "fig_index": 3,
+      "kind": "formula",
+      "sha256": "a85fb562a611b195382b17fb2703150181c204db69a3d9f0fda121726d7afddc",
+      "bytes": 30435,
+      "width": 896,
+      "height": 136,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "e7ff934c72b0b5815dc7dc40bf373efe854dcf3321da3047006d129dd3bea3a0",
+        "a6c9b13ccfd227581fef39717eca4ec2f21275021d1f440ab8a486c34932dc4c"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-4.png",
+      "alias": "cna",
+      "fig_index": 4,
+      "kind": "formula",
+      "sha256": "6b70c96213c5bc020d4de84c2ce13c08e3542ab7d65de61bcf42b627944ce8a8",
+      "bytes": 21261,
+      "width": 502,
+      "height": 218,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "2c5e01185f961d5d29689a973483ef7dbb8cc00b2127a4b3e9c58e1672f1562b",
+        "98279e8316a1c56287e46e4f23cda5dfaa5c16aa98352ee44f4637ab265191b5"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-5.png",
+      "alias": "cna",
+      "fig_index": 5,
+      "kind": "formula",
+      "sha256": "19b66b49d0da2b0ba7600afc8d8dc3a7defb24b04bc80d4018114ab6a5321ccb",
+      "bytes": 18075,
+      "width": 513,
+      "height": 151,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "1859fb1359d31086494e33abb1bdc182e0be3c8926f9a63a2893e7fff843c903"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-6.png",
+      "alias": "cna",
+      "fig_index": 6,
+      "kind": "formula",
+      "sha256": "afbf84eb53e7995c92cfbd115c0c0f313e8ba0a8b53d2eed055074471637a21e",
+      "bytes": 15902,
+      "width": 544,
+      "height": 124,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "8701d4980b7f1405fd31be3a7ce45704a328c85a0f33fabb56866374d9b78392"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-7.png",
+      "alias": "cna",
+      "fig_index": 7,
+      "kind": "formula",
+      "sha256": "775391e19120d57c046d831587e41b995170dfaef911c4b1ccd8cebdb1beed95",
+      "bytes": 7268,
+      "width": 304,
+      "height": 120,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "ffe01b8436c282dccce617288d89c75f3ccb43d475a12d7c2555770049d6788d"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-8.png",
+      "alias": "cna",
+      "fig_index": 8,
+      "kind": "formula",
+      "sha256": "4fe07186eda2cbd8aeee97ed67953ae37f64de0c2929e00cd88c6c71b57f8b7f",
+      "bytes": 11634,
+      "width": 593,
+      "height": 66,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "bef6e4673427d56c5cc916155080050b5f353d44162c1bc8a0abf082b915f0b2"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/teaching-9.png",
+      "alias": "cna",
+      "fig_index": 9,
+      "kind": "teaching",
+      "sha256": "ebe809b2b355db6e266930dbb99fa2a1dfc64517aea77bfaa00a8065a85b3480",
+      "bytes": 155583,
+      "width": 1517,
+      "height": 700,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "source audited teaching figure rendered",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": "bff69a06ead67b261a5528a102303c3b3e586757830b79a410bb40ff395a8d24"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-10.png",
+      "alias": "cna",
+      "fig_index": 10,
+      "kind": "formula",
+      "sha256": "f870cf5a27c7d9e5fe03b58466624d5046f216aaccac9a3ccfea78a376c64e23",
+      "bytes": 9507,
+      "width": 553,
+      "height": 68,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "3fe06b6011c94c4e41842b6b200452caccf3c0e0c60235b24c40001933b83ee1"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/teaching-11.png",
+      "alias": "cna",
+      "fig_index": 11,
+      "kind": "teaching",
+      "sha256": "9d66c759369a1be373e42c4c1ef190cdec2e531c5bd97c6f643fa58f82e25363",
+      "bytes": 85379,
+      "width": 1467,
+      "height": 470,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "source audited teaching figure rendered",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": "e0ae012eb2e2b45def3067fa0d54e58918d34519c87a2998a5a453d089c71e14"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-12.png",
+      "alias": "cna",
+      "fig_index": 12,
+      "kind": "formula",
+      "sha256": "fa7537af78ae1c98b7fb094e968fbf0111b430b62da46b70f87d28ab172c743f",
+      "bytes": 23595,
+      "width": 587,
+      "height": 120,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "6d9ce99c317f9af8b1b2fa141a0fbc18a0c8c1c698f41edbdb62fcd658b3fd38",
+        "f6d071c7185352d0586bc7d658254b6cf17ab01ccdbdd3a3fe956bb064395b08"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-13.png",
+      "alias": "cna",
+      "fig_index": 13,
+      "kind": "formula",
+      "sha256": "1713f3ce5cbb09aaa460f3dfecc1e49994448d9d06bb77188dbed6540a0f2e35",
+      "bytes": 37704,
+      "width": 800,
+      "height": 195,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "373e0a6baba9aff8722c1c168e6d50dc8315f806cde0ac1f81e6a2147a688150",
+        "64f0f6ec11569ad08c4b1ac2802907e0603ea37a88a36b0cc053eb19a4e18d7e",
+        "b5e6355d1bc6f38f0bdb9667ed04ff9b53c144f3d3c3ecb25a5c023bf20bd6f0"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-14.png",
+      "alias": "cna",
+      "fig_index": 14,
+      "kind": "formula",
+      "sha256": "1c2d49991c33695ab84ba44eb782d63ba028062e0bd11492a6d23db46225f931",
+      "bytes": 15792,
+      "width": 782,
+      "height": 77,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "8e3b990c5c89d23c671c05870e6a6c40ddde44bcef99518088fe3fe646e890ad"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-15.png",
+      "alias": "cna",
+      "fig_index": 15,
+      "kind": "formula",
+      "sha256": "6bc0c7a63fe0b7dac09a72efa95b493e054fd36ffdc518613093b0bdc1e1fc4a",
+      "bytes": 12260,
+      "width": 604,
+      "height": 62,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "ab548790d201f08f799862fbfcabea46cc37851dd6752c53c30c61c00c4a4064"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/teaching-16.png",
+      "alias": "cna",
+      "fig_index": 16,
+      "kind": "teaching",
+      "sha256": "25daa0b5f3c7b0b5d6fe23c8dfbc9e7845a659f63c26a277a54b81d5c65ef5b3",
+      "bytes": 122870,
+      "width": 1510,
+      "height": 658,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "source audited teaching figure rendered",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": "0a00c3aed089edc252f28ae5b12aec3e0551cf187b9ba89abd7c32bbeaa30d3b"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-17.png",
+      "alias": "cna",
+      "fig_index": 17,
+      "kind": "formula",
+      "sha256": "2b4ec14c42c92ac1647e1fabcec590f85662ef4149ef2b6b5b260d6610a70631",
+      "bytes": 12401,
+      "width": 638,
+      "height": 77,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "9a81604354c8c48e7de49625b01ba4c6d5f03e45da62b88c07d3f71c8beef78f"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-18.png",
+      "alias": "cna",
+      "fig_index": 18,
+      "kind": "formula",
+      "sha256": "06e869eec7c4886da6e3561dc50fd69b292cb4530d00172384dcc4ffefeaabd3",
+      "bytes": 13170,
+      "width": 609,
+      "height": 102,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "907a57e834f033e430fc486b4fa731729ebf0bba2736d3a9a7e864d5d00ec684"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/paper-19.png",
+      "alias": "cna",
+      "fig_index": 19,
+      "kind": "paper",
+      "sha256": "eee3f544d6a2328ba91636e5a2aa202ffaa875838234654451a455b8532ed561",
+      "bytes": 33450,
+      "width": 542,
+      "height": 222,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "previously audited PDF derived original figure rendered",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": "81641deecb71cdd23b2ad33ef6cfdfe6feb7c90229ac71779f4a96494af514df"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/paper-20.png",
+      "alias": "cna",
+      "fig_index": 20,
+      "kind": "paper",
+      "sha256": "89435095223470edcc42394f6caa6f508d7eb24f0bf33b2bda9671ebea6ab688",
+      "bytes": 36253,
+      "width": 542,
+      "height": 225,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "previously audited PDF derived original figure rendered",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": "f3b26c18dbc208ae6032fc3a84af7d274176dc0eafc4a04dff229f9a3693d6af"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-21.png",
+      "alias": "cna",
+      "fig_index": 21,
+      "kind": "formula",
+      "sha256": "f673d3dcd6e8a78d9a6e5b0c7763c447dd78e22e2ab1c0a5b7c58b47c72735d2",
+      "bytes": 11229,
+      "width": 558,
+      "height": 66,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "7f1fef9340ae5936fdc4c12b84efc7c62414d9a70ef5213b0d543f27e20a71f0"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/paper-22.png",
+      "alias": "cna",
+      "fig_index": 22,
+      "kind": "paper",
+      "sha256": "ec8d676ec6476f6eca32d3eea88371b786dccdf9f81876c111f6a43975792681",
+      "bytes": 19677,
+      "width": 292,
+      "height": 180,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "previously audited PDF derived original figure rendered",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": "7c5ea9b9146142c2aa0f089d20fdaff26cdf0eafc9adbd7edc5a307df530003b"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/teaching-23.png",
+      "alias": "cna",
+      "fig_index": 23,
+      "kind": "teaching",
+      "sha256": "35235be0023d191099977cddca5902a33741d070598b79af259494ca3e71ea4d",
+      "bytes": 80743,
+      "width": 1500,
+      "height": 592,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "source audited teaching figure rendered",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": "79cd4c66c3466ee2d4992e44be21200382fa2918dd964832b9cafe91b22c14b4"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/paper-24.png",
+      "alias": "cna",
+      "fig_index": 24,
+      "kind": "paper",
+      "sha256": "58722f06159622dec36a37f2bba247e92f0d1081aa6a5bcdd7168109284b3451",
+      "bytes": 20616,
+      "width": 378,
+      "height": 152,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "previously audited PDF derived original figure rendered",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": "43ae582405a1585f6c712c6e280c953a83beaf485dac648f311014f81dbfc13e"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/paper-25.png",
+      "alias": "cna",
+      "fig_index": 25,
+      "kind": "paper",
+      "sha256": "4bc42c20ac62c79d35e0f51cfdc5e4b848dde2e14cbcacace08f1a8697483fd1",
+      "bytes": 93974,
+      "width": 866,
+      "height": 286,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "source PDF figure crop, rendered for display, no rearrangement",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "pdf_page": 8,
+      "pdf_clip_points": [
+        90,
+        67,
+        523,
+        210
+      ],
+      "source_pdf_sha256": "0ed54c5b9dc42f7b4a83158ef4910b9264243c193690ffd0bc39fcc954c935d2"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/paper-26.png",
+      "alias": "cna",
+      "fig_index": 26,
+      "kind": "paper",
+      "sha256": "ab77d7a8012aa31ef10f9995a6eeac4780be654edce4b1205bef65a93d2a76e0",
+      "bytes": 105252,
+      "width": 920,
+      "height": 440,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "source PDF figure crop, rendered for display, no rearrangement",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "pdf_page": 17,
+      "pdf_clip_points": [
+        75,
+        380,
+        535,
+        600
+      ],
+      "source_pdf_sha256": "0ed54c5b9dc42f7b4a83158ef4910b9264243c193690ffd0bc39fcc954c935d2"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/paper-27.png",
+      "alias": "cna",
+      "fig_index": 27,
+      "kind": "paper",
+      "sha256": "c46a52a9894baa5bc133cf495ac6941b4a45290adebdf36456cbdada34cf3ff6",
+      "bytes": 353535,
+      "width": 882,
+      "height": 1202,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "source PDF figure crop, rendered for display, no rearrangement",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "pdf_page": 19,
+      "pdf_clip_points": [
+        85,
+        75,
+        526,
+        676
+      ],
+      "source_pdf_sha256": "0ed54c5b9dc42f7b4a83158ef4910b9264243c193690ffd0bc39fcc954c935d2"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/paper-28.png",
+      "alias": "cna",
+      "fig_index": 28,
+      "kind": "paper",
+      "sha256": "600802711431fbf85fa0aa13b15a919782e36708fc9030faa714222258d08a83",
+      "bytes": 371519,
+      "width": 1000,
+      "height": 1004,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "source PDF figure crop, rendered for display, no rearrangement",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "pdf_page": 20,
+      "pdf_clip_points": [
+        56,
+        130,
+        556,
+        632
+      ],
+      "source_pdf_sha256": "0ed54c5b9dc42f7b4a83158ef4910b9264243c193690ffd0bc39fcc954c935d2"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/paper-29.png",
+      "alias": "cna",
+      "fig_index": 29,
+      "kind": "paper",
+      "sha256": "154009c10509fc96c4b41c8114e031d985b42526f633da9bdfb572ddd8f58632",
+      "bytes": 364510,
+      "width": 1000,
+      "height": 1004,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "source PDF figure crop, rendered for display, no rearrangement",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "pdf_page": 21,
+      "pdf_clip_points": [
+        56,
+        130,
+        556,
+        632
+      ],
+      "source_pdf_sha256": "0ed54c5b9dc42f7b4a83158ef4910b9264243c193690ffd0bc39fcc954c935d2"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-30.png",
+      "alias": "cna",
+      "fig_index": 30,
+      "kind": "formula",
+      "sha256": "d0201f38f9ace5664bd3de7b9a8607f3bc27c47c91612bd1b488e308c9960cc5",
+      "bytes": 7904,
+      "width": 407,
+      "height": 62,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "86640feec3678610968a12a945ebae9bba0985fcb5a04854854ca2a7b56386d8"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-31.png",
+      "alias": "cna",
+      "fig_index": 31,
+      "kind": "formula",
+      "sha256": "32c3fe6cde0f5973ec5746e39b44c20783913ba48140faa0feac3222be5ba7c3",
+      "bytes": 15271,
+      "width": 716,
+      "height": 71,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "dbfe5854f381259987cdf67ebc304db7c494d8a3abb831c083b9769e1cbc13a5"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-32.png",
+      "alias": "cna",
+      "fig_index": 32,
+      "kind": "formula",
+      "sha256": "6e3972fdcc6e21cb323e3a9a79c74eb1cf576e3eda9e2492d31cbe773b7e37db",
+      "bytes": 19024,
+      "width": 560,
+      "height": 151,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "b66904e8d710cb0672d4b560a6825ce0fdecc5415fb1cb6c5e079aca1e65c7bc"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-33.png",
+      "alias": "cna",
+      "fig_index": 33,
+      "kind": "formula",
+      "sha256": "4a0568067065652e4280d9ad13e7f0a75bc45fa76eb3bd4e0dbfcb5b0dab0c75",
+      "bytes": 19245,
+      "width": 467,
+      "height": 139,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "d78c68e380a4297d27b92db30e960736a6b978c857b0a57a83d3bc248d2eb0a6",
+        "0f5f6436adb6490e7550a494761b976bc645bbeb04ad89426f7ab610ecbdea41"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-34.png",
+      "alias": "cna",
+      "fig_index": 34,
+      "kind": "formula",
+      "sha256": "cc109c63c462e71a8ddcb597a54c5bc62b0ea8b4197dece24bd2557ca3577fcc",
+      "bytes": 14352,
+      "width": 616,
+      "height": 66,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "e6086350749c030fd46add7f3d934ea3635a65b3901ee2df519400a167f1529f"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-35.png",
+      "alias": "cna",
+      "fig_index": 35,
+      "kind": "formula",
+      "sha256": "2758d45b0e23246360ff7ea9f7fa5b388110cdb0f54b5c720dceeb81c1a78f19",
+      "bytes": 20659,
+      "width": 982,
+      "height": 71,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "cd6e5ce0941ffd5d061b31fd925dfa8dc6e43746306c5a1da09b7aaf3e1ba420"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-36.png",
+      "alias": "cna",
+      "fig_index": 36,
+      "kind": "formula",
+      "sha256": "5f52f5625a2cea49e1147609ffa7c6d3951670038658ce96578e18943b2bdd89",
+      "bytes": 10517,
+      "width": 367,
+      "height": 120,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "b47663f4068ac19a9986a38cc6756806094d537e2d1bb9e44cab32510849ff6c"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-37.png",
+      "alias": "cna",
+      "fig_index": 37,
+      "kind": "formula",
+      "sha256": "6553ec3016859ee38c47fc90b42445313c172cb62d32dc71aac87f1d10de4c85",
+      "bytes": 12893,
+      "width": 331,
+      "height": 115,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "caacce4e68a34e9f3e3975883dfb9f20d6fa01c8f6f56016f8055ca7246f8820"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-38.png",
+      "alias": "cna",
+      "fig_index": 38,
+      "kind": "formula",
+      "sha256": "30e7743d12b0c528bd7681bfccfcde6699ad80fed810a605c30bd29d7f8a839a",
+      "bytes": 42137,
+      "width": 538,
+      "height": 290,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "1674a53cb4ef709558ee933bf6567e364220bf6ae5ba53e59085ca5ec2a69558",
+        "aa50f6f11f14636d2f7642c21e7a9abe44212d2c6861a743275d4e4e964a05a1",
+        "933069ed29254c1237347533c50c3b6641461c76239d98ecf0f1c7647de804c5"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-39.png",
+      "alias": "cna",
+      "fig_index": 39,
+      "kind": "formula",
+      "sha256": "116889ed992291c6624365f663656304419b2c69d78a9e36bcf4b94f3212f84e",
+      "bytes": 6931,
+      "width": 347,
+      "height": 75,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "3db53265d7ac64b208189d967235a67a47049f405b99c061883159fcbce8a9b4"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-40.png",
+      "alias": "cna",
+      "fig_index": 40,
+      "kind": "formula",
+      "sha256": "df4328a1436c8410c9a255c8ea14c0f0e785510f4517832196ac1fd7f3a77b24",
+      "bytes": 7285,
+      "width": 260,
+      "height": 86,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "297ee0e6ed8e5b89cd0358701fe508fe05d4c8f2e2c448dedbc84cfffcd6c0cf"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-41.png",
+      "alias": "cna",
+      "fig_index": 41,
+      "kind": "formula",
+      "sha256": "9539b881cfcf4907bf4ac69bd310a21652902071fec2d9d1b9d557962be6a291",
+      "bytes": 14840,
+      "width": 462,
+      "height": 152,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "abbc79fb86c29cf03dfea37d895b2ed53624ca8360491b95bdea26f1bbbd59f4",
+        "cf60d1c486448c45894f43d19a5c2089407e09040c2a0d1fb4ad1471cbcc6e80"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-42.png",
+      "alias": "cna",
+      "fig_index": 42,
+      "kind": "formula",
+      "sha256": "8fb156894311c0b47b5ad7eea2bf43793e1b5cfef329d23ee78ffbd3e157e3ef",
+      "bytes": 8318,
+      "width": 369,
+      "height": 82,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "e478ca518d44f96c92423d341208c352932bb0b22ada08ab8e371c2c857e900d"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-43.png",
+      "alias": "cna",
+      "fig_index": 43,
+      "kind": "formula",
+      "sha256": "f606873f149e7ae5404385315f572c2275ea9274e6db1af8263bad6e8ee347cc",
+      "bytes": 13176,
+      "width": 544,
+      "height": 100,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "4319c87234e7694d07f40ff0f77ce9bc94f6cb5314ce5ff28d237dfabbc6792f"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-44.png",
+      "alias": "cna",
+      "fig_index": 44,
+      "kind": "formula",
+      "sha256": "abafb4daf1b48314b67de9f462b08e34f351cb1e14581aed0f9c1032854d942e",
+      "bytes": 3831,
+      "width": 240,
+      "height": 51,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "bf449e62e8080fca2de71c8e4994b728b5df407381ccd5347d719893d6923f0c"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-45.png",
+      "alias": "cna",
+      "fig_index": 45,
+      "kind": "formula",
+      "sha256": "09b27ec2c03d15015aa16044636774c564b8b4ab5c99c039f55ea2b761864fa4",
+      "bytes": 10609,
+      "width": 576,
+      "height": 68,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "efc4a36a4f45182355a2d828a09d1a9062560d26b3a3066a4306cc5a0723130f"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-46.png",
+      "alias": "cna",
+      "fig_index": 46,
+      "kind": "formula",
+      "sha256": "c04541e4abf15d7d3b0a095424f08911852155ed75bd0d95b53caeeaed37021f",
+      "bytes": 10223,
+      "width": 464,
+      "height": 77,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "a2b8ed241ea5610c9a296413ea9deee31aff12a1ec89d5bb0730bfcfd9f85882"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-47.png",
+      "alias": "cna",
+      "fig_index": 47,
+      "kind": "formula",
+      "sha256": "541c5f61b0c13a9f3d888b958a00e50ba558bca41b7f669e210d0984893ce1b5",
+      "bytes": 10562,
+      "width": 593,
+      "height": 88,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "a960068c3ce0286908fa380abe3425a6948cf844b922fb3f9d2c6ebe72119361"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/cna/formula-48.png",
+      "alias": "cna",
+      "fig_index": 48,
+      "kind": "formula",
+      "sha256": "f4734486b6fd26f702af220cabc1bd225172fd5ffb514fe0adb9e0ff79f95a9e",
+      "bytes": 8961,
+      "width": 487,
+      "height": 68,
+      "source_paper": "https://arxiv.org/pdf/2609.18488v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Lennart Wittke",
+        "Vinicius Azevedo"
+      ],
+      "source_svg_sha256": [
+        "93325ecf5f992a1755c2f3d4c4899c35d97fb242723ade807eb52e15f816c679"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-1.png",
+      "alias": "particle-gflownets",
+      "fig_index": 1,
+      "kind": "formula",
+      "sha256": "6c3b2ec63b8a3cf340dcc909abc13aea938e84325e152704a38b82b8f3ca6878",
+      "bytes": 20572,
+      "width": 627,
+      "height": 130,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "723897b3a2af81ca1ba5e23c4a63183cee196b40d94022e6942080cb51e40737",
+        "a9c71af25b685229bd843c5a2d39d362b5441c72d314d9f37ef806765ef57550"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-2.png",
+      "alias": "particle-gflownets",
+      "fig_index": 2,
+      "kind": "formula",
+      "sha256": "f8c30c531c1b81f94437f5e3c6187afa17455a83de8ca54faf0b2a1afada9d9d",
+      "bytes": 11990,
+      "width": 504,
+      "height": 77,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "87a0a2542859571d0655d76ece52682f7464fc295757e3a6409284e92c337f1e"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/teaching-3.png",
+      "alias": "particle-gflownets",
+      "fig_index": 3,
+      "kind": "teaching",
+      "sha256": "1c0d2dedac6a88dbc489a8c9e15dd31f2df907218b4e80e507ba6be26794ee13",
+      "bytes": 283626,
+      "width": 1500,
+      "height": 1377,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "source audited teaching figure rendered",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": "6a8e69d63b993813916cbf4fd319f7c7f0445c10d4d6e5f1c0ed2693161bb9b7"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-4.png",
+      "alias": "particle-gflownets",
+      "fig_index": 4,
+      "kind": "formula",
+      "sha256": "9ddc45a257e7e23354bbebb3fdd35aee3f924863e737022eced246ed334d8434",
+      "bytes": 22860,
+      "width": 622,
+      "height": 138,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "caf7ce4f5bad580dbc86f5a8efcf76af7a3f761689ea54175270da3c516599ce",
+        "73461585124d282f74bc5929fb7381ed05eaf76c45d5ba2c3182472c709bb3cc"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-5.png",
+      "alias": "particle-gflownets",
+      "fig_index": 5,
+      "kind": "formula",
+      "sha256": "9a55786268416b8c85630a85bf7af842079e42b2d8461a6a3be69c9bb4aedd2c",
+      "bytes": 19768,
+      "width": 473,
+      "height": 212,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "8735d1e48b4917a16893fed360a290fcab1ab4a8fe1cfe55b715ea29d6573bb9",
+        "65f57528df23389c2aa135814b40da19ce4f7403087fd932743f4354d8fafa9b"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/teaching-7.png",
+      "alias": "particle-gflownets",
+      "fig_index": 7,
+      "kind": "teaching",
+      "sha256": "8e7e3460fb75fdd2b01867c03e9ce4b123d1c643e52caa5d76d30497cebeed1c",
+      "bytes": 259387,
+      "width": 1500,
+      "height": 1687,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "source audited teaching figure rendered",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": "a70030186a075b3d826ef95d399e13639c4e4dc5ef6782f88b13feb8b80cd8e4"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-8.png",
+      "alias": "particle-gflownets",
+      "fig_index": 8,
+      "kind": "formula",
+      "sha256": "df3b67850d81f3595475723eb38413fa2972e48d79b41607ab8ed9d95be03f0e",
+      "bytes": 23548,
+      "width": 400,
+      "height": 211,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "1e3a244a1d8c1b3a9402e940e4509b84ad9fb4fbb2edf934ef4807cb79f05e15",
+        "c9aa9c97bf9c5301c6c02561ba13663bc2805b07af4e9038d49005ace63990a9"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-9.png",
+      "alias": "particle-gflownets",
+      "fig_index": 9,
+      "kind": "formula",
+      "sha256": "debb6034d05225d6964d18bb6426ce25007288e2f8de09f520472b12dab454c3",
+      "bytes": 23642,
+      "width": 433,
+      "height": 220,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "e87dff22df3b9ab4394b7ccd535524629426c27d6e81861e1ef772e3c9874786",
+        "0b56d76293004f45b99650e37a204bc02fdc8041c6301d1a433bbdb227723c6d"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-10.png",
+      "alias": "particle-gflownets",
+      "fig_index": 10,
+      "kind": "formula",
+      "sha256": "c735b45bf575b8c66c0078a59aa042a54aededb125b88c130d7183044b469891",
+      "bytes": 4336,
+      "width": 242,
+      "height": 80,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "74f504b2cef598bd0728d563016475f036d4642d90f7896a76ba9c40950a7299"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/teaching-12.png",
+      "alias": "particle-gflownets",
+      "fig_index": 12,
+      "kind": "teaching",
+      "sha256": "3f4fa98541ff94e5b03bf8611bb6c710244ab82c0fc1b3a010e175818fbf56a5",
+      "bytes": 378150,
+      "width": 1500,
+      "height": 1908,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "source audited teaching figure rendered",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": "8ae6c4e9db2ac11c7ca376a4c43799fed7def87a06f5807623726e5391a0e10a"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-13.png",
+      "alias": "particle-gflownets",
+      "fig_index": 13,
+      "kind": "formula",
+      "sha256": "45698c964ed7ddc757020e9718bf60ddb581bb3b3e8409fa6785f5c0b830da0e",
+      "bytes": 15158,
+      "width": 678,
+      "height": 91,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "f8d526c6aacd0c353cc750d9a337ec2b4f4024f22f16781f2a9baa30935b282a"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-14.png",
+      "alias": "particle-gflownets",
+      "fig_index": 14,
+      "kind": "formula",
+      "sha256": "0043438ae65c994e0b385f9bcb11f2b9dc581befe11b8c2a3a57aedb195e7383",
+      "bytes": 18250,
+      "width": 524,
+      "height": 136,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "fb884f9c7bf5775f5eaffe6bab252ec3b4d3ebec0643f187aa8af9499506c17f",
+        "d4b012685fbf66b84ca77dd86333966c03b636c7e92c4041ad0ec438a1eecb5a"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-15.png",
+      "alias": "particle-gflownets",
+      "fig_index": 15,
+      "kind": "formula",
+      "sha256": "48ab88a12791c58983603225ce9ab430ee45b3f742c21f03efb83a8e3a1a7813",
+      "bytes": 15310,
+      "width": 689,
+      "height": 73,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "09475e1fa7b550ec34e109d4957244a74a55cf5a52837a30f32f4d1cb360e05d"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-16.png",
+      "alias": "particle-gflownets",
+      "fig_index": 16,
+      "kind": "formula",
+      "sha256": "00475c71e78d009de4a557b3b7fb2d96573c8bc60c6e483950153b91c3008e7f",
+      "bytes": 19178,
+      "width": 507,
+      "height": 218,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "f8a39c058d19cbb21580cd78a2d89b2acc6e2ca1591c4174e6ed9fda2105e38e",
+        "bf53d0b076227f5f8a6fc93a1a7457e1d99dad24dd986a8c660e89c6ebb875f5"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-17.png",
+      "alias": "particle-gflownets",
+      "fig_index": 17,
+      "kind": "formula",
+      "sha256": "096013152a21c6d8dd15d78926a1953f3e9d2c1162b9f165db52d2e2660df3ac",
+      "bytes": 18443,
+      "width": 620,
+      "height": 115,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "77403a6e3f9dfb0fc41b9925a11a65e0e8363ad2123f542d1c6fafb7a1506c98"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-18.png",
+      "alias": "particle-gflownets",
+      "fig_index": 18,
+      "kind": "formula",
+      "sha256": "587f1aaa381bfc9721e5476c49e782e1742072afa021f74ec1cb09e040f2c217",
+      "bytes": 30590,
+      "width": 562,
+      "height": 237,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "daad1a610e8b1ac96afe91416a0501a80e736f86e9a13c34737a3ac6ce8d265f",
+        "c4af775f4ef22fedc21ccbe8d5a671e09c85e6a87d5dcac53c72a5b346dae8eb",
+        "933052749487359fe5a362038b842bdc5c8b386977d3aeedbf3fa636909fc451"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/teaching-19.png",
+      "alias": "particle-gflownets",
+      "fig_index": 19,
+      "kind": "teaching",
+      "sha256": "a5626c87e498bc19a8b716e9b600a323ffa34dd312587549236275b087d86de8",
+      "bytes": 303896,
+      "width": 1500,
+      "height": 1808,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "source audited teaching figure rendered",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": "368c5d6e9d7cc06ce7f555f1d9891fb5d3f0dbd6c71ec60e539ff940ae7e8873"
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-21.png",
+      "alias": "particle-gflownets",
+      "fig_index": 21,
+      "kind": "formula",
+      "sha256": "0334120edd7a8e503df94e6bea7bd4b371f681eba15ad1062a11fc3116c1ce6f",
+      "bytes": 13196,
+      "width": 320,
+      "height": 202,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "b97c476f9c5e8cd5e1ac1b08bced45015d547a7320c43a3c66987965760e80a0",
+        "c725582316df7f972a8ccee82c9d92a8cff9748122c09d75367b79066ae379dc"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-22.png",
+      "alias": "particle-gflownets",
+      "fig_index": 22,
+      "kind": "formula",
+      "sha256": "089a2406afea95ac9ff444d64cfbb1d4fb111008e0f6687f989b3f044040103b",
+      "bytes": 15917,
+      "width": 456,
+      "height": 154,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "e8d1bd486bb35693a964ae342620cde6057e84634b9002495d0cac2d15cb55a6",
+        "7ab908b679db4d27948c73cd2c1cf5f820decf81849961a5b8524083ec250077"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-28.png",
+      "alias": "particle-gflownets",
+      "fig_index": 28,
+      "kind": "formula",
+      "sha256": "938c12f0460dd16b0ff74af55ab6462b5404309109213951d16b87da691cdb19",
+      "bytes": 11145,
+      "width": 580,
+      "height": 75,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "3a68650a94b38e1132c546596b0ec8939ed3680d67235a740763cfb826d70c78"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-29.png",
+      "alias": "particle-gflownets",
+      "fig_index": 29,
+      "kind": "formula",
+      "sha256": "b2a56ab7c96a313ba14109d2fb3ae9a8d28f0b2d36dee14700a6e79f6c66028a",
+      "bytes": 12366,
+      "width": 544,
+      "height": 102,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "fc34826ad522fa76335391d376b2e75f67c0d79b5fd5f5b197e30c96233467eb"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-30.png",
+      "alias": "particle-gflownets",
+      "fig_index": 30,
+      "kind": "formula",
+      "sha256": "38296957c95b6ccdeda5e72e438feada713249c79603fd88f7abf36af8ceda83",
+      "bytes": 10762,
+      "width": 438,
+      "height": 95,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "4487e17a27cd83f509dd3dce31481de6182a9191c807cc39689b5460afce5b57"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-31.png",
+      "alias": "particle-gflownets",
+      "fig_index": 31,
+      "kind": "formula",
+      "sha256": "fd34dd319fcac2252e868068cb07616f90b64f43f2e51068cd101d1edc483129",
+      "bytes": 10445,
+      "width": 573,
+      "height": 71,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "b9fb4f42e59152f257d7b21476a17aa2270683ae8ee0346dbfc96216daf129e3"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-32.png",
+      "alias": "particle-gflownets",
+      "fig_index": 32,
+      "kind": "formula",
+      "sha256": "37037c1563a4c4b50239d7efdb843a8a5e9792b99bab5e59b7691f48d8bd2dda",
+      "bytes": 14803,
+      "width": 618,
+      "height": 82,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "9969785878b4cc4c1e36fdd7578339233bfd48921ba7f8e693015f7e44f566e8"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-33.png",
+      "alias": "particle-gflownets",
+      "fig_index": 33,
+      "kind": "formula",
+      "sha256": "12dac01b2e2962dd7666bf291bdb09f41db144440fbb6b2685c600f5775c0ed1",
+      "bytes": 15670,
+      "width": 358,
+      "height": 158,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "cbd9ec74a1af51d67a36c352d052d5477a561159c738aef4f17537bc80d8863a",
+        "058498b84bf6aa0853d3e7be522a6091aabdb5bb880ea6a2eafad6e786f48e02"
+      ]
+    },
+    {
+      "repo_file": "papers/atlas-cna-particle-20261223/particle-gflownets/formula-34.png",
+      "alias": "particle-gflownets",
+      "fig_index": 34,
+      "kind": "formula",
+      "sha256": "d256781b8e826037a995fccb6dd3f8a2f4b3135d41246c689a9101b7ffea5654",
+      "bytes": 11915,
+      "width": 560,
+      "height": 73,
+      "source_paper": "https://arxiv.org/pdf/2609.11538v1",
+      "representation": "original review equations rendered in original row order",
+      "authors": [
+        "Tiago da Silva",
+        "Diego Mesquita",
+        "Salem Lahlou"
+      ],
+      "source_svg_sha256": [
+        "2b7997ad3d00d4ffd711d6da93cdf3a49af7085a6445dd762618bf75d908bec2"
+      ]
+    }
+  ]
+}
