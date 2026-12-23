@@ -1,0 +1,64 @@
+{
+  "title": "Leveraging Inference-Time Compute for Diffusion Models via Global Scheduling of Denoising Trajectories",
+  "authors": [
+    "Yuan Cao",
+    "Yifu Tang",
+    "Hangqi Li",
+    "Zeyu Zheng"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2609.22867v1",
+  "source_version": "arxiv:2609.22867v1",
+  "policy": "论文原图均仅使用固定作者公开直链，本仓库仅新增自绘教学图、公式和来源索引。",
+  "assets": [
+    {
+      "figure_id": "ga-fig1",
+      "kind": "paper",
+      "caption": "原图1：全局模块决定各步预算（蓝色虚线），局部搜索算子推进去噪状态（灰色实线）。",
+      "source_url": "https://arxiv.org/html/2609.22867v1#S3.F1",
+      "source_sha256": "671dfae764744ee681c6866824c0ecd89b9014d43984622bfc326dc8819504c3",
+      "site_sha256": "671dfae764744ee681c6866824c0ecd89b9014d43984622bfc326dc8819504c3",
+      "original_asset_url": "https://arxiv.org/html/2609.22867v1/fig_architecture.svg"
+    },
+    {
+      "figure_id": "ga-fig2",
+      "kind": "paper",
+      "caption": "原图2：只有近期改进低且候选分数波动小，同时满足两阈值才停止。灰曲线是代理最优边际等值线。",
+      "source_url": "https://arxiv.org/html/2609.22867v1#S5.F2",
+      "source_sha256": "d9fd87e23b387045b6a25ef0c8e4319a60eb16ba461c9116a8a938eb2458a8ba",
+      "site_sha256": "d9fd87e23b387045b6a25ef0c8e4319a60eb16ba461c9116a8a938eb2458a8ba",
+      "original_asset_url": "https://arxiv.org/html/2609.22867v1/fig_stopping_decision.svg"
+    },
+    {
+      "figure_id": "ga-eq-gain",
+      "kind": "equation",
+      "caption": "式4及定理1：小噪声展开，期望最大分数增益由局部敏感度和候选数量共同决定。",
+      "source_url": "https://arxiv.org/pdf/2609.22867v1",
+      "source_sha256": "a7f48871c5ac081deb7ed8a4a31835f62cef596a4fb612e8195327f1f128f217",
+      "site_sha256": "a7f48871c5ac081deb7ed8a4a31835f62cef596a4fb612e8195327f1f128f217"
+    },
+    {
+      "figure_id": "ga-eq-opt",
+      "kind": "equation",
+      "caption": "式7：固定敏感度轮廓下的整数预算分配代理目标。",
+      "source_url": "https://arxiv.org/pdf/2609.22867v1",
+      "source_sha256": "8e8c058aa60a1fe1930008bbf03c7fb4e8e7bbeef5b36e4415f6aad42dfabde1",
+      "site_sha256": "8e8c058aa60a1fe1930008bbf03c7fb4e8e7bbeef5b36e4415f6aad42dfabde1"
+    },
+    {
+      "figure_id": "ga-eq-stop",
+      "kind": "equation",
+      "caption": "实用双门控：近期最大分数增量与当前候选分数标准差均低才终止搜寻。",
+      "source_url": "https://arxiv.org/pdf/2609.22867v1",
+      "source_sha256": "3e23c6a192250381791fe5fb3da7c67fb96dc073095e247bf4315165d540f562",
+      "site_sha256": "3e23c6a192250381791fe5fb3da7c67fb96dc073095e247bf4315165d540f562"
+    },
+    {
+      "figure_id": "ga-teaching",
+      "kind": "teaching",
+      "caption": "自绘教学：3步每步先保留1次，剩余2次给边际期望增益较高的步；(2,2,1)是一个并列最优分配，不是论文实验。",
+      "source_url": "https://arxiv.org/pdf/2609.22867v1",
+      "source_sha256": "91a0c6edeb9ab1770c55ac7e21bef17fa92b5d1ce6afb15472709e4ff7a9e3b2",
+      "site_sha256": "91a0c6edeb9ab1770c55ac7e21bef17fa92b5d1ce6afb15472709e4ff7a9e3b2"
+    }
+  ]
+}

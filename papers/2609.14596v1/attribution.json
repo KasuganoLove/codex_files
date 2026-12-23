@@ -1,0 +1,79 @@
+{
+  "title": "Direct Conditional Transition Sampling for Diffusion Inverse Problems",
+  "authors": [
+    "Qi Yu",
+    "Hanlin Wu",
+    "Xiaohui Sun"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2609.14596v1",
+  "source_version": "arxiv:2609.14596v1",
+  "policy": "论文原图均仅使用固定作者公开直链，本仓库仅新增自绘教学图、公式和来源索引。",
+  "assets": [
+    {
+      "figure_id": "dc-fig1",
+      "kind": "paper",
+      "caption": "原图1：当地引导、DAPS干净空间刷新与DCTS新高斯源短内层流。虚线是条件，实线是实际路径。",
+      "source_url": "https://arxiv.org/html/2609.14596v1#S1.F1",
+      "source_sha256": "c5a82c65a5f60d3a76549b5a8e69addc3eb1665bd76c12d0f42a1756e6dfb3f6",
+      "site_sha256": "c5a82c65a5f60d3a76549b5a8e69addc3eb1665bd76c12d0f42a1756e6dfb3f6",
+      "original_asset_url": "https://arxiv.org/html/2609.14596v1/intro.png"
+    },
+    {
+      "figure_id": "dc-fig2",
+      "kind": "paper",
+      "caption": "原图2：四种逆问题的作者定性例子。各行依次为4倍SR、相位恢复、运动模糊、着色。",
+      "source_url": "https://arxiv.org/html/2609.14596v1#S3.F2",
+      "source_sha256": "60005bffac26baded3679acdfa65f5b706f0f1a7b6123bfffef5abe132036dc2",
+      "site_sha256": "60005bffac26baded3679acdfa65f5b706f0f1a7b6123bfffef5abe132036dc2",
+      "original_asset_url": "https://arxiv.org/html/2609.14596v1/figures/ffhq100_qualitative.png"
+    },
+    {
+      "figure_id": "dc-eq-k",
+      "kind": "equation",
+      "caption": "式4：理想条件转移核，先条件抽样干净Z，再加目标噪声。",
+      "source_url": "https://arxiv.org/pdf/2609.14596v1",
+      "source_sha256": "911d3824443c3c3fe3c801ecad69b9aff5bbae28e016208d8fbc1be8d577ebe0",
+      "site_sha256": "911d3824443c3c3fe3c801ecad69b9aff5bbae28e016208d8fbc1be8d577ebe0"
+    },
+    {
+      "figure_id": "dc-eq-r",
+      "kind": "equation",
+      "caption": "式5–6：内层路径、噪声尺度及其条件期望速度。",
+      "source_url": "https://arxiv.org/pdf/2609.14596v1",
+      "source_sha256": "dd6d6ba371733e530a7e84ff98b3c511f49188a297ffc1f9ca99752245ca6be1",
+      "site_sha256": "dd6d6ba371733e530a7e84ff98b3c511f49188a297ffc1f9ca99752245ca6be1"
+    },
+    {
+      "figure_id": "dc-eq-stat",
+      "kind": "equation",
+      "caption": "式7：两个独立高斯测量配方后的一维等效统计量（向量逐坐标同理）。",
+      "source_url": "https://arxiv.org/pdf/2609.14596v1",
+      "source_sha256": "a204d900579b70c9fc5b6c8eb4243ed649499341efb194b33b96c74088b6d085",
+      "site_sha256": "a204d900579b70c9fc5b6c8eb4243ed649499341efb194b33b96c74088b6d085"
+    },
+    {
+      "figure_id": "dc-eq-meas",
+      "kind": "equation",
+      "caption": "式9–10：以假设的各向同性条件协方差修正观测残差。",
+      "source_url": "https://arxiv.org/pdf/2609.14596v1",
+      "source_sha256": "2981511a6d9049f1d89f89408ca54a9175c31c45236c42adcd44d794c2a16144",
+      "site_sha256": "2981511a6d9049f1d89f89408ca54a9175c31c45236c42adcd44d794c2a16144"
+    },
+    {
+      "figure_id": "dc-eq-one",
+      "kind": "equation",
+      "caption": "教学推导：一个Euler内步退化为点估计重新加噪。",
+      "source_url": "https://arxiv.org/pdf/2609.14596v1",
+      "source_sha256": "192b6f07c3d814db1ef1e02d543f2cf7cd1a6b14797f752edac1a0cace6e65c1",
+      "site_sha256": "192b6f07c3d814db1ef1e02d543f2cf7cd1a6b14797f752edac1a0cace6e65c1"
+    },
+    {
+      "figure_id": "dc-teaching",
+      "kind": "teaching",
+      "caption": "自绘标量教学：两个中心相同的独立高斯观测合并后，充分统计量方差从1变为0.5。横坐标是候选干净z；不是实际后验。",
+      "source_url": "https://arxiv.org/pdf/2609.14596v1",
+      "source_sha256": "699c5fb36ec48f035cb28322efe95015ed61f283c277d4e0e6eedfc4f9a5e0bd",
+      "site_sha256": "699c5fb36ec48f035cb28322efe95015ed61f283c277d4e0e6eedfc4f9a5e0bd"
+    }
+  ]
+}
