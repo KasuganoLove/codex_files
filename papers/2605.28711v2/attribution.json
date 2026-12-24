@@ -1,0 +1,244 @@
+{
+  "title": "Stage-wise Distortion-Perception Traversal in Zero-shot Inverse Problems with Diffusion Models",
+  "authors": [
+    "Jiawei Zhang",
+    "Ziyuan Liu",
+    "Leon Yan",
+    "Zhenyu Xiao",
+    "Yuantao Gu"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2605.28711v2",
+  "source_version": "arxiv:2605.28711v2",
+  "policy": "所有作者原图采用固定arXiv公开直链，自绘教学公式与来源索引使用GitHub固定链接。",
+  "assets": [
+    {
+      "figure_id": "st-fig1-1",
+      "kind": "paper",
+      "caption": "原图1：FFHQ四种退化的RMSE与√FID权衡。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#S3.F1",
+      "source_sha256": "340795b03fa124462dba8360c5c067091a876db1865c51bdead086fe862ab22c",
+      "site_url": "https://arxiv.org/html/2605.28711v2/PD_curves.png",
+      "site_sha256": "340795b03fa124462dba8360c5c067091a876db1865c51bdead086fe862ab22c"
+    },
+    {
+      "figure_id": "st-fig2-1",
+      "kind": "paper",
+      "caption": "原图2：不同t0的MAP-RPS及LMAP-RPS恢复选例。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#S4.F2",
+      "source_sha256": "55258b8f6764fbd95d92c626d08e36286eceb13f80c141bab52355a9cfd6c7e6",
+      "site_url": "https://arxiv.org/html/2605.28711v2/DP_sample_display.png",
+      "site_sha256": "55258b8f6764fbd95d92c626d08e36286eceb13f80c141bab52355a9cfd6c7e6"
+    },
+    {
+      "figure_id": "st-fig3-1",
+      "kind": "paper",
+      "caption": "原图3：三种更难FFHQ任务的权衡曲线。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A5.F3",
+      "source_sha256": "20f9f2b106ed8ca6054a004c0073c958f23fdc930051b13dbbbfe19cdc9fcb06",
+      "site_url": "https://arxiv.org/html/2605.28711v2/Rebuttal_hard_tasks.svg",
+      "site_sha256": "20f9f2b106ed8ca6054a004c0073c958f23fdc930051b13dbbbfe19cdc9fcb06"
+    },
+    {
+      "figure_id": "st-fig4-1",
+      "kind": "paper",
+      "caption": "原图4：ImageNet遮挡任务的D-P曲线。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A5.F5.fig1",
+      "source_sha256": "57db1ddbe8edfea4a276e450a0da970b54f4343aae7996686e1c4061630ab08d",
+      "site_url": "https://arxiv.org/html/2605.28711v2/Rebuttal_hard_tasks_imagenet.svg",
+      "site_sha256": "57db1ddbe8edfea4a276e450a0da970b54f4343aae7996686e1c4061630ab08d"
+    },
+    {
+      "figure_id": "st-fig5-1",
+      "kind": "paper",
+      "caption": "原图5：ImageNet遮挡选例：强再加噪会生成更多内容。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A5.F5.fig2",
+      "source_sha256": "5ffe0929f24bf48fba5c277388a8132c84376bb3254f694d5d2dde195831db40",
+      "site_url": "https://arxiv.org/html/2605.28711v2/samples_hard_tasks_imagenet.png",
+      "site_sha256": "5ffe0929f24bf48fba5c277388a8132c84376bb3254f694d5d2dde195831db40"
+    },
+    {
+      "figure_id": "st-fig6-1",
+      "kind": "paper",
+      "caption": "原图6a：不同后验采样器。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A5.F6",
+      "source_sha256": "ea799ddc2beb59df2a0d0b9a764c4f64f44841cb89bf31662e381859b9c6dbfe",
+      "site_url": "https://arxiv.org/html/2605.28711v2/Rebuttal_DP_denoising_with_MAP_RPS.svg",
+      "site_sha256": "ea799ddc2beb59df2a0d0b9a764c4f64f44841cb89bf31662e381859b9c6dbfe"
+    },
+    {
+      "figure_id": "st-fig6-2",
+      "kind": "paper",
+      "caption": "原图6b：不同第一阶段估计器。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A5.F6",
+      "source_sha256": "936e90deb2d6a6b4180a3c18edaad5a303700542da134adbcc0bf6c362dedc6b",
+      "site_url": "https://arxiv.org/html/2605.28711v2/Rebuttal_DP_denoising_map_method.svg",
+      "site_sha256": "936e90deb2d6a6b4180a3c18edaad5a303700542da134adbcc0bf6c362dedc6b"
+    },
+    {
+      "figure_id": "st-fig7-1",
+      "kind": "paper",
+      "caption": "原图7：与CCDF在共同zero-shot条件下比较。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A5.F7",
+      "source_sha256": "127320ca49e2d6205e711098d4ee191450e8b0e2ac926d33c23b887530bec1e2",
+      "site_url": "https://arxiv.org/html/2605.28711v2/Rebuttal_CCDF.svg",
+      "site_sha256": "127320ca49e2d6205e711098d4ee191450e8b0e2ac926d33c23b887530bec1e2"
+    },
+    {
+      "figure_id": "st-fig8-1",
+      "kind": "paper",
+      "caption": "原图8：第一段查询时刻t1消融。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A6.F8",
+      "source_sha256": "72abb09e0cd60dc9ebc55f7bada209f745aba6ad4fd8f3d320d747225c7c5e31",
+      "site_url": "https://arxiv.org/html/2605.28711v2/ablation_rmse_sqrtfid_vs_t1.svg",
+      "site_sha256": "72abb09e0cd60dc9ebc55f7bada209f745aba6ad4fd8f3d320d747225c7c5e31"
+    },
+    {
+      "figure_id": "st-fig9-1",
+      "kind": "paper",
+      "caption": "原图9：先验权重w消融。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A6.F9",
+      "source_sha256": "6f31f0ecc8c8d6152081adf5abf1fe73c7342f8e6ba0b389b24fc64e308ba814",
+      "site_url": "https://arxiv.org/html/2605.28711v2/ablation_rmse_sqrtfid_vs_w.svg",
+      "site_sha256": "6f31f0ecc8c8d6152081adf5abf1fe73c7342f8e6ba0b389b24fc64e308ba814"
+    },
+    {
+      "figure_id": "st-fig10-1",
+      "kind": "paper",
+      "caption": "原图10：第二段起点t0消融。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A6.F10",
+      "source_sha256": "d6594eaeda3865d6bcbaa15eb3722b3fa99ad2e74655f9bbdbef6ea5313b02b0",
+      "site_url": "https://arxiv.org/html/2605.28711v2/ablation_rmse_sqrtfid_vs_t0.svg",
+      "site_sha256": "d6594eaeda3865d6bcbaa15eb3722b3fa99ad2e74655f9bbdbef6ea5313b02b0"
+    },
+    {
+      "figure_id": "st-fig11-1",
+      "kind": "paper",
+      "caption": "原图11：多样本平均的权衡。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A6.F11",
+      "source_sha256": "2255ddaacf35788951f86bcca2186c729a99957a74d9f3c05b1c6e7e03bb11b6",
+      "site_url": "https://arxiv.org/html/2605.28711v2/PD_curves_2_A.png",
+      "site_sha256": "2255ddaacf35788951f86bcca2186c729a99957a74d9f3c05b1c6e7e03bb11b6"
+    },
+    {
+      "figure_id": "st-fig12-1",
+      "kind": "paper",
+      "caption": "原图12：较少离散采样步数的权衡。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A6.F12",
+      "source_sha256": "eefba72015ad986108e1bca29176dabc0996239f4b2005da6120b74ab81a466a",
+      "site_url": "https://arxiv.org/html/2605.28711v2/PD_curves_2_s.png",
+      "site_sha256": "eefba72015ad986108e1bca29176dabc0996239f4b2005da6120b74ab81a466a"
+    },
+    {
+      "figure_id": "st-fig13-1",
+      "kind": "paper",
+      "caption": "原图13：第一段优化次数N消融。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A6.F13",
+      "source_sha256": "1c9e363f4e68e3122411bd38c66afbae81e8b5b4b6cd04f5b7e5a506c4735841",
+      "site_url": "https://arxiv.org/html/2605.28711v2/ablation_rmse_sqrtfid_vs_N.svg",
+      "site_sha256": "1c9e363f4e68e3122411bd38c66afbae81e8b5b4b6cd04f5b7e5a506c4735841"
+    },
+    {
+      "figure_id": "st-fig14-1",
+      "kind": "paper",
+      "caption": "原图14：难FFHQ三任务按t0排列的选例。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A6.F14",
+      "source_sha256": "38344f52e14ed172a508c6a22e91c1fbd272c521ff25365960639b2096c92658",
+      "site_url": "https://arxiv.org/html/2605.28711v2/samples_hard_tasks.png",
+      "site_sha256": "38344f52e14ed172a508c6a22e91c1fbd272c521ff25365960639b2096c92658"
+    },
+    {
+      "figure_id": "st-fig15-1",
+      "kind": "paper",
+      "caption": "原图15：去噪的附录完整选例。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A7.F15",
+      "source_sha256": "9973285732554fae7a4f2ea7042f69d84b65cdea579292ca84da40ec085e216a",
+      "site_url": "https://arxiv.org/html/2605.28711v2/sample_display_denoising_0.3_appendix.png",
+      "site_sha256": "9973285732554fae7a4f2ea7042f69d84b65cdea579292ca84da40ec085e216a"
+    },
+    {
+      "figure_id": "st-fig16-1",
+      "kind": "paper",
+      "caption": "原图16：遮挡恢复的附录完整选例。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A7.F16",
+      "source_sha256": "d9d5a8577561e4fab83b246d562c546392af46cb6da9cf5d0a5d4658608f3c49",
+      "site_url": "https://arxiv.org/html/2605.28711v2/sample_display_inpainting_0.1_appendix.png",
+      "site_sha256": "d9d5a8577561e4fab83b246d562c546392af46cb6da9cf5d0a5d4658608f3c49"
+    },
+    {
+      "figure_id": "st-fig17-1",
+      "kind": "paper",
+      "caption": "原图17：非各向同性去模糊附录选例。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A7.F17",
+      "source_sha256": "e94b037fe25337b94d76f26b8c28a850053fd8d879796c343256258c3dca1e4b",
+      "site_url": "https://arxiv.org/html/2605.28711v2/sample_display_deblur_aniso_0.0_appendix.png",
+      "site_sha256": "e94b037fe25337b94d76f26b8c28a850053fd8d879796c343256258c3dca1e4b"
+    },
+    {
+      "figure_id": "st-fig18-1",
+      "kind": "paper",
+      "caption": "原图18：超分辨率附录选例。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A7.F18",
+      "source_sha256": "bcccbaf41a0445668b2d0901941aaf5c2d704a580819000a04630fce1c9b17f3",
+      "site_url": "https://arxiv.org/html/2605.28711v2/sample_display_sr4_0.1_appendix.png",
+      "site_sha256": "bcccbaf41a0445668b2d0901941aaf5c2d704a580819000a04630fce1c9b17f3"
+    },
+    {
+      "figure_id": "st-fig19-1",
+      "kind": "paper",
+      "caption": "原图19：COCO前三任务不同方法的完整比较。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A7.F19",
+      "source_sha256": "8da4da3ecec8bf0950680cdbecdd997a0bc4ff2e5bd5d524fb559204a59808e5",
+      "site_url": "https://arxiv.org/html/2605.28711v2/sample_display_inverse_visualization_1.png",
+      "site_sha256": "8da4da3ecec8bf0950680cdbecdd997a0bc4ff2e5bd5d524fb559204a59808e5"
+    },
+    {
+      "figure_id": "st-fig20-1",
+      "kind": "paper",
+      "caption": "原图20：COCO后三任务不同方法完整比较。",
+      "source_url": "https://arxiv.org/html/2605.28711v2#A7.F20",
+      "source_sha256": "046cef21259f3f0fb93704ce4758f3a3ff70da97d90985eb2dbfe43e0ac903a9",
+      "site_url": "https://arxiv.org/html/2605.28711v2/sample_display_inverse_visualization_2.png",
+      "site_sha256": "046cef21259f3f0fb93704ce4758f3a3ff70da97d90985eb2dbfe43e0ac903a9"
+    },
+    {
+      "figure_id": "st-eq-orth",
+      "kind": "equation",
+      "caption": "MMSE正交分解：前一项是观测信息所决定的最低配对误差。",
+      "source_url": "https://arxiv.org/pdf/2605.28711v2",
+      "source_sha256": "ecead7159389062c536ccfa2fd801745f3d6f72512d65941b6bd4e0ca1e70c35",
+      "site_sha256": "ecead7159389062c536ccfa2fd801745f3d6f72512d65941b6bd4e0ca1e70c35"
+    },
+    {
+      "figure_id": "st-eq-map",
+      "kind": "equation",
+      "caption": "第一段固定t1查询先验方向；代码的停止梯度替代目标不求denoiser的Jacobian。",
+      "source_url": "https://arxiv.org/pdf/2605.28711v2",
+      "source_sha256": "9d5459aa2d8cc886c70b5c843b2f4c52614b0f22c7f79d2176834d27b07f6051",
+      "site_sha256": "9d5459aa2d8cc886c70b5c843b2f4c52614b0f22c7f79d2176834d27b07f6051"
+    },
+    {
+      "figure_id": "st-eq-restart",
+      "kind": "equation",
+      "caption": "第二段从近似MAP重新加噪，再条件采样；t0=0跳过。",
+      "source_url": "https://arxiv.org/pdf/2605.28711v2",
+      "source_sha256": "d1bc809d25cd4dc4912a5a6ab4298d6802132e1be877b6938475625a436917d6",
+      "site_sha256": "d1bc809d25cd4dc4912a5a6ab4298d6802132e1be877b6938475625a436917d6"
+    },
+    {
+      "figure_id": "st-eq-frontier",
+      "kind": "equation",
+      "caption": "理论最优前沿和一维高斯教学实例；RPS轨迹未必等于它。",
+      "source_url": "https://arxiv.org/pdf/2605.28711v2",
+      "source_sha256": "a0ab042c41d29d5997568e907828b3f73f5cf7ceffc746717f54096a48a7311c",
+      "site_sha256": "a0ab042c41d29d5997568e907828b3f73f5cf7ceffc746717f54096a48a7311c"
+    },
+    {
+      "figure_id": "st-teaching",
+      "kind": "teaching",
+      "caption": "自绘高斯算例：边缘分布完全正确的独立后验样本MSE=1，同样P=0的最优耦合MSE=0.586。",
+      "source_url": "https://arxiv.org/pdf/2605.28711v2",
+      "source_sha256": "eb767ebf832ba20ecd68893bfa76dc79c8406dbf3bfdd9b0a776fc3d8a0fc648",
+      "site_sha256": "eb767ebf832ba20ecd68893bfa76dc79c8406dbf3bfdd9b0a776fc3d8a0fc648"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "title": "Structure-Semantic Co-optimized Latent Diffusion Model for Fast Visual Anagram Synthesis",
+  "authors": [
+    "Xiang Gao",
+    "Yunpeng Jia"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2606.16241v3",
+  "source_version": "arxiv:2606.16241v3",
+  "policy": "所有作者原图采用固定arXiv公开直链，自绘教学公式与来源索引使用GitHub固定链接。",
+  "assets": [
+    {
+      "figure_id": "s2-fig1-1",
+      "kind": "paper",
+      "caption": "原图1：垂直/对角翻转和90/180度旋转视觉双义图选例。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#S1.F1",
+      "source_sha256": "42ad5c1c8bd315314f0f81d2da8cc7fca7683a34d8f41daec11d05a59b66e4d3",
+      "site_url": "https://arxiv.org/html/2606.16241v3/teaser.png",
+      "site_sha256": "42ad5c1c8bd315314f0f81d2da8cc7fca7683a34d8f41daec11d05a59b66e4d3"
+    },
+    {
+      "figure_id": "s2-fig2-1",
+      "kind": "paper",
+      "caption": "原图2：共同latent、两视图、空文字嵌入、低频损失与注意力增强/融合。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#S3.F2",
+      "source_sha256": "69edd62cf6333798f8643ad5279bc5a55826f5b84a88a1b01d41a237671f1b50",
+      "site_url": "https://arxiv.org/html/2606.16241v3/method.png",
+      "site_sha256": "69edd62cf6333798f8643ad5279bc5a55826f5b84a88a1b01d41a237671f1b50"
+    },
+    {
+      "figure_id": "s2-fig3-1",
+      "kind": "paper",
+      "caption": "原图3：不同变换的作者结果集合。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#S3.F3",
+      "source_sha256": "c7079fd883318a1b84c8c19348f412ef39f1dd5a3b017fea7ed6375596840039",
+      "site_url": "https://arxiv.org/html/2606.16241v3/qualitative_res.png",
+      "site_sha256": "c7079fd883318a1b84c8c19348f412ef39f1dd5a3b017fea7ed6375596840039"
+    },
+    {
+      "figure_id": "s2-fig4-1",
+      "kind": "paper",
+      "caption": "原图4：定性方法比较：展示分辨率不同。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#S3.F4",
+      "source_sha256": "8516c640301c57f671974956d8b2bda69b7cb363c8bad20ba7c1861b92b25656",
+      "site_url": "https://arxiv.org/html/2606.16241v3/method_compare.png",
+      "site_sha256": "8516c640301c57f671974956d8b2bda69b7cb363c8bad20ba7c1861b92b25656"
+    },
+    {
+      "figure_id": "s2-fig5-1",
+      "kind": "paper",
+      "caption": "原图5：NTSA、SE、Att-Fusion的定性消融。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#S4.F5",
+      "source_sha256": "6d2ff209bf93ac3aba6a6bdc2b7262cedad8e18e7ce9f6de263eb0f218b92320",
+      "site_url": "https://arxiv.org/html/2606.16241v3/ablation_study.png",
+      "site_sha256": "6d2ff209bf93ac3aba6a6bdc2b7262cedad8e18e7ce9f6de263eb0f218b92320"
+    },
+    {
+      "figure_id": "s2-fig6-1",
+      "kind": "paper",
+      "caption": "原图6：固定提示的不同seed结果。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#S4.F6",
+      "source_sha256": "99cdba250dbd3cb4227a90fb82eb4feee7fcfefb2f51503c5393ed1e5b2eadc7",
+      "site_url": "https://arxiv.org/html/2606.16241v3/diversity.png",
+      "site_sha256": "99cdba250dbd3cb4227a90fb82eb4feee7fcfefb2f51503c5393ed1e5b2eadc7"
+    },
+    {
+      "figure_id": "s2-fig7-1",
+      "kind": "paper",
+      "caption": "原图7：用户研究三维平均评分。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#S4.F7",
+      "source_sha256": "e80b47dc3ed035c33526c0d5eb97c898a3f46b64e7b61585c14285b634b4f5e4",
+      "site_url": "https://arxiv.org/html/2606.16241v3/user_score.svg",
+      "site_sha256": "e80b47dc3ed035c33526c0d5eb97c898a3f46b64e7b61585c14285b634b4f5e4"
+    },
+    {
+      "figure_id": "s2-fig8-1",
+      "kind": "paper",
+      "caption": "原图8：分别沿高和宽做1D DCT低通。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#A2.F8",
+      "source_sha256": "5954960bd810a643a7344db2561f42a3cb97537b39e5892ef8d510daca86616a",
+      "site_url": "https://arxiv.org/html/2606.16241v3/DCT_illustration.png",
+      "site_sha256": "5954960bd810a643a7344db2561f42a3cb97537b39e5892ef8d510daca86616a"
+    },
+    {
+      "figure_id": "s2-fig9-1",
+      "kind": "paper",
+      "caption": "原图9：不同seed选例1。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#A6.F9",
+      "source_sha256": "c10971f534e1edaade141bb3ac8abb0a0136a576b5e7080a96a964fa42acabc6",
+      "site_url": "https://arxiv.org/html/2606.16241v3/more_diverse_1.png",
+      "site_sha256": "c10971f534e1edaade141bb3ac8abb0a0136a576b5e7080a96a964fa42acabc6"
+    },
+    {
+      "figure_id": "s2-fig10-1",
+      "kind": "paper",
+      "caption": "原图10：不同seed选例2。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#A6.F10",
+      "source_sha256": "e50040cfc88f98d11b2bd137fe5a38fcec1b83c7a34609065b2775863037b10f",
+      "site_url": "https://arxiv.org/html/2606.16241v3/more_diverse_2.png",
+      "site_sha256": "e50040cfc88f98d11b2bd137fe5a38fcec1b83c7a34609065b2775863037b10f"
+    },
+    {
+      "figure_id": "s2-fig11-1",
+      "kind": "paper",
+      "caption": "原图11：垂直翻转选例3。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#A6.F11",
+      "source_sha256": "8935797648ad65a76dc6128727d4ecb7bc9dd9f46b0628e02e8904ff57d392cd",
+      "site_url": "https://arxiv.org/html/2606.16241v3/more_diverse_3.png",
+      "site_sha256": "8935797648ad65a76dc6128727d4ecb7bc9dd9f46b0628e02e8904ff57d392cd"
+    },
+    {
+      "figure_id": "s2-fig12-1",
+      "kind": "paper",
+      "caption": "原图12：不同seed选例4。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#A6.F12",
+      "source_sha256": "7c5580c713eef6437ba2b167bba2cc744b8e6c0237fc59766ba5406085316d16",
+      "site_url": "https://arxiv.org/html/2606.16241v3/more_diverse_4.png",
+      "site_sha256": "7c5580c713eef6437ba2b167bba2cc744b8e6c0237fc59766ba5406085316d16"
+    },
+    {
+      "figure_id": "s2-fig13-1",
+      "kind": "paper",
+      "caption": "原图13：不同seed选例5。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#A6.F13",
+      "source_sha256": "6f40a16d4a70279c077c37b9550759c445a9b73a282b195c4c29a949d46d5e50",
+      "site_url": "https://arxiv.org/html/2606.16241v3/more_diverse_5.png",
+      "site_sha256": "6f40a16d4a70279c077c37b9550759c445a9b73a282b195c4c29a949d46d5e50"
+    },
+    {
+      "figure_id": "s2-fig14-1",
+      "kind": "paper",
+      "caption": "原图14：90度旋转选例6。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#A6.F14",
+      "source_sha256": "74af66114a2993a9078e0fc939fa4a65a126d646338a36b2551ff1efe680ecaf",
+      "site_url": "https://arxiv.org/html/2606.16241v3/more_diverse_9.png",
+      "site_sha256": "74af66114a2993a9078e0fc939fa4a65a126d646338a36b2551ff1efe680ecaf"
+    },
+    {
+      "figure_id": "s2-fig15-1",
+      "kind": "paper",
+      "caption": "原图15：不同seed选例7。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#A6.F15",
+      "source_sha256": "84db9f425cedc0d6ce74a45eac618644e5a5fea48fc189ca86edd61df4dfe97e",
+      "site_url": "https://arxiv.org/html/2606.16241v3/more_diverse_6.png",
+      "site_sha256": "84db9f425cedc0d6ce74a45eac618644e5a5fea48fc189ca86edd61df4dfe97e"
+    },
+    {
+      "figure_id": "s2-fig16-1",
+      "kind": "paper",
+      "caption": "原图16：不同seed选例8。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#A6.F16",
+      "source_sha256": "b18b6f51455d4aa94ee726222ae36c8791b82248d5699c60993dee7cafc2cb6d",
+      "site_url": "https://arxiv.org/html/2606.16241v3/more_diverse_7.png",
+      "site_sha256": "b18b6f51455d4aa94ee726222ae36c8791b82248d5699c60993dee7cafc2cb6d"
+    },
+    {
+      "figure_id": "s2-fig17-1",
+      "kind": "paper",
+      "caption": "原图17：不同seed选例9。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#A6.F17",
+      "source_sha256": "d549de647ab4fae78614f72d491c669c99bb8db0b5eec58bcb97bd556044c819",
+      "site_url": "https://arxiv.org/html/2606.16241v3/more_diverse_8.png",
+      "site_sha256": "d549de647ab4fae78614f72d491c669c99bb8db0b5eec58bcb97bd556044c819"
+    },
+    {
+      "figure_id": "s2-fig18-1",
+      "kind": "paper",
+      "caption": "原图18：附录更多方法比较1。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#A6.F18",
+      "source_sha256": "5c62daf44746e2b28b7b61deb7b728a73c846c79bafb8a852797454227cc7a17",
+      "site_url": "https://arxiv.org/html/2606.16241v3/more_method_compare_1.png",
+      "site_sha256": "5c62daf44746e2b28b7b61deb7b728a73c846c79bafb8a852797454227cc7a17"
+    },
+    {
+      "figure_id": "s2-fig19-1",
+      "kind": "paper",
+      "caption": "原图19：附录更多方法比较2。",
+      "source_url": "https://arxiv.org/html/2606.16241v3#A6.F19",
+      "source_sha256": "782069c19ff58825b85edc5e85bca9a778f8ce80a1db0b65e00a1cb94ad8a94a",
+      "site_url": "https://arxiv.org/html/2606.16241v3/more_method_compare_2.png",
+      "site_sha256": "782069c19ff58825b85edc5e85bca9a778f8ce80a1db0b65e00a1cb94ad8a94a"
+    },
+    {
+      "figure_id": "s2-eq-cfg",
+      "kind": "equation",
+      "caption": "两视图各自CFG，共享可优化的空文字嵌入；ω=1.5。",
+      "source_url": "https://arxiv.org/pdf/2606.16241v3",
+      "source_sha256": "4d83d85b3d3b0c5e2cd93565d70e4b6beab8ffe80bb1538a4b71ba3c8a8f6617",
+      "site_sha256": "4d83d85b3d3b0c5e2cd93565d70e4b6beab8ffe80bb1538a4b71ba3c8a8f6617"
+    },
+    {
+      "figure_id": "s2-eq-ntsa",
+      "kind": "equation",
+      "caption": "低频结构差：沿高和宽分别1D DCT；只更新空文字嵌入。",
+      "source_url": "https://arxiv.org/pdf/2606.16241v3",
+      "source_sha256": "0100044f255fddc5447db96ce395b96037ae89db8cea38981e7aac2cf4148f9a",
+      "site_sha256": "0100044f255fddc5447db96ce395b96037ae89db8cea38981e7aac2cf4148f9a"
+    },
+    {
+      "figure_id": "s2-eq-se",
+      "kind": "equation",
+      "caption": "语义增强：针对关键词注意力高的区域更新共同latent。",
+      "source_url": "https://arxiv.org/pdf/2606.16241v3",
+      "source_sha256": "6ea9d639cc75f465efcc98bee85a35fb924fb9c3380b9b144a872c8b1cc2556c",
+      "site_sha256": "6ea9d639cc75f465efcc98bee85a35fb924fb9c3380b9b144a872c8b1cc2556c"
+    },
+    {
+      "figure_id": "s2-eq-fusion",
+      "kind": "equation",
+      "caption": "先逆变换第二视图，局部注意力加权；最后双解码再平均。",
+      "source_url": "https://arxiv.org/pdf/2606.16241v3",
+      "source_sha256": "4163ea667ad2e9582ebb32de1565a06edd448714da60b52fd5fa8928ed7869d2",
+      "site_sha256": "4163ea667ad2e9582ebb32de1565a06edd448714da60b52fd5fa8928ed7869d2"
+    },
+    {
+      "figure_id": "s2-teaching",
+      "kind": "teaching",
+      "caption": "自绘局部权重算例：对齐坐标后M1=3、M2=1，噪声融合权重为75%和25%。",
+      "source_url": "https://arxiv.org/pdf/2606.16241v3",
+      "source_sha256": "1470afa80cb70f074959c05643263cefb58dad08691d19647716ae343296594b",
+      "site_sha256": "1470afa80cb70f074959c05643263cefb58dad08691d19647716ae343296594b"
+    }
+  ]
+}
