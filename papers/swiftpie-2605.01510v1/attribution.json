@@ -1,0 +1,606 @@
+{
+  "title": "SwiftPie: Lightning-fast Subject-driven Image Personalization via One step Diffusion",
+  "authors": [
+    "Huy Duong",
+    "Trong-Tung Nguyen",
+    "Cuong Pham",
+    "Anh Tran",
+    "Khoi Nguyen",
+    "Minh Hoai"
+  ],
+  "version": "arxiv:2605.01510v1",
+  "source_url": "https://arxiv.org/pdf/2605.01510v1",
+  "pdf_sha256": "f798fa597170f5eb7559f356d2d222eac2cc58835de0c3a9e8f17897a5ed7ff3",
+  "assets": [
+    {
+      "figure_id": "swiftpie-fig1",
+      "kind": "paper",
+      "caption": "原图1：同一只狗换背景、帽子和姿态，论文对比生成延迟。",
+      "page": 1,
+      "rect": [
+        55,
+        209,
+        557,
+        456
+      ],
+      "width": 1205,
+      "height": 594,
+      "sha256": "fc7adbcc6205bd69a06566b19ba913f18e5a6a292a447eb2573613305b735e65",
+      "bytes": 445908,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/fc7adbcc6205bd69a06566b19ba913f18e5a6a292a447eb2573613305b735e65.webp",
+      "site_sha256": "fc7adbcc6205bd69a06566b19ba913f18e5a6a292a447eb2573613305b735e65",
+      "site_bytes": 445908,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=1"
+    },
+    {
+      "figure_id": "swiftpie-fig2",
+      "kind": "paper",
+      "caption": "原图2：DINO与CLIP-T的速度-质量散点图。",
+      "page": 2,
+      "rect": [
+        315,
+        69,
+        555,
+        244
+      ],
+      "width": 576,
+      "height": 421,
+      "sha256": "d329fe97e5f801c5fe3adf847831a850b2fdb3299066f016ba96130c7ee6a00c",
+      "bytes": 23592,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/d329fe97e5f801c5fe3adf847831a850b2fdb3299066f016ba96130c7ee6a00c.webp",
+      "site_sha256": "d329fe97e5f801c5fe3adf847831a850b2fdb3299066f016ba96130c7ee6a00c",
+      "site_bytes": 23592,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=2"
+    },
+    {
+      "figure_id": "swiftpie-fig3",
+      "kind": "paper",
+      "caption": "原图3：双分支训练结构与冻结、训练模块。",
+      "page": 3,
+      "rect": [
+        55,
+        69,
+        557,
+        326
+      ],
+      "width": 1205,
+      "height": 618,
+      "sha256": "e2347c6ba35926ad4f4823c8d604b5f876dcf64a8bd8ea6f615413c9b2a70da0",
+      "bytes": 103442,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/e2347c6ba35926ad4f4823c8d604b5f876dcf64a8bd8ea6f615413c9b2a70da0.webp",
+      "site_sha256": "e2347c6ba35926ad4f4823c8d604b5f876dcf64a8bd8ea6f615413c9b2a70da0",
+      "site_bytes": 103442,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=3"
+    },
+    {
+      "figure_id": "swiftpie-fig4",
+      "kind": "paper",
+      "caption": "原图4：直接插入和微调IP-Adapter的背景复制问题。",
+      "page": 4,
+      "rect": [
+        56,
+        68,
+        298,
+        232
+      ],
+      "width": 582,
+      "height": 394,
+      "sha256": "2b1e2f6473fc4ee7628ac38533022007a9739389b9c8c772cd309a4bab0b3b94",
+      "bytes": 173318,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/2b1e2f6473fc4ee7628ac38533022007a9739389b9c8c772cd309a4bab0b3b94.webp",
+      "site_sha256": "2b1e2f6473fc4ee7628ac38533022007a9739389b9c8c772cd309a4bab0b3b94",
+      "site_bytes": 173318,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=4"
+    },
+    {
+      "figure_id": "swiftpie-fig5",
+      "kind": "paper",
+      "caption": "原图5：DreamBench定性比较。",
+      "page": 7,
+      "rect": [
+        90,
+        72,
+        520,
+        475
+      ],
+      "width": 1032,
+      "height": 968,
+      "sha256": "8ae117387340c6bd2aeccd5713f99b45e71a4299aa7b23dee11394b2af6ca7f9",
+      "bytes": 875872,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/8ae117387340c6bd2aeccd5713f99b45e71a4299aa7b23dee11394b2af6ca7f9.webp",
+      "site_sha256": "8ae117387340c6bd2aeccd5713f99b45e71a4299aa7b23dee11394b2af6ca7f9",
+      "site_bytes": 875872,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=7"
+    },
+    {
+      "figure_id": "swiftpie-fig6",
+      "kind": "paper",
+      "caption": "原图6：身份强度从0.3到1.5的可视化。",
+      "page": 7,
+      "rect": [
+        105,
+        478,
+        516,
+        655
+      ],
+      "width": 987,
+      "height": 425,
+      "sha256": "3ff6c09d8f64843de74bce825e5657ec2b571a537e996fe8360fb783f38a5094",
+      "bytes": 377444,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/3ff6c09d8f64843de74bce825e5657ec2b571a537e996fe8360fb783f38a5094.webp",
+      "site_sha256": "3ff6c09d8f64843de74bce825e5657ec2b571a537e996fe8360fb783f38a5094",
+      "site_bytes": 377444,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=7"
+    },
+    {
+      "figure_id": "swiftpie-fig7",
+      "kind": "paper",
+      "caption": "原图7：课程训练和三个随机种子。",
+      "page": 8,
+      "rect": [
+        56,
+        68,
+        298,
+        252
+      ],
+      "width": 582,
+      "height": 442,
+      "sha256": "edc186ca45924147a4301ad7991be68b9303400263c07ddc965ac2b9ddca639b",
+      "bytes": 206944,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/edc186ca45924147a4301ad7991be68b9303400263c07ddc965ac2b9ddca639b.webp",
+      "site_sha256": "edc186ca45924147a4301ad7991be68b9303400263c07ddc965ac2b9ddca639b",
+      "site_bytes": 206944,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=8"
+    },
+    {
+      "figure_id": "swiftpie-fig8",
+      "kind": "paper",
+      "caption": "原图8：身份强度与DINO分数。",
+      "page": 8,
+      "rect": [
+        316,
+        68,
+        555,
+        250
+      ],
+      "width": 574,
+      "height": 437,
+      "sha256": "37e5bb3f7638c4f1d85fee017cc301b481efd4d31617297cdfacbb3eb7c7317f",
+      "bytes": 18976,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/37e5bb3f7638c4f1d85fee017cc301b481efd4d31617297cdfacbb3eb7c7317f.webp",
+      "site_sha256": "37e5bb3f7638c4f1d85fee017cc301b481efd4d31617297cdfacbb3eb7c7317f",
+      "site_bytes": 18976,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=8"
+    },
+    {
+      "figure_id": "swiftpie-fig9",
+      "kind": "paper",
+      "caption": "原图9：基于DMDv2/SDXL的四个示例。",
+      "page": 13,
+      "rect": [
+        56,
+        70,
+        556,
+        378
+      ],
+      "width": 1201,
+      "height": 740,
+      "sha256": "4e4a2b342020b6b0b456dc55de1c0b08806c0747131735cbb67fe68cf90c39fa",
+      "bytes": 644416,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/4e4a2b342020b6b0b456dc55de1c0b08806c0747131735cbb67fe68cf90c39fa.webp",
+      "site_sha256": "4e4a2b342020b6b0b456dc55de1c0b08806c0747131735cbb67fe68cf90c39fa",
+      "site_bytes": 644416,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=13"
+    },
+    {
+      "figure_id": "swiftpie-fig10",
+      "kind": "paper",
+      "caption": "原图10：DreamBench犬类样例。",
+      "page": 14,
+      "rect": [
+        55,
+        70,
+        557,
+        289
+      ],
+      "width": 1205,
+      "height": 526,
+      "sha256": "1074a5a2f8ca4984af5c94e68b05e34d54cb846a225f3d2603d02f9c612a2f7a",
+      "bytes": 413388,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/1074a5a2f8ca4984af5c94e68b05e34d54cb846a225f3d2603d02f9c612a2f7a.webp",
+      "site_sha256": "1074a5a2f8ca4984af5c94e68b05e34d54cb846a225f3d2603d02f9c612a2f7a",
+      "site_bytes": 413388,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=14"
+    },
+    {
+      "figure_id": "swiftpie-fig11",
+      "kind": "paper",
+      "caption": "原图11：DreamBench靴子和玩偶样例。",
+      "page": 14,
+      "rect": [
+        55,
+        298,
+        557,
+        515
+      ],
+      "width": 1205,
+      "height": 521,
+      "sha256": "596cdecc93e81fb9e3b1183b9e019578843b2d13c6fe4469e4c9da054e04db39",
+      "bytes": 434428,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/596cdecc93e81fb9e3b1183b9e019578843b2d13c6fe4469e4c9da054e04db39.webp",
+      "site_sha256": "596cdecc93e81fb9e3b1183b9e019578843b2d13c6fe4469e4c9da054e04db39",
+      "site_bytes": 434428,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=14"
+    },
+    {
+      "figure_id": "swiftpie-fig12",
+      "kind": "paper",
+      "caption": "原图12：DreamBench++帽子和摩托车。",
+      "page": 15,
+      "rect": [
+        56,
+        116,
+        557,
+        342
+      ],
+      "width": 1203,
+      "height": 543,
+      "sha256": "5281ab63a6e60f57194edfc1c618985fc71a64a5691ef7b2425590176e81a783",
+      "bytes": 468558,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/5281ab63a6e60f57194edfc1c618985fc71a64a5691ef7b2425590176e81a783.webp",
+      "site_sha256": "5281ab63a6e60f57194edfc1c618985fc71a64a5691ef7b2425590176e81a783",
+      "site_bytes": 468558,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=15"
+    },
+    {
+      "figure_id": "swiftpie-fig13",
+      "kind": "paper",
+      "caption": "原图13：DreamBench++面包车和椅子。",
+      "page": 15,
+      "rect": [
+        56,
+        440,
+        557,
+        666
+      ],
+      "width": 1203,
+      "height": 543,
+      "sha256": "06b85ccc5086c3cf9fcd47930e5552e6781bddb9aec0b1451f7bb7c4527c4c9c",
+      "bytes": 423788,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/06b85ccc5086c3cf9fcd47930e5552e6781bddb9aec0b1451f7bb7c4527c4c9c.webp",
+      "site_sha256": "06b85ccc5086c3cf9fcd47930e5552e6781bddb9aec0b1451f7bb7c4527c4c9c",
+      "site_bytes": 423788,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=15"
+    },
+    {
+      "figure_id": "swiftpie-fig14",
+      "kind": "paper",
+      "caption": "原图14：用户偏好条形图。",
+      "page": 12,
+      "rect": [
+        317,
+        529,
+        556,
+        655
+      ],
+      "width": 575,
+      "height": 303,
+      "sha256": "f84ae2ee4e0efb8e9d4d8bf4c7f5c0cd8688775bbb9f42a83a0bf4ec5a6b07dd",
+      "bytes": 8984,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/f84ae2ee4e0efb8e9d4d8bf4c7f5c0cd8688775bbb9f42a83a0bf4ec5a6b07dd.webp",
+      "site_sha256": "f84ae2ee4e0efb8e9d4d8bf4c7f5c0cd8688775bbb9f42a83a0bf4ec5a6b07dd",
+      "site_bytes": 8984,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=12"
+    },
+    {
+      "figure_id": "swiftpie-tab1",
+      "kind": "paper",
+      "caption": "原表1：DreamBench七种方法比较。",
+      "page": 6,
+      "rect": [
+        88,
+        70,
+        525,
+        206
+      ],
+      "width": 1049,
+      "height": 327,
+      "sha256": "0ffd46f09c86fbb5efcda5412fefbeb72ce9ad44049efb41097e920c3e71378c",
+      "bytes": 25888,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/0ffd46f09c86fbb5efcda5412fefbeb72ce9ad44049efb41097e920c3e71378c.webp",
+      "site_sha256": "0ffd46f09c86fbb5efcda5412fefbeb72ce9ad44049efb41097e920c3e71378c",
+      "site_bytes": 25888,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=6"
+    },
+    {
+      "figure_id": "swiftpie-tab2",
+      "kind": "paper",
+      "caption": "原表2：单分支和双分支消融。",
+      "page": 8,
+      "rect": [
+        65,
+        261,
+        293,
+        350
+      ],
+      "width": 548,
+      "height": 214,
+      "sha256": "fcb7132cc8b03e94fc96b2ff0d1b3d46538954679787d7a2935e2559cfa4da52",
+      "bytes": 10664,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/fcb7132cc8b03e94fc96b2ff0d1b3d46538954679787d7a2935e2559cfa4da52.webp",
+      "site_sha256": "fcb7132cc8b03e94fc96b2ff0d1b3d46538954679787d7a2935e2559cfa4da52",
+      "site_bytes": 10664,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=8"
+    },
+    {
+      "figure_id": "swiftpie-tab3",
+      "kind": "paper",
+      "caption": "原表3：DreamBench++按对象、动物、人物分组。",
+      "page": 13,
+      "rect": [
+        55,
+        386,
+        556,
+        547
+      ],
+      "width": 1203,
+      "height": 387,
+      "sha256": "d6f942b4d13ee3f8d3905452b18490cb92fbd104344e6f21ed931eb3892d686a",
+      "bytes": 45410,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/d6f942b4d13ee3f8d3905452b18490cb92fbd104344e6f21ed931eb3892d686a.webp",
+      "site_sha256": "d6f942b4d13ee3f8d3905452b18490cb92fbd104344e6f21ed931eb3892d686a",
+      "site_bytes": 45410,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=13"
+    },
+    {
+      "figure_id": "swiftpie-tab4",
+      "kind": "paper",
+      "caption": "原表4：DIST、SSIM、对抗损失的消融。",
+      "page": 14,
+      "rect": [
+        90,
+        525,
+        518,
+        638
+      ],
+      "width": 1028,
+      "height": 272,
+      "sha256": "bd62b1b8f63e4fcb7838144da961e653bf201f0fb4da4d41a86eab8b8f1a88c7",
+      "bytes": 16148,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/bd62b1b8f63e4fcb7838144da961e653bf201f0fb4da4d41a86eab8b8f1a88c7.webp",
+      "site_sha256": "bd62b1b8f63e4fcb7838144da961e653bf201f0fb4da4d41a86eab8b8f1a88c7",
+      "site_bytes": 16148,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=14"
+    },
+    {
+      "figure_id": "swiftpie-tab5",
+      "kind": "paper",
+      "caption": "原表5：SwiftBrushV2与DMDv2一阶骨干比较。",
+      "page": 14,
+      "rect": [
+        67,
+        646,
+        540,
+        727
+      ],
+      "width": 1136,
+      "height": 195,
+      "sha256": "8d4a2f8604084dbda1272ef26574f5e1dde9ffa0815223687c922be1d217001c",
+      "bytes": 18470,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/8d4a2f8604084dbda1272ef26574f5e1dde9ffa0815223687c922be1d217001c.webp",
+      "site_sha256": "8d4a2f8604084dbda1272ef26574f5e1dde9ffa0815223687c922be1d217001c",
+      "site_bytes": 18470,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=14"
+    },
+    {
+      "figure_id": "swiftpie-eq-1",
+      "kind": "equation",
+      "caption": "原式1：标准Attention计算。",
+      "page": 4,
+      "rect": [
+        62,
+        390,
+        297,
+        428
+      ],
+      "width": 753,
+      "height": 122,
+      "sha256": "7d3d39b857910375db9c7a49a1a2d7a6fa0f2a95577dc7a6d168a3e17df269e9",
+      "bytes": 5640,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/7d3d39b857910375db9c7a49a1a2d7a6fa0f2a95577dc7a6d168a3e17df269e9.webp",
+      "site_sha256": "7d3d39b857910375db9c7a49a1a2d7a6fa0f2a95577dc7a6d168a3e17df269e9",
+      "site_bytes": 5640,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=4"
+    },
+    {
+      "figure_id": "swiftpie-eq-2",
+      "kind": "equation",
+      "caption": "原式2：Q/K/V投影。",
+      "page": 4,
+      "rect": [
+        62,
+        433,
+        297,
+        450
+      ],
+      "width": 753,
+      "height": 55,
+      "sha256": "a4d9c6a764e280ce567e7a6adb611ddb82c8796f1c5ce550df5699d99fe41ef7",
+      "bytes": 3422,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/a4d9c6a764e280ce567e7a6adb611ddb82c8796f1c5ce550df5699d99fe41ef7.webp",
+      "site_sha256": "a4d9c6a764e280ce567e7a6adb611ddb82c8796f1c5ce550df5699d99fe41ef7",
+      "site_bytes": 3422,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=4"
+    },
+    {
+      "figure_id": "swiftpie-eq-3",
+      "kind": "equation",
+      "caption": "原式3：IP-Adapter解耦Cross-Attention。",
+      "page": 4,
+      "rect": [
+        319,
+        87,
+        556,
+        109
+      ],
+      "width": 760,
+      "height": 71,
+      "sha256": "44e415a061cab437f6a5704696d6c319677c6b2cfa4c1ca217e12682d451405c",
+      "bytes": 4078,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/44e415a061cab437f6a5704696d6c319677c6b2cfa4c1ca217e12682d451405c.webp",
+      "site_sha256": "44e415a061cab437f6a5704696d6c319677c6b2cfa4c1ca217e12682d451405c",
+      "site_bytes": 4078,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=4"
+    },
+    {
+      "figure_id": "swiftpie-eq-4",
+      "kind": "equation",
+      "caption": "原式4：单步生成器预测干净latent。",
+      "page": 4,
+      "rect": [
+        316,
+        610,
+        556,
+        633
+      ],
+      "width": 769,
+      "height": 74,
+      "sha256": "2a1ab170892350ad3b7429c397762a8fc7243c0c12fc6519211d4716960ac9ec",
+      "bytes": 2222,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/2a1ab170892350ad3b7429c397762a8fc7243c0c12fc6519211d4716960ac9ec.webp",
+      "site_sha256": "2a1ab170892350ad3b7429c397762a8fc7243c0c12fc6519211d4716960ac9ec",
+      "site_bytes": 2222,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=4"
+    },
+    {
+      "figure_id": "swiftpie-eq-5",
+      "kind": "equation",
+      "caption": "原式5：DIST与SSIM感知重建。",
+      "page": 5,
+      "rect": [
+        319,
+        292,
+        556,
+        315
+      ],
+      "width": 760,
+      "height": 74,
+      "sha256": "b605d9660e956046bc8c65675273b02d57265733130836ee2e79011c5133655b",
+      "bytes": 4304,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/b605d9660e956046bc8c65675273b02d57265733130836ee2e79011c5133655b.webp",
+      "site_sha256": "b605d9660e956046bc8c65675273b02d57265733130836ee2e79011c5133655b",
+      "site_bytes": 4304,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=5"
+    },
+    {
+      "figure_id": "swiftpie-eq-6",
+      "kind": "equation",
+      "caption": "原式6：潜变量空间对抗损失。",
+      "page": 5,
+      "rect": [
+        319,
+        541,
+        557,
+        602
+      ],
+      "width": 763,
+      "height": 196,
+      "sha256": "08819d13b231259c19ce3cf46f1ce716c29fdcf041988d82ca2eadaf3b7462ce",
+      "bytes": 7650,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/08819d13b231259c19ce3cf46f1ce716c29fdcf041988d82ca2eadaf3b7462ce.webp",
+      "site_sha256": "08819d13b231259c19ce3cf46f1ce716c29fdcf041988d82ca2eadaf3b7462ce",
+      "site_bytes": 7650,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=5"
+    },
+    {
+      "figure_id": "swiftpie-eq-7",
+      "kind": "equation",
+      "caption": "原式7：生成器总损失。",
+      "page": 5,
+      "rect": [
+        319,
+        620,
+        557,
+        643
+      ],
+      "width": 763,
+      "height": 74,
+      "sha256": "49d35b5b9144796e915f48578efa5af61bef4ffc35404e734b4c8599f31bce9d",
+      "bytes": 3076,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/49d35b5b9144796e915f48578efa5af61bef4ffc35404e734b4c8599f31bce9d.webp",
+      "site_sha256": "49d35b5b9144796e915f48578efa5af61bef4ffc35404e734b4c8599f31bce9d",
+      "site_bytes": 3076,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=5"
+    },
+    {
+      "figure_id": "swiftpie-eq-8",
+      "kind": "equation",
+      "caption": "原式8：课程训练裁剪尺度下限。",
+      "page": 6,
+      "rect": [
+        62,
+        327,
+        297,
+        350
+      ],
+      "width": 753,
+      "height": 74,
+      "sha256": "5fb5ec5cfcf60a965d41ac9e8f585d14902938a0a0bfc28bf4ec67a546d65d1c",
+      "bytes": 2766,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/5fb5ec5cfcf60a965d41ac9e8f585d14902938a0a0bfc28bf4ec67a546d65d1c.webp",
+      "site_sha256": "5fb5ec5cfcf60a965d41ac9e8f585d14902938a0a0bfc28bf4ec67a546d65d1c",
+      "site_bytes": 2766,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=6"
+    },
+    {
+      "figure_id": "swiftpie-eq-9",
+      "kind": "equation",
+      "caption": "原式9：根据文本注意力生成的二值mask对身份分支做空间门控。",
+      "page": 6,
+      "rect": [
+        62,
+        622,
+        297,
+        642
+      ],
+      "width": 753,
+      "height": 65,
+      "sha256": "4606a28a497e3a51a1aec317822ba9e9de559f871b0f1ecf63cf3b4b30def103",
+      "bytes": 4172,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/4606a28a497e3a51a1aec317822ba9e9de559f871b0f1ecf63cf3b4b30def103.webp",
+      "site_sha256": "4606a28a497e3a51a1aec317822ba9e9de559f871b0f1ecf63cf3b4b30def103",
+      "site_bytes": 4172,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=6"
+    },
+    {
+      "figure_id": "swiftpie-teach-mask",
+      "kind": "teaching",
+      "caption": "自制教学例：四个位置的文本主体注意力 [0.2,0.8,0.7,0.3]，阈值0.6得M=[0,1,1,0]，身份倍率1.6×M=[0,1.6,1.6,0]；背景仍保留文本分支。举例而非作者测量。",
+      "page": null,
+      "rect": null,
+      "width": 1280,
+      "height": 640,
+      "sha256": "6705d5dc0871d132891070a596571126a9dfd7c959a95e8c4a79cf65737786dc",
+      "bytes": 12550,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/6705d5dc0871d132891070a596571126a9dfd7c959a95e8c4a79cf65737786dc.webp",
+      "site_sha256": "6705d5dc0871d132891070a596571126a9dfd7c959a95e8c4a79cf65737786dc",
+      "site_bytes": 12550,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=6"
+    },
+    {
+      "figure_id": "swiftpie-teach-crop",
+      "kind": "teaching",
+      "caption": "自制教学图：rmin=.1,rmax=1,λ=.025，训练阶段2从1.0降到.1225，半程约.2423；采样区间为[r_i,1]。这只是标量尺度，面积/边长语义不能由论文公式单独断定。",
+      "page": null,
+      "rect": null,
+      "width": 1280,
+      "height": 640,
+      "sha256": "37f331a969dbc90bfc427c5c4dddb9c82cdcaadb267d1dbf3a44596155ae64ae",
+      "bytes": 18642,
+      "site_repo_file": "papers/swiftpie-2605.01510v1/37f331a969dbc90bfc427c5c4dddb9c82cdcaadb267d1dbf3a44596155ae64ae.webp",
+      "site_sha256": "37f331a969dbc90bfc427c5c4dddb9c82cdcaadb267d1dbf3a44596155ae64ae",
+      "site_bytes": 18642,
+      "source_url": "https://arxiv.org/pdf/2605.01510v1#page=6"
+    }
+  ]
+}
