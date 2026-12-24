@@ -1,0 +1,297 @@
+{
+  "title": "Physics-IQ Verified",
+  "authors": [
+    "Tim Rädsch",
+    "Yuki M Asano",
+    "Hilde Kuehne",
+    "Stefan Bauer",
+    "Priyank Jaini",
+    "Robert Geirhos",
+    "Carsten T. Lüth"
+  ],
+  "official_sources": [
+    "https://arxiv.org/pdf/2606.18943v1"
+  ],
+  "primary_pdf_sha256": "2b6f7817b6540ff61381d7d08f569fadfdce50adf65071af1da54fc9fd122f5d",
+  "assets": [
+    {
+      "id": "verified-overview",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=2",
+      "original_sha256": "71a426406d0585aa2ce52cafde5f987128dd536820b137075feaa9b690213e44",
+      "original_bytes": 225198,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/71a426406d0585aa2ce52cafde5f987128dd536820b137075feaa9b690213e44.webp",
+      "site_sha256": "71a426406d0585aa2ce52cafde5f987128dd536820b137075feaa9b690213e44"
+    },
+    {
+      "id": "verified-pipeline",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=22",
+      "original_sha256": "ccdd7c6759ccee805148051eefd78b48235bc2638c390f9d1097719b4cf2b51b",
+      "original_bytes": 130494,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/ccdd7c6759ccee805148051eefd78b48235bc2638c390f9d1097719b4cf2b51b.webp",
+      "site_sha256": "ccdd7c6759ccee805148051eefd78b48235bc2638c390f9d1097719b4cf2b51b"
+    },
+    {
+      "id": "verified-prompt-errors",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=3",
+      "original_sha256": "9c7ac164d560cfb5f3b46889000da098af773e98f477676f6aa756b21a35b421",
+      "original_bytes": 316428,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/9c7ac164d560cfb5f3b46889000da098af773e98f477676f6aa756b21a35b421.webp",
+      "site_sha256": "9c7ac164d560cfb5f3b46889000da098af773e98f477676f6aa756b21a35b421"
+    },
+    {
+      "id": "verified-prompt-template",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=5",
+      "original_sha256": "5e0ffc91eaee151ccfa2feeb69c3a541c9e13a43044339f44f93c5207c3e85f5",
+      "original_bytes": 264938,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/5e0ffc91eaee151ccfa2feeb69c3a541c9e13a43044339f44f93c5207c3e85f5.webp",
+      "site_sha256": "5e0ffc91eaee151ccfa2feeb69c3a541c9e13a43044339f44f93c5207c3e85f5"
+    },
+    {
+      "id": "verified-prompt-cases",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=15",
+      "original_sha256": "53f8c066c90a7a4c325ec7e674d5c47dc2856955fb18dd3c57e256e6dd31c0c0",
+      "original_bytes": 656764,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/53f8c066c90a7a4c325ec7e674d5c47dc2856955fb18dd3c57e256e6dd31c0c0.webp",
+      "site_sha256": "53f8c066c90a7a4c325ec7e674d5c47dc2856955fb18dd3c57e256e6dd31c0c0"
+    },
+    {
+      "id": "verified-contact-case",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=16",
+      "original_sha256": "fc19af10734ba47176a7dd1b86dd67e0f73be049c661be06fc85b549401199ff",
+      "original_bytes": 333240,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/fc19af10734ba47176a7dd1b86dd67e0f73be049c661be06fc85b549401199ff.webp",
+      "site_sha256": "fc19af10734ba47176a7dd1b86dd67e0f73be049c661be06fc85b549401199ff"
+    },
+    {
+      "id": "verified-random-artifacts",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=18",
+      "original_sha256": "4acb1b90d0568eaf0d51ea204a1d19fd6c954b3ef0955829d8763b7e1c29d10c",
+      "original_bytes": 525022,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/4acb1b90d0568eaf0d51ea204a1d19fd6c954b3ef0955829d8763b7e1c29d10c.webp",
+      "site_sha256": "4acb1b90d0568eaf0d51ea204a1d19fd6c954b3ef0955829d8763b7e1c29d10c"
+    },
+    {
+      "id": "verified-deterministic-artifacts",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=20",
+      "original_sha256": "cfd27888f0a7ae1525592b6679c97a4091ed37efc2b3f172a4b87b005819c1f4",
+      "original_bytes": 591008,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/cfd27888f0a7ae1525592b6679c97a4091ed37efc2b3f172a4b87b005819c1f4.webp",
+      "site_sha256": "cfd27888f0a7ae1525592b6679c97a4091ed37efc2b3f172a4b87b005819c1f4"
+    },
+    {
+      "id": "verified-counts",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=4",
+      "original_sha256": "0a97f8d57fed6c5131dbf214dbb93d371eb62adf0f0cc4196bc4f56dfbff482a",
+      "original_bytes": 69150,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/0a97f8d57fed6c5131dbf214dbb93d371eb62adf0f0cc4196bc4f56dfbff482a.webp",
+      "site_sha256": "0a97f8d57fed6c5131dbf214dbb93d371eb62adf0f0cc4196bc4f56dfbff482a"
+    },
+    {
+      "id": "verified-count-arithmetic",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1",
+      "original_sha256": "492937587eec30177b49bcda98ec504d0a2f0a1833b07073c32362d8d1e785cf",
+      "original_bytes": 11129,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/d6786743fe21469f1817778e443dac1be528d18be217cac6f84d7e68ff0d8064.png",
+      "site_sha256": "d6786743fe21469f1817778e443dac1be528d18be217cac6f84d7e68ff0d8064",
+      "vector_repo_file": "papers/physics-iq-2606.18943v1/492937587eec30177b49bcda98ec504d0a2f0a1833b07073c32362d8d1e785cf.svg",
+      "vector_sha256": "492937587eec30177b49bcda98ec504d0a2f0a1833b07073c32362d8d1e785cf"
+    },
+    {
+      "id": "verified-more-artifacts",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=19",
+      "original_sha256": "a817d7501f35a0594b1a53428c03d95dccb3145214c8b5b8df0a3028a6d160c4",
+      "original_bytes": 611008,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/a817d7501f35a0594b1a53428c03d95dccb3145214c8b5b8df0a3028a6d160c4.webp",
+      "site_sha256": "a817d7501f35a0594b1a53428c03d95dccb3145214c8b5b8df0a3028a6d160c4"
+    },
+    {
+      "id": "verified-annotation-grid",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=21",
+      "original_sha256": "60e0456987ca8b10a74b2c287f62cb71248c27985b5ce49fce750da4f538194c",
+      "original_bytes": 181692,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/60e0456987ca8b10a74b2c287f62cb71248c27985b5ce49fce750da4f538194c.webp",
+      "site_sha256": "60e0456987ca8b10a74b2c287f62cb71248c27985b5ce49fce750da4f538194c"
+    },
+    {
+      "id": "verified-original-score",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1",
+      "original_sha256": "4050b9f7ce66ed7d889a788b3302c9bd2457cabc80e595f73355d36b4760b55c",
+      "original_bytes": 17129,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/efc934e7d4e5aaf9eac65b5efa5cc5c168cdd514a6200c1de99b3d582be75556.png",
+      "site_sha256": "efc934e7d4e5aaf9eac65b5efa5cc5c168cdd514a6200c1de99b3d582be75556",
+      "vector_repo_file": "papers/physics-iq-2606.18943v1/4050b9f7ce66ed7d889a788b3302c9bd2457cabc80e595f73355d36b4760b55c.svg",
+      "vector_sha256": "4050b9f7ce66ed7d889a788b3302c9bd2457cabc80e595f73355d36b4760b55c"
+    },
+    {
+      "id": "verified-implicit-weight",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1",
+      "original_sha256": "e8435492afddbfa1e41d35a4ab87f2c611c4251591f48ce0d20c10ab08f8b84e",
+      "original_bytes": 6484,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/f82f9cee294ec8c5cc16c505a73f5389b4330078385f9f3e9bafc5b234dbd45e.png",
+      "site_sha256": "f82f9cee294ec8c5cc16c505a73f5389b4330078385f9f3e9bafc5b234dbd45e",
+      "vector_repo_file": "papers/physics-iq-2606.18943v1/e8435492afddbfa1e41d35a4ab87f2c611c4251591f48ce0d20c10ab08f8b84e.svg",
+      "vector_sha256": "e8435492afddbfa1e41d35a4ab87f2c611c4251591f48ce0d20c10ab08f8b84e"
+    },
+    {
+      "id": "verified-teaching-weights",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1",
+      "original_sha256": "cebbef8d6909b41081db1b678037cec2a038ce479e0c29989d13410ca33c37d0",
+      "original_bytes": 103163,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/37ca7550ba0f5e69c9d2f46c2c4ef892f9478782616319aa937327400c05d965.webp",
+      "site_sha256": "37ca7550ba0f5e69c9d2f46c2c4ef892f9478782616319aa937327400c05d965",
+      "vector_repo_file": "papers/physics-iq-2606.18943v1/cebbef8d6909b41081db1b678037cec2a038ce479e0c29989d13410ca33c37d0.svg",
+      "vector_sha256": "cebbef8d6909b41081db1b678037cec2a038ce479e0c29989d13410ca33c37d0"
+    },
+    {
+      "id": "verified-local-iou",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1",
+      "original_sha256": "6ae0215de317303908985ddc27ed349cec49dacf454e62cec182f91e3b08f1e9",
+      "original_bytes": 10239,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/1922907c4c5974b591204b979d34e6638aa2a6255dbb59c61a558792d73a3b38.png",
+      "site_sha256": "1922907c4c5974b591204b979d34e6638aa2a6255dbb59c61a558792d73a3b38",
+      "vector_repo_file": "papers/physics-iq-2606.18943v1/6ae0215de317303908985ddc27ed349cec49dacf454e62cec182f91e3b08f1e9.svg",
+      "vector_sha256": "6ae0215de317303908985ddc27ed349cec49dacf454e62cec182f91e3b08f1e9"
+    },
+    {
+      "id": "verified-local-mse",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1",
+      "original_sha256": "6ca9e6d78467febe571b7a73bed2f6c689585c3801a9ae8572d4f248defd8f59",
+      "original_bytes": 7522,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/e927b9330685118f48642ca12f986a8111170bd204cfbd1e536ccb990d3b77d5.png",
+      "site_sha256": "e927b9330685118f48642ca12f986a8111170bd204cfbd1e536ccb990d3b77d5",
+      "vector_repo_file": "papers/physics-iq-2606.18943v1/6ca9e6d78467febe571b7a73bed2f6c689585c3801a9ae8572d4f248defd8f59.svg",
+      "vector_sha256": "6ca9e6d78467febe571b7a73bed2f6c689585c3801a9ae8572d4f248defd8f59"
+    },
+    {
+      "id": "verified-final",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1",
+      "original_sha256": "8fa735c67f328dd2084895379eac13c096093aadea0365f20fa5dd769a0e6005",
+      "original_bytes": 13627,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/068e861b3d28e08a2f9436cef87ad4e1c605a41d8ece6be4fb18d1510441e35b.png",
+      "site_sha256": "068e861b3d28e08a2f9436cef87ad4e1c605a41d8ece6be4fb18d1510441e35b",
+      "vector_repo_file": "papers/physics-iq-2606.18943v1/8fa735c67f328dd2084895379eac13c096093aadea0365f20fa5dd769a0e6005.svg",
+      "vector_sha256": "8fa735c67f328dd2084895379eac13c096093aadea0365f20fa5dd769a0e6005"
+    },
+    {
+      "id": "verified-reference-distribution",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=25",
+      "original_sha256": "3b62a80159b714a2ab809f7ea1aa10ec69ebc303178accb24a676d797db6acf8",
+      "original_bytes": 65700,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/3b62a80159b714a2ab809f7ea1aa10ec69ebc303178accb24a676d797db6acf8.webp",
+      "site_sha256": "3b62a80159b714a2ab809f7ea1aa10ec69ebc303178accb24a676d797db6acf8"
+    },
+    {
+      "id": "verified-teaching-factorial",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1",
+      "original_sha256": "74dd0392e909a9cf4b4d71ceaef0c20d158ef0d693e924a7543ecbf6db7bf571",
+      "original_bytes": 76901,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/494ee8dedb547719a7c3ecdc5df81d8d397d27f0d03cf37007881322cfd753bc.webp",
+      "site_sha256": "494ee8dedb547719a7c3ecdc5df81d8d397d27f0d03cf37007881322cfd753bc",
+      "vector_repo_file": "papers/physics-iq-2606.18943v1/74dd0392e909a9cf4b4d71ceaef0c20d158ef0d693e924a7543ecbf6db7bf571.svg",
+      "vector_sha256": "74dd0392e909a9cf4b4d71ceaef0c20d158ef0d693e924a7543ecbf6db7bf571"
+    },
+    {
+      "id": "verified-models",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=26",
+      "original_sha256": "af26f2807ad4460b8b4d73b6d7acd302dcb79721ff68756162231eaa271bb0d9",
+      "original_bytes": 31172,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/af26f2807ad4460b8b4d73b6d7acd302dcb79721ff68756162231eaa271bb0d9.webp",
+      "site_sha256": "af26f2807ad4460b8b4d73b6d7acd302dcb79721ff68756162231eaa271bb0d9"
+    },
+    {
+      "id": "verified-main-results",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=8",
+      "original_sha256": "43b175047354f7eb2ba94518d176efa3c8cc8610a2e79c41fd55ea9f27732401",
+      "original_bytes": 89258,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/43b175047354f7eb2ba94518d176efa3c8cc8610a2e79c41fd55ea9f27732401.webp",
+      "site_sha256": "43b175047354f7eb2ba94518d176efa3c8cc8610a2e79c41fd55ea9f27732401"
+    },
+    {
+      "id": "verified-factor-effects",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=9",
+      "original_sha256": "fc77580ea0acc18e258ac7bedb45852bd73dd50731b507178798889decb1569e",
+      "original_bytes": 100658,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/fc77580ea0acc18e258ac7bedb45852bd73dd50731b507178798889decb1569e.webp",
+      "site_sha256": "fc77580ea0acc18e258ac7bedb45852bd73dd50731b507178798889decb1569e"
+    },
+    {
+      "id": "verified-denominator",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1",
+      "original_sha256": "a84353e27853eb410d8683792f939810a1fa50da81d90ed5829487b243387805",
+      "original_bytes": 7650,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/20b0a8091493429b1298c596d263749b596ed91b44249f305486b9b17b75cda7.png",
+      "site_sha256": "20b0a8091493429b1298c596d263749b596ed91b44249f305486b9b17b75cda7",
+      "vector_repo_file": "papers/physics-iq-2606.18943v1/a84353e27853eb410d8683792f939810a1fa50da81d90ed5829487b243387805.svg",
+      "vector_sha256": "a84353e27853eb410d8683792f939810a1fa50da81d90ed5829487b243387805"
+    },
+    {
+      "id": "verified-score-only",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=30",
+      "original_sha256": "07f5286753783e81e13fb2d32332a2a1345eaa3ba101610de9e627c3922320b9",
+      "original_bytes": 68808,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/07f5286753783e81e13fb2d32332a2a1345eaa3ba101610de9e627c3922320b9.webp",
+      "site_sha256": "07f5286753783e81e13fb2d32332a2a1345eaa3ba101610de9e627c3922320b9"
+    },
+    {
+      "id": "verified-table-original",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=27",
+      "original_sha256": "99ca3c89322579a3277fcaef51afa281f9acc4e2a010d983a7a87e3409df0a35",
+      "original_bytes": 57340,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/99ca3c89322579a3277fcaef51afa281f9acc4e2a010d983a7a87e3409df0a35.webp",
+      "site_sha256": "99ca3c89322579a3277fcaef51afa281f9acc4e2a010d983a7a87e3409df0a35"
+    },
+    {
+      "id": "verified-table-new",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=28",
+      "original_sha256": "d1e1a8e2506ef9f0ba3a2fab0eeb1e3da1baceace17260e9c6e476bc0d62c765",
+      "original_bytes": 60934,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/d1e1a8e2506ef9f0ba3a2fab0eeb1e3da1baceace17260e9c6e476bc0d62c765.webp",
+      "site_sha256": "d1e1a8e2506ef9f0ba3a2fab0eeb1e3da1baceace17260e9c6e476bc0d62c765"
+    },
+    {
+      "id": "verified-bootstrap",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=30",
+      "original_sha256": "65e60601e98a5fb54399cb295c9f3b4f845c6c3067659574eb395ab3fa49b4bc",
+      "original_bytes": 67246,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/65e60601e98a5fb54399cb295c9f3b4f845c6c3067659574eb395ab3fa49b4bc.webp",
+      "site_sha256": "65e60601e98a5fb54399cb295c9f3b4f845c6c3067659574eb395ab3fa49b4bc"
+    },
+    {
+      "id": "verified-sora-dates",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2606.18943v1#page=29",
+      "original_sha256": "bdb0092f57d953dfac6137fbbf1ae42a91a312f973bcee4f651ed8b9111efea8",
+      "original_bytes": 72520,
+      "site_repo_file": "papers/physics-iq-2606.18943v1/bdb0092f57d953dfac6137fbbf1ae42a91a312f973bcee4f651ed8b9111efea8.webp",
+      "site_sha256": "bdb0092f57d953dfac6137fbbf1ae42a91a312f973bcee4f651ed8b9111efea8"
+    }
+  ]
+}

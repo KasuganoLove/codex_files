@@ -1,0 +1,304 @@
+{
+  "title": "Calibrated Test-Time Guidance for Bayesian Inference",
+  "authors": [
+    "Daniel Geyfman",
+    "Felix Draxler",
+    "Jan Groeneveld",
+    "Hyunsoo Lee",
+    "Theofanis Karaletsos",
+    "Stephan Mandt"
+  ],
+  "official_sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf"
+  ],
+  "primary_pdf_sha256": "6798cbcb62500c056dd5e785f87e7223275a7f6293f61d18b79fd181742fd768",
+  "assets": [
+    {
+      "id": "cbg-likelihoods",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=4",
+      "original_sha256": "d6accaf0d9b9141a65c8aa7a24b4b67624d87745bfe067be65714529f30447eb",
+      "original_bytes": 75622,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/d6accaf0d9b9141a65c8aa7a24b4b67624d87745bfe067be65714529f30447eb.webp",
+      "site_sha256": "d6accaf0d9b9141a65c8aa7a24b4b67624d87745bfe067be65714529f30447eb"
+    },
+    {
+      "id": "cbg-posterior",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=2",
+      "original_sha256": "00cbdeda36514839de5ca7a782a5008aec87b482d3ff2bb105adbcc3e9ae1b6e",
+      "original_bytes": 122010,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/00cbdeda36514839de5ca7a782a5008aec87b482d3ff2bb105adbcc3e9ae1b6e.webp",
+      "site_sha256": "00cbdeda36514839de5ca7a782a5008aec87b482d3ff2bb105adbcc3e9ae1b6e"
+    },
+    {
+      "id": "cbg-forward",
+      "kind": "equation",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf",
+      "original_sha256": "20156d38a87b0b5da0dc6ed83f79ed0b15cdafbcac4370b5a4b220b5edba28de",
+      "original_bytes": 8970,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/e58417fe10a07730f535fc26d7745e4c44ad3062450865cbf5496615abb0d9e2.png",
+      "site_sha256": "e58417fe10a07730f535fc26d7745e4c44ad3062450865cbf5496615abb0d9e2",
+      "vector_repo_file": "papers/calibrated-guidance-icml2026/20156d38a87b0b5da0dc6ed83f79ed0b15cdafbcac4370b5a4b220b5edba28de.svg",
+      "vector_sha256": "20156d38a87b0b5da0dc6ed83f79ed0b15cdafbcac4370b5a4b220b5edba28de"
+    },
+    {
+      "id": "cbg-diffused",
+      "kind": "equation",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf",
+      "original_sha256": "0c961f8f1aef427806d3f52e6f8948b8055fe0c84967f5ba803371024401e2ff",
+      "original_bytes": 8722,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/21bcabd8f36c6365c1aee4760da43477427263567fb4c0c38620aa0370596f0c.png",
+      "site_sha256": "21bcabd8f36c6365c1aee4760da43477427263567fb4c0c38620aa0370596f0c",
+      "vector_repo_file": "papers/calibrated-guidance-icml2026/0c961f8f1aef427806d3f52e6f8948b8055fe0c84967f5ba803371024401e2ff.svg",
+      "vector_sha256": "0c961f8f1aef427806d3f52e6f8948b8055fe0c84967f5ba803371024401e2ff"
+    },
+    {
+      "id": "cbg-two-hypotheses",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf",
+      "original_sha256": "f50b045a4498f3aa577a14ff16d14059c05d0beeafa6e6a608da48e578f2ca9b",
+      "original_bytes": 53574,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/b684ae97c4ae98c7ac645b55d2f007257f9daabb0482f677d7d15c0950c8b758.webp",
+      "site_sha256": "b684ae97c4ae98c7ac645b55d2f007257f9daabb0482f677d7d15c0950c8b758",
+      "vector_repo_file": "papers/calibrated-guidance-icml2026/f50b045a4498f3aa577a14ff16d14059c05d0beeafa6e6a608da48e578f2ca9b.svg",
+      "vector_sha256": "f50b045a4498f3aa577a14ff16d14059c05d0beeafa6e6a608da48e578f2ca9b"
+    },
+    {
+      "id": "cbg-process",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf",
+      "original_sha256": "6d2dd9e360ed297cd915afa5cfcb0c6e8dd0c4cce4300a351adb094ba14dc5c9",
+      "original_bytes": 2748,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/80156862f883886db3add85bc74b61b4bcebfa23774c60d73425ec744ae57f13.webp",
+      "site_sha256": "80156862f883886db3add85bc74b61b4bcebfa23774c60d73425ec744ae57f13",
+      "vector_repo_file": "papers/calibrated-guidance-icml2026/6d2dd9e360ed297cd915afa5cfcb0c6e8dd0c4cce4300a351adb094ba14dc5c9.svg",
+      "vector_sha256": "6d2dd9e360ed297cd915afa5cfcb0c6e8dd0c4cce4300a351adb094ba14dc5c9"
+    },
+    {
+      "id": "cbg-estimator",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=6",
+      "original_sha256": "adeb1311aeff721ccfda75d64a0aaaa2aa7b40dd1588926d8612b3ec95f33e51",
+      "original_bytes": 34094,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/adeb1311aeff721ccfda75d64a0aaaa2aa7b40dd1588926d8612b3ec95f33e51.webp",
+      "site_sha256": "adeb1311aeff721ccfda75d64a0aaaa2aa7b40dd1588926d8612b3ec95f33e51"
+    },
+    {
+      "id": "cbg-score",
+      "kind": "equation",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf",
+      "original_sha256": "001e7c0c92bbdac8dbbf33aef19eeba460a4300b82d0529f46dbf6c0871c83e3",
+      "original_bytes": 11091,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/7b70d75ed72a3eec69878c45db46781cfa3bead0bd024bd47ea4c15246cdfb59.png",
+      "site_sha256": "7b70d75ed72a3eec69878c45db46781cfa3bead0bd024bd47ea4c15246cdfb59",
+      "vector_repo_file": "papers/calibrated-guidance-icml2026/001e7c0c92bbdac8dbbf33aef19eeba460a4300b82d0529f46dbf6c0871c83e3.svg",
+      "vector_sha256": "001e7c0c92bbdac8dbbf33aef19eeba460a4300b82d0529f46dbf6c0871c83e3"
+    },
+    {
+      "id": "cbg-weights",
+      "kind": "equation",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf",
+      "original_sha256": "136e362b6c1826d871db348df7be2920669a693642ca93a7b5f64fa3c41d5392",
+      "original_bytes": 11967,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/fccff7d2e2392668930623b5eec7568e270a1a943b642feb9a639c0ab801ca25.png",
+      "site_sha256": "fccff7d2e2392668930623b5eec7568e270a1a943b642feb9a639c0ab801ca25",
+      "vector_repo_file": "papers/calibrated-guidance-icml2026/136e362b6c1826d871db348df7be2920669a693642ca93a7b5f64fa3c41d5392.svg",
+      "vector_sha256": "136e362b6c1826d871db348df7be2920669a693642ca93a7b5f64fa3c41d5392"
+    },
+    {
+      "id": "cbg-flow-step",
+      "kind": "equation",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf",
+      "original_sha256": "4ca59664a21d8f2b7de5f7ee7e25a5e5681e0c277f39d6b42a95a0999b9ad677",
+      "original_bytes": 10755,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/5ea30f16bfb696e5e082808b51e3daf4da63da357cecb8a79328e48c77bd280d.png",
+      "site_sha256": "5ea30f16bfb696e5e082808b51e3daf4da63da357cecb8a79328e48c77bd280d",
+      "vector_repo_file": "papers/calibrated-guidance-icml2026/4ca59664a21d8f2b7de5f7ee7e25a5e5681e0c277f39d6b42a95a0999b9ad677.svg",
+      "vector_sha256": "4ca59664a21d8f2b7de5f7ee7e25a5e5681e0c277f39d6b42a95a0999b9ad677"
+    },
+    {
+      "id": "cbg-reparam",
+      "kind": "equation",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf",
+      "original_sha256": "88c9594a53ca4b8ef3014eb87e53d121f80b14c9ca3db733ffc4dc8337bb3414",
+      "original_bytes": 10886,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/a046da299df83d1e86cc65e8f262c334a5ba472f210394fc7191adaab40d1f43.png",
+      "site_sha256": "a046da299df83d1e86cc65e8f262c334a5ba472f210394fc7191adaab40d1f43",
+      "vector_repo_file": "papers/calibrated-guidance-icml2026/88c9594a53ca4b8ef3014eb87e53d121f80b14c9ca3db733ffc4dc8337bb3414.svg",
+      "vector_sha256": "88c9594a53ca4b8ef3014eb87e53d121f80b14c9ca3db733ffc4dc8337bb3414"
+    },
+    {
+      "id": "cbg-variance",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=18",
+      "original_sha256": "c4f42af3b9f767038d689d0c0ac17253b6fb1def523476fd04252c616a9a7a2e",
+      "original_bytes": 27360,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/c4f42af3b9f767038d689d0c0ac17253b6fb1def523476fd04252c616a9a7a2e.webp",
+      "site_sha256": "c4f42af3b9f767038d689d0c0ac17253b6fb1def523476fd04252c616a9a7a2e"
+    },
+    {
+      "id": "cbg-tempered-target",
+      "kind": "equation",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf",
+      "original_sha256": "ad7c8e5e7baec94caee1a7e6fdd04d621623794d501e1312ea3e7564ec4f322e",
+      "original_bytes": 9324,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/3ce52a23ccaa07deeb5dc06f55760aef9e1dee2abcc532bd6afee31f4417bf42.png",
+      "site_sha256": "3ce52a23ccaa07deeb5dc06f55760aef9e1dee2abcc532bd6afee31f4417bf42",
+      "vector_repo_file": "papers/calibrated-guidance-icml2026/ad7c8e5e7baec94caee1a7e6fdd04d621623794d501e1312ea3e7564ec4f322e.svg",
+      "vector_sha256": "ad7c8e5e7baec94caee1a7e6fdd04d621623794d501e1312ea3e7564ec4f322e"
+    },
+    {
+      "id": "cbg-tempering",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf",
+      "original_sha256": "37928bbd09adcaa0ab71f4b5de01f3321289b6ebbbcf0d9606bba84705180f60",
+      "original_bytes": 57916,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/e10d32f11ca606a9bb556b46f35794739e0845b61b223772d34a220fa9ab1cbf.webp",
+      "site_sha256": "e10d32f11ca606a9bb556b46f35794739e0845b61b223772d34a220fa9ab1cbf",
+      "vector_repo_file": "papers/calibrated-guidance-icml2026/37928bbd09adcaa0ab71f4b5de01f3321289b6ebbbcf0d9606bba84705180f60.svg",
+      "vector_sha256": "37928bbd09adcaa0ab71f4b5de01f3321289b6ebbbcf0d9606bba84705180f60"
+    },
+    {
+      "id": "cbg-exception",
+      "kind": "equation",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf",
+      "original_sha256": "44cc11a678d14576c25fbb777f13e9b5c7adaa4f2dbf661c795add68d67fd2a5",
+      "original_bytes": 12205,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/7773e42efc9d61348f73b8fded33c356c20489743ad7d1d770eb55ffca162921.png",
+      "site_sha256": "7773e42efc9d61348f73b8fded33c356c20489743ad7d1d770eb55ffca162921",
+      "vector_repo_file": "papers/calibrated-guidance-icml2026/44cc11a678d14576c25fbb777f13e9b5c7adaa4f2dbf661c795add68d67fd2a5.svg",
+      "vector_sha256": "44cc11a678d14576c25fbb777f13e9b5c7adaa4f2dbf661c795add68d67fd2a5"
+    },
+    {
+      "id": "cbg-renoise",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=6",
+      "original_sha256": "8a96f671b46af71c13c5f2c396cfce903527de5689232ca062cf99cbb191890e",
+      "original_bytes": 60094,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/8a96f671b46af71c13c5f2c396cfce903527de5689232ca062cf99cbb191890e.webp",
+      "site_sha256": "8a96f671b46af71c13c5f2c396cfce903527de5689232ca062cf99cbb191890e"
+    },
+    {
+      "id": "cbg-compute",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf",
+      "original_sha256": "6cb3b7dbf9a861ae0079662090bec5dd4ec9cf22fdfb6f550e34a5347a168cf6",
+      "original_bytes": 2739,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/0c23be4e98409ad55d3f99bac119d0e5e13b6a6be0215f8e64e72e5550156d4d.webp",
+      "site_sha256": "0c23be4e98409ad55d3f99bac119d0e5e13b6a6be0215f8e64e72e5550156d4d",
+      "vector_repo_file": "papers/calibrated-guidance-icml2026/6cb3b7dbf9a861ae0079662090bec5dd4ec9cf22fdfb6f550e34a5347a168cf6.svg",
+      "vector_sha256": "6cb3b7dbf9a861ae0079662090bec5dd4ec9cf22fdfb6f550e34a5347a168cf6"
+    },
+    {
+      "id": "cbg-renoise-eq",
+      "kind": "equation",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf",
+      "original_sha256": "8fb33565260c55bdfc0f2067656f533732a0cb64c400ea3a62e12122ade14412",
+      "original_bytes": 7513,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/79bf5b20192ccef780cafbfa0752e03a0c6cb08e162b413703ca1f0941fb995c.png",
+      "site_sha256": "79bf5b20192ccef780cafbfa0752e03a0c6cb08e162b413703ca1f0941fb995c",
+      "vector_repo_file": "papers/calibrated-guidance-icml2026/8fb33565260c55bdfc0f2067656f533732a0cb64c400ea3a62e12122ade14412.svg",
+      "vector_sha256": "8fb33565260c55bdfc0f2067656f533732a0cb64c400ea3a62e12122ade14412"
+    },
+    {
+      "id": "cbg-benchmark",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=7",
+      "original_sha256": "46dd6f98f95e494afdef71ceb4c18f699fad1b5fb736f268966e312f09fe2d31",
+      "original_bytes": 68198,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/46dd6f98f95e494afdef71ceb4c18f699fad1b5fb736f268966e312f09fe2d31.webp",
+      "site_sha256": "46dd6f98f95e494afdef71ceb4c18f699fad1b5fb736f268966e312f09fe2d31"
+    },
+    {
+      "id": "cbg-table1",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=7",
+      "original_sha256": "3ce378922fb5e1df676eface410b1138d65a89cb2747f0ca95eecb0b747dbf7f",
+      "original_bytes": 65138,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/3ce378922fb5e1df676eface410b1138d65a89cb2747f0ca95eecb0b747dbf7f.webp",
+      "site_sha256": "3ce378922fb5e1df676eface410b1138d65a89cb2747f0ca95eecb0b747dbf7f"
+    },
+    {
+      "id": "cbg-bias",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=19",
+      "original_sha256": "8dccd8c63514d0a34836c26f83d0072d2255b01d900780c0fb0b0ea063e3cf08",
+      "original_bytes": 65726,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/8dccd8c63514d0a34836c26f83d0072d2255b01d900780c0fb0b0ea063e3cf08.webp",
+      "site_sha256": "8dccd8c63514d0a34836c26f83d0072d2255b01d900780c0fb0b0ea063e3cf08"
+    },
+    {
+      "id": "cbg-blackhole-image",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=8",
+      "original_sha256": "4fc3facbfe4a88a96e76767eda8d549a8c1b2be063f9d35ccec0d432d953e46b",
+      "original_bytes": 77826,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/4fc3facbfe4a88a96e76767eda8d549a8c1b2be063f9d35ccec0d432d953e46b.webp",
+      "site_sha256": "4fc3facbfe4a88a96e76767eda8d549a8c1b2be063f9d35ccec0d432d953e46b"
+    },
+    {
+      "id": "cbg-blackhole-cost",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=8",
+      "original_sha256": "fd4cc45838c92de2e63a17ae036adf6069382e55b566183f1f7c983176c27e69",
+      "original_bytes": 52752,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/fd4cc45838c92de2e63a17ae036adf6069382e55b566183f1f7c983176c27e69.webp",
+      "site_sha256": "fd4cc45838c92de2e63a17ae036adf6069382e55b566183f1f7c983176c27e69"
+    },
+    {
+      "id": "cbg-k",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=9",
+      "original_sha256": "0d7462c57bd5bbf8bb1cc4bc642fb4f08005b3bcf1e5e14527f0243f368b36ed",
+      "original_bytes": 23422,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/0d7462c57bd5bbf8bb1cc4bc642fb4f08005b3bcf1e5e14527f0243f368b36ed.webp",
+      "site_sha256": "0d7462c57bd5bbf8bb1cc4bc642fb4f08005b3bcf1e5e14527f0243f368b36ed"
+    },
+    {
+      "id": "cbg-chi",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=23",
+      "original_sha256": "db8037f8e3a1b29b1fbabc58398ae9378123c5431e291cfb18b6784baf83df06",
+      "original_bytes": 35508,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/db8037f8e3a1b29b1fbabc58398ae9378123c5431e291cfb18b6784baf83df06.webp",
+      "site_sha256": "db8037f8e3a1b29b1fbabc58398ae9378123c5431e291cfb18b6784baf83df06"
+    },
+    {
+      "id": "cbg-multisample",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=26",
+      "original_sha256": "695cd062626784a4fcc24b5ddabf9d1946da351849daabe42b68153706bd1a5a",
+      "original_bytes": 198346,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/695cd062626784a4fcc24b5ddabf9d1946da351849daabe42b68153706bd1a5a.webp",
+      "site_sha256": "695cd062626784a4fcc24b5ddabf9d1946da351849daabe42b68153706bd1a5a"
+    },
+    {
+      "id": "cbg-stork",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=25",
+      "original_sha256": "3b5919dc5cb6bbf5d1ce897f9a37e8cee343d668a6162a0c53198edc6b369bfe",
+      "original_bytes": 2641310,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/3b5919dc5cb6bbf5d1ce897f9a37e8cee343d668a6162a0c53198edc6b369bfe.webp",
+      "site_sha256": "3b5919dc5cb6bbf5d1ce897f9a37e8cee343d668a6162a0c53198edc6b369bfe"
+    },
+    {
+      "id": "cbg-sr-table",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=23",
+      "original_sha256": "b958a4a0dc7167362a83d80ee6f339ae08af509a16592b923cc4300841d6d8fa",
+      "original_bytes": 44054,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/b958a4a0dc7167362a83d80ee6f339ae08af509a16592b923cc4300841d6d8fa.webp",
+      "site_sha256": "b958a4a0dc7167362a83d80ee6f339ae08af509a16592b923cc4300841d6d8fa"
+    },
+    {
+      "id": "cbg-prompt",
+      "kind": "figure",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geyfman26a/geyfman26a.pdf#page=9",
+      "original_sha256": "6cd7bac169e7e483ae092cd8f71b79da70b7bc73fcbef85ab4a9124ce0362cdb",
+      "original_bytes": 552620,
+      "site_repo_file": "papers/calibrated-guidance-icml2026/6cd7bac169e7e483ae092cd8f71b79da70b7bc73fcbef85ab4a9124ce0362cdb.webp",
+      "site_sha256": "6cd7bac169e7e483ae092cd8f71b79da70b7bc73fcbef85ab4a9124ce0362cdb"
+    }
+  ]
+}

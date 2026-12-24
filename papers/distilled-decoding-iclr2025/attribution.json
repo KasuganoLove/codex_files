@@ -1,0 +1,301 @@
+{
+  "title": "Distilled Decoding 1: One-step Sampling of Image Auto-regressive Models with Flow Matching",
+  "authors": [
+    "Enshu Liu",
+    "Xuefei Ning",
+    "Yu Wang",
+    "Zinan Lin"
+  ],
+  "official_sources": [
+    "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf"
+  ],
+  "primary_pdf_sha256": "02613d82c689266b40fee3df3d942a58d90006266dfe5bf0c9a7f5f88ea1929c",
+  "assets": [
+    {
+      "id": "dd1-overview",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=3",
+      "original_sha256": "51eaea96b63216fdbe1cfd7c777fc075757d22fdb4b343db5f51579010db101a",
+      "original_bytes": 40466,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/51eaea96b63216fdbe1cfd7c777fc075757d22fdb4b343db5f51579010db101a.webp",
+      "site_sha256": "51eaea96b63216fdbe1cfd7c777fc075757d22fdb4b343db5f51579010db101a"
+    },
+    {
+      "id": "dd1-qualitative",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=2",
+      "original_sha256": "b4eebae10efd78a64a090bc337b129ab41d9be9e05070237428405b09dc36a68",
+      "original_bytes": 377920,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/b4eebae10efd78a64a090bc337b129ab41d9be9e05070237428405b09dc36a68.webp",
+      "site_sha256": "b4eebae10efd78a64a090bc337b129ab41d9be9e05070237428405b09dc36a68"
+    },
+    {
+      "id": "dd1-independent",
+      "kind": "equation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf",
+      "original_sha256": "c4ed2c7b5d861ba45132d5923acbd50b3dd1b53158caa62e0e0c19591fc6c475",
+      "original_bytes": 12501,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/6413127c37ea921c3bb53cfe9c7f4bd9636ce6fe92a804aa45c6ee6b4828fc19.png",
+      "site_sha256": "6413127c37ea921c3bb53cfe9c7f4bd9636ce6fe92a804aa45c6ee6b4828fc19",
+      "vector_repo_file": "papers/distilled-decoding-iclr2025/c4ed2c7b5d861ba45132d5923acbd50b3dd1b53158caa62e0e0c19591fc6c475.svg",
+      "vector_sha256": "c4ed2c7b5d861ba45132d5923acbd50b3dd1b53158caa62e0e0c19591fc6c475"
+    },
+    {
+      "id": "dd1-independent",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=5",
+      "original_sha256": "3c9f0c60a5e9cd90f276ca0afe5c0ae7534f898f6a1220e5760fcc580dffd011",
+      "original_bytes": 41288,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/3c9f0c60a5e9cd90f276ca0afe5c0ae7534f898f6a1220e5760fcc580dffd011.webp",
+      "site_sha256": "3c9f0c60a5e9cd90f276ca0afe5c0ae7534f898f6a1220e5760fcc580dffd011"
+    },
+    {
+      "id": "dd1-proof",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=14",
+      "original_sha256": "edba1c866163079bd6ba2e626c502d851c771e5cbee84100b1736323eb6af6f9",
+      "original_bytes": 31038,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/edba1c866163079bd6ba2e626c502d851c771e5cbee84100b1736323eb6af6f9.webp",
+      "site_sha256": "edba1c866163079bd6ba2e626c502d851c771e5cbee84100b1736323eb6af6f9"
+    },
+    {
+      "id": "dd1-coupling",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=5",
+      "original_sha256": "29a0c9b9bdd5e4a4c8e01ee5a5e5b640314d2ecb132975d663ce79f40d8f5b03",
+      "original_bytes": 28240,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/29a0c9b9bdd5e4a4c8e01ee5a5e5b640314d2ecb132975d663ce79f40d8f5b03.webp",
+      "site_sha256": "29a0c9b9bdd5e4a4c8e01ee5a5e5b640314d2ecb132975d663ce79f40d8f5b03"
+    },
+    {
+      "id": "dd1-path",
+      "kind": "equation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf",
+      "original_sha256": "9be253be3993f174cc9b764681c75e3f8afe741795387290c73a35c2a7bad89c",
+      "original_bytes": 13182,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/86dfb1b32875424058929872ced2e1a6a9e673ff0f937bfc9c98d15c73f4b49f.png",
+      "site_sha256": "86dfb1b32875424058929872ced2e1a6a9e673ff0f937bfc9c98d15c73f4b49f",
+      "vector_repo_file": "papers/distilled-decoding-iclr2025/9be253be3993f174cc9b764681c75e3f8afe741795387290c73a35c2a7bad89c.svg",
+      "vector_sha256": "9be253be3993f174cc9b764681c75e3f8afe741795387290c73a35c2a7bad89c"
+    },
+    {
+      "id": "dd1-posterior",
+      "kind": "equation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf",
+      "original_sha256": "2f2f4b8e47aa34938b25a905cf4d09e3caab51c569828d7fce7ad6a44ad1d590",
+      "original_bytes": 13879,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/7966e5c60302daa3fda5b832a25eaff4bdbf6ed17189b0a0de594bc52fa38f3f.png",
+      "site_sha256": "7966e5c60302daa3fda5b832a25eaff4bdbf6ed17189b0a0de594bc52fa38f3f",
+      "vector_repo_file": "papers/distilled-decoding-iclr2025/2f2f4b8e47aa34938b25a905cf4d09e3caab51c569828d7fce7ad6a44ad1d590.svg",
+      "vector_sha256": "2f2f4b8e47aa34938b25a905cf4d09e3caab51c569828d7fce7ad6a44ad1d590"
+    },
+    {
+      "id": "dd1-velocity",
+      "kind": "equation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf",
+      "original_sha256": "7df4588cb1f50e3742e86b6830c15a4c125806befe2c7e1cc3591f982f79f337",
+      "original_bytes": 9309,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/0ed425638688ae663326fe045fd51c110022c0d71972c9e20cc313c6d9fe2756.png",
+      "site_sha256": "0ed425638688ae663326fe045fd51c110022c0d71972c9e20cc313c6d9fe2756",
+      "vector_repo_file": "papers/distilled-decoding-iclr2025/7df4588cb1f50e3742e86b6830c15a4c125806befe2c7e1cc3591f982f79f337.svg",
+      "vector_sha256": "7df4588cb1f50e3742e86b6830c15a4c125806befe2c7e1cc3591f982f79f337"
+    },
+    {
+      "id": "dd1-gaussian-teaching",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf",
+      "original_sha256": "73823ad101ebfc98fa577b740a6b982411f214e33f0cc7ea67cde32340a4d770",
+      "original_bytes": 55024,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/73823ad101ebfc98fa577b740a6b982411f214e33f0cc7ea67cde32340a4d770.webp",
+      "site_sha256": "73823ad101ebfc98fa577b740a6b982411f214e33f0cc7ea67cde32340a4d770"
+    },
+    {
+      "id": "dd1-equation3",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=6",
+      "original_sha256": "85c497c5f56292933c9929b37c209b51b99904ac22f98fabe8f7858e6c01c57d",
+      "original_bytes": 11210,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/85c497c5f56292933c9929b37c209b51b99904ac22f98fabe8f7858e6c01c57d.webp",
+      "site_sha256": "85c497c5f56292933c9929b37c209b51b99904ac22f98fabe8f7858e6c01c57d"
+    },
+    {
+      "id": "dd1-gaussian-audit-preserved",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf",
+      "original_sha256": "c0b2cf5fd3db5035a27c9d1726753eef3adfd1cbf1da33849307a0123a514668",
+      "original_bytes": 22382,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/c0b2cf5fd3db5035a27c9d1726753eef3adfd1cbf1da33849307a0123a514668.webp",
+      "site_sha256": "c0b2cf5fd3db5035a27c9d1726753eef3adfd1cbf1da33849307a0123a514668"
+    },
+    {
+      "id": "dd1-trajectory",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=7",
+      "original_sha256": "d3212bee2716427fe6fa7380f01354dc00ac29b04eef51f0a6bc30d42486fed7",
+      "original_bytes": 51830,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/d3212bee2716427fe6fa7380f01354dc00ac29b04eef51f0a6bc30d42486fed7.webp",
+      "site_sha256": "d3212bee2716427fe6fa7380f01354dc00ac29b04eef51f0a6bc30d42486fed7"
+    },
+    {
+      "id": "dd1-state",
+      "kind": "equation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf",
+      "original_sha256": "51b1e9f0a5cde28bc1855bfa84b7fde95743139339c248e568710ff3740b0e48",
+      "original_bytes": 10932,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/c855c284447d9da151be512f3ff69e4df3b07cded4ce049850d7b2d718727841.png",
+      "site_sha256": "c855c284447d9da151be512f3ff69e4df3b07cded4ce049850d7b2d718727841",
+      "vector_repo_file": "papers/distilled-decoding-iclr2025/51b1e9f0a5cde28bc1855bfa84b7fde95743139339c248e568710ff3740b0e48.svg",
+      "vector_sha256": "51b1e9f0a5cde28bc1855bfa84b7fde95743139339c248e568710ff3740b0e48"
+    },
+    {
+      "id": "dd1-loss",
+      "kind": "equation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf",
+      "original_sha256": "cc9f6a9523a8bb2445892244096f7d08dce83398ca774766a6e6ea5166eb1b43",
+      "original_bytes": 13076,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/8ce057d14acd51da4c82bf7ab9d9f88cb2f6936db34f16a5f58f3e72fafc5d99.png",
+      "site_sha256": "8ce057d14acd51da4c82bf7ab9d9f88cb2f6936db34f16a5f58f3e72fafc5d99",
+      "vector_repo_file": "papers/distilled-decoding-iclr2025/cc9f6a9523a8bb2445892244096f7d08dce83398ca774766a6e6ea5166eb1b43.svg",
+      "vector_sha256": "cc9f6a9523a8bb2445892244096f7d08dce83398ca774766a6e6ea5166eb1b43"
+    },
+    {
+      "id": "dd1-heads",
+      "kind": "equation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf",
+      "original_sha256": "122b8dcbdf1909414f33354df4b7755f2fab60840bf3c3ef67a3fedb79f1c889",
+      "original_bytes": 16064,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/62abb4d5cf1b29cac06790852be16010efcb463f36bfd9305c931b199118a877.png",
+      "site_sha256": "62abb4d5cf1b29cac06790852be16010efcb463f36bfd9305c931b199118a877",
+      "vector_repo_file": "papers/distilled-decoding-iclr2025/122b8dcbdf1909414f33354df4b7755f2fab60840bf3c3ef67a3fedb79f1c889.svg",
+      "vector_sha256": "122b8dcbdf1909414f33354df4b7755f2fab60840bf3c3ef67a3fedb79f1c889"
+    },
+    {
+      "id": "dd1-prefix-teaching",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf",
+      "original_sha256": "99e0c3f8ebedf1190f0aebfdf2e116cdfa2c4d8a2e09e925846e44706b0aaa81",
+      "original_bytes": 11254,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/99e0c3f8ebedf1190f0aebfdf2e116cdfa2c4d8a2e09e925846e44706b0aaa81.webp",
+      "site_sha256": "99e0c3f8ebedf1190f0aebfdf2e116cdfa2c4d8a2e09e925846e44706b0aaa81"
+    },
+    {
+      "id": "dd1-inference",
+      "kind": "equation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf",
+      "original_sha256": "85b65b479ea637f64054c85dede35b31fd87acb89f4fd3b2264a664c83ca0266",
+      "original_bytes": 12071,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/da8b9268008014a9ad285e16168ceafb9638e79d2af893c32d960b8c6ecec7e7.png",
+      "site_sha256": "da8b9268008014a9ad285e16168ceafb9638e79d2af893c32d960b8c6ecec7e7",
+      "vector_repo_file": "papers/distilled-decoding-iclr2025/85b65b479ea637f64054c85dede35b31fd87acb89f4fd3b2264a664c83ca0266.svg",
+      "vector_sha256": "85b65b479ea637f64054c85dede35b31fd87acb89f4fd3b2264a664c83ca0266"
+    },
+    {
+      "id": "dd1-algorithm",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=15",
+      "original_sha256": "ebe000f437ab55784adfe460b9296ee750e40b4d5251252055d03a6d9bd2f979",
+      "original_bytes": 55664,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/ebe000f437ab55784adfe460b9296ee750e40b4d5251252055d03a6d9bd2f979.webp",
+      "site_sha256": "ebe000f437ab55784adfe460b9296ee750e40b4d5251252055d03a6d9bd2f979"
+    },
+    {
+      "id": "dd1-main",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=9",
+      "original_sha256": "a1480d44f1f95b44b6d94876416579125775ce973e3aef0a973d37207696baf2",
+      "original_bytes": 50628,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/a1480d44f1f95b44b6d94876416579125775ce973e3aef0a973d37207696baf2.webp",
+      "site_sha256": "a1480d44f1f95b44b6d94876416579125775ce973e3aef0a973d37207696baf2"
+    },
+    {
+      "id": "dd1-pareto",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=3",
+      "original_sha256": "c1d2dabc0195c4d6b281d25b85f0ebcb900c7702a47ddbf0a72e96d904fc2092",
+      "original_bytes": 26454,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/c1d2dabc0195c4d6b281d25b85f0ebcb900c7702a47ddbf0a72e96d904fc2092.webp",
+      "site_sha256": "c1d2dabc0195c4d6b281d25b85f0ebcb900c7702a47ddbf0a72e96d904fc2092"
+    },
+    {
+      "id": "dd1-hybrid",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=10",
+      "original_sha256": "0f9f6e97dec672c8ec0300fa418d90859db0003f77ba6fb5843b93b71b1cb2e4",
+      "original_bytes": 29014,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/0f9f6e97dec672c8ec0300fa418d90859db0003f77ba6fb5843b93b71b1cb2e4.webp",
+      "site_sha256": "0f9f6e97dec672c8ec0300fa418d90859db0003f77ba6fb5843b93b71b1cb2e4"
+    },
+    {
+      "id": "dd1-text",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=2",
+      "original_sha256": "d34945886a3a77db4da1aab9493dd0b1135ac983289916ad43d34d5043fbc254",
+      "original_bytes": 261598,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/d34945886a3a77db4da1aab9493dd0b1135ac983289916ad43d34d5043fbc254.webp",
+      "site_sha256": "d34945886a3a77db4da1aab9493dd0b1135ac983289916ad43d34d5043fbc254"
+    },
+    {
+      "id": "dd1-texttable",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=10",
+      "original_sha256": "8a6fa3f49f247a43a5127e53f7e5ab63acef6cce93abf9eca94f5f833c8f76bc",
+      "original_bytes": 12760,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/8a6fa3f49f247a43a5127e53f7e5ab63acef6cce93abf9eca94f5f833c8f76bc.webp",
+      "site_sha256": "8a6fa3f49f247a43a5127e53f7e5ab63acef6cce93abf9eca94f5f833c8f76bc"
+    },
+    {
+      "id": "dd1-sizes",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=16",
+      "original_sha256": "82f7ce31919f0d8e2766d0ac81b6877c2cb71ebc671c7ff663d93d137c2c7e92",
+      "original_bytes": 25792,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/82f7ce31919f0d8e2766d0ac81b6877c2cb71ebc671c7ff663d93d137c2c7e92.webp",
+      "site_sha256": "82f7ce31919f0d8e2766d0ac81b6877c2cb71ebc671c7ff663d93d137c2c7e92"
+    },
+    {
+      "id": "dd1-convergence",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=17",
+      "original_sha256": "88ccca145007fc2ec964e8ad38f65967e088ada1933694baa700424d5c828b37",
+      "original_bytes": 32402,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/88ccca145007fc2ec964e8ad38f65967e088ada1933694baa700424d5c828b37.webp",
+      "site_sha256": "88ccca145007fc2ec964e8ad38f65967e088ada1933694baa700424d5c828b37"
+    },
+    {
+      "id": "dd1-data",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=17",
+      "original_sha256": "0a7f54dc407a8efd993dd70b9e8ae5cb64adda471e220f008e98b2d7cbe9df9e",
+      "original_bytes": 23556,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/0a7f54dc407a8efd993dd70b9e8ae5cb64adda471e220f008e98b2d7cbe9df9e.webp",
+      "site_sha256": "0a7f54dc407a8efd993dd70b9e8ae5cb64adda471e220f008e98b2d7cbe9df9e"
+    },
+    {
+      "id": "dd1-fig13",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=22",
+      "original_sha256": "a6a70e36fedf9b93113dd9ab44d83954aae2cbfb2f435101577766b63454d1a0",
+      "original_bytes": 813594,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/a6a70e36fedf9b93113dd9ab44d83954aae2cbfb2f435101577766b63454d1a0.webp",
+      "site_sha256": "a6a70e36fedf9b93113dd9ab44d83954aae2cbfb2f435101577766b63454d1a0"
+    },
+    {
+      "id": "dd1-fig14",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=23",
+      "original_sha256": "383f9baca86a28fe68478c5017edadc1b5e7fc6737f6a84826c8b2f1df5848ee",
+      "original_bytes": 843690,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/383f9baca86a28fe68478c5017edadc1b5e7fc6737f6a84826c8b2f1df5848ee.webp",
+      "site_sha256": "383f9baca86a28fe68478c5017edadc1b5e7fc6737f6a84826c8b2f1df5848ee"
+    },
+    {
+      "id": "dd1-fig15",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/67d3805a7b01672c1c2dcb30f6d5290f-Paper-Conference.pdf#page=24",
+      "original_sha256": "9dc24fe40d8c514f6accc4a6fadbcd4dffe6dc34681a796b67665ab7b267b881",
+      "original_bytes": 982320,
+      "site_repo_file": "papers/distilled-decoding-iclr2025/9dc24fe40d8c514f6accc4a6fadbcd4dffe6dc34681a796b67665ab7b267b881.webp",
+      "site_sha256": "9dc24fe40d8c514f6accc4a6fadbcd4dffe6dc34681a796b67665ab7b267b881"
+    }
+  ]
+}
