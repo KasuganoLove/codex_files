@@ -1,0 +1,72 @@
+{
+  "work": "Dual-Rate Diffusion: Accelerating diffusion models with an interleaved heavy-light network",
+  "authors": [
+    "Grigory Bartosh",
+    "David Ruhe",
+    "Emiel Hoogeboom",
+    "Jonathan Heek",
+    "Thomas Mensink",
+    "Tim Salimans"
+  ],
+  "fixed_version": "2605.18190v2",
+  "source_pdf": "https://arxiv.org/pdf/2605.18190v2",
+  "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html",
+  "original_pdf_sha256": "ddca68847165da192f1cf441bd2990a3e0932bbed5f978af4692ac5ee1761e85",
+  "assets": [
+    {
+      "index": 0,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.18190v2#page=2",
+      "sha256": "0bbd56a160af15e1614f1a0f363be7fc2910793e074696f99d463e1a4c166da8",
+      "bytes": 1428009,
+      "repo_file": "papers/2605.18190v2/historical-reading/0bbd56a160af15e1614f1a0f363be7fc2910793e074696f99d463e1a4c166da8.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 1,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.18190v2#page=4",
+      "sha256": "883a3e6611493f82ed2fc209814217e7342daca3f8f2367d7126b0618b7ccdcb",
+      "bytes": 158961,
+      "repo_file": "papers/2605.18190v2/historical-reading/883a3e6611493f82ed2fc209814217e7342daca3f8f2367d7126b0618b7ccdcb.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 2,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.18190v2#page=8",
+      "sha256": "04f344003e16827164c7d6b78bba32ce76acb1a84522f028842e132c8e6d2bef",
+      "bytes": 66340,
+      "repo_file": "papers/2605.18190v2/historical-reading/04f344003e16827164c7d6b78bba32ce76acb1a84522f028842e132c8e6d2bef.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 3,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.18190v2#page=10",
+      "sha256": "097dec3d926688c2cdc19a45ed84c189da2452a3e59adc45f6dc6335c750f589",
+      "bytes": 115584,
+      "repo_file": "papers/2605.18190v2/historical-reading/097dec3d926688c2cdc19a45ed84c189da2452a3e59adc45f6dc6335c750f589.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 4,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.18190v2#page=19",
+      "sha256": "b99dc918f4751710652b4813d17f186d616b744a4cc501859519fdbbc4c396c2",
+      "bytes": 1166886,
+      "repo_file": "papers/2605.18190v2/historical-reading/b99dc918f4751710652b4813d17f186d616b744a4cc501859519fdbbc4c396c2.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 5,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.18190v2#page=19",
+      "sha256": "4a77b3a51df97dc963044d692cd7978b489383f6f50f2eb368db640ec39f7e08",
+      "bytes": 1106061,
+      "repo_file": "papers/2605.18190v2/historical-reading/4a77b3a51df97dc963044d692cd7978b489383f6f50f2eb368db640ec39f7e08.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    }
+  ],
+  "display_transforms": []
+}
