@@ -1,0 +1,110 @@
+{
+  "work": "Consistency Models for Fast MRI Reconstruction Using Regularization by Denoising",
+  "authors": [
+    "Merve Gülle",
+    "Junno Yun",
+    "Yaşar Utku Alçalar",
+    "Mehmet Akçakaya"
+  ],
+  "fixed_version": "2608.20561v1",
+  "source_pdf": "https://arxiv.org/pdf/2608.20561v1",
+  "pdf_sha256": "81620b9b6fe0be559cf29f46724dd60b65d31a40644019a4383fcf3e8c47fcc3",
+  "assets": [
+    {
+      "sha256": "de6e92a953dcc73350997f6f76edb4daf6deef6bcb6de06232ce23b2f7ac225e",
+      "bytes": 894506,
+      "repo_file": "papers/2608.20561v1/historical-reading/de6e92a953dcc73350997f6f76edb4daf6deef6bcb6de06232ce23b2f7ac225e.jpg",
+      "index": 0,
+      "source_page": 4,
+      "pdf_xref": 535,
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=4",
+      "mime": "jpeg",
+      "base64_line_width": 64,
+      "leading_newline": true
+    },
+    {
+      "sha256": "cddb3b59999e73ea592340b707c7caa216c7629e851b402b426950134f42c5bb",
+      "bytes": 680486,
+      "repo_file": "papers/2608.20561v1/historical-reading/cddb3b59999e73ea592340b707c7caa216c7629e851b402b426950134f42c5bb.jpg",
+      "index": 1,
+      "source_page": 6,
+      "pdf_xref": 526,
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=6",
+      "mime": "jpeg",
+      "base64_line_width": 64,
+      "leading_newline": true
+    },
+    {
+      "sha256": "94075569dac9f9fc45d2245f867c0c816ae7a1c42e68e80f8482d049a2920279",
+      "bytes": 1847891,
+      "repo_file": "papers/2608.20561v1/historical-reading/94075569dac9f9fc45d2245f867c0c816ae7a1c42e68e80f8482d049a2920279.jpg",
+      "index": 2,
+      "source_page": 8,
+      "pdf_xref": 529,
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=8",
+      "mime": "jpeg",
+      "base64_line_width": 64,
+      "leading_newline": true
+    },
+    {
+      "sha256": "34037fce163b5c08ca7d164a400dd18c0f3384414c563770a71136a766756f89",
+      "bytes": 1846360,
+      "repo_file": "papers/2608.20561v1/historical-reading/34037fce163b5c08ca7d164a400dd18c0f3384414c563770a71136a766756f89.jpg",
+      "index": 3,
+      "source_page": 9,
+      "pdf_xref": 531,
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=9",
+      "mime": "jpeg",
+      "base64_line_width": 64,
+      "leading_newline": true
+    },
+    {
+      "sha256": "90a9a9ffd973c56d78c0228006e2c29235f016c5ab35ab5dc2b290c5965e4bf4",
+      "bytes": 92417,
+      "repo_file": "papers/2608.20561v1/historical-reading/90a9a9ffd973c56d78c0228006e2c29235f016c5ab35ab5dc2b290c5965e4bf4.png",
+      "index": 6,
+      "source_page": 12,
+      "pdf_xref": 538,
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=12",
+      "mime": "png",
+      "base64_line_width": 64,
+      "leading_newline": true
+    },
+    {
+      "sha256": "fdc0d3aa774ca71fd811ca0878b9b6b9522c78b2a7a8e262dfb2d5b55ae1f221",
+      "bytes": 111739,
+      "repo_file": "papers/2608.20561v1/historical-reading/fdc0d3aa774ca71fd811ca0878b9b6b9522c78b2a7a8e262dfb2d5b55ae1f221.png",
+      "index": 7,
+      "source_page": 12,
+      "pdf_xref": 539,
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=12",
+      "mime": "png",
+      "base64_line_width": 64,
+      "leading_newline": true
+    },
+    {
+      "sha256": "b5b1628c75dad4c0a1546d72ef922db84e0b58a92652e3e9cf46717c9e0692d4",
+      "bytes": 64245,
+      "repo_file": "papers/2608.20561v1/historical-reading/b5b1628c75dad4c0a1546d72ef922db84e0b58a92652e3e9cf46717c9e0692d4.png",
+      "index": 10,
+      "source_page": 13,
+      "pdf_xref": 541,
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=13",
+      "mime": "png",
+      "base64_line_width": 64,
+      "leading_newline": true
+    },
+    {
+      "sha256": "37979180e86532e3d558edb03bd317c73414c97183fb5a25f7e8a2c0683a67db",
+      "bytes": 76900,
+      "repo_file": "papers/2608.20561v1/historical-reading/37979180e86532e3d558edb03bd317c73414c97183fb5a25f7e8a2c0683a67db.png",
+      "index": 11,
+      "source_page": 13,
+      "pdf_xref": 542,
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=13",
+      "mime": "png",
+      "base64_line_width": 64,
+      "leading_newline": true
+    }
+  ]
+}
