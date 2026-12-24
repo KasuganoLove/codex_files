@@ -1,0 +1,56 @@
+{
+  "source_pdf": "https://arxiv.org/pdf/2607.15711v1",
+  "source_version": "2607.15711v1",
+  "asset_kind": "originally rendered teaching equation visuals, exactly externalized from private atlas; public scientific equations and illustrative formulas only",
+  "assets": [
+    {
+      "equation_id": "eq-grids",
+      "sha256": "0009b0cb849f08c896c4823f92bafd57005305876cfc5c30c8df4197531a1d71",
+      "bytes": 16250,
+      "repo_file": "papers/2607.15711v1/equations/0009b0cb849f08c896c4823f92bafd57005305876cfc5c30c8df4197531a1d71.svg",
+      "accessible_text": "任务本身都是×4超分，LR先放大到512²再进模型。D4/D8表示编码器每个空间轴压缩4/8倍；D4潜空间位置数是D8的4倍，不是图像超分倍数不同。"
+    },
+    {
+      "equation_id": "eq-forward",
+      "sha256": "0e53f7da5f175f75e0a7e3f3c45ebe8a9e750c8a73cf3827932514414d90a1bf",
+      "bytes": 20428,
+      "repo_file": "papers/2607.15711v1/equations/0e53f7da5f175f75e0a7e3f3c45ebe8a9e750c8a73cf3827932514414d90a1bf.svg",
+      "accessible_text": "r∈{4,8}是选定专家；第二行原文z按上下文对应前面的zdeg。原文明确写t=1，但未给完整调度配置；一次UNet调用与扩散时间标签不是同一个概念，不能擅自把1改成999。"
+    },
+    {
+      "equation_id": "eq-mixtures",
+      "sha256": "464eaeebaa692139e3dabb2eb9bf2dd7e08cb4014f42ef6fdae11713c3d9bca5",
+      "bytes": 16739,
+      "repo_file": "papers/2607.15711v1/equations/464eaeebaa692139e3dabb2eb9bf2dd7e08cb4014f42ef6fdae11713c3d9bca5.svg",
+      "accessible_text": "先以训练集难度中位数分组，再给各专家80%主域与20%另一域样本；是训练抽样混合，不是把两幅图像像素做线性相加。MSE对齐像素，LPIPS对齐感知特征，VSD作扩散先验分布约束。"
+    },
+    {
+      "equation_id": "eq-energy",
+      "sha256": "b5c31f325a47a8570aae01b696b165f5194fa89ed3dd9fe117d6e9da915e9881",
+      "bytes": 14403,
+      "repo_file": "papers/2607.15711v1/equations/b5c31f325a47a8570aae01b696b165f5194fa89ed3dd9fe117d6e9da915e9881.svg",
+      "accessible_text": "F是2D傅里叶变换，Mh选择高频位置；能量为非负实数。分母必须非0，且只有Edeg≤Egt时才能保证d≥0。原文未给高频半径、频谱归一化或零分母处理。"
+    },
+    {
+      "equation_id": "eq-shift",
+      "sha256": "33f734ccf632fa286f8215425386c3b859c4c778f634093e57f56d6ebfb9ebc4",
+      "bytes": 11156,
+      "repo_file": "papers/2607.15711v1/equations/33f734ccf632fa286f8215425386c3b859c4c778f634093e57f56d6ebfb9ebc4.svg",
+      "accessible_text": "周期边界下的平移只改变相位。教学一维例[1,0,−1,0]与循环平移一位的[0,1,0,−1]，选正负该频率的能量均为8，但逐像素MSE=1。"
+    },
+    {
+      "equation_id": "eq-route",
+      "sha256": "5af445bccfa0eb71a08dfdd89790b191d50473c54dbf29f3719151df38c2abfe",
+      "bytes": 18760,
+      "repo_file": "papers/2607.15711v1/equations/5af445bccfa0eb71a08dfdd89790b191d50473c54dbf29f3719151df38c2abfe.svg",
+      "accessible_text": "这里用d帽标出部署时应当可从LR计算的预测器；它是为说明缺口引入的占位符，本文并没有给出这套预测器。实际原文算法第二行仍使用d(Ideg,Igt)。"
+    },
+    {
+      "equation_id": "eq-cost",
+      "sha256": "636cdae90cea05f8453c3f0dc390738a24d76d1852910058d600bce7ce5f4bdb",
+      "bytes": 13900,
+      "repo_file": "papers/2607.15711v1/equations/636cdae90cea05f8453c3f0dc390738a24d76d1852910058d600bce7ce5f4bdb.svg",
+      "accessible_text": "一次只走一个专家时的教学平均成本分解；还可加共享DAPE/文本编解码等计入范围。本文没有同时给Cr、C8、测试路由比例和墙钟计时，不能从D4那一列解出系统平均成本。"
+    }
+  ]
+}
