@@ -1,0 +1,355 @@
+{
+  "title": "Perturb-and-Solve: Efficient Learned-Operator Conditioning for Latent Diffusion Inverse Problems",
+  "authors": [
+    "Abduragim Shtanchaev",
+    "Arip Asadulaev",
+    "Luiza Labazanova",
+    "Aidar Alimbayev",
+    "Karim Salta",
+    "Eric Moulines"
+  ],
+  "official_sources": [
+    "https://arxiv.org/pdf/2609.33171v1",
+    "https://arxiv.org/abs/2609.33171"
+  ],
+  "assets": [
+    {
+      "id": "paseo-overview",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=5",
+      "original_sha256": "53e09fced2613e43786b8fe1bb608405222369a1a44f49edfd63e102b3b18eb1",
+      "original_bytes": 108002,
+      "site_repo_file": "papers/paseo-2609.33171v1/53e09fced2613e43786b8fe1bb608405222369a1a44f49edfd63e102b3b18eb1.webp",
+      "site_sha256": "53e09fced2613e43786b8fe1bb608405222369a1a44f49edfd63e102b3b18eb1"
+    },
+    {
+      "id": "paseo-examples",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=2",
+      "original_sha256": "86de8ec337c54e846a93cb986f374c492da6964ceff0b1d8d4b9793283691d3b",
+      "original_bytes": 1049260,
+      "site_repo_file": "papers/paseo-2609.33171v1/86de8ec337c54e846a93cb986f374c492da6964ceff0b1d8d4b9793283691d3b.webp",
+      "site_sha256": "86de8ec337c54e846a93cb986f374c492da6964ceff0b1d8d4b9793283691d3b"
+    },
+    {
+      "id": "paseo-objects",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "91d6f31bec11a322feca711d02e533257a3940520b35ba3cccd9ebe7ce17f9c8",
+      "original_bytes": 3091,
+      "site_repo_file": "papers/paseo-2609.33171v1/6fc369f7f9cff3d2564d6787009444e038444e55e5a2190f5bdbd430ad06ccd7.webp",
+      "site_sha256": "6fc369f7f9cff3d2564d6787009444e038444e55e5a2190f5bdbd430ad06ccd7",
+      "vector_repo_file": "papers/paseo-2609.33171v1/91d6f31bec11a322feca711d02e533257a3940520b35ba3cccd9ebe7ce17f9c8.svg",
+      "vector_sha256": "91d6f31bec11a322feca711d02e533257a3940520b35ba3cccd9ebe7ce17f9c8"
+    },
+    {
+      "id": "paseo-train",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "bba2163e2d1f9c1207a23a47bc91c32b6e02fadad8aca715d525787ace25d27e",
+      "original_bytes": 12167,
+      "site_repo_file": "papers/paseo-2609.33171v1/2dfb51563acce93c8e383eeefae17ead06d4b630dd4f833ba9e3f1e040e58b93.png",
+      "site_sha256": "2dfb51563acce93c8e383eeefae17ead06d4b630dd4f833ba9e3f1e040e58b93",
+      "vector_repo_file": "papers/paseo-2609.33171v1/bba2163e2d1f9c1207a23a47bc91c32b6e02fadad8aca715d525787ace25d27e.svg",
+      "vector_sha256": "bba2163e2d1f9c1207a23a47bc91c32b6e02fadad8aca715d525787ace25d27e"
+    },
+    {
+      "id": "paseo-step",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "f246467b3a0efb5d35dd1c94ad1f1718aaba4b2751262507adfd1f6ae5eadb0f",
+      "original_bytes": 3105,
+      "site_repo_file": "papers/paseo-2609.33171v1/007949baf890ca51b33117a3961699d79dea6ab43ce3b47673bdfaa4c275595c.webp",
+      "site_sha256": "007949baf890ca51b33117a3961699d79dea6ab43ce3b47673bdfaa4c275595c",
+      "vector_repo_file": "papers/paseo-2609.33171v1/f246467b3a0efb5d35dd1c94ad1f1718aaba4b2751262507adfd1f6ae5eadb0f.svg",
+      "vector_sha256": "f246467b3a0efb5d35dd1c94ad1f1718aaba4b2751262507adfd1f6ae5eadb0f"
+    },
+    {
+      "id": "paseo-localprior",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "0d0464a3d45b84be094633a14bd1c5779b594e9d5217d86a4fee4506c1b94068",
+      "original_bytes": 10912,
+      "site_repo_file": "papers/paseo-2609.33171v1/dd538acf973f84cec3ebadbe9344c73c3eeeb4bc7933479d7e7e5f4452f3e121.png",
+      "site_sha256": "dd538acf973f84cec3ebadbe9344c73c3eeeb4bc7933479d7e7e5f4452f3e121",
+      "vector_repo_file": "papers/paseo-2609.33171v1/0d0464a3d45b84be094633a14bd1c5779b594e9d5217d86a4fee4506c1b94068.svg",
+      "vector_sha256": "0d0464a3d45b84be094633a14bd1c5779b594e9d5217d86a4fee4506c1b94068"
+    },
+    {
+      "id": "paseo-gaussian-example",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "2794c98fe5d10664d622737f15baa84b3d1c236c6b3794acd9c7125f9bd29d38",
+      "original_bytes": 66474,
+      "site_repo_file": "papers/paseo-2609.33171v1/d9e886d523dc49f5e01452c2e6640dc89371f4f94382851f0f8602aa6239bdab.webp",
+      "site_sha256": "d9e886d523dc49f5e01452c2e6640dc89371f4f94382851f0f8602aa6239bdab",
+      "vector_repo_file": "papers/paseo-2609.33171v1/2794c98fe5d10664d622737f15baa84b3d1c236c6b3794acd9c7125f9bd29d38.svg",
+      "vector_sha256": "2794c98fe5d10664d622737f15baa84b3d1c236c6b3794acd9c7125f9bd29d38"
+    },
+    {
+      "id": "paseo-objective",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "cef79b1722bc42314bc01a63b5a18239dbf4b43b91d25fec6fdc4bc2031c182b",
+      "original_bytes": 11280,
+      "site_repo_file": "papers/paseo-2609.33171v1/0e29d15c5ad7a265c08638288de4f825dbe55d53595d13006e20fe036e20e611.png",
+      "site_sha256": "0e29d15c5ad7a265c08638288de4f825dbe55d53595d13006e20fe036e20e611",
+      "vector_repo_file": "papers/paseo-2609.33171v1/cef79b1722bc42314bc01a63b5a18239dbf4b43b91d25fec6fdc4bc2031c182b.svg",
+      "vector_sha256": "cef79b1722bc42314bc01a63b5a18239dbf4b43b91d25fec6fdc4bc2031c182b"
+    },
+    {
+      "id": "paseo-square",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "4e53b6fac14c4feb4581b918bfe5bad25313741ab94f05eaf8f89a4b9ab599d9",
+      "original_bytes": 8543,
+      "site_repo_file": "papers/paseo-2609.33171v1/401e048618a86b9c74ad1778bbf9df4258c7e7c226a12a738202516c09469325.png",
+      "site_sha256": "401e048618a86b9c74ad1778bbf9df4258c7e7c226a12a738202516c09469325",
+      "vector_repo_file": "papers/paseo-2609.33171v1/4e53b6fac14c4feb4581b918bfe5bad25313741ab94f05eaf8f89a4b9ab599d9.svg",
+      "vector_sha256": "4e53b6fac14c4feb4581b918bfe5bad25313741ab94f05eaf8f89a4b9ab599d9"
+    },
+    {
+      "id": "paseo-precision",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "51f8dad3d87d92bef2924d3072a328e57556a431115fa9a7205114f0d151c031",
+      "original_bytes": 10532,
+      "site_repo_file": "papers/paseo-2609.33171v1/22c4ac28d5e3d2173b158d65d3f8e035f525c3e3d3ca6c61d7bea2e0dca5c3fa.png",
+      "site_sha256": "22c4ac28d5e3d2173b158d65d3f8e035f525c3e3d3ca6c61d7bea2e0dca5c3fa",
+      "vector_repo_file": "papers/paseo-2609.33171v1/51f8dad3d87d92bef2924d3072a328e57556a431115fa9a7205114f0d151c031.svg",
+      "vector_sha256": "51f8dad3d87d92bef2924d3072a328e57556a431115fa9a7205114f0d151c031"
+    },
+    {
+      "id": "paseo-gain",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "bff8dce4cf045579deb7ce94712b227ef8482833ceb2128ee8c6441e3fc83b2f",
+      "original_bytes": 11413,
+      "site_repo_file": "papers/paseo-2609.33171v1/a0d13939bf7e1a5ce5f79b7c87c8272c46d26167c362d886b43dfba21a84398d.png",
+      "site_sha256": "a0d13939bf7e1a5ce5f79b7c87c8272c46d26167c362d886b43dfba21a84398d",
+      "vector_repo_file": "papers/paseo-2609.33171v1/bff8dce4cf045579deb7ce94712b227ef8482833ceb2128ee8c6441e3fc83b2f.svg",
+      "vector_sha256": "bff8dce4cf045579deb7ce94712b227ef8482833ceb2128ee8c6441e3fc83b2f"
+    },
+    {
+      "id": "paseo-perturb",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "e8f3f1bc924cff5bbea491091f07bffc08c2de19d4b7a886f849cfcb3d20a28c",
+      "original_bytes": 9314,
+      "site_repo_file": "papers/paseo-2609.33171v1/8abfcd7c9054960c002fb8d642a1423fad7767b2a27cbd054744d84479760726.png",
+      "site_sha256": "8abfcd7c9054960c002fb8d642a1423fad7767b2a27cbd054744d84479760726",
+      "vector_repo_file": "papers/paseo-2609.33171v1/e8f3f1bc924cff5bbea491091f07bffc08c2de19d4b7a886f849cfcb3d20a28c.svg",
+      "vector_sha256": "e8f3f1bc924cff5bbea491091f07bffc08c2de19d4b7a886f849cfcb3d20a28c"
+    },
+    {
+      "id": "paseo-covariance",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "375c30a1cd11a31f59eda272e07a4c835d7f02a75c2ad9edb21f4929c19ceb91",
+      "original_bytes": 9698,
+      "site_repo_file": "papers/paseo-2609.33171v1/2b771481daf729855c8ac111425d8f639a65c4f3f234559417f02bd37aca9549.png",
+      "site_sha256": "2b771481daf729855c8ac111425d8f639a65c4f3f234559417f02bd37aca9549",
+      "vector_repo_file": "papers/paseo-2609.33171v1/375c30a1cd11a31f59eda272e07a4c835d7f02a75c2ad9edb21f4929c19ceb91.svg",
+      "vector_sha256": "375c30a1cd11a31f59eda272e07a4c835d7f02a75c2ad9edb21f4929c19ceb91"
+    },
+    {
+      "id": "paseo-linearize",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "0bebcff236cc24447beddbad8380ca8e8b3a36d4eeb43f60a2baac6342cdebeb",
+      "original_bytes": 9876,
+      "site_repo_file": "papers/paseo-2609.33171v1/4516774272e6dd2572bc833dc9c3d1ec234e12c6d5ead34ca6c4d1f71cbb3acb.png",
+      "site_sha256": "4516774272e6dd2572bc833dc9c3d1ec234e12c6d5ead34ca6c4d1f71cbb3acb",
+      "vector_repo_file": "papers/paseo-2609.33171v1/0bebcff236cc24447beddbad8380ca8e8b3a36d4eeb43f60a2baac6342cdebeb.svg",
+      "vector_sha256": "0bebcff236cc24447beddbad8380ca8e8b3a36d4eeb43f60a2baac6342cdebeb"
+    },
+    {
+      "id": "paseo-local-solve",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "93567406d649ef8b5150950a997f8547510bdf19266c3aa056d4cf334c79317b",
+      "original_bytes": 11028,
+      "site_repo_file": "papers/paseo-2609.33171v1/4ea6ddbedccb44cad6f1b5955a62ed02d65e190128526baab75bf37f2dce05ec.png",
+      "site_sha256": "4ea6ddbedccb44cad6f1b5955a62ed02d65e190128526baab75bf37f2dce05ec",
+      "vector_repo_file": "papers/paseo-2609.33171v1/93567406d649ef8b5150950a997f8547510bdf19266c3aa056d4cf334c79317b.svg",
+      "vector_sha256": "93567406d649ef8b5150950a997f8547510bdf19266c3aa056d4cf334c79317b"
+    },
+    {
+      "id": "paseo-jvp",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "8d916b1da1041685f234163b995d9b179793c07282406f78668ff40b27c791a9",
+      "original_bytes": 7687,
+      "site_repo_file": "papers/paseo-2609.33171v1/fed8a434b611726469f8cae1afa3bc32cd981a1187baa6ce44cae8b60d8d5c4e.png",
+      "site_sha256": "fed8a434b611726469f8cae1afa3bc32cd981a1187baa6ce44cae8b60d8d5c4e",
+      "vector_repo_file": "papers/paseo-2609.33171v1/8d916b1da1041685f234163b995d9b179793c07282406f78668ff40b27c791a9.svg",
+      "vector_sha256": "8d916b1da1041685f234163b995d9b179793c07282406f78668ff40b27c791a9"
+    },
+    {
+      "id": "paseo-algorithm",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=40",
+      "original_sha256": "e26057aaaa4753e23a6ceab4e09d7788bcfbdda40153899b382fedd967b8d75a",
+      "original_bytes": 81022,
+      "site_repo_file": "papers/paseo-2609.33171v1/e26057aaaa4753e23a6ceab4e09d7788bcfbdda40153899b382fedd967b8d75a.webp",
+      "site_sha256": "e26057aaaa4753e23a6ceab4e09d7788bcfbdda40153899b382fedd967b8d75a"
+    },
+    {
+      "id": "paseo-arc",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=26",
+      "original_sha256": "a7fd9f0c3b0ef48af21047cbc56931f2b1f25456d7f8af8728a70670908d6c6b",
+      "original_bytes": 43434,
+      "site_repo_file": "papers/paseo-2609.33171v1/a7fd9f0c3b0ef48af21047cbc56931f2b1f25456d7f8af8728a70670908d6c6b.webp",
+      "site_sha256": "a7fd9f0c3b0ef48af21047cbc56931f2b1f25456d7f8af8728a70670908d6c6b"
+    },
+    {
+      "id": "paseo-arc-eq",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "4d87840ee7fd5847d9374bff160c0b413d925738eb650e33d363b26ee4a8e899",
+      "original_bytes": 10890,
+      "site_repo_file": "papers/paseo-2609.33171v1/2119e8f13f5e533a315b2a4e86271d6d993fb2c9eacb01c5921efc837e929943.png",
+      "site_sha256": "2119e8f13f5e533a315b2a4e86271d6d993fb2c9eacb01c5921efc837e929943",
+      "vector_repo_file": "papers/paseo-2609.33171v1/4d87840ee7fd5847d9374bff160c0b413d925738eb650e33d363b26ee4a8e899.svg",
+      "vector_sha256": "4d87840ee7fd5847d9374bff160c0b413d925738eb650e33d363b26ee4a8e899"
+    },
+    {
+      "id": "paseo-variance-fraction",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1",
+      "original_sha256": "047a019090d554a3c0447576d59feba943357167c3a0e0bdc4416ccc910a7cbc",
+      "original_bytes": 50058,
+      "site_repo_file": "papers/paseo-2609.33171v1/d80fc710052d54ad0ecfa7c4e5689664b7bc1363b0092eae8877f0756c34a66c.webp",
+      "site_sha256": "d80fc710052d54ad0ecfa7c4e5689664b7bc1363b0092eae8877f0756c34a66c",
+      "vector_repo_file": "papers/paseo-2609.33171v1/047a019090d554a3c0447576d59feba943357167c3a0e0bdc4416ccc910a7cbc.svg",
+      "vector_sha256": "047a019090d554a3c0447576d59feba943357167c3a0e0bdc4416ccc910a7cbc"
+    },
+    {
+      "id": "paseo-gaussian-table",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=42",
+      "original_sha256": "838bcbe7ce4343d8848406b36a3fb29cb8a04d7438f41c504ba644e12e1b428b",
+      "original_bytes": 60768,
+      "site_repo_file": "papers/paseo-2609.33171v1/838bcbe7ce4343d8848406b36a3fb29cb8a04d7438f41c504ba644e12e1b428b.webp",
+      "site_sha256": "838bcbe7ce4343d8848406b36a3fb29cb8a04d7438f41c504ba644e12e1b428b"
+    },
+    {
+      "id": "paseo-full-diagnostic",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=43",
+      "original_sha256": "020e10496bed02f5dca1b448c726c5efedd2224e1a6f9dbe3b254e4653edae08",
+      "original_bytes": 110322,
+      "site_repo_file": "papers/paseo-2609.33171v1/020e10496bed02f5dca1b448c726c5efedd2224e1a6f9dbe3b254e4653edae08.webp",
+      "site_sha256": "020e10496bed02f5dca1b448c726c5efedd2224e1a6f9dbe3b254e4653edae08"
+    },
+    {
+      "id": "paseo-exact-artifact",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=44",
+      "original_sha256": "8505b717c6c16d9927719b6885823f855b285d5b0af5824d5ef2bf04dc5c2608",
+      "original_bytes": 723792,
+      "site_repo_file": "papers/paseo-2609.33171v1/8505b717c6c16d9927719b6885823f855b285d5b0af5824d5ef2bf04dc5c2608.webp",
+      "site_sha256": "8505b717c6c16d9927719b6885823f855b285d5b0af5824d5ef2bf04dc5c2608"
+    },
+    {
+      "id": "paseo-ranks",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=45",
+      "original_sha256": "fe1cd2171726af2ba3307f06032fc719964e0556713f46a841471ed72b4aece5",
+      "original_bytes": 36998,
+      "site_repo_file": "papers/paseo-2609.33171v1/fe1cd2171726af2ba3307f06032fc719964e0556713f46a841471ed72b4aece5.webp",
+      "site_sha256": "fe1cd2171726af2ba3307f06032fc719964e0556713f46a841471ed72b4aece5"
+    },
+    {
+      "id": "paseo-operator",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=38",
+      "original_sha256": "e2010317c410b023b19622b5f0a1d1e0951bb6e5e569adaddba52f09b49a6edc",
+      "original_bytes": 81212,
+      "site_repo_file": "papers/paseo-2609.33171v1/e2010317c410b023b19622b5f0a1d1e0951bb6e5e569adaddba52f09b49a6edc.webp",
+      "site_sha256": "e2010317c410b023b19622b5f0a1d1e0951bb6e5e569adaddba52f09b49a6edc"
+    },
+    {
+      "id": "paseo-residuals",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=52",
+      "original_sha256": "29ebef0a0f03f6f625cf982579d4d3d736e50d12b9a77d8edd73cd0a08e09ce1",
+      "original_bytes": 34526,
+      "site_repo_file": "papers/paseo-2609.33171v1/29ebef0a0f03f6f625cf982579d4d3d736e50d12b9a77d8edd73cd0a08e09ce1.webp",
+      "site_sha256": "29ebef0a0f03f6f625cf982579d4d3d736e50d12b9a77d8edd73cd0a08e09ce1"
+    },
+    {
+      "id": "paseo-cg-one",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=50",
+      "original_sha256": "97e05f1d3206027ff8d745e894a3ca56dda374fb3df669cf74aca687bb674d03",
+      "original_bytes": 68106,
+      "site_repo_file": "papers/paseo-2609.33171v1/97e05f1d3206027ff8d745e894a3ca56dda374fb3df669cf74aca687bb674d03.webp",
+      "site_sha256": "97e05f1d3206027ff8d745e894a3ca56dda374fb3df669cf74aca687bb674d03"
+    },
+    {
+      "id": "paseo-ffhq-table",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=63",
+      "original_sha256": "b00c77fe54aeaf2fb643044257bef0597bb425bdda411874c847ea32feaf87dc",
+      "original_bytes": 85384,
+      "site_repo_file": "papers/paseo-2609.33171v1/b00c77fe54aeaf2fb643044257bef0597bb425bdda411874c847ea32feaf87dc.webp",
+      "site_sha256": "b00c77fe54aeaf2fb643044257bef0597bb425bdda411874c847ea32feaf87dc"
+    },
+    {
+      "id": "paseo-coco-table",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=65",
+      "original_sha256": "a16ea566c70f1e95843c210b92c2ee20673f50f039fa7cbb43a946ef7cd1ba22",
+      "original_bytes": 99494,
+      "site_repo_file": "papers/paseo-2609.33171v1/a16ea566c70f1e95843c210b92c2ee20673f50f039fa7cbb43a946ef7cd1ba22.webp",
+      "site_sha256": "a16ea566c70f1e95843c210b92c2ee20673f50f039fa7cbb43a946ef7cd1ba22"
+    },
+    {
+      "id": "paseo-anchor-table",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=46",
+      "original_sha256": "403be1f7c9031e1536d808fbd78aeb5a338b46215d83cd84f6560246e20d8114",
+      "original_bytes": 38666,
+      "site_repo_file": "papers/paseo-2609.33171v1/403be1f7c9031e1536d808fbd78aeb5a338b46215d83cd84f6560246e20d8114.webp",
+      "site_sha256": "403be1f7c9031e1536d808fbd78aeb5a338b46215d83cd84f6560246e20d8114"
+    },
+    {
+      "id": "paseo-inpaint-weights",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=55",
+      "original_sha256": "f933688b483bc6c36da4f0a10950fffe49f4a08cc26189acf2716062c842905d",
+      "original_bytes": 56694,
+      "site_repo_file": "papers/paseo-2609.33171v1/f933688b483bc6c36da4f0a10950fffe49f4a08cc26189acf2716062c842905d.webp",
+      "site_sha256": "f933688b483bc6c36da4f0a10950fffe49f4a08cc26189acf2716062c842905d"
+    },
+    {
+      "id": "paseo-blemishes",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=57",
+      "original_sha256": "57ef90458446d2e5f2c5b89d41c64cd0a3dbd118a540436394d03a250b5dcd6d",
+      "original_bytes": 744530,
+      "site_repo_file": "papers/paseo-2609.33171v1/57ef90458446d2e5f2c5b89d41c64cd0a3dbd118a540436394d03a250b5dcd6d.webp",
+      "site_sha256": "57ef90458446d2e5f2c5b89d41c64cd0a3dbd118a540436394d03a250b5dcd6d"
+    },
+    {
+      "id": "paseo-jpeg",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=76",
+      "original_sha256": "81f9ed796c04991178ac4c052f0ac0f81ec6bb5c6a5123b0324bd58c2a48ea83",
+      "original_bytes": 1560362,
+      "site_repo_file": "papers/paseo-2609.33171v1/81f9ed796c04991178ac4c052f0ac0f81ec6bb5c6a5123b0324bd58c2a48ea83.webp",
+      "site_sha256": "81f9ed796c04991178ac4c052f0ac0f81ec6bb5c6a5123b0324bd58c2a48ea83"
+    },
+    {
+      "id": "paseo-repeat",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.33171v1#page=54",
+      "original_sha256": "cbc62d3bb07e11f3a58857bbcf004958c39f343844fda5836b2aded80766329b",
+      "original_bytes": 816990,
+      "site_repo_file": "papers/paseo-2609.33171v1/cbc62d3bb07e11f3a58857bbcf004958c39f343844fda5836b2aded80766329b.webp",
+      "site_sha256": "cbc62d3bb07e11f3a58857bbcf004958c39f343844fda5836b2aded80766329b"
+    }
+  ]
+}
