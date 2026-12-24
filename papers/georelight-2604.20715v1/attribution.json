@@ -1,0 +1,219 @@
+{
+  "paper_title": "GeoRelight: Learning Joint Geometrical Relighting and Reconstruction with Flexible Multi-Modal Diffusion Transformers",
+  "authors": [
+    "Yuxuan Xue",
+    "Ruofan Liang",
+    "Egor Zakharov",
+    "Timur Bagautdinov",
+    "Chen Cao",
+    "Giljoo Nam",
+    "Shunsuke Saito",
+    "Gerard Pons-Moll",
+    "Javier Romero"
+  ],
+  "paper_version": "arXiv:2604.20715v1 (22 Apr 2026)",
+  "source_pdf": "https://arxiv.org/pdf/2604.20715v1",
+  "source_pdf_sha256": "7e3edda53a64e46d5b99d1e190176ff75774060cf43739d2982335c42cbd67b6",
+  "project_page": "https://yuxuan-xue.com/georelight/",
+  "purpose": "Selected source figure excerpts for noncommercial scholarly commentary and attribution; not a substitute for the paper. No full PDF included. Rights remain with respective authors or rights holders.",
+  "figures": [
+    {
+      "id": "fig01",
+      "figure": 1,
+      "page": 1,
+      "clip_pt": [
+        56,
+        265,
+        556,
+        578
+      ],
+      "file": "georelight-arxiv-v1-fig01.webp",
+      "sha256": "a142c1bc75287e4c6f3214878f181b7c63fcbba06918be73af1eb7dfb2682adb",
+      "bytes": 281510,
+      "width": 1250,
+      "height": 783,
+      "source_url": "https://arxiv.org/pdf/2604.20715v1#page=1",
+      "transformation": "PDF figure region rasterized at 180 dpi, WebP quality 94; no substantive edits"
+    },
+    {
+      "id": "fig02",
+      "figure": 2,
+      "page": 3,
+      "clip_pt": [
+        57,
+        55,
+        298,
+        249
+      ],
+      "file": "georelight-arxiv-v1-fig02.webp",
+      "sha256": "ee6c60b723731d0f28ee493860a8d9ca8bead0b4eff9edf0ccba2afe08f84268",
+      "bytes": 51420,
+      "width": 603,
+      "height": 486,
+      "source_url": "https://arxiv.org/pdf/2604.20715v1#page=3",
+      "transformation": "PDF figure region rasterized at 180 dpi, WebP quality 94; no substantive edits"
+    },
+    {
+      "id": "fig03",
+      "figure": 3,
+      "page": 4,
+      "clip_pt": [
+        56,
+        55,
+        556,
+        142
+      ],
+      "file": "georelight-arxiv-v1-fig03.webp",
+      "sha256": "46811a980c8202f393a6124ebb2d251a539f8f5ab09481e3810813f619d77918",
+      "bytes": 49042,
+      "width": 1250,
+      "height": 218,
+      "source_url": "https://arxiv.org/pdf/2604.20715v1#page=4",
+      "transformation": "PDF figure region rasterized at 180 dpi, WebP quality 94; no substantive edits"
+    },
+    {
+      "id": "fig04",
+      "figure": 4,
+      "page": 5,
+      "clip_pt": [
+        56,
+        55,
+        556,
+        280
+      ],
+      "file": "georelight-arxiv-v1-fig04.webp",
+      "sha256": "b61086acdefdc6fd35eabd87fee7db4af6910d0bbf9aa5354fe00daf16c494b5",
+      "bytes": 108996,
+      "width": 1250,
+      "height": 563,
+      "source_url": "https://arxiv.org/pdf/2604.20715v1#page=5",
+      "transformation": "PDF figure region rasterized at 180 dpi, WebP quality 94; no substantive edits"
+    },
+    {
+      "id": "fig05",
+      "figure": 5,
+      "page": 6,
+      "clip_pt": [
+        56,
+        59,
+        556,
+        181
+      ],
+      "file": "georelight-arxiv-v1-fig05.webp",
+      "sha256": "b5aab2fc6a84c5bdb4cc7f8f823955999dbc7f5cc4335237cc7d18e75a5cc111",
+      "bytes": 71536,
+      "width": 1250,
+      "height": 306,
+      "source_url": "https://arxiv.org/pdf/2604.20715v1#page=6",
+      "transformation": "PDF figure region rasterized at 180 dpi, WebP quality 94; no substantive edits"
+    },
+    {
+      "id": "fig06",
+      "figure": 6,
+      "page": 7,
+      "clip_pt": [
+        56,
+        55,
+        556,
+        329
+      ],
+      "file": "georelight-arxiv-v1-fig06.webp",
+      "sha256": "b0b0cd5e321ccb317725032abde3195b7360a11cbfc1769c84aa0fad1fc54ea7",
+      "bytes": 210864,
+      "width": 1250,
+      "height": 686,
+      "source_url": "https://arxiv.org/pdf/2604.20715v1#page=7",
+      "transformation": "PDF figure region rasterized at 180 dpi, WebP quality 94; no substantive edits"
+    },
+    {
+      "id": "fig07",
+      "figure": 7,
+      "page": 8,
+      "clip_pt": [
+        56,
+        55,
+        556,
+        146
+      ],
+      "file": "georelight-arxiv-v1-fig07.webp",
+      "sha256": "e44f2bfb85b0e132b1f87b31e222dd3b303a5d95a8d45386cbc36f1b3d0499c1",
+      "bytes": 65580,
+      "width": 1250,
+      "height": 228,
+      "source_url": "https://arxiv.org/pdf/2604.20715v1#page=8",
+      "transformation": "PDF figure region rasterized at 180 dpi, WebP quality 94; no substantive edits"
+    },
+    {
+      "id": "fig08",
+      "figure": 8,
+      "page": 8,
+      "clip_pt": [
+        56,
+        169,
+        556,
+        365
+      ],
+      "file": "georelight-arxiv-v1-fig08.webp",
+      "sha256": "73d078d7937866de39c050f1ae3d10fcd73ef00f406e4425f2ca477b6c2d0870",
+      "bytes": 122854,
+      "width": 1250,
+      "height": 491,
+      "source_url": "https://arxiv.org/pdf/2604.20715v1#page=8",
+      "transformation": "PDF figure region rasterized at 180 dpi, WebP quality 94; no substantive edits"
+    },
+    {
+      "id": "fig09",
+      "figure": 9,
+      "page": 8,
+      "clip_pt": [
+        56,
+        401,
+        296,
+        503
+      ],
+      "file": "georelight-arxiv-v1-fig09.webp",
+      "sha256": "814cfd935e6c1dd429609b7f0e7e63803efddb881ec808d5b2c798e61ebad6c8",
+      "bytes": 40442,
+      "width": 600,
+      "height": 256,
+      "source_url": "https://arxiv.org/pdf/2604.20715v1#page=8",
+      "transformation": "PDF figure region rasterized at 180 dpi, WebP quality 94; no substantive edits"
+    },
+    {
+      "id": "fig10",
+      "figure": 10,
+      "page": 9,
+      "clip_pt": [
+        57,
+        525,
+        296,
+        656
+      ],
+      "file": "georelight-arxiv-v1-fig10.webp",
+      "sha256": "f78e6ab89e5e342101254c60142c0ac378def8b6a329c9028160fb4bc52d3c94",
+      "bytes": 28482,
+      "width": 598,
+      "height": 328,
+      "source_url": "https://arxiv.org/pdf/2604.20715v1#page=9",
+      "transformation": "PDF figure region rasterized at 180 dpi, WebP quality 94; no substantive edits"
+    },
+    {
+      "id": "fig13",
+      "figure": 13,
+      "page": 12,
+      "clip_pt": [
+        57,
+        54,
+        296,
+        166
+      ],
+      "file": "georelight-arxiv-v1-fig13.webp",
+      "sha256": "81a4dba39e907c840994b1241e82f23941e8fcc409e25d13d84789aab075a58e",
+      "bytes": 12944,
+      "width": 598,
+      "height": 280,
+      "source_url": "https://arxiv.org/pdf/2604.20715v1#page=12",
+      "transformation": "PDF figure region rasterized at 180 dpi, WebP quality 94; no substantive edits"
+    }
+  ]
+}
