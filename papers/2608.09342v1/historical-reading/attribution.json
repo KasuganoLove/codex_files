@@ -1,0 +1,185 @@
+{
+  "work": "Revisiting the Current Frame: Physical-Trace-Guided Network Output Correction for Video Restoration",
+  "authors": [
+    "Yifeng Lin",
+    "Liuxiang Qiu",
+    "Guangming Ren",
+    "Tiesong Zhao"
+  ],
+  "fixed_version": "2608.09342v1",
+  "source_pdf": "https://arxiv.org/pdf/2608.09342v1",
+  "original_pdf_sha256": "07af83d23a26d98dfa22379e8f1ff8623259e75308896bcd7ca6bc2e438c1114",
+  "assets": [
+    {
+      "index": 0,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.09342v1#page=1",
+      "sha256": "b2678ffa091f752cfb68d7b89190cc4f95e4e82dc2c8fdde7b1a3e8eaca3a901",
+      "bytes": 1128427,
+      "repo_file": "papers/2608.09342v1/historical-reading/b2678ffa091f752cfb68d7b89190cc4f95e4e82dc2c8fdde7b1a3e8eaca3a901.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 1,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2608.09342v1",
+      "sha256": "71222970444285e925c1faa8975a6087e2de105943b2a265d45fa06d8b823d5c",
+      "bytes": 13780,
+      "repo_file": "papers/2608.09342v1/historical-reading/71222970444285e925c1faa8975a6087e2de105943b2a265d45fa06d8b823d5c.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 2,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.09342v1#page=3",
+      "sha256": "239eb5a8ff13498f54b21bc81435a447181b4198173d9db9fb49a0157569c688",
+      "bytes": 1072253,
+      "repo_file": "papers/2608.09342v1/historical-reading/239eb5a8ff13498f54b21bc81435a447181b4198173d9db9fb49a0157569c688.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 3,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2608.09342v1",
+      "sha256": "38b30fff45986eaf6ad8f24223c27a9cb2bde5cd42c1c09820a62e6589f8f81b",
+      "bytes": 19713,
+      "repo_file": "papers/2608.09342v1/historical-reading/38b30fff45986eaf6ad8f24223c27a9cb2bde5cd42c1c09820a62e6589f8f81b.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 4,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2608.09342v1",
+      "sha256": "47b1cae48fcf196f890e07824ca65664c19e9b74bf05049fa07b9c12272fc06b",
+      "bytes": 25340,
+      "repo_file": "papers/2608.09342v1/historical-reading/47b1cae48fcf196f890e07824ca65664c19e9b74bf05049fa07b9c12272fc06b.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 5,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.09342v1#page=4",
+      "sha256": "5769642f34f944c3df3e2869785659b71f6fa4f66a0b8015adc9ea10fa721745",
+      "bytes": 96569,
+      "repo_file": "papers/2608.09342v1/historical-reading/5769642f34f944c3df3e2869785659b71f6fa4f66a0b8015adc9ea10fa721745.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 6,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2608.09342v1",
+      "sha256": "44e97f3414f8b1933fd37256b61fb143ce966a05f49d3ac5e842a4f5f287270d",
+      "bytes": 14758,
+      "repo_file": "papers/2608.09342v1/historical-reading/44e97f3414f8b1933fd37256b61fb143ce966a05f49d3ac5e842a4f5f287270d.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 7,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2608.09342v1",
+      "sha256": "73e76092f026341cc95174d52f8aea4731fc5670f9aa40bf9a7e7faed54b04e0",
+      "bytes": 19783,
+      "repo_file": "papers/2608.09342v1/historical-reading/73e76092f026341cc95174d52f8aea4731fc5670f9aa40bf9a7e7faed54b04e0.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 8,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.09342v1#page=6",
+      "sha256": "f0f502da7ba5eb29a61fe3e7b848f1f48557a4bc5468adf469abfb528605d6a8",
+      "bytes": 2758860,
+      "repo_file": "papers/2608.09342v1/historical-reading/f0f502da7ba5eb29a61fe3e7b848f1f48557a4bc5468adf469abfb528605d6a8.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 9,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.09342v1#page=6",
+      "sha256": "590971d86f0749e88135a4a168081ed19f2ea6945ad1141dff81708deba3e1d2",
+      "bytes": 2837404,
+      "repo_file": "papers/2608.09342v1/historical-reading/590971d86f0749e88135a4a168081ed19f2ea6945ad1141dff81708deba3e1d2.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 10,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.09342v1#page=7",
+      "sha256": "0f0fc322a97e0c1091711887bc357b89573b4feedb25306cc95b558cd300bf8b",
+      "bytes": 1560280,
+      "repo_file": "papers/2608.09342v1/historical-reading/0f0fc322a97e0c1091711887bc357b89573b4feedb25306cc95b558cd300bf8b.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    }
+  ],
+  "display_transforms": [
+    {
+      "alias": "anchor",
+      "index": 1,
+      "raw_sha256": "71222970444285e925c1faa8975a6087e2de105943b2a265d45fa06d8b823d5c",
+      "raw_repo_file": "papers/2608.09342v1/historical-reading/71222970444285e925c1faa8975a6087e2de105943b2a265d45fa06d8b823d5c.svg",
+      "display_repo_file": "papers/2608.09342v1/historical-reading/24bc5e8aba4edd957f50eb17737315300707bfa7e75003e20371db37d6517914.webp",
+      "display_sha256": "24bc5e8aba4edd957f50eb17737315300707bfa7e75003e20371db37d6517914",
+      "display_bytes": 17148,
+      "width": 1800,
+      "height": 519,
+      "source_url": "https://arxiv.org/pdf/2608.09342v1",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "anchor",
+      "index": 3,
+      "raw_sha256": "38b30fff45986eaf6ad8f24223c27a9cb2bde5cd42c1c09820a62e6589f8f81b",
+      "raw_repo_file": "papers/2608.09342v1/historical-reading/38b30fff45986eaf6ad8f24223c27a9cb2bde5cd42c1c09820a62e6589f8f81b.svg",
+      "display_repo_file": "papers/2608.09342v1/historical-reading/6b467597f9d4fe9d29a692f3d3df5ddb06cb8d5576f6b9d111f6b731bac442a5.webp",
+      "display_sha256": "6b467597f9d4fe9d29a692f3d3df5ddb06cb8d5576f6b9d111f6b731bac442a5",
+      "display_bytes": 22202,
+      "width": 1800,
+      "height": 563,
+      "source_url": "https://arxiv.org/pdf/2608.09342v1",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "anchor",
+      "index": 4,
+      "raw_sha256": "47b1cae48fcf196f890e07824ca65664c19e9b74bf05049fa07b9c12272fc06b",
+      "raw_repo_file": "papers/2608.09342v1/historical-reading/47b1cae48fcf196f890e07824ca65664c19e9b74bf05049fa07b9c12272fc06b.svg",
+      "display_repo_file": "papers/2608.09342v1/historical-reading/c0467101c1c5668d5b8b2fb5db261d6f96e918a01610bf14db54c1f69582b512.webp",
+      "display_sha256": "c0467101c1c5668d5b8b2fb5db261d6f96e918a01610bf14db54c1f69582b512",
+      "display_bytes": 30208,
+      "width": 1800,
+      "height": 931,
+      "source_url": "https://arxiv.org/pdf/2608.09342v1",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "anchor",
+      "index": 6,
+      "raw_sha256": "44e97f3414f8b1933fd37256b61fb143ce966a05f49d3ac5e842a4f5f287270d",
+      "raw_repo_file": "papers/2608.09342v1/historical-reading/44e97f3414f8b1933fd37256b61fb143ce966a05f49d3ac5e842a4f5f287270d.svg",
+      "display_repo_file": "papers/2608.09342v1/historical-reading/db0ab74ab01804dd21716924d16318e575c2a6e009a60cc70f5a62bf74238070.webp",
+      "display_sha256": "db0ab74ab01804dd21716924d16318e575c2a6e009a60cc70f5a62bf74238070",
+      "display_bytes": 21788,
+      "width": 1800,
+      "height": 742,
+      "source_url": "https://arxiv.org/pdf/2608.09342v1",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "anchor",
+      "index": 7,
+      "raw_sha256": "73e76092f026341cc95174d52f8aea4731fc5670f9aa40bf9a7e7faed54b04e0",
+      "raw_repo_file": "papers/2608.09342v1/historical-reading/73e76092f026341cc95174d52f8aea4731fc5670f9aa40bf9a7e7faed54b04e0.svg",
+      "display_repo_file": "papers/2608.09342v1/historical-reading/035d49e4c87b78e92ea9037769d33760a5a1594ed86a0dabbc58b293795091a4.webp",
+      "display_sha256": "035d49e4c87b78e92ea9037769d33760a5a1594ed86a0dabbc58b293795091a4",
+      "display_bytes": 29000,
+      "width": 1800,
+      "height": 867,
+      "source_url": "https://arxiv.org/pdf/2608.09342v1",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    }
+  ]
+}
