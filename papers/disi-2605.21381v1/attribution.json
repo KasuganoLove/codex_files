@@ -1,0 +1,1026 @@
+{
+  "title": "Disentangling Generation and Regression in Stochastic Interpolants for Controllable Image Restoration",
+  "authors": [
+    "Yi Liu",
+    "Jia Ma",
+    "Wengen Li",
+    "Jihong Guan",
+    "Shuigeng Zhou",
+    "Yichao Zhang"
+  ],
+  "version": "arxiv:2605.21381v1",
+  "pdf_sha256": "367747854a7167a7e2b1a37d7c7ef8ef83b9785b9ddfe350c7b74670b145c7db",
+  "source_url": "https://arxiv.org/pdf/2605.21381v1",
+  "assets": [
+    {
+      "figure_id": "disi-fig1",
+      "kind": "paper",
+      "caption": "原图1：DM/FM、随机插值与DiSI的路径对照，以及同一模型改变采样得到的面部修复。",
+      "page": 1,
+      "rect": [
+        134,
+        278,
+        482,
+        519
+      ],
+      "width": 1392,
+      "height": 964,
+      "sha256": "8b9ca6bd1109799c5da2060285ba20fdc4bca0690ec056a1137f99a600af2903",
+      "bytes": 370232,
+      "site_repo_file": "papers/disi-2605.21381v1/8b9ca6bd1109799c5da2060285ba20fdc4bca0690ec056a1137f99a600af2903.webp",
+      "site_sha256": "8b9ca6bd1109799c5da2060285ba20fdc4bca0690ec056a1137f99a600af2903",
+      "site_bytes": 370232,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=1"
+    },
+    {
+      "figure_id": "disi-fig2",
+      "kind": "paper",
+      "caption": "原图2：椭圆路径从确切LQ出发，中途加噪再回到HQ；直线路径从带噪LQ出发。",
+      "page": 7,
+      "rect": [
+        134,
+        113,
+        482,
+        215
+      ],
+      "width": 1392,
+      "height": 408,
+      "sha256": "5a13713e0251d18acf435bcdb8873b41c8b7ee44be04cb126a9a05e03e253f6a",
+      "bytes": 257050,
+      "site_repo_file": "papers/disi-2605.21381v1/5a13713e0251d18acf435bcdb8873b41c8b7ee44be04cb126a9a05e03e253f6a.webp",
+      "site_sha256": "5a13713e0251d18acf435bcdb8873b41c8b7ee44be04cb126a9a05e03e253f6a",
+      "site_bytes": 257050,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=7"
+    },
+    {
+      "figure_id": "disi-fig3",
+      "kind": "paper",
+      "caption": "原图3：DULiT整体U-Net、双时间编码、双分支块、线性注意力、融合与FFN。",
+      "page": 9,
+      "rect": [
+        134,
+        114,
+        482,
+        326
+      ],
+      "width": 1392,
+      "height": 848,
+      "sha256": "6021aa951cce9e5f4e12afe857419eb11e235eb599470ee2ff645a5e77bbe0bf",
+      "bytes": 253384,
+      "site_repo_file": "papers/disi-2605.21381v1/6021aa951cce9e5f4e12afe857419eb11e235eb599470ee2ff645a5e77bbe0bf.webp",
+      "site_sha256": "6021aa951cce9e5f4e12afe857419eb11e235eb599470ee2ff645a5e77bbe0bf",
+      "site_bytes": 253384,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=9"
+    },
+    {
+      "figure_id": "disi-fig4",
+      "kind": "paper",
+      "caption": "原图4：Rain100H去雨，在红框局部比较材质及建筑细节。",
+      "page": 11,
+      "rect": [
+        134,
+        116,
+        315,
+        216
+      ],
+      "width": 724,
+      "height": 400,
+      "sha256": "03ba4e6589ad3f5e80b864ae75ba91f1fbc5d2e1883e4ea71b86bac9642b0470",
+      "bytes": 237318,
+      "site_repo_file": "papers/disi-2605.21381v1/03ba4e6589ad3f5e80b864ae75ba91f1fbc5d2e1883e4ea71b86bac9642b0470.webp",
+      "site_sha256": "03ba4e6589ad3f5e80b864ae75ba91f1fbc5d2e1883e4ea71b86bac9642b0470",
+      "site_bytes": 237318,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=11"
+    },
+    {
+      "figure_id": "disi-fig5",
+      "kind": "paper",
+      "caption": "原图5：LOL低照度增强，比较暗部及细节。",
+      "page": 11,
+      "rect": [
+        317,
+        116,
+        482,
+        217
+      ],
+      "width": 660,
+      "height": 404,
+      "sha256": "30100939eb10436fec2f052322359360131a52a88c9552f7f18db06c8c1a74a7",
+      "bytes": 107408,
+      "site_repo_file": "papers/disi-2605.21381v1/30100939eb10436fec2f052322359360131a52a88c9552f7f18db06c8c1a74a7.webp",
+      "site_sha256": "30100939eb10436fec2f052322359360131a52a88c9552f7f18db06c8c1a74a7",
+      "site_bytes": 107408,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=11"
+    },
+    {
+      "figure_id": "disi-fig6",
+      "kind": "paper",
+      "caption": "原图6：GoPro去模糊，车牌字符是观察的关键。",
+      "page": 11,
+      "rect": [
+        134,
+        230,
+        302,
+        324
+      ],
+      "width": 672,
+      "height": 376,
+      "sha256": "bdb268aae19f51d11aec73f313be37f90ed5f62560a202e611bc598b171d7b26",
+      "bytes": 143326,
+      "site_repo_file": "papers/disi-2605.21381v1/bdb268aae19f51d11aec73f313be37f90ed5f62560a202e611bc598b171d7b26.webp",
+      "site_sha256": "bdb268aae19f51d11aec73f313be37f90ed5f62560a202e611bc598b171d7b26",
+      "site_bytes": 143326,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=11"
+    },
+    {
+      "figure_id": "disi-fig7",
+      "kind": "paper",
+      "caption": "原图7：CelebA-HQ修补，留意遮盖部位的五官和毛发。",
+      "page": 11,
+      "rect": [
+        302,
+        230,
+        482,
+        314
+      ],
+      "width": 720,
+      "height": 336,
+      "sha256": "c11828ef65d6ed8c898fe39a30b82fb6af6487bf3763c8c688487b4a2b3f3512",
+      "bytes": 172698,
+      "site_repo_file": "papers/disi-2605.21381v1/c11828ef65d6ed8c898fe39a30b82fb6af6487bf3763c8c688487b4a2b3f3512.webp",
+      "site_sha256": "c11828ef65d6ed8c898fe39a30b82fb6af6487bf3763c8c688487b4a2b3f3512",
+      "site_bytes": 172698,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=11"
+    },
+    {
+      "figure_id": "disi-fig8",
+      "kind": "paper",
+      "caption": "原图8：V路径的幂指数改变中间转折的光滑程度。",
+      "page": 37,
+      "rect": [
+        338,
+        285,
+        480,
+        405
+      ],
+      "width": 568,
+      "height": 480,
+      "sha256": "1f5800023dfd70f9be91264d467315a44a9cce846f39838b110bc3fc4f980288",
+      "bytes": 19188,
+      "site_repo_file": "papers/disi-2605.21381v1/1f5800023dfd70f9be91264d467315a44a9cce846f39838b110bc3fc4f980288.webp",
+      "site_sha256": "1f5800023dfd70f9be91264d467315a44a9cce846f39838b110bc3fc4f980288",
+      "site_bytes": 19188,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=37"
+    },
+    {
+      "figure_id": "disi-fig9",
+      "kind": "paper",
+      "caption": "原图9：去雨全图对照。",
+      "page": 41,
+      "rect": [
+        134,
+        113,
+        482,
+        287
+      ],
+      "width": 1392,
+      "height": 696,
+      "sha256": "be1462f13f3a63acb4df05fd87aefbf84d8945c3599f14d50298a2e164914dfb",
+      "bytes": 1155300,
+      "site_repo_file": "papers/disi-2605.21381v1/be1462f13f3a63acb4df05fd87aefbf84d8945c3599f14d50298a2e164914dfb.webp",
+      "site_sha256": "be1462f13f3a63acb4df05fd87aefbf84d8945c3599f14d50298a2e164914dfb",
+      "site_bytes": 1155300,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=41"
+    },
+    {
+      "figure_id": "disi-fig10",
+      "kind": "paper",
+      "caption": "原图10：去模糊全图对照。",
+      "page": 41,
+      "rect": [
+        134,
+        314,
+        482,
+        456
+      ],
+      "width": 1392,
+      "height": 568,
+      "sha256": "445c9154aba14226a72a61c11469741f31bfbf7cb0fba25b02d30e58bc704160",
+      "bytes": 805464,
+      "site_repo_file": "papers/disi-2605.21381v1/445c9154aba14226a72a61c11469741f31bfbf7cb0fba25b02d30e58bc704160.webp",
+      "site_sha256": "445c9154aba14226a72a61c11469741f31bfbf7cb0fba25b02d30e58bc704160",
+      "site_bytes": 805464,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=41"
+    },
+    {
+      "figure_id": "disi-fig11",
+      "kind": "paper",
+      "caption": "原图11：低照度增强全图对照。",
+      "page": 41,
+      "rect": [
+        134,
+        484,
+        482,
+        648
+      ],
+      "width": 1392,
+      "height": 656,
+      "sha256": "b384350703b6d43979092aa2cf0cfbf39ddd188d1171a8e6a1df5ce654001998",
+      "bytes": 788752,
+      "site_repo_file": "papers/disi-2605.21381v1/b384350703b6d43979092aa2cf0cfbf39ddd188d1171a8e6a1df5ce654001998.webp",
+      "site_sha256": "b384350703b6d43979092aa2cf0cfbf39ddd188d1171a8e6a1df5ce654001998",
+      "site_bytes": 788752,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=41"
+    },
+    {
+      "figure_id": "disi-fig12",
+      "kind": "paper",
+      "caption": "原图12：面部修补全图对照。",
+      "page": 42,
+      "rect": [
+        134,
+        223,
+        482,
+        550
+      ],
+      "width": 1392,
+      "height": 1308,
+      "sha256": "7964055a46e1edd4eba4e9a6d09c0c761c045dda5f3500ed7f9690388ee11ca6",
+      "bytes": 1449750,
+      "site_repo_file": "papers/disi-2605.21381v1/7964055a46e1edd4eba4e9a6d09c0c761c045dda5f3500ed7f9690388ee11ca6.webp",
+      "site_sha256": "7964055a46e1edd4eba4e9a6d09c0c761c045dda5f3500ed7f9690388ee11ca6",
+      "site_bytes": 1449750,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=42"
+    },
+    {
+      "figure_id": "disi-fig13",
+      "kind": "paper",
+      "caption": "原图13：去雨局部放大，包括鲜花、招牌字母。",
+      "page": 43,
+      "rect": [
+        134,
+        147,
+        482,
+        346
+      ],
+      "width": 1392,
+      "height": 796,
+      "sha256": "e86bc5181e4a1efaeb5050ca8f899677861a764a29699feb7b0639c06fda3ddf",
+      "bytes": 1015988,
+      "site_repo_file": "papers/disi-2605.21381v1/e86bc5181e4a1efaeb5050ca8f899677861a764a29699feb7b0639c06fda3ddf.webp",
+      "site_sha256": "e86bc5181e4a1efaeb5050ca8f899677861a764a29699feb7b0639c06fda3ddf",
+      "site_bytes": 1015988,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=43"
+    },
+    {
+      "figure_id": "disi-fig14",
+      "kind": "paper",
+      "caption": "原图14：去模糊局部放大，包括人像和建筑。",
+      "page": 43,
+      "rect": [
+        134,
+        424,
+        482,
+        623
+      ],
+      "width": 1392,
+      "height": 796,
+      "sha256": "7f991ce10d60f1c69b9b6610ef0002ca5d46e8417f40d85c94dfefaed8e02e32",
+      "bytes": 643836,
+      "site_repo_file": "papers/disi-2605.21381v1/7f991ce10d60f1c69b9b6610ef0002ca5d46e8417f40d85c94dfefaed8e02e32.webp",
+      "site_sha256": "7f991ce10d60f1c69b9b6610ef0002ca5d46e8417f40d85c94dfefaed8e02e32",
+      "site_bytes": 643836,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=43"
+    },
+    {
+      "figure_id": "disi-fig15",
+      "kind": "paper",
+      "caption": "原图15：低照度局部放大，包括室内材质。",
+      "page": 44,
+      "rect": [
+        134,
+        160,
+        482,
+        343
+      ],
+      "width": 1392,
+      "height": 732,
+      "sha256": "1948593bfd878be9c668307c5be8d0e69fdeb3475a058decdd587b673674cad1",
+      "bytes": 489996,
+      "site_repo_file": "papers/disi-2605.21381v1/1948593bfd878be9c668307c5be8d0e69fdeb3475a058decdd587b673674cad1.webp",
+      "site_sha256": "1948593bfd878be9c668307c5be8d0e69fdeb3475a058decdd587b673674cad1",
+      "site_bytes": 489996,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=44"
+    },
+    {
+      "figure_id": "disi-fig16",
+      "kind": "paper",
+      "caption": "原图16：修补局部放大，比较眼睛及眉毛。",
+      "page": 44,
+      "rect": [
+        134,
+        444,
+        482,
+        615
+      ],
+      "width": 1392,
+      "height": 684,
+      "sha256": "af890f7622286f7f083fadae7a7d225eb99f5ccad1b9300ddb62db5cb28ea4df",
+      "bytes": 593284,
+      "site_repo_file": "papers/disi-2605.21381v1/af890f7622286f7f083fadae7a7d225eb99f5ccad1b9300ddb62db5cb28ea4df.webp",
+      "site_sha256": "af890f7622286f7f083fadae7a7d225eb99f5ccad1b9300ddb62db5cb28ea4df",
+      "site_bytes": 593284,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=44"
+    },
+    {
+      "figure_id": "disi-tab1",
+      "kind": "paper",
+      "caption": "原表1：Rain100H，PSNR/SSIM、LPIPS/FID、参数与延迟。",
+      "page": 10,
+      "rect": [
+        134,
+        114,
+        303,
+        238
+      ],
+      "width": 676,
+      "height": 496,
+      "sha256": "fb3972b7f67dbf990381516c3277b429ed9419ef8f7dd3f3c51e7ef727ab4793",
+      "bytes": 32372,
+      "site_repo_file": "papers/disi-2605.21381v1/fb3972b7f67dbf990381516c3277b429ed9419ef8f7dd3f3c51e7ef727ab4793.webp",
+      "site_sha256": "fb3972b7f67dbf990381516c3277b429ed9419ef8f7dd3f3c51e7ef727ab4793",
+      "site_bytes": 32372,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=10"
+    },
+    {
+      "figure_id": "disi-tab2",
+      "kind": "paper",
+      "caption": "原表2：LOL，低照度增强指标与延迟。",
+      "page": 10,
+      "rect": [
+        314,
+        114,
+        482,
+        239
+      ],
+      "width": 672,
+      "height": 500,
+      "sha256": "7921a64cfd218643b5ab7a1c6e25c8c171875eff42380216b45eccfb0d46fad7",
+      "bytes": 33448,
+      "site_repo_file": "papers/disi-2605.21381v1/7921a64cfd218643b5ab7a1c6e25c8c171875eff42380216b45eccfb0d46fad7.webp",
+      "site_sha256": "7921a64cfd218643b5ab7a1c6e25c8c171875eff42380216b45eccfb0d46fad7",
+      "site_bytes": 33448,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=10"
+    },
+    {
+      "figure_id": "disi-tab3",
+      "kind": "paper",
+      "caption": "原表3：GoPro，真实场景运动模糊指标与延迟。",
+      "page": 10,
+      "rect": [
+        134,
+        238,
+        303,
+        350
+      ],
+      "width": 676,
+      "height": 448,
+      "sha256": "8c30162190b4b628157b6b002fe1f1c3a8ea9c0a4b7405c7a7daef8bac5b4319",
+      "bytes": 30414,
+      "site_repo_file": "papers/disi-2605.21381v1/8c30162190b4b628157b6b002fe1f1c3a8ea9c0a4b7405c7a7daef8bac5b4319.webp",
+      "site_sha256": "8c30162190b4b628157b6b002fe1f1c3a8ea9c0a4b7405c7a7daef8bac5b4319",
+      "site_bytes": 30414,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=10"
+    },
+    {
+      "figure_id": "disi-tab4",
+      "kind": "paper",
+      "caption": "原表4：CelebA-HQ，掩膜修复质量与延迟。",
+      "page": 10,
+      "rect": [
+        314,
+        238,
+        482,
+        350
+      ],
+      "width": 672,
+      "height": 448,
+      "sha256": "74eadbe85578c7b423bf618fa8594e8622e670f8f3e0e60ff1baad5454bc1a5a",
+      "bytes": 25702,
+      "site_repo_file": "papers/disi-2605.21381v1/74eadbe85578c7b423bf618fa8594e8622e670f8f3e0e60ff1baad5454bc1a5a.webp",
+      "site_sha256": "74eadbe85578c7b423bf618fa8594e8622e670f8f3e0e60ff1baad5454bc1a5a",
+      "site_bytes": 25702,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=10"
+    },
+    {
+      "figure_id": "disi-tab5",
+      "kind": "paper",
+      "caption": "原表5：统一DULiT与训练协议，比较不同插值与采样器。",
+      "page": 12,
+      "rect": [
+        134,
+        114,
+        306,
+        221
+      ],
+      "width": 688,
+      "height": 428,
+      "sha256": "5b21685c7a2da3c17bd799cbc706c2fb06edde9c0cd6f237482b4f41f72c53b7",
+      "bytes": 20826,
+      "site_repo_file": "papers/disi-2605.21381v1/5b21685c7a2da3c17bd799cbc706c2fb06edde9c0cd6f237482b4f41f72c53b7.webp",
+      "site_sha256": "5b21685c7a2da3c17bd799cbc706c2fb06edde9c0cd6f237482b4f41f72c53b7",
+      "site_bytes": 20826,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=12"
+    },
+    {
+      "figure_id": "disi-tab6",
+      "kind": "paper",
+      "caption": "原表6：V路径、Bezier、椭圆和直线路径消融。",
+      "page": 12,
+      "rect": [
+        309,
+        114,
+        489,
+        221
+      ],
+      "width": 720,
+      "height": 428,
+      "sha256": "276638194835b892aa6ec649d6b7fea24d0926b49410ea32c9fb118b6e0ead9a",
+      "bytes": 22834,
+      "site_repo_file": "papers/disi-2605.21381v1/276638194835b892aa6ec649d6b7fea24d0926b49410ea32c9fb118b6e0ead9a.webp",
+      "site_sha256": "276638194835b892aa6ec649d6b7fea24d0926b49410ea32c9fb118b6e0ead9a",
+      "site_bytes": 22834,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=12"
+    },
+    {
+      "figure_id": "disi-tab7",
+      "kind": "paper",
+      "caption": "原表7：预测目标、权重、残差、融合方式、注意力、FFN及调制。",
+      "page": 12,
+      "rect": [
+        134,
+        234,
+        482,
+        429
+      ],
+      "width": 1392,
+      "height": 780,
+      "sha256": "4a549ad25a8be7cd27558c7b569c9f16b8ae2470f765067916229ae2c75cd21f",
+      "bytes": 58882,
+      "site_repo_file": "papers/disi-2605.21381v1/4a549ad25a8be7cd27558c7b569c9f16b8ae2470f765067916229ae2c75cd21f.webp",
+      "site_sha256": "4a549ad25a8be7cd27558c7b569c9f16b8ae2470f765067916229ae2c75cd21f",
+      "site_bytes": 58882,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=12"
+    },
+    {
+      "figure_id": "disi-tab8",
+      "kind": "paper",
+      "caption": "原表8：通才与专才训练采样器在三类推理路径的表现。",
+      "page": 13,
+      "rect": [
+        134,
+        114,
+        482,
+        248
+      ],
+      "width": 1392,
+      "height": 536,
+      "sha256": "f23b07d2c7be97ba82cc075933d050810ffa8017e726fa056ce0c5f88696b46f",
+      "bytes": 48988,
+      "site_repo_file": "papers/disi-2605.21381v1/f23b07d2c7be97ba82cc075933d050810ffa8017e726fa056ce0c5f88696b46f.webp",
+      "site_sha256": "f23b07d2c7be97ba82cc075933d050810ffa8017e726fa056ce0c5f88696b46f",
+      "site_bytes": 48988,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=13"
+    },
+    {
+      "figure_id": "disi-tab9",
+      "kind": "paper",
+      "caption": "原表9：椭圆路径中δ、η、NFE的联合作用。",
+      "page": 13,
+      "rect": [
+        134,
+        259,
+        482,
+        473
+      ],
+      "width": 1392,
+      "height": 856,
+      "sha256": "e9850c9e21cb6165ca3ee042412b4fa2dcb4c1e195c5880fa7e7ae82b0658d35",
+      "bytes": 43494,
+      "site_repo_file": "papers/disi-2605.21381v1/e9850c9e21cb6165ca3ee042412b4fa2dcb4c1e195c5880fa7e7ae82b0658d35.webp",
+      "site_sha256": "e9850c9e21cb6165ca3ee042412b4fa2dcb4c1e195c5880fa7e7ae82b0658d35",
+      "site_bytes": 43494,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=13"
+    },
+    {
+      "figure_id": "disi-tab10",
+      "kind": "paper",
+      "caption": "原表10：各任务训练和推理配置。",
+      "page": 34,
+      "rect": [
+        134,
+        114,
+        482,
+        449
+      ],
+      "width": 1392,
+      "height": 1340,
+      "sha256": "7ae5c8449662483ea9238a534ceafdd26bcc9e75057e7106fa0e5a08047516dc",
+      "bytes": 77700,
+      "site_repo_file": "papers/disi-2605.21381v1/7ae5c8449662483ea9238a534ceafdd26bcc9e75057e7106fa0e5a08047516dc.webp",
+      "site_sha256": "7ae5c8449662483ea9238a534ceafdd26bcc9e75057e7106fa0e5a08047516dc",
+      "site_bytes": 77700,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=34"
+    },
+    {
+      "figure_id": "disi-tab11",
+      "kind": "paper",
+      "caption": "原表11：基准数据集与数量。",
+      "page": 38,
+      "rect": [
+        134,
+        114,
+        482,
+        220
+      ],
+      "width": 1392,
+      "height": 424,
+      "sha256": "fead1d2491a14c504d3730964e263e35b5b7716cc402b215b134666aa292dc06",
+      "bytes": 24766,
+      "site_repo_file": "papers/disi-2605.21381v1/fead1d2491a14c504d3730964e263e35b5b7716cc402b215b134666aa292dc06.webp",
+      "site_sha256": "fead1d2491a14c504d3730964e263e35b5b7716cc402b215b134666aa292dc06",
+      "site_bytes": 24766,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=38"
+    },
+    {
+      "figure_id": "disi-tab12",
+      "kind": "paper",
+      "caption": "原表12：EMA衰减和学习率日程消融。",
+      "page": 38,
+      "rect": [
+        134,
+        231,
+        310,
+        401
+      ],
+      "width": 704,
+      "height": 680,
+      "sha256": "1b31ef2ade243086ff05cd84180717a6231ba437bfc6c5973f724f8d84160939",
+      "bytes": 25722,
+      "site_repo_file": "papers/disi-2605.21381v1/1b31ef2ade243086ff05cd84180717a6231ba437bfc6c5973f724f8d84160939.webp",
+      "site_sha256": "1b31ef2ade243086ff05cd84180717a6231ba437bfc6c5973f724f8d84160939",
+      "site_bytes": 25722,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=38"
+    },
+    {
+      "figure_id": "disi-tab13",
+      "kind": "paper",
+      "caption": "原表13：额外DULiT结构消融。",
+      "page": 38,
+      "rect": [
+        323,
+        231,
+        482,
+        410
+      ],
+      "width": 636,
+      "height": 716,
+      "sha256": "0719cbbf08e89a22ac3cd0550cdf41984a5683d9c76f3485dd2182f5b8f74148",
+      "bytes": 32112,
+      "site_repo_file": "papers/disi-2605.21381v1/0719cbbf08e89a22ac3cd0550cdf41984a5683d9c76f3485dd2182f5b8f74148.webp",
+      "site_sha256": "0719cbbf08e89a22ac3cd0550cdf41984a5683d9c76f3485dd2182f5b8f74148",
+      "site_bytes": 32112,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=38"
+    },
+    {
+      "figure_id": "disi-tab14",
+      "kind": "paper",
+      "caption": "原表14：删除时间调制、条件分支的架构代价。",
+      "page": 39,
+      "rect": [
+        134,
+        114,
+        482,
+        236
+      ],
+      "width": 1392,
+      "height": 488,
+      "sha256": "c9b32a839f484c32866d8b627f1f5fad7b856fab00278e31a0778c7fdee5ea99",
+      "bytes": 34252,
+      "site_repo_file": "papers/disi-2605.21381v1/c9b32a839f484c32866d8b627f1f5fad7b856fab00278e31a0778c7fdee5ea99.webp",
+      "site_sha256": "c9b32a839f484c32866d8b627f1f5fad7b856fab00278e31a0778c7fdee5ea99",
+      "site_bytes": 34252,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=39"
+    },
+    {
+      "figure_id": "disi-tab15",
+      "kind": "paper",
+      "caption": "原表15：通才时间分布消融。",
+      "page": 39,
+      "rect": [
+        134,
+        246,
+        482,
+        398
+      ],
+      "width": 1392,
+      "height": 608,
+      "sha256": "59fbd95e91f78dfef882477b27ac934519e5fcd67cfeccf9266bddc5658d7c9a",
+      "bytes": 52850,
+      "site_repo_file": "papers/disi-2605.21381v1/59fbd95e91f78dfef882477b27ac934519e5fcd67cfeccf9266bddc5658d7c9a.webp",
+      "site_sha256": "59fbd95e91f78dfef882477b27ac934519e5fcd67cfeccf9266bddc5658d7c9a",
+      "site_bytes": 52850,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=39"
+    },
+    {
+      "figure_id": "disi-tab16",
+      "kind": "paper",
+      "caption": "原表16：直线路径中δ、η、NFE的联合作用。",
+      "page": 40,
+      "rect": [
+        134,
+        114,
+        482,
+        329
+      ],
+      "width": 1392,
+      "height": 860,
+      "sha256": "d3017f063fa29c987e8175d8b8e42468e2b0b699ffec357f2d9637c8f71d7450",
+      "bytes": 43306,
+      "site_repo_file": "papers/disi-2605.21381v1/d3017f063fa29c987e8175d8b8e42468e2b0b699ffec357f2d9637c8f71d7450.webp",
+      "site_sha256": "d3017f063fa29c987e8175d8b8e42468e2b0b699ffec357f2d9637c8f71d7450",
+      "site_bytes": 43306,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=40"
+    },
+    {
+      "figure_id": "disi-eq-1",
+      "kind": "equation",
+      "caption": "原式1：标准随机插值。",
+      "page": 4,
+      "rect": [
+        134,
+        365,
+        482,
+        383
+      ],
+      "width": 1392,
+      "height": 72,
+      "sha256": "97f9af3541edc3f7022e09a7f4b5f59302b271114c1e7222fb08d9b533630ed0",
+      "bytes": 3588,
+      "site_repo_file": "papers/disi-2605.21381v1/97f9af3541edc3f7022e09a7f4b5f59302b271114c1e7222fb08d9b533630ed0.webp",
+      "site_sha256": "97f9af3541edc3f7022e09a7f4b5f59302b271114c1e7222fb08d9b533630ed0",
+      "site_bytes": 3588,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=4"
+    },
+    {
+      "figure_id": "disi-eq-2",
+      "kind": "equation",
+      "caption": "原式2：单时间概率流ODE。",
+      "page": 4,
+      "rect": [
+        134,
+        481,
+        482,
+        498
+      ],
+      "width": 1392,
+      "height": 68,
+      "sha256": "7822bce0292d5b2350e85a21faa0511e632a06601067085b6b8b956bfbab53e9",
+      "bytes": 2344,
+      "site_repo_file": "papers/disi-2605.21381v1/7822bce0292d5b2350e85a21faa0511e632a06601067085b6b8b956bfbab53e9.webp",
+      "site_sha256": "7822bce0292d5b2350e85a21faa0511e632a06601067085b6b8b956bfbab53e9",
+      "site_bytes": 2344,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=4"
+    },
+    {
+      "figure_id": "disi-eq-3",
+      "kind": "equation",
+      "caption": "原式3：DiSI的双时间随机插值。",
+      "page": 5,
+      "rect": [
+        134,
+        172,
+        482,
+        191
+      ],
+      "width": 1392,
+      "height": 76,
+      "sha256": "3c5f969053c49977267de05c5c125603d438c4134d56770a7fae59cac56fed2e",
+      "bytes": 4224,
+      "site_repo_file": "papers/disi-2605.21381v1/3c5f969053c49977267de05c5c125603d438c4134d56770a7fae59cac56fed2e.webp",
+      "site_sha256": "3c5f969053c49977267de05c5c125603d438c4134d56770a7fae59cac56fed2e",
+      "site_bytes": 4224,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=5"
+    },
+    {
+      "figure_id": "disi-eq-4",
+      "kind": "equation",
+      "caption": "原式4：双方向概率流ODE。",
+      "page": 5,
+      "rect": [
+        134,
+        284,
+        482,
+        306
+      ],
+      "width": 1392,
+      "height": 88,
+      "sha256": "a4401e88cdf200a23052108aabe32e7f0df77c24e1ca0be01dc5849a9afe9b6c",
+      "bytes": 3298,
+      "site_repo_file": "papers/disi-2605.21381v1/a4401e88cdf200a23052108aabe32e7f0df77c24e1ca0be01dc5849a9afe9b6c.webp",
+      "site_sha256": "a4401e88cdf200a23052108aabe32e7f0df77c24e1ca0be01dc5849a9afe9b6c",
+      "site_bytes": 3298,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=5"
+    },
+    {
+      "figure_id": "disi-eq-5",
+      "kind": "equation",
+      "caption": "原式5：广义方差保持系数。",
+      "page": 5,
+      "rect": [
+        134,
+        410,
+        482,
+        462
+      ],
+      "width": 1392,
+      "height": 208,
+      "sha256": "3d45505f844be747385033a1f274d0e41119b749e8b8b495bc0253a292ddceb0",
+      "bytes": 9118,
+      "site_repo_file": "papers/disi-2605.21381v1/3d45505f844be747385033a1f274d0e41119b749e8b8b495bc0253a292ddceb0.webp",
+      "site_sha256": "3d45505f844be747385033a1f274d0e41119b749e8b8b495bc0253a292ddceb0",
+      "site_bytes": 9118,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=5"
+    },
+    {
+      "figure_id": "disi-eq-6",
+      "kind": "equation",
+      "caption": "原式6：清晰图预测到两方向速度的解析转换。",
+      "page": 6,
+      "rect": [
+        134,
+        269,
+        482,
+        291
+      ],
+      "width": 1392,
+      "height": 88,
+      "sha256": "2aa23eff59346e31ed9f1ab52a2c6cd051284e21f56749189e77f012ac9682ad",
+      "bytes": 6764,
+      "site_repo_file": "papers/disi-2605.21381v1/2aa23eff59346e31ed9f1ab52a2c6cd051284e21f56749189e77f012ac9682ad.webp",
+      "site_sha256": "2aa23eff59346e31ed9f1ab52a2c6cd051284e21f56749189e77f012ac9682ad",
+      "site_bytes": 6764,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=6"
+    },
+    {
+      "figure_id": "disi-eq-7",
+      "kind": "equation",
+      "caption": "原式7：模型归一化输入和清晰图预测。",
+      "page": 6,
+      "rect": [
+        134,
+        595,
+        482,
+        624
+      ],
+      "width": 1392,
+      "height": 116,
+      "sha256": "8aaddf27eaf9f210e691dc9446332111441a24ae5d8cd8f6b214fc8f18831bc4",
+      "bytes": 5276,
+      "site_repo_file": "papers/disi-2605.21381v1/8aaddf27eaf9f210e691dc9446332111441a24ae5d8cd8f6b214fc8f18831bc4.webp",
+      "site_sha256": "8aaddf27eaf9f210e691dc9446332111441a24ae5d8cd8f6b214fc8f18831bc4",
+      "site_bytes": 5276,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=6"
+    },
+    {
+      "figure_id": "disi-eq-8",
+      "kind": "equation",
+      "caption": "原式8：自适应加权像素MSE。",
+      "page": 7,
+      "rect": [
+        134,
+        257,
+        482,
+        280
+      ],
+      "width": 1392,
+      "height": 92,
+      "sha256": "809f5943e3bcb3d92a158d5a6a45e08e3b8cce20ead12f0f16bd2efd046e17a2",
+      "bytes": 6934,
+      "site_repo_file": "papers/disi-2605.21381v1/809f5943e3bcb3d92a158d5a6a45e08e3b8cce20ead12f0f16bd2efd046e17a2.webp",
+      "site_sha256": "809f5943e3bcb3d92a158d5a6a45e08e3b8cce20ead12f0f16bd2efd046e17a2",
+      "site_bytes": 6934,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=7"
+    },
+    {
+      "figure_id": "disi-eq-9",
+      "kind": "equation",
+      "caption": "原式9：椭圆轨迹。",
+      "page": 7,
+      "rect": [
+        134,
+        462,
+        482,
+        490
+      ],
+      "width": 1392,
+      "height": 112,
+      "sha256": "f01744159a9170c67003c9b49d36551c7b77e6bf754ed449392e2b4fa7fd00ce",
+      "bytes": 4402,
+      "site_repo_file": "papers/disi-2605.21381v1/f01744159a9170c67003c9b49d36551c7b77e6bf754ed449392e2b4fa7fd00ce.webp",
+      "site_sha256": "f01744159a9170c67003c9b49d36551c7b77e6bf754ed449392e2b4fa7fd00ce",
+      "site_bytes": 4402,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=7"
+    },
+    {
+      "figure_id": "disi-eq-10",
+      "kind": "equation",
+      "caption": "原式10：直线轨迹。",
+      "page": 7,
+      "rect": [
+        134,
+        603,
+        482,
+        620
+      ],
+      "width": 1392,
+      "height": 68,
+      "sha256": "a1966507722dd002a06757d2fea130f4722389f5183200841033c5c6a068f157",
+      "bytes": 3234,
+      "site_repo_file": "papers/disi-2605.21381v1/a1966507722dd002a06757d2fea130f4722389f5183200841033c5c6a068f157.webp",
+      "site_sha256": "a1966507722dd002a06757d2fea130f4722389f5183200841033c5c6a068f157",
+      "site_bytes": 3234,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=7"
+    },
+    {
+      "figure_id": "disi-eq-11-12",
+      "kind": "equation",
+      "caption": "原式11-12：带噪路径的统一混合采样器与噪声系数。",
+      "page": 8,
+      "rect": [
+        134,
+        253,
+        482,
+        333
+      ],
+      "width": 1392,
+      "height": 320,
+      "sha256": "867bab4451a3e9d7a6d8b3bb6368296ee92d371a6466239b85bced61617219ee",
+      "bytes": 13004,
+      "site_repo_file": "papers/disi-2605.21381v1/867bab4451a3e9d7a6d8b3bb6368296ee92d371a6466239b85bced61617219ee.webp",
+      "site_sha256": "867bab4451a3e9d7a6d8b3bb6368296ee92d371a6466239b85bced61617219ee",
+      "site_bytes": 13004,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=8"
+    },
+    {
+      "figure_id": "disi-eq-13",
+      "kind": "equation",
+      "caption": "原式13：无噪纯回归采样器。",
+      "page": 8,
+      "rect": [
+        134,
+        451,
+        482,
+        470
+      ],
+      "width": 1392,
+      "height": 76,
+      "sha256": "a8c44b0efaa48a1bc721621405f11c7b5db9988119e91d185ed95c8d1f0b9af8",
+      "bytes": 4908,
+      "site_repo_file": "papers/disi-2605.21381v1/a8c44b0efaa48a1bc721621405f11c7b5db9988119e91d185ed95c8d1f0b9af8.webp",
+      "site_sha256": "a8c44b0efaa48a1bc721621405f11c7b5db9988119e91d185ed95c8d1f0b9af8",
+      "site_bytes": 4908,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=8"
+    },
+    {
+      "figure_id": "disi-alg1",
+      "kind": "paper",
+      "caption": "原算法1：椭圆专才训练采样器。",
+      "page": 6,
+      "rect": [
+        134,
+        116,
+        303,
+        214
+      ],
+      "width": 676,
+      "height": 392,
+      "sha256": "70ce9e26331247e6e39648cff6fef0f9655e72f7a949966be9560ad84daeb0ec",
+      "bytes": 21508,
+      "site_repo_file": "papers/disi-2605.21381v1/70ce9e26331247e6e39648cff6fef0f9655e72f7a949966be9560ad84daeb0ec.webp",
+      "site_sha256": "70ce9e26331247e6e39648cff6fef0f9655e72f7a949966be9560ad84daeb0ec",
+      "site_bytes": 21508,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=6"
+    },
+    {
+      "figure_id": "disi-alg2",
+      "kind": "paper",
+      "caption": "原算法2：直线专才训练采样器。",
+      "page": 6,
+      "rect": [
+        311,
+        116,
+        482,
+        214
+      ],
+      "width": 684,
+      "height": 392,
+      "sha256": "b06eaf00f5248e60e8556e14bbf85a2668b81132870d1e5af174f8751f7b3965",
+      "bytes": 21062,
+      "site_repo_file": "papers/disi-2605.21381v1/b06eaf00f5248e60e8556e14bbf85a2668b81132870d1e5af174f8751f7b3965.webp",
+      "site_sha256": "b06eaf00f5248e60e8556e14bbf85a2668b81132870d1e5af174f8751f7b3965",
+      "site_bytes": 21062,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=6"
+    },
+    {
+      "figure_id": "disi-alg3",
+      "kind": "paper",
+      "caption": "原算法3：DiSI训练伪代码。",
+      "page": 31,
+      "rect": [
+        134,
+        116,
+        482,
+        240
+      ],
+      "width": 1392,
+      "height": 496,
+      "sha256": "2c3341f0318938fc9c5ef65f1e95e271376a850e2cf4b2eeb5d8b0926c85838d",
+      "bytes": 41498,
+      "site_repo_file": "papers/disi-2605.21381v1/2c3341f0318938fc9c5ef65f1e95e271376a850e2cf4b2eeb5d8b0926c85838d.webp",
+      "site_sha256": "2c3341f0318938fc9c5ef65f1e95e271376a850e2cf4b2eeb5d8b0926c85838d",
+      "site_bytes": 41498,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=31"
+    },
+    {
+      "figure_id": "disi-alg4",
+      "kind": "paper",
+      "caption": "原算法4：椭圆和直线推理伪代码。",
+      "page": 32,
+      "rect": [
+        134,
+        116,
+        482,
+        460
+      ],
+      "width": 1392,
+      "height": 1376,
+      "sha256": "ae59fdc3508820f79cd0ab2a07a2f6366cd13d0428d0171a8c8a9375b4d03ad1",
+      "bytes": 87100,
+      "site_repo_file": "papers/disi-2605.21381v1/ae59fdc3508820f79cd0ab2a07a2f6366cd13d0428d0171a8c8a9375b4d03ad1.webp",
+      "site_sha256": "ae59fdc3508820f79cd0ab2a07a2f6366cd13d0428d0171a8c8a9375b4d03ad1",
+      "site_bytes": 87100,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=32"
+    },
+    {
+      "figure_id": "disi-alg5",
+      "kind": "paper",
+      "caption": "原算法5：纯回归推理伪代码。",
+      "page": 33,
+      "rect": [
+        134,
+        116,
+        482,
+        241
+      ],
+      "width": 1392,
+      "height": 500,
+      "sha256": "42e7b13f5f3fabd720365ed5eb30ccfbb3edb5f1a3a583d79e23acf8bfd1fcf6",
+      "bytes": 42518,
+      "site_repo_file": "papers/disi-2605.21381v1/42e7b13f5f3fabd720365ed5eb30ccfbb3edb5f1a3a583d79e23acf8bfd1fcf6.webp",
+      "site_sha256": "42e7b13f5f3fabd720365ed5eb30ccfbb3edb5f1a3a583d79e23acf8bfd1fcf6",
+      "site_bytes": 42518,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=33"
+    },
+    {
+      "figure_id": "disi-teach-path",
+      "kind": "teaching",
+      "caption": "教学图：二维路径，采样方向从右到左；δ控制路径最高噪声，椭圆与直线的起点不同。",
+      "page": null,
+      "rect": null,
+      "width": 1710,
+      "height": 684,
+      "sha256": "6181eab503ed6c96654186a282c602f2fe31b2beddfa13321431f15e174084b1",
+      "bytes": 29024,
+      "site_repo_file": "papers/disi-2605.21381v1/6181eab503ed6c96654186a282c602f2fe31b2beddfa13321431f15e174084b1.webp",
+      "site_sha256": "6181eab503ed6c96654186a282c602f2fe31b2beddfa13321431f15e174084b1",
+      "site_bytes": 29024,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=7"
+    },
+    {
+      "figure_id": "disi-teach-tradeoff",
+      "kind": "teaching",
+      "caption": "教学图：原表9的固定δ=π/8、η=0，更多NFE降低LPIPS而PSNR下降。",
+      "page": null,
+      "rect": null,
+      "width": 1615,
+      "height": 703,
+      "sha256": "4d28f503b4429b0b731d34f1bacc039e8ae7d44cb08e8ed964d71a4389137185",
+      "bytes": 19648,
+      "site_repo_file": "papers/disi-2605.21381v1/4d28f503b4429b0b731d34f1bacc039e8ae7d44cb08e8ed964d71a4389137185.webp",
+      "site_sha256": "4d28f503b4429b0b731d34f1bacc039e8ae7d44cb08e8ed964d71a4389137185",
+      "site_bytes": 19648,
+      "source_url": "https://arxiv.org/pdf/2605.21381v1#page=13"
+    }
+  ]
+}
