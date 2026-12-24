@@ -1,0 +1,212 @@
+{
+  "title": "VGB for Masked Diffusion Model: Efficient Test-time Scaling for Reward Satisfaction and Sample Editing",
+  "authors": [
+    "Kijung Jeon",
+    "Thuy-Duong Vuong",
+    "Molei Tao"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2606.28301v1",
+  "source_version": "arxiv:2606.28301v1",
+  "policy": "作者原图优先固定arXiv直链；VGB三张内嵌TikZ图使用固定PDF原图裁切并注明页码，自绘教学和公式及来源索引使用GitHub固定链接。",
+  "assets": [
+    {
+      "figure_id": "vg-fig1-1",
+      "kind": "paper",
+      "caption": "原图1：根启动生成的任意顺序揭示/重掩蔽。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#S1.F1",
+      "source_sha256": "9e804c627029332d2a6333364ee85713242fcbc806691586bc8c1430150e33b8",
+      "site_url": "https://arxiv.org/html/2606.28301v1/root_start_protocol_illustration.svg",
+      "site_sha256": "9e804c627029332d2a6333364ee85713242fcbc806691586bc8c1430150e33b8"
+    },
+    {
+      "figure_id": "vg-fig1-2",
+      "kind": "paper",
+      "caption": "原图1：叶启动编辑的任意顺序揭示/重掩蔽。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#S1.F1",
+      "source_sha256": "74da331a64e29d4c55c4487f41b171356dd34ce23d2c774da8f82af5ec0e770c",
+      "site_url": "https://arxiv.org/html/2606.28301v1/leaf_start_editing_illustration.svg",
+      "site_sha256": "74da331a64e29d4c55c4487f41b171356dd34ce23d2c774da8f82af5ec0e770c"
+    },
+    {
+      "figure_id": "vg-fig2-1",
+      "kind": "paper",
+      "caption": "原图2：任意坐标掩码状态图与自回归前缀树。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#S3.F2",
+      "source_sha256": "803441723b9907152a16fcf8ea9cfa05bf13bd248780767f75193440fb16145b",
+      "site_url": "https://arxiv.org/html/2606.28301v1/masked_state_vs_prefix.svg",
+      "site_sha256": "803441723b9907152a16fcf8ea9cfa05bf13bd248780767f75193440fb16145b"
+    },
+    {
+      "figure_id": "vg-fig3-1",
+      "kind": "paper",
+      "caption": "原图3：价值引导的揭示、删除与带方向的momentum。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#S4.F3",
+      "source_sha256": "cf95b10cd9cde0350c5703e4ab5e1f6414e361e62a39a9295c6e750ba81bf2c7",
+      "site_url": "https://arxiv.org/html/2606.28301v1/geometric_mdm_vgb_momentum_overview.svg",
+      "site_sha256": "cf95b10cd9cde0350c5703e4ab5e1f6414e361e62a39a9295c6e750ba81bf2c7"
+    },
+    {
+      "figure_id": "vg-fig4-1",
+      "kind": "paper",
+      "caption": "原图4：不同约束任务上质量和原模型调用/调整成本的关系。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#S5.F4",
+      "source_sha256": "e2ec3ea46971fa4df4b7c24343227e0d5956fed6d7efb42588e97fc22bad6f04",
+      "site_url": "https://arxiv.org/html/2606.28301v1/root_start_reward_tilting_frontiers_revised.svg",
+      "site_sha256": "e2ec3ea46971fa4df4b7c24343227e0d5956fed6d7efb42588e97fc22bad6f04"
+    },
+    {
+      "figure_id": "vg-fig5-1",
+      "kind": "paper",
+      "caption": "原图5：QM9独特样本的Pass@95比例与计算预算。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#S5.F5",
+      "source_sha256": "3eef8f65975779d937a97cc96fbc551e85ec611b310162dc2795eaffa1ae0936",
+      "site_url": "https://arxiv.org/html/2606.28301v1/qm9_adjusted_nfe_unique_pass_rate.svg",
+      "site_sha256": "3eef8f65975779d937a97cc96fbc551e85ec611b310162dc2795eaffa1ae0936"
+    },
+    {
+      "figure_id": "vg-fig6-1",
+      "kind": "paper",
+      "caption": "原图6：已有样本的叶起始编辑结果，按初始奖励百分位分组。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#S5.F6",
+      "source_sha256": "b9018d6f70310271fcc8da09f4e01e5f3f58ccec8c254c9e1159b159888f2520",
+      "site_url": "https://arxiv.org/html/2606.28301v1/leaf_repair_2x3_qm9_dna_protein_revised.svg",
+      "site_sha256": "b9018d6f70310271fcc8da09f4e01e5f3f58ccec8c254c9e1159b159888f2520"
+    },
+    {
+      "figure_id": "vg-fig8-1",
+      "kind": "paper",
+      "caption": "原图8：Dyck括号编辑中回掩蔽权重消融。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#S5.F8",
+      "source_sha256": "85d0e68d3dd6a8c9b0f49af343cf76efe23084a3b0a6137ade9ca2a87d8c6f09",
+      "site_url": "https://arxiv.org/html/2606.28301v1/dyck_lambda_sweep_balanced_aoar_combined.svg",
+      "site_sha256": "85d0e68d3dd6a8c9b0f49af343cf76efe23084a3b0a6137ade9ca2a87d8c6f09"
+    },
+    {
+      "figure_id": "vg-fig9-1",
+      "kind": "paper",
+      "caption": "原图9：过程verifier大小与质量/单次FLOPs代价。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#S5.F9",
+      "source_sha256": "0b8ed16617a90c6e6082823c14a25f57b9ec756f0b90b82aed83940e6f12f40b",
+      "site_url": "https://arxiv.org/html/2606.28301v1/dna_verifier_size_quality_flops.svg",
+      "site_sha256": "0b8ed16617a90c6e6082823c14a25f57b9ec756f0b90b82aed83940e6f12f40b"
+    },
+    {
+      "figure_id": "vg-fig11-1",
+      "kind": "paper",
+      "caption": "原图11：geometric balanced AOAR的单步转移。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#A3.F11",
+      "source_sha256": "0067a0f616dc7109019c4e87ae8b80d4af3fab5d86626d80e219aa1b5ce55923",
+      "site_url": "https://arxiv.org/html/2606.28301v1/geometric_aoar_vgb_transition.svg",
+      "site_sha256": "0067a0f616dc7109019c4e87ae8b80d4af3fab5d86626d80e219aa1b5ce55923"
+    },
+    {
+      "figure_id": "vg-fig13-1",
+      "kind": "paper",
+      "caption": "原图13：geometric balanced AOAR的方向momentum。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#A4.F13",
+      "source_sha256": "a9aae6afe99742c4f4299b620c3908e078d4e71e7cb0dc41d701590a4564f4a2",
+      "site_url": "https://arxiv.org/html/2606.28301v1/geometric_aoar_vgb_momentum_transition.svg",
+      "site_sha256": "a9aae6afe99742c4f4299b620c3908e078d4e71e7cb0dc41d701590a4564f4a2"
+    },
+    {
+      "figure_id": "vg-fig14-1",
+      "kind": "paper",
+      "caption": "原图14：多token块揭示与回掩蔽的MDM-VGB转移。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#A5.F14",
+      "source_sha256": "382cbbf848c3daa560a2ead34b53fa4762604a7f1d9ba62c26ec69454fb0fa0d",
+      "site_url": "https://arxiv.org/html/2606.28301v1/geometric_mdm_vgb_transition.svg",
+      "site_sha256": "382cbbf848c3daa560a2ead34b53fa4762604a7f1d9ba62c26ec69454fb0fa0d"
+    },
+    {
+      "figure_id": "vg-fig15-1",
+      "kind": "paper",
+      "caption": "原图15：块转移的flow-cancelled momentum。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#A5.F15",
+      "source_sha256": "f277c787c2414a339d35d1516399c509288a9c577b72ccd69b526a7682c4381c",
+      "site_url": "https://arxiv.org/html/2606.28301v1/geometric_mdm_vgb_momentum_transition.svg",
+      "site_sha256": "f277c787c2414a339d35d1516399c509288a9c577b72ccd69b526a7682c4381c"
+    },
+    {
+      "figure_id": "vg-fig16-1",
+      "kind": "paper",
+      "caption": "原图16：候选shortlist数目影响收益与计算代价。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#A6.F16",
+      "source_sha256": "d8c9be48441a4bfc623d46c31baad6351017c620fdf9ecb37b53c3f3ad4a897d",
+      "site_url": "https://arxiv.org/html/2606.28301v1/shortlisting_budget_qm9_dna.svg",
+      "site_sha256": "d8c9be48441a4bfc623d46c31baad6351017c620fdf9ecb37b53c3f3ad4a897d"
+    },
+    {
+      "figure_id": "vg-fig17-1",
+      "kind": "paper",
+      "caption": "原图17：QM9固定最大预算下块大小消融。",
+      "source_url": "https://arxiv.org/html/2606.28301v1#A6.F17",
+      "source_sha256": "c45496eace1605148a18544d3c2fbafdc064d530777270548e7b4520c3021be4",
+      "site_url": "https://arxiv.org/html/2606.28301v1/qm9_mdm_block_sweep_m16_lf4lb4_lambda4_plot.svg",
+      "site_sha256": "c45496eace1605148a18544d3c2fbafdc064d530777270548e7b4520c3021be4"
+    },
+    {
+      "figure_id": "vg-fig7-1",
+      "kind": "paper",
+      "caption": "原图7：AR需回删后缀，MDM可直接修正早期错误坐标。",
+      "source_url": "https://arxiv.org/pdf/2606.28301v1#page=13",
+      "source_sha256": "2d7d90ff37ecfebf329c8ca5eae7b270bed606da93b315be68759ad63d9a5407",
+      "site_sha256": "2d7d90ff37ecfebf329c8ca5eae7b270bed606da93b315be68759ad63d9a5407"
+    },
+    {
+      "figure_id": "vg-fig10-1",
+      "kind": "paper",
+      "caption": "原图10：附录VGB变体与理论关系路线图。",
+      "source_url": "https://arxiv.org/pdf/2606.28301v1#page=19",
+      "source_sha256": "7b7c8dc59a2387ef3b9eeeca50aab08f7ec3cb3f445f25097b0ad044eaea3f31",
+      "site_sha256": "7b7c8dc59a2387ef3b9eeeca50aab08f7ec3cb3f445f25097b0ad044eaea3f31"
+    },
+    {
+      "figure_id": "vg-fig12-1",
+      "kind": "paper",
+      "caption": "原图12：同一masked状态的方向流抵消。",
+      "source_url": "https://arxiv.org/pdf/2606.28301v1#page=48",
+      "source_sha256": "144254ba9426a772683cb8669f8407e6592d4ba337f82977ba08145b94aab521",
+      "site_sha256": "144254ba9426a772683cb8669f8407e6592d4ba337f82977ba08145b94aab521"
+    },
+    {
+      "figure_id": "vg-eq-target",
+      "kind": "equation",
+      "caption": "目标叶分布与部分状态的期望终端价值。",
+      "source_url": "https://arxiv.org/pdf/2606.28301v1",
+      "source_sha256": "2ede237693406d73f55b0b9cad09027939fcb4971dceadd268b780ee59ee5acd",
+      "site_sha256": "2ede237693406d73f55b0b9cad09027939fcb4971dceadd268b780ee59ee5acd"
+    },
+    {
+      "figure_id": "vg-eq-edge",
+      "kind": "equation",
+      "caption": "非叶边权包含深度修正、child价值与parent门控；叶边另作校正。",
+      "source_url": "https://arxiv.org/pdf/2606.28301v1",
+      "source_sha256": "acaf4e8e1766f8ad0123b5adbcb1f4f4445990036491db6edabce40d6db68c7a",
+      "site_sha256": "acaf4e8e1766f8ad0123b5adbcb1f4f4445990036491db6edabce40d6db68c7a"
+    },
+    {
+      "figure_id": "vg-eq-leaf",
+      "kind": "equation",
+      "caption": "叶边去除parent gate，理想无向链的稳态条件叶分布。",
+      "source_url": "https://arxiv.org/pdf/2606.28301v1",
+      "source_sha256": "b3c5abb1db5ba1145bfeccafedb101d7e718bce6dc7f33b7b9b6f1fcda5eeae3",
+      "site_sha256": "b3c5abb1db5ba1145bfeccafedb101d7e718bce6dc7f33b7b9b6f1fcda5eeae3"
+    },
+    {
+      "figure_id": "vg-eq-flow",
+      "kind": "equation",
+      "caption": "方向momentum：抵消对称跨方向流，保留stationarity条件。",
+      "source_url": "https://arxiv.org/pdf/2606.28301v1",
+      "source_sha256": "d29e6a0ff6bb8d2fd29fc49cae61b3e1d8313a2e80c6e12b3e36ddc3022c3602",
+      "site_sha256": "d29e6a0ff6bb8d2fd29fc49cae61b3e1d8313a2e80c6e12b3e36ddc3022c3602"
+    },
+    {
+      "figure_id": "vg-teaching",
+      "kind": "teaching",
+      "caption": "自绘二元约束例：合法叶00/11，非法叶01/10；错误位置允许重新遮蔽后选择。展示所有单坐标揭示边（可逆）。",
+      "source_url": "https://arxiv.org/pdf/2606.28301v1",
+      "source_sha256": "aad450fd023810612350565c8f7589201077d38ef06f661307e883fd64bceee2",
+      "site_sha256": "aad450fd023810612350565c8f7589201077d38ef06f661307e883fd64bceee2"
+    }
+  ]
+}

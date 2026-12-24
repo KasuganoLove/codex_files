@@ -1,0 +1,859 @@
+{
+  "title": "MaskAlign: Token-Subset Representation Alignment for Efficient Diffusion Training",
+  "authors": [
+    "Lianyu Pang",
+    "Tianlin Pan",
+    "Cheng Da",
+    "Changqian Yu",
+    "Huan Yang",
+    "Kun Gai",
+    "Song Guo",
+    "Wenhan Luo"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2606.08788v1",
+  "source_version": "arxiv:2606.08788v1",
+  "policy": "作者原图优先固定arXiv直链；VGB三张内嵌TikZ图使用固定PDF原图裁切并注明页码，自绘教学和公式及来源索引使用GitHub固定链接。",
+  "assets": [
+    {
+      "figure_id": "ma-fig1-1",
+      "kind": "paper",
+      "caption": "原图1：ImageNet256²生成示例第1格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#S0.F1",
+      "source_sha256": "e0617f1a8087d9b6fed8d02a72cbe9e76a63f630a580c57815a383cf29ddce44",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/teaser/image_0.jpg",
+      "site_sha256": "e0617f1a8087d9b6fed8d02a72cbe9e76a63f630a580c57815a383cf29ddce44"
+    },
+    {
+      "figure_id": "ma-fig1-2",
+      "kind": "paper",
+      "caption": "原图1：ImageNet256²生成示例第2格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#S0.F1",
+      "source_sha256": "ec365399b9857b29bac3a24bc0ccb2172e49d8aa2bd679624a0f31800b70a37f",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/teaser/image_1.jpg",
+      "site_sha256": "ec365399b9857b29bac3a24bc0ccb2172e49d8aa2bd679624a0f31800b70a37f"
+    },
+    {
+      "figure_id": "ma-fig1-3",
+      "kind": "paper",
+      "caption": "原图1：ImageNet256²生成示例第3格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#S0.F1",
+      "source_sha256": "0a9c22978df4bcaf2afd9ba0d44091c18cb1e949c55891cfc7759c868ae48b5f",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/teaser/image_2.jpg",
+      "site_sha256": "0a9c22978df4bcaf2afd9ba0d44091c18cb1e949c55891cfc7759c868ae48b5f"
+    },
+    {
+      "figure_id": "ma-fig1-4",
+      "kind": "paper",
+      "caption": "原图1：ImageNet256²生成示例第4格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#S0.F1",
+      "source_sha256": "d10d4ecaaf636501e3f1e5047cd1a49d9577fc9af749f2c73d034345da6473f6",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/teaser/image_3.jpg",
+      "site_sha256": "d10d4ecaaf636501e3f1e5047cd1a49d9577fc9af749f2c73d034345da6473f6"
+    },
+    {
+      "figure_id": "ma-fig1-5",
+      "kind": "paper",
+      "caption": "原图1：ImageNet256²生成示例第5格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#S0.F1",
+      "source_sha256": "68061a998ca9076140e1ba363d610d5e506d3635a2728232ca93ac6c44a12f1d",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/teaser/image_4.jpg",
+      "site_sha256": "68061a998ca9076140e1ba363d610d5e506d3635a2728232ca93ac6c44a12f1d"
+    },
+    {
+      "figure_id": "ma-fig1-6",
+      "kind": "paper",
+      "caption": "原图1：ImageNet256²生成示例第6格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#S0.F1",
+      "source_sha256": "d62c73e0a3fbf00a417ea1576342e31f78d806d949d8aba4e417d8cacbd93323",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/teaser/image_5.jpg",
+      "site_sha256": "d62c73e0a3fbf00a417ea1576342e31f78d806d949d8aba4e417d8cacbd93323"
+    },
+    {
+      "figure_id": "ma-fig1-7",
+      "kind": "paper",
+      "caption": "原图1：ImageNet256²生成示例第7格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#S0.F1",
+      "source_sha256": "087bf85f1ec02c5f250a22e19f40f0d4a4a7180d4d20ef0b26ae2a086db5b52a",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/teaser/image_6.jpg",
+      "site_sha256": "087bf85f1ec02c5f250a22e19f40f0d4a4a7180d4d20ef0b26ae2a086db5b52a"
+    },
+    {
+      "figure_id": "ma-fig1-8",
+      "kind": "paper",
+      "caption": "原图1：ImageNet256²生成示例第8格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#S0.F1",
+      "source_sha256": "ac6c6ffc3ac833f7dc44f008b38d547af4dafd42608e09b20534bff3156079a6",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/teaser/image_7.jpg",
+      "site_sha256": "ac6c6ffc3ac833f7dc44f008b38d547af4dafd42608e09b20534bff3156079a6"
+    },
+    {
+      "figure_id": "ma-fig1-9",
+      "kind": "paper",
+      "caption": "原图1：不同方法达到目标FID所需的训练迭代数。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#S0.F1",
+      "source_sha256": "a33b6fb5fe680a1220368cf5f2b0474d67494821b0bef23a67ed995770b76121",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fid_curve.svg",
+      "site_sha256": "a33b6fb5fe680a1220368cf5f2b0474d67494821b0bef23a67ed995770b76121"
+    },
+    {
+      "figure_id": "ma-fig2-1",
+      "kind": "paper",
+      "caption": "原图2a：完整token alignment梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#S1.F2",
+      "source_sha256": "fee7018f5d20d501027b88e3c74b31c3446f11fae5949e1dbb794b7578df1813",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/p_map_mask_0.jpg",
+      "site_sha256": "fee7018f5d20d501027b88e3c74b31c3446f11fae5949e1dbb794b7578df1813"
+    },
+    {
+      "figure_id": "ma-fig2-2",
+      "kind": "paper",
+      "caption": "原图2b：25%掩蔽训练后的梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#S1.F2",
+      "source_sha256": "3e11f942e566db19c4be2cf9b0412298a5a0487a335b12883071b54db2aa88e4",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/p_map_mask_0.25.jpg",
+      "site_sha256": "3e11f942e566db19c4be2cf9b0412298a5a0487a335b12883071b54db2aa88e4"
+    },
+    {
+      "figure_id": "ma-fig2-3",
+      "kind": "paper",
+      "caption": "原图2c：alignment loss训练曲线。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#S1.F2",
+      "source_sha256": "29a4ca06eaa09ca6c43c1e31319b64ecfb54dbd3fdf54590a79f6b387b39fe92",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/L_full.jpg",
+      "site_sha256": "29a4ca06eaa09ca6c43c1e31319b64ecfb54dbd3fdf54590a79f6b387b39fe92"
+    },
+    {
+      "figure_id": "ma-fig2-4",
+      "kind": "paper",
+      "caption": "原图2d：遮住25%后alignment loss差。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#S1.F2",
+      "source_sha256": "fe0a98f8f3109247a92c0a33e42a91859100563b557a0058ea9843a0cfb26881",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/G_r.jpg",
+      "site_sha256": "fe0a98f8f3109247a92c0a33e42a91859100563b557a0058ea9843a0cfb26881"
+    },
+    {
+      "figure_id": "ma-fig3-1",
+      "kind": "paper",
+      "caption": "原图3：先全token混合，再随机去掉部分patch，监督只对可见同位置特征。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#S2.F3",
+      "source_sha256": "cd37e430a328e565594d8dc0951693fd67f489df0e48db1c427d4b9af06f014b",
+      "site_url": "https://arxiv.org/html/2606.08788v1/framework.png",
+      "site_sha256": "cd37e430a328e565594d8dc0951693fd67f489df0e48db1c427d4b9af06f014b"
+    },
+    {
+      "figure_id": "ma-fig4-1",
+      "kind": "paper",
+      "caption": "原图4：大灰猫头鹰类别的作者样例第1格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F4",
+      "source_sha256": "6c0e78906ee0c92b7c6bb83145d12188307d3fd72dad3cc7eab2e0994851eebf",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/24/image_1.jpg",
+      "site_sha256": "6c0e78906ee0c92b7c6bb83145d12188307d3fd72dad3cc7eab2e0994851eebf"
+    },
+    {
+      "figure_id": "ma-fig4-2",
+      "kind": "paper",
+      "caption": "原图4：大灰猫头鹰类别的作者样例第2格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F4",
+      "source_sha256": "b18f3195bfd957432f2e2861f4ba07105c08375c96580a92a125ad989f9c838d",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/24/image_2.jpg",
+      "site_sha256": "b18f3195bfd957432f2e2861f4ba07105c08375c96580a92a125ad989f9c838d"
+    },
+    {
+      "figure_id": "ma-fig4-3",
+      "kind": "paper",
+      "caption": "原图4：大灰猫头鹰类别的作者样例第3格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F4",
+      "source_sha256": "0df59dd4948b4179cc258f6e97d56c1de5f0fa5913bc8db1e6aa452994eff85a",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/24/image_3.jpg",
+      "site_sha256": "0df59dd4948b4179cc258f6e97d56c1de5f0fa5913bc8db1e6aa452994eff85a"
+    },
+    {
+      "figure_id": "ma-fig4-4",
+      "kind": "paper",
+      "caption": "原图4：大灰猫头鹰类别的作者样例第4格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F4",
+      "source_sha256": "f382d29b4a2ffec07025018314cc95e5226f276e23b974c88ffb0904b7dfbd5f",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/24/image_4.jpg",
+      "site_sha256": "f382d29b4a2ffec07025018314cc95e5226f276e23b974c88ffb0904b7dfbd5f"
+    },
+    {
+      "figure_id": "ma-fig4-5",
+      "kind": "paper",
+      "caption": "原图4：大灰猫头鹰类别的作者样例第5格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F4",
+      "source_sha256": "9f1142389e37159d8ba3f689390aed9804735e256849ed0bd23c045abe1df21b",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/24/image_5.jpg",
+      "site_sha256": "9f1142389e37159d8ba3f689390aed9804735e256849ed0bd23c045abe1df21b"
+    },
+    {
+      "figure_id": "ma-fig4-6",
+      "kind": "paper",
+      "caption": "原图4：大灰猫头鹰类别的作者样例第6格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F4",
+      "source_sha256": "cec3bc81f5c2570c22ac5c7ae8054b7f7ce88b8b082aafc630abcba9e8753e73",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/24/image_6.jpg",
+      "site_sha256": "cec3bc81f5c2570c22ac5c7ae8054b7f7ce88b8b082aafc630abcba9e8753e73"
+    },
+    {
+      "figure_id": "ma-fig4-7",
+      "kind": "paper",
+      "caption": "原图4：大灰猫头鹰类别的作者样例第7格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F4",
+      "source_sha256": "77a36a78696c213987024882afec678e007fecb230bc1a78c288f9a0dfb9d5d2",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/24/image_7.jpg",
+      "site_sha256": "77a36a78696c213987024882afec678e007fecb230bc1a78c288f9a0dfb9d5d2"
+    },
+    {
+      "figure_id": "ma-fig4-8",
+      "kind": "paper",
+      "caption": "原图4：大灰猫头鹰类别的作者样例第8格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F4",
+      "source_sha256": "e5a7b647c6e4b8263db4b75f8b32d6602ca4f6a35f943c5c23b8e04539c2a044",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/24/image_8.jpg",
+      "site_sha256": "e5a7b647c6e4b8263db4b75f8b32d6602ca4f6a35f943c5c23b8e04539c2a044"
+    },
+    {
+      "figure_id": "ma-fig4-9",
+      "kind": "paper",
+      "caption": "原图4：大灰猫头鹰类别的作者样例第9格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F4",
+      "source_sha256": "25fd047ff707683be77262b44e1d0b48229a2647527e3567ef8a35c28d02d343",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/24/image_9.jpg",
+      "site_sha256": "25fd047ff707683be77262b44e1d0b48229a2647527e3567ef8a35c28d02d343"
+    },
+    {
+      "figure_id": "ma-fig4-10",
+      "kind": "paper",
+      "caption": "原图4：大灰猫头鹰类别的作者样例第10格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F4",
+      "source_sha256": "25fcc74f7912d06e51c48b1fe67b02175e15da96b4e82f75274f2aa8aa5c059b",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/24/image_10.jpg",
+      "site_sha256": "25fcc74f7912d06e51c48b1fe67b02175e15da96b4e82f75274f2aa8aa5c059b"
+    },
+    {
+      "figure_id": "ma-fig4-11",
+      "kind": "paper",
+      "caption": "原图4：大灰猫头鹰类别的作者样例第11格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F4",
+      "source_sha256": "b6e0b17beee07137bcced0ee84cec3166a101c772d0aaf044d8ae5fdf27b5215",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/24/image_11.jpg",
+      "site_sha256": "b6e0b17beee07137bcced0ee84cec3166a101c772d0aaf044d8ae5fdf27b5215"
+    },
+    {
+      "figure_id": "ma-fig4-12",
+      "kind": "paper",
+      "caption": "原图4：大灰猫头鹰类别的作者样例第12格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F4",
+      "source_sha256": "e0617f1a8087d9b6fed8d02a72cbe9e76a63f630a580c57815a383cf29ddce44",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/24/image_0.jpg",
+      "site_sha256": "e0617f1a8087d9b6fed8d02a72cbe9e76a63f630a580c57815a383cf29ddce44"
+    },
+    {
+      "figure_id": "ma-fig5-1",
+      "kind": "paper",
+      "caption": "原图5：金毛犬类别的作者样例第1格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F5",
+      "source_sha256": "ec365399b9857b29bac3a24bc0ccb2172e49d8aa2bd679624a0f31800b70a37f",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/207/image_1.jpg",
+      "site_sha256": "ec365399b9857b29bac3a24bc0ccb2172e49d8aa2bd679624a0f31800b70a37f"
+    },
+    {
+      "figure_id": "ma-fig5-2",
+      "kind": "paper",
+      "caption": "原图5：金毛犬类别的作者样例第2格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F5",
+      "source_sha256": "0e8c85194773e36d8012a4dc4cca89b21691c18a08ae4c412dcc973e5d8e168e",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/207/image_2.jpg",
+      "site_sha256": "0e8c85194773e36d8012a4dc4cca89b21691c18a08ae4c412dcc973e5d8e168e"
+    },
+    {
+      "figure_id": "ma-fig5-3",
+      "kind": "paper",
+      "caption": "原图5：金毛犬类别的作者样例第3格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F5",
+      "source_sha256": "5538eebf51f1dbb15e29892e2958f931b0b06f30fc0d61a04ac9de73c021c660",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/207/image_3.jpg",
+      "site_sha256": "5538eebf51f1dbb15e29892e2958f931b0b06f30fc0d61a04ac9de73c021c660"
+    },
+    {
+      "figure_id": "ma-fig5-4",
+      "kind": "paper",
+      "caption": "原图5：金毛犬类别的作者样例第4格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F5",
+      "source_sha256": "6f1f03f402c788896c8992cfadabdcc4e6777eae808fe2b5ec948e1f33fa5406",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/207/image_4.jpg",
+      "site_sha256": "6f1f03f402c788896c8992cfadabdcc4e6777eae808fe2b5ec948e1f33fa5406"
+    },
+    {
+      "figure_id": "ma-fig5-5",
+      "kind": "paper",
+      "caption": "原图5：金毛犬类别的作者样例第5格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F5",
+      "source_sha256": "9cb4e9169d0ad5f91d86f28a510df3bbf181520ab6de1a50d3cb800f2938f02e",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/207/image_5.jpg",
+      "site_sha256": "9cb4e9169d0ad5f91d86f28a510df3bbf181520ab6de1a50d3cb800f2938f02e"
+    },
+    {
+      "figure_id": "ma-fig5-6",
+      "kind": "paper",
+      "caption": "原图5：金毛犬类别的作者样例第6格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F5",
+      "source_sha256": "d8f8c4ddae593edc34eed155ad1e84970179272ccb6de113fcc3879c5b2932cf",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/207/image_6.jpg",
+      "site_sha256": "d8f8c4ddae593edc34eed155ad1e84970179272ccb6de113fcc3879c5b2932cf"
+    },
+    {
+      "figure_id": "ma-fig5-7",
+      "kind": "paper",
+      "caption": "原图5：金毛犬类别的作者样例第7格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F5",
+      "source_sha256": "6042ba0ebd59527deaf3fbb02946ad0c6545bd0338c6bafe7a8ccf9baa78ba14",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/207/image_7.jpg",
+      "site_sha256": "6042ba0ebd59527deaf3fbb02946ad0c6545bd0338c6bafe7a8ccf9baa78ba14"
+    },
+    {
+      "figure_id": "ma-fig5-8",
+      "kind": "paper",
+      "caption": "原图5：金毛犬类别的作者样例第8格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F5",
+      "source_sha256": "adf0728d96396556044f80435177ad232a2dea1441a80448cd382988a08163b9",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/207/image_8.jpg",
+      "site_sha256": "adf0728d96396556044f80435177ad232a2dea1441a80448cd382988a08163b9"
+    },
+    {
+      "figure_id": "ma-fig5-9",
+      "kind": "paper",
+      "caption": "原图5：金毛犬类别的作者样例第9格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F5",
+      "source_sha256": "8c6770549b827e3623bd7122bfcabc35259c0bf6b682117686f1bab86ab39acf",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/207/image_9.jpg",
+      "site_sha256": "8c6770549b827e3623bd7122bfcabc35259c0bf6b682117686f1bab86ab39acf"
+    },
+    {
+      "figure_id": "ma-fig5-10",
+      "kind": "paper",
+      "caption": "原图5：金毛犬类别的作者样例第10格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F5",
+      "source_sha256": "ebeb380747180dff1118b2bb326aaffcac7b77ae0ef3f2699052a6546d802c91",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/207/image_10.jpg",
+      "site_sha256": "ebeb380747180dff1118b2bb326aaffcac7b77ae0ef3f2699052a6546d802c91"
+    },
+    {
+      "figure_id": "ma-fig5-11",
+      "kind": "paper",
+      "caption": "原图5：金毛犬类别的作者样例第11格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F5",
+      "source_sha256": "ccf1c8d0f1f67b0b190e56406a6a8c5edfe1a4b2d4b4f07d92fa871489733f30",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/207/image_11.jpg",
+      "site_sha256": "ccf1c8d0f1f67b0b190e56406a6a8c5edfe1a4b2d4b4f07d92fa871489733f30"
+    },
+    {
+      "figure_id": "ma-fig5-12",
+      "kind": "paper",
+      "caption": "原图5：金毛犬类别的作者样例第12格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F5",
+      "source_sha256": "def4a1386f14c725579b13c3252dff8a7c5c90716db8435ef3fd49f7b074c1b6",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/207/image_0.jpg",
+      "site_sha256": "def4a1386f14c725579b13c3252dff8a7c5c90716db8435ef3fd49f7b074c1b6"
+    },
+    {
+      "figure_id": "ma-fig6-1",
+      "kind": "paper",
+      "caption": "原图6：北极狼类别的作者样例第1格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F6",
+      "source_sha256": "8e80d488bc96b54b1c9ce9c3a5fdc88649c6dfe72ecb6fc40d4c4d8253cb9112",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/270/image_1.jpg",
+      "site_sha256": "8e80d488bc96b54b1c9ce9c3a5fdc88649c6dfe72ecb6fc40d4c4d8253cb9112"
+    },
+    {
+      "figure_id": "ma-fig6-2",
+      "kind": "paper",
+      "caption": "原图6：北极狼类别的作者样例第2格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F6",
+      "source_sha256": "9635ac19252b55ecf6a21ef831b8f0bdb883e62023a1ff1ce0bfbfa5d2d49d53",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/270/image_2.jpg",
+      "site_sha256": "9635ac19252b55ecf6a21ef831b8f0bdb883e62023a1ff1ce0bfbfa5d2d49d53"
+    },
+    {
+      "figure_id": "ma-fig6-3",
+      "kind": "paper",
+      "caption": "原图6：北极狼类别的作者样例第3格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F6",
+      "source_sha256": "2e8dcd03352f4b02986006b98c791ac504cb8b02490975e6d378569d9b3d7d39",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/270/image_3.jpg",
+      "site_sha256": "2e8dcd03352f4b02986006b98c791ac504cb8b02490975e6d378569d9b3d7d39"
+    },
+    {
+      "figure_id": "ma-fig6-4",
+      "kind": "paper",
+      "caption": "原图6：北极狼类别的作者样例第4格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F6",
+      "source_sha256": "bb1b081f870eefb9c187a6c7205fd9f358db24a43e6437925521660de053760e",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/270/image_4.jpg",
+      "site_sha256": "bb1b081f870eefb9c187a6c7205fd9f358db24a43e6437925521660de053760e"
+    },
+    {
+      "figure_id": "ma-fig6-5",
+      "kind": "paper",
+      "caption": "原图6：北极狼类别的作者样例第5格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F6",
+      "source_sha256": "e9aedc2dbcb43acb2373a7c1e42fe5d7faca9a1d156014b665ad4f65cb665883",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/270/image_5.jpg",
+      "site_sha256": "e9aedc2dbcb43acb2373a7c1e42fe5d7faca9a1d156014b665ad4f65cb665883"
+    },
+    {
+      "figure_id": "ma-fig6-6",
+      "kind": "paper",
+      "caption": "原图6：北极狼类别的作者样例第6格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F6",
+      "source_sha256": "d6ad602d9a4af88b447b5bbaaf50406a2c787138a945514fec9b508fdb22b181",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/270/image_6.jpg",
+      "site_sha256": "d6ad602d9a4af88b447b5bbaaf50406a2c787138a945514fec9b508fdb22b181"
+    },
+    {
+      "figure_id": "ma-fig6-7",
+      "kind": "paper",
+      "caption": "原图6：北极狼类别的作者样例第7格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F6",
+      "source_sha256": "630664a099325aebd29641248f735be31930759906a40eb8c6ced40f83296e0b",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/270/image_7.jpg",
+      "site_sha256": "630664a099325aebd29641248f735be31930759906a40eb8c6ced40f83296e0b"
+    },
+    {
+      "figure_id": "ma-fig6-8",
+      "kind": "paper",
+      "caption": "原图6：北极狼类别的作者样例第8格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F6",
+      "source_sha256": "41d07d73e22472aa1b1909bf5c1116cc6b99301fdeacd570bf29f3547cb3f931",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/270/image_8.jpg",
+      "site_sha256": "41d07d73e22472aa1b1909bf5c1116cc6b99301fdeacd570bf29f3547cb3f931"
+    },
+    {
+      "figure_id": "ma-fig6-9",
+      "kind": "paper",
+      "caption": "原图6：北极狼类别的作者样例第9格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F6",
+      "source_sha256": "58b7b581cb91c81713811373076dca366a13a281f4e3aaca81f0aa0e2723ad18",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/270/image_9.jpg",
+      "site_sha256": "58b7b581cb91c81713811373076dca366a13a281f4e3aaca81f0aa0e2723ad18"
+    },
+    {
+      "figure_id": "ma-fig6-10",
+      "kind": "paper",
+      "caption": "原图6：北极狼类别的作者样例第10格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F6",
+      "source_sha256": "12f6ce494f8489de901a909f421cb9560d24ae9694a40acea6ccc4789514eddd",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/270/image_10.jpg",
+      "site_sha256": "12f6ce494f8489de901a909f421cb9560d24ae9694a40acea6ccc4789514eddd"
+    },
+    {
+      "figure_id": "ma-fig6-11",
+      "kind": "paper",
+      "caption": "原图6：北极狼类别的作者样例第11格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F6",
+      "source_sha256": "1cdedeb8ad9c655df70d9d1e0966276f665d2af418c3514f97a019528d71d7d2",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/270/image_11.jpg",
+      "site_sha256": "1cdedeb8ad9c655df70d9d1e0966276f665d2af418c3514f97a019528d71d7d2"
+    },
+    {
+      "figure_id": "ma-fig6-12",
+      "kind": "paper",
+      "caption": "原图6：北极狼类别的作者样例第12格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F6",
+      "source_sha256": "ad8b8f791ac36c53ba964b190d884b4750e26ca8b49490449fb0a0f70812d9ec",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/270/image_0.jpg",
+      "site_sha256": "ad8b8f791ac36c53ba964b190d884b4750e26ca8b49490449fb0a0f70812d9ec"
+    },
+    {
+      "figure_id": "ma-fig7-1",
+      "kind": "paper",
+      "caption": "原图7：polecat类别的作者样例第1格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F7",
+      "source_sha256": "14a82c3ea637163bb7fc82052a740af79540bde38a6e81bd3a5aebd6a944ff68",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/358/image_1.jpg",
+      "site_sha256": "14a82c3ea637163bb7fc82052a740af79540bde38a6e81bd3a5aebd6a944ff68"
+    },
+    {
+      "figure_id": "ma-fig7-2",
+      "kind": "paper",
+      "caption": "原图7：polecat类别的作者样例第2格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F7",
+      "source_sha256": "e7acde5033bd926584e2025a542813d11b67f75ecd9a0ef52cb85513b34408bb",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/358/image_2.jpg",
+      "site_sha256": "e7acde5033bd926584e2025a542813d11b67f75ecd9a0ef52cb85513b34408bb"
+    },
+    {
+      "figure_id": "ma-fig7-3",
+      "kind": "paper",
+      "caption": "原图7：polecat类别的作者样例第3格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F7",
+      "source_sha256": "29796485ba31803b88d355e8d16f909c82dc0909e2b4756c6f44a604fd75ca7f",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/358/image_3.jpg",
+      "site_sha256": "29796485ba31803b88d355e8d16f909c82dc0909e2b4756c6f44a604fd75ca7f"
+    },
+    {
+      "figure_id": "ma-fig7-4",
+      "kind": "paper",
+      "caption": "原图7：polecat类别的作者样例第4格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F7",
+      "source_sha256": "8eb95fb3b05fbe5f73ff5930f661e835447db6c112bc205d6bbb1b0ae25265b3",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/358/image_4.jpg",
+      "site_sha256": "8eb95fb3b05fbe5f73ff5930f661e835447db6c112bc205d6bbb1b0ae25265b3"
+    },
+    {
+      "figure_id": "ma-fig7-5",
+      "kind": "paper",
+      "caption": "原图7：polecat类别的作者样例第5格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F7",
+      "source_sha256": "fe1c8530f0bce536074ff0ee996838b44ea7ab9fb8e3d3361d9ec71309e0cf83",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/358/image_5.jpg",
+      "site_sha256": "fe1c8530f0bce536074ff0ee996838b44ea7ab9fb8e3d3361d9ec71309e0cf83"
+    },
+    {
+      "figure_id": "ma-fig7-6",
+      "kind": "paper",
+      "caption": "原图7：polecat类别的作者样例第6格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F7",
+      "source_sha256": "178ee60b4601ae5b72afb36049a1c8f590e351338c5f0a7068b4a91881b5d1b6",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/358/image_6.jpg",
+      "site_sha256": "178ee60b4601ae5b72afb36049a1c8f590e351338c5f0a7068b4a91881b5d1b6"
+    },
+    {
+      "figure_id": "ma-fig7-7",
+      "kind": "paper",
+      "caption": "原图7：polecat类别的作者样例第7格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F7",
+      "source_sha256": "e87310635dc9e5e3147fe52b5c5d3c0e8ee705ac94592dcb25d6e8ec6d925f52",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/358/image_7.jpg",
+      "site_sha256": "e87310635dc9e5e3147fe52b5c5d3c0e8ee705ac94592dcb25d6e8ec6d925f52"
+    },
+    {
+      "figure_id": "ma-fig7-8",
+      "kind": "paper",
+      "caption": "原图7：polecat类别的作者样例第8格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F7",
+      "source_sha256": "4c86f53992ee239c0c633ae50439d4aa30dca8751531abefc4a8b9ded3ca8b36",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/358/image_8.jpg",
+      "site_sha256": "4c86f53992ee239c0c633ae50439d4aa30dca8751531abefc4a8b9ded3ca8b36"
+    },
+    {
+      "figure_id": "ma-fig7-9",
+      "kind": "paper",
+      "caption": "原图7：polecat类别的作者样例第9格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F7",
+      "source_sha256": "a65dec19e59969014bc43592720174de1ff4d119b2642ad86000e95980cab3c3",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/358/image_9.jpg",
+      "site_sha256": "a65dec19e59969014bc43592720174de1ff4d119b2642ad86000e95980cab3c3"
+    },
+    {
+      "figure_id": "ma-fig7-10",
+      "kind": "paper",
+      "caption": "原图7：polecat类别的作者样例第10格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F7",
+      "source_sha256": "d1451c3ac4c8e5d72eadd63b278e9540e599d27c90acd6bdb1e72942096bff35",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/358/image_10.jpg",
+      "site_sha256": "d1451c3ac4c8e5d72eadd63b278e9540e599d27c90acd6bdb1e72942096bff35"
+    },
+    {
+      "figure_id": "ma-fig7-11",
+      "kind": "paper",
+      "caption": "原图7：polecat类别的作者样例第11格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F7",
+      "source_sha256": "14a08bd39c6c715e61bfa96f5f99fd9a94236c04a85c9cfbf61a5647d29f9b12",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/358/image_11.jpg",
+      "site_sha256": "14a08bd39c6c715e61bfa96f5f99fd9a94236c04a85c9cfbf61a5647d29f9b12"
+    },
+    {
+      "figure_id": "ma-fig7-12",
+      "kind": "paper",
+      "caption": "原图7：polecat类别的作者样例第12格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F7",
+      "source_sha256": "80274257b387cd66c605e380043dc5ef37ca842b837bf555e542ebe7a7bb6e33",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/358/image_0.jpg",
+      "site_sha256": "80274257b387cd66c605e380043dc5ef37ca842b837bf555e542ebe7a7bb6e33"
+    },
+    {
+      "figure_id": "ma-fig8-1",
+      "kind": "paper",
+      "caption": "原图8：城堡类别的作者样例第1格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F8",
+      "source_sha256": "e966d35d75e612375e00ffccc33a24daec2262822e3076ff427c9d2d0a840cb8",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/483/image_1.jpg",
+      "site_sha256": "e966d35d75e612375e00ffccc33a24daec2262822e3076ff427c9d2d0a840cb8"
+    },
+    {
+      "figure_id": "ma-fig8-2",
+      "kind": "paper",
+      "caption": "原图8：城堡类别的作者样例第2格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F8",
+      "source_sha256": "6573b8ec1ef29ae413874c728d2abfe447bda476daf7f8408d24d81af4caa544",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/483/image_2.jpg",
+      "site_sha256": "6573b8ec1ef29ae413874c728d2abfe447bda476daf7f8408d24d81af4caa544"
+    },
+    {
+      "figure_id": "ma-fig8-3",
+      "kind": "paper",
+      "caption": "原图8：城堡类别的作者样例第3格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F8",
+      "source_sha256": "4a6b708b599cda7a370c27aca8293b60e086fd33fbf82fa7ac8cd6c9fc0d464c",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/483/image_3.jpg",
+      "site_sha256": "4a6b708b599cda7a370c27aca8293b60e086fd33fbf82fa7ac8cd6c9fc0d464c"
+    },
+    {
+      "figure_id": "ma-fig8-4",
+      "kind": "paper",
+      "caption": "原图8：城堡类别的作者样例第4格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F8",
+      "source_sha256": "ac6c6ffc3ac833f7dc44f008b38d547af4dafd42608e09b20534bff3156079a6",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/483/image_4.jpg",
+      "site_sha256": "ac6c6ffc3ac833f7dc44f008b38d547af4dafd42608e09b20534bff3156079a6"
+    },
+    {
+      "figure_id": "ma-fig8-5",
+      "kind": "paper",
+      "caption": "原图8：城堡类别的作者样例第5格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F8",
+      "source_sha256": "7fde742faa89ddbad464d872495c9fbfcf814726bc44b9a10e29d80895ddaf70",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/483/image_5.jpg",
+      "site_sha256": "7fde742faa89ddbad464d872495c9fbfcf814726bc44b9a10e29d80895ddaf70"
+    },
+    {
+      "figure_id": "ma-fig8-6",
+      "kind": "paper",
+      "caption": "原图8：城堡类别的作者样例第6格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F8",
+      "source_sha256": "5a306d4d2e2c936f8a15817ba26ccaee0adedf5e90662b1a36cb70d453854dd6",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/483/image_6.jpg",
+      "site_sha256": "5a306d4d2e2c936f8a15817ba26ccaee0adedf5e90662b1a36cb70d453854dd6"
+    },
+    {
+      "figure_id": "ma-fig8-7",
+      "kind": "paper",
+      "caption": "原图8：城堡类别的作者样例第7格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F8",
+      "source_sha256": "8f1ae913788d3cf614749759a0ec88c12b6dfaa957db4ac066d2e9f51c4059d9",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/483/image_7.jpg",
+      "site_sha256": "8f1ae913788d3cf614749759a0ec88c12b6dfaa957db4ac066d2e9f51c4059d9"
+    },
+    {
+      "figure_id": "ma-fig8-8",
+      "kind": "paper",
+      "caption": "原图8：城堡类别的作者样例第8格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F8",
+      "source_sha256": "f2bb70495dbb277cf8236d52ed179bd3e69efdd457e4be04ee16a30a8bd1d240",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/483/image_8.jpg",
+      "site_sha256": "f2bb70495dbb277cf8236d52ed179bd3e69efdd457e4be04ee16a30a8bd1d240"
+    },
+    {
+      "figure_id": "ma-fig8-9",
+      "kind": "paper",
+      "caption": "原图8：城堡类别的作者样例第9格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F8",
+      "source_sha256": "c7e9588a4d373185ce57340aea6b4568fd6da92c12e34fe252c0e5511c22d90d",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/483/image_9.jpg",
+      "site_sha256": "c7e9588a4d373185ce57340aea6b4568fd6da92c12e34fe252c0e5511c22d90d"
+    },
+    {
+      "figure_id": "ma-fig8-10",
+      "kind": "paper",
+      "caption": "原图8：城堡类别的作者样例第10格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F8",
+      "source_sha256": "10b62e2ab8f965b2316643dc741aa57d2bf1c734e695dac8c99c932b3722c6bc",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/483/image_10.jpg",
+      "site_sha256": "10b62e2ab8f965b2316643dc741aa57d2bf1c734e695dac8c99c932b3722c6bc"
+    },
+    {
+      "figure_id": "ma-fig8-11",
+      "kind": "paper",
+      "caption": "原图8：城堡类别的作者样例第11格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F8",
+      "source_sha256": "2cb267a41689176d65c813ea73331a230ad9b1a11588ace2e1f292d6bbf1ce2b",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/483/image_11.jpg",
+      "site_sha256": "2cb267a41689176d65c813ea73331a230ad9b1a11588ace2e1f292d6bbf1ce2b"
+    },
+    {
+      "figure_id": "ma-fig8-12",
+      "kind": "paper",
+      "caption": "原图8：城堡类别的作者样例第12格。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A6.F8",
+      "source_sha256": "ae2f4ad6231ea41f35b2b8ef721cd80cf9685a3e224342098b650984c0f8869e",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/images/483/image_0.jpg",
+      "site_sha256": "ae2f4ad6231ea41f35b2b8ef721cd80cf9685a3e224342098b650984c0f8869e"
+    },
+    {
+      "figure_id": "ma-fig9-1",
+      "kind": "paper",
+      "caption": "原表8：100K训练步，t=0.1的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "d17d63c937c1ff659ef6dc3cb9225aa8b66bf8c2ea7603a2490635a7dd3fb1f5",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/100k/q_map_t0.100.jpg",
+      "site_sha256": "d17d63c937c1ff659ef6dc3cb9225aa8b66bf8c2ea7603a2490635a7dd3fb1f5"
+    },
+    {
+      "figure_id": "ma-fig9-2",
+      "kind": "paper",
+      "caption": "原表8：100K训练步，t=0.3的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "60f61b542321fce0d84bde51fdeb648a83a659dc954febbcbf914c7ffe4859fe",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/100k/q_map_t0.300.jpg",
+      "site_sha256": "60f61b542321fce0d84bde51fdeb648a83a659dc954febbcbf914c7ffe4859fe"
+    },
+    {
+      "figure_id": "ma-fig9-3",
+      "kind": "paper",
+      "caption": "原表8：100K训练步，t=0.5的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "01b28dfed18a6194cbf12818de03d4ab31ecd85d178a8544f4de99f34788fd8b",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/100k/q_map_t0.500.jpg",
+      "site_sha256": "01b28dfed18a6194cbf12818de03d4ab31ecd85d178a8544f4de99f34788fd8b"
+    },
+    {
+      "figure_id": "ma-fig9-4",
+      "kind": "paper",
+      "caption": "原表8：100K训练步，t=0.7的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "bef0dab2987a2c955a4605681eedd1deb09429d7b588b5043010710887c1f403",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/100k/q_map_t0.700.jpg",
+      "site_sha256": "bef0dab2987a2c955a4605681eedd1deb09429d7b588b5043010710887c1f403"
+    },
+    {
+      "figure_id": "ma-fig9-5",
+      "kind": "paper",
+      "caption": "原表8：100K训练步，t=0.9的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "8a2b65bf7f3ee88a99a09563dd5e68f3c581b9dffed6c78cf5649783e9fa3fda",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/100k/q_map_t0.900.jpg",
+      "site_sha256": "8a2b65bf7f3ee88a99a09563dd5e68f3c581b9dffed6c78cf5649783e9fa3fda"
+    },
+    {
+      "figure_id": "ma-fig9-6",
+      "kind": "paper",
+      "caption": "原表8：500K训练步，t=0.1的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "740a680dffd8682df91250b4639d7f6df66d18ee3807b5442bc882b7aab6edf5",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/500k/q_map_t0.100.jpg",
+      "site_sha256": "740a680dffd8682df91250b4639d7f6df66d18ee3807b5442bc882b7aab6edf5"
+    },
+    {
+      "figure_id": "ma-fig9-7",
+      "kind": "paper",
+      "caption": "原表8：500K训练步，t=0.3的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "563e59e8f233f5b0ac1a973ad6f71b770cc6c6ce69012afa5a78e3a09b47c466",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/500k/q_map_t0.300.jpg",
+      "site_sha256": "563e59e8f233f5b0ac1a973ad6f71b770cc6c6ce69012afa5a78e3a09b47c466"
+    },
+    {
+      "figure_id": "ma-fig9-8",
+      "kind": "paper",
+      "caption": "原表8：500K训练步，t=0.5的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "c7ab55c6c56e9ea127289c97bae90df5ebf424208397cd7a23e312a690f151f2",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/500k/q_map_t0.500.jpg",
+      "site_sha256": "c7ab55c6c56e9ea127289c97bae90df5ebf424208397cd7a23e312a690f151f2"
+    },
+    {
+      "figure_id": "ma-fig9-9",
+      "kind": "paper",
+      "caption": "原表8：500K训练步，t=0.7的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "dd2916c7105a49dd4ac671e7730d6301d209ff58d5a5ad45f83c3150bfc3ae55",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/500k/q_map_t0.700.jpg",
+      "site_sha256": "dd2916c7105a49dd4ac671e7730d6301d209ff58d5a5ad45f83c3150bfc3ae55"
+    },
+    {
+      "figure_id": "ma-fig9-10",
+      "kind": "paper",
+      "caption": "原表8：500K训练步，t=0.9的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "765f167927c69427ac8fdd497206fa222ae6c709b9f590b9f2d1b9bcd308d86c",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/500k/q_map_t0.900.jpg",
+      "site_sha256": "765f167927c69427ac8fdd497206fa222ae6c709b9f590b9f2d1b9bcd308d86c"
+    },
+    {
+      "figure_id": "ma-fig9-11",
+      "kind": "paper",
+      "caption": "原表8：1M训练步，t=0.1的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "3f1d3f8e53678daf97499a4941e5d4f18aa7c5d8069e306a6d71520c590e2b17",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/1m/q_map_t0.100.jpg",
+      "site_sha256": "3f1d3f8e53678daf97499a4941e5d4f18aa7c5d8069e306a6d71520c590e2b17"
+    },
+    {
+      "figure_id": "ma-fig9-12",
+      "kind": "paper",
+      "caption": "原表8：1M训练步，t=0.3的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "32ee6d151e28e1124205dc766d6abe95110e71de7e31072765336bd40f34ad35",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/1m/q_map_t0.300.jpg",
+      "site_sha256": "32ee6d151e28e1124205dc766d6abe95110e71de7e31072765336bd40f34ad35"
+    },
+    {
+      "figure_id": "ma-fig9-13",
+      "kind": "paper",
+      "caption": "原表8：1M训练步，t=0.5的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "e79b316fc6316833bf842613e67b8ec747d8fa0640d3f27a4c7695b817d256ef",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/1m/q_map_t0.500.jpg",
+      "site_sha256": "e79b316fc6316833bf842613e67b8ec747d8fa0640d3f27a4c7695b817d256ef"
+    },
+    {
+      "figure_id": "ma-fig9-14",
+      "kind": "paper",
+      "caption": "原表8：1M训练步，t=0.7的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "1b70452d2d1c9cdb93d411ca6f83602783002f7ebce131d80eec162cbbe0c2f8",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/1m/q_map_t0.700.jpg",
+      "site_sha256": "1b70452d2d1c9cdb93d411ca6f83602783002f7ebce131d80eec162cbbe0c2f8"
+    },
+    {
+      "figure_id": "ma-fig9-15",
+      "kind": "paper",
+      "caption": "原表8：1M训练步，t=0.9的空间梯度热图。",
+      "source_url": "https://arxiv.org/html/2606.08788v1#A2.T8",
+      "source_sha256": "5c3844eb396cd8a4b7dae7021da54ecd9131a49e718a1efefdcc3c1fcb3eb19f",
+      "site_url": "https://arxiv.org/html/2606.08788v1/fig/appendix/heatmaps/1m/q_map_t0.900.jpg",
+      "site_sha256": "5c3844eb396cd8a4b7dae7021da54ecd9131a49e718a1efefdcc3c1fcb3eb19f"
+    },
+    {
+      "figure_id": "ma-eq-noise",
+      "kind": "equation",
+      "caption": "SiT线性插值，速度目标是噪声减干净latent。",
+      "source_url": "https://arxiv.org/pdf/2606.08788v1",
+      "source_sha256": "ed3a83fa9b938faafbe10afc343319b3cb212fbf17e75c57bcab2d5944f75fa0",
+      "site_sha256": "ed3a83fa9b938faafbe10afc343319b3cb212fbf17e75c57bcab2d5944f75fa0"
+    },
+    {
+      "figure_id": "ma-eq-pred",
+      "kind": "equation",
+      "caption": "式10：可见patch单独归一化，class速度项乘β。",
+      "source_url": "https://arxiv.org/pdf/2606.08788v1",
+      "source_sha256": "154d390c362b4c77c5536436efe97948fbf1afc9095a251bbbdf542a1ee43ded",
+      "site_sha256": "154d390c362b4c77c5536436efe97948fbf1afc9095a251bbbdf542a1ee43ded"
+    },
+    {
+      "figure_id": "ma-eq-align",
+      "kind": "equation",
+      "caption": "式11：选择相同可见位置的干净teacher特征与扩散特征对齐。",
+      "source_url": "https://arxiv.org/pdf/2606.08788v1",
+      "source_sha256": "747c4f6b320b85f0b7bb4957a163b628f28b5e25c2a1451d797df1cdc3149618",
+      "site_sha256": "747c4f6b320b85f0b7bb4957a163b628f28b5e25c2a1451d797df1cdc3149618"
+    },
+    {
+      "figure_id": "ma-eq-gap",
+      "kind": "equation",
+      "caption": "式12：同一扰动下alignment gap，测对子集变化的敏感程度。",
+      "source_url": "https://arxiv.org/pdf/2606.08788v1",
+      "source_sha256": "add86c5b243ae8d7668ebc0a2915e7550a84c2581580a1d56df51858d502b2e0",
+      "site_sha256": "add86c5b243ae8d7668ebc0a2915e7550a84c2581580a1d56df51858d502b2e0"
+    },
+    {
+      "figure_id": "ma-teaching",
+      "kind": "teaching",
+      "caption": "自绘4个patch与class算例：先全部混合，后删B；监督只保留class和可见A/C/D。",
+      "source_url": "https://arxiv.org/pdf/2606.08788v1",
+      "source_sha256": "cf6125bd4bdf1ece39ce1843801b31e9bfe52719c5c9befc0f9b6a573bac04f9",
+      "site_sha256": "cf6125bd4bdf1ece39ce1843801b31e9bfe52719c5c9befc0f9b6a573bac04f9"
+    }
+  ]
+}
