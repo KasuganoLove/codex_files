@@ -1,0 +1,643 @@
+{
+  "title": "On the Memorization of Consistency Distillation for Diffusion Models",
+  "authors": [
+    "Bingqing Jiang",
+    "Difan Zou"
+  ],
+  "version": "arxiv:2604.23552v1",
+  "license": "arXiv non-exclusive distribution license; necessary attributed excerpts in noncommercial paper explanation",
+  "source_url": "https://arxiv.org/pdf/2604.23552v1",
+  "pdf_sha256": "5478eb5fc0f2d8eff9e97ba64b8fe2699f065d4aadbc06c9d4be78096a6ccb75",
+  "assets": [
+    {
+      "figure_id": "memcd-fig1",
+      "kind": "paper",
+      "caption": "原图1：蒸馏训练过程中的记忆率与FID曲线。",
+      "page": 7,
+      "rect": [
+        70,
+        192,
+        542,
+        338
+      ],
+      "width": 1133,
+      "height": 352,
+      "sha256": "d51eadf504ae667fb67ef8836d5f35c372615a20a75eae980a804c3d469b18d8",
+      "bytes": 33576,
+      "site_repo_file": "papers/memcd-2604.23552v1/d51eadf504ae667fb67ef8836d5f35c372615a20a75eae980a804c3d469b18d8.webp",
+      "site_sha256": "d51eadf504ae667fb67ef8836d5f35c372615a20a75eae980a804c3d469b18d8",
+      "site_bytes": 33576,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=7"
+    },
+    {
+      "figure_id": "memcd-fig2",
+      "kind": "paper",
+      "caption": "原图2：教师曲率U与学生局部CD曲率Ucd的谱密度。",
+      "page": 10,
+      "rect": [
+        73,
+        54,
+        540,
+        225
+      ],
+      "width": 1121,
+      "height": 411,
+      "sha256": "5686facbd954c56085eb4590b70091152d8c38dbbc63fc097c3e09b92b6fdca3",
+      "bytes": 16338,
+      "site_repo_file": "papers/memcd-2604.23552v1/5686facbd954c56085eb4590b70091152d8c38dbbc63fc097c3e09b92b6fdca3.webp",
+      "site_sha256": "5686facbd954c56085eb4590b70091152d8c38dbbc63fc097c3e09b92b6fdca3",
+      "site_bytes": 16338,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=10"
+    },
+    {
+      "figure_id": "memcd-fig3",
+      "kind": "paper",
+      "caption": "原图3：教师特征方向的可见性、逆曲率和带符号响应。",
+      "page": 11,
+      "rect": [
+        67,
+        55,
+        542,
+        174
+      ],
+      "width": 1141,
+      "height": 286,
+      "sha256": "e3b2cd14a963e7771f04d79611221ac812ce78d8b0c528823bb3339e92fae979",
+      "bytes": 20444,
+      "site_repo_file": "papers/memcd-2604.23552v1/e3b2cd14a963e7771f04d79611221ac812ce78d8b0c528823bb3339e92fae979.webp",
+      "site_sha256": "e3b2cd14a963e7771f04d79611221ac812ce78d8b0c528823bb3339e92fae979",
+      "site_bytes": 20444,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=11"
+    },
+    {
+      "figure_id": "memcd-fig4",
+      "kind": "paper",
+      "caption": "原图4：渐进蒸馏与一致性蒸馏的生成样例。",
+      "page": 17,
+      "rect": [
+        70,
+        56,
+        542,
+        197
+      ],
+      "width": 1133,
+      "height": 339,
+      "sha256": "b87a3426adf306ebdd314d6efb2dbdfc6619bc4276db3343d3016f248f48527d",
+      "bytes": 364770,
+      "site_repo_file": "papers/memcd-2604.23552v1/b87a3426adf306ebdd314d6efb2dbdfc6619bc4276db3343d3016f248f48527d.webp",
+      "site_sha256": "b87a3426adf306ebdd314d6efb2dbdfc6619bc4276db3343d3016f248f48527d",
+      "site_bytes": 364770,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=17"
+    },
+    {
+      "figure_id": "memcd-fig5",
+      "kind": "paper",
+      "caption": "原图5：连续时间与离散一致性蒸馏的生成样例。",
+      "page": 19,
+      "rect": [
+        70,
+        56,
+        542,
+        197
+      ],
+      "width": 1133,
+      "height": 339,
+      "sha256": "654af80ec3e5d65e8cda7afc74739b381fcac1332d707f9e8e23909e6832d712",
+      "bytes": 447778,
+      "site_repo_file": "papers/memcd-2604.23552v1/654af80ec3e5d65e8cda7afc74739b381fcac1332d707f9e8e23909e6832d712.webp",
+      "site_sha256": "654af80ec3e5d65e8cda7afc74739b381fcac1332d707f9e8e23909e6832d712",
+      "site_bytes": 447778,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=19"
+    },
+    {
+      "figure_id": "memcd-fig6",
+      "kind": "paper",
+      "caption": "原图6：用ridge控制GEN方向向MEM方向泄漏的诊断。",
+      "page": 23,
+      "rect": [
+        194,
+        50,
+        417,
+        182
+      ],
+      "width": 536,
+      "height": 317,
+      "sha256": "784c5a65e6d7706838aec6d49ac4608a5885b8a05319f3fba5dac3414ad27bde",
+      "bytes": 8274,
+      "site_repo_file": "papers/memcd-2604.23552v1/784c5a65e6d7706838aec6d49ac4608a5885b8a05319f3fba5dac3414ad27bde.webp",
+      "site_sha256": "784c5a65e6d7706838aec6d49ac4608a5885b8a05319f3fba5dac3414ad27bde",
+      "site_bytes": 8274,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=23"
+    },
+    {
+      "figure_id": "memcd-fig7",
+      "kind": "paper",
+      "caption": "原图7：教师通道宽度与深度的消融。",
+      "page": 31,
+      "rect": [
+        70,
+        56,
+        542,
+        187
+      ],
+      "width": 1133,
+      "height": 315,
+      "sha256": "40b7eea4385ae7cab73c2e19d090641aa00491b2c78882a363f0f7a3427a4978",
+      "bytes": 63954,
+      "site_repo_file": "papers/memcd-2604.23552v1/40b7eea4385ae7cab73c2e19d090641aa00491b2c78882a363f0f7a3427a4978.webp",
+      "site_sha256": "40b7eea4385ae7cab73c2e19d090641aa00491b2c78882a363f0f7a3427a4978",
+      "site_bytes": 63954,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=31"
+    },
+    {
+      "figure_id": "memcd-fig8",
+      "kind": "paper",
+      "caption": "原图8：学生与教师结构、初始化不同的训练曲线。",
+      "page": 32,
+      "rect": [
+        70,
+        55,
+        542,
+        340
+      ],
+      "width": 1133,
+      "height": 684,
+      "sha256": "c8e1715928340d956d3520470f6a8e14091eb0532f45d4dd55917b947b503fb0",
+      "bytes": 145378,
+      "site_repo_file": "papers/memcd-2604.23552v1/c8e1715928340d956d3520470f6a8e14091eb0532f45d4dd55917b947b503fb0.webp",
+      "site_sha256": "c8e1715928340d956d3520470f6a8e14091eb0532f45d4dd55917b947b503fb0",
+      "site_bytes": 145378,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=32"
+    },
+    {
+      "figure_id": "memcd-fig9",
+      "kind": "paper",
+      "caption": "原图9：不同参数/样本比例下的方向响应。",
+      "page": 33,
+      "rect": [
+        76,
+        55,
+        542,
+        180
+      ],
+      "width": 1119,
+      "height": 300,
+      "sha256": "28ac8b12e0ee4331e2eacb3a168e1eff13467fe06406b32795dea809d78991f7",
+      "bytes": 17626,
+      "site_repo_file": "papers/memcd-2604.23552v1/28ac8b12e0ee4331e2eacb3a168e1eff13467fe06406b32795dea809d78991f7.webp",
+      "site_sha256": "28ac8b12e0ee4331e2eacb3a168e1eff13467fe06406b32795dea809d78991f7",
+      "site_bytes": 17626,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=33"
+    },
+    {
+      "figure_id": "memcd-fig10",
+      "kind": "paper",
+      "caption": "原图10：参数与样本比例改变时教师曲率谱。",
+      "page": 34,
+      "rect": [
+        73,
+        54,
+        542,
+        180
+      ],
+      "width": 1126,
+      "height": 303,
+      "sha256": "11e645226b4afbef1f1f46f4ce1ede7a33dbdd8eb6e77a41b8a39683c597b2f9",
+      "bytes": 11930,
+      "site_repo_file": "papers/memcd-2604.23552v1/11e645226b4afbef1f1f46f4ce1ede7a33dbdd8eb6e77a41b8a39683c597b2f9.webp",
+      "site_sha256": "11e645226b4afbef1f1f46f4ce1ede7a33dbdd8eb6e77a41b8a39683c597b2f9",
+      "site_bytes": 11930,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=34"
+    },
+    {
+      "figure_id": "memcd-tab1",
+      "kind": "paper",
+      "caption": "原表1：CIFAR-10的匹配质量检查点。",
+      "page": 6,
+      "rect": [
+        72,
+        104,
+        300,
+        232
+      ],
+      "width": 548,
+      "height": 308,
+      "sha256": "1b1602f8e3bb50fe1164f68ec8cc7cb6bdf466ab04668b6f6a5117fa99438a9c",
+      "bytes": 11498,
+      "site_repo_file": "papers/memcd-2604.23552v1/1b1602f8e3bb50fe1164f68ec8cc7cb6bdf466ab04668b6f6a5117fa99438a9c.webp",
+      "site_sha256": "1b1602f8e3bb50fe1164f68ec8cc7cb6bdf466ab04668b6f6a5117fa99438a9c",
+      "site_bytes": 11498,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=6"
+    },
+    {
+      "figure_id": "memcd-tab2",
+      "kind": "paper",
+      "caption": "原表2：ImageNet的生成质量与记忆率。",
+      "page": 6,
+      "rect": [
+        315,
+        104,
+        542,
+        212
+      ],
+      "width": 545,
+      "height": 260,
+      "sha256": "f14072231007382f8003e2376c6cacaa940b22f932e6ca01842ab10a2178449f",
+      "bytes": 9836,
+      "site_repo_file": "papers/memcd-2604.23552v1/f14072231007382f8003e2376c6cacaa940b22f932e6ca01842ab10a2178449f.webp",
+      "site_sha256": "f14072231007382f8003e2376c6cacaa940b22f932e6ca01842ab10a2178449f",
+      "site_bytes": 9836,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=6"
+    },
+    {
+      "figure_id": "memcd-tab3",
+      "kind": "paper",
+      "caption": "原表3：SD1.5的CLIP和SSCD指标。",
+      "page": 6,
+      "rect": [
+        146,
+        277,
+        466,
+        388
+      ],
+      "width": 769,
+      "height": 268,
+      "sha256": "16287879282ac3ba4a8228c8f4ac3e59507779501980ce1141c4bd58a4f3dbe9",
+      "bytes": 12394,
+      "site_repo_file": "papers/memcd-2604.23552v1/16287879282ac3ba4a8228c8f4ac3e59507779501980ce1141c4bd58a4f3dbe9.webp",
+      "site_sha256": "16287879282ac3ba4a8228c8f4ac3e59507779501980ce1141c4bd58a4f3dbe9",
+      "site_bytes": 12394,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=6"
+    },
+    {
+      "figure_id": "memcd-tab4",
+      "kind": "paper",
+      "caption": "原表4：重复类别与非重复类别的记忆率。",
+      "page": 7,
+      "rect": [
+        102,
+        104,
+        511,
+        188
+      ],
+      "width": 983,
+      "height": 203,
+      "sha256": "b62685b9f468004ba214537a5cda8e64b3710aaf94b41a4678156f7a9578f8f3",
+      "bytes": 14562,
+      "site_repo_file": "papers/memcd-2604.23552v1/b62685b9f468004ba214537a5cda8e64b3710aaf94b41a4678156f7a9578f8f3.webp",
+      "site_sha256": "b62685b9f468004ba214537a5cda8e64b3710aaf94b41a4678156f7a9578f8f3",
+      "site_bytes": 14562,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=7"
+    },
+    {
+      "figure_id": "memcd-tab5",
+      "kind": "paper",
+      "caption": "原表5：PD和DMD在额外EDM精炼前后。",
+      "page": 18,
+      "rect": [
+        120,
+        104,
+        491,
+        222
+      ],
+      "width": 891,
+      "height": 284,
+      "sha256": "2cfa90ba265d71da062920ec931227e3144cf57c648592c6f188d803c83320d4",
+      "bytes": 12066,
+      "site_repo_file": "papers/memcd-2604.23552v1/2cfa90ba265d71da062920ec931227e3144cf57c648592c6f188d803c83320d4.webp",
+      "site_sha256": "2cfa90ba265d71da062920ec931227e3144cf57c648592c6f188d803c83320d4",
+      "site_bytes": 12066,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=18"
+    },
+    {
+      "figure_id": "memcd-tab6",
+      "kind": "paper",
+      "caption": "原表6：随机采样教师和两步学生对照。",
+      "page": 30,
+      "rect": [
+        143,
+        104,
+        471,
+        247
+      ],
+      "width": 788,
+      "height": 344,
+      "sha256": "827ed32d1c46e9caf32f8c416008ba6a623fd155cd2f1d284b81c4ed835537cf",
+      "bytes": 15554,
+      "site_repo_file": "papers/memcd-2604.23552v1/827ed32d1c46e9caf32f8c416008ba6a623fd155cd2f1d284b81c4ed835537cf.webp",
+      "site_sha256": "827ed32d1c46e9caf32f8c416008ba6a623fd155cd2f1d284b81c4ed835537cf",
+      "site_bytes": 15554,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=30"
+    },
+    {
+      "figure_id": "memcd-tab7",
+      "kind": "paper",
+      "caption": "原表7：教师步长网格精细程度消融。",
+      "page": 34,
+      "rect": [
+        178,
+        330,
+        432,
+        408
+      ],
+      "width": 610,
+      "height": 188,
+      "sha256": "be97139a7f9fbec9349dd42212bd1eaaabc59521e7d6897a8d0eb8ffa4862d1a",
+      "bytes": 9730,
+      "site_repo_file": "papers/memcd-2604.23552v1/be97139a7f9fbec9349dd42212bd1eaaabc59521e7d6897a8d0eb8ffa4862d1a.webp",
+      "site_sha256": "be97139a7f9fbec9349dd42212bd1eaaabc59521e7d6897a8d0eb8ffa4862d1a",
+      "site_bytes": 9730,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=34"
+    },
+    {
+      "figure_id": "memcd-eq-1",
+      "kind": "equation",
+      "caption": "原式3.5：OU概率流ODE。",
+      "page": 4,
+      "rect": [
+        248,
+        220,
+        542,
+        253
+      ],
+      "width": 942,
+      "height": 106,
+      "sha256": "9eb7fba0247a736376889eb247109ea40c40fd3115195a0f03e3bfdf7563a8df",
+      "bytes": 2832,
+      "site_repo_file": "papers/memcd-2604.23552v1/9eb7fba0247a736376889eb247109ea40c40fd3115195a0f03e3bfdf7563a8df.webp",
+      "site_sha256": "9eb7fba0247a736376889eb247109ea40c40fd3115195a0f03e3bfdf7563a8df",
+      "site_bytes": 2832,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=4"
+    },
+    {
+      "figure_id": "memcd-eq-2",
+      "kind": "equation",
+      "caption": "原式3.6：教师诱导一步。",
+      "page": 4,
+      "rect": [
+        174,
+        304,
+        542,
+        335
+      ],
+      "width": 1179,
+      "height": 100,
+      "sha256": "2fcd0b114aa02069b379848be14fb0c4ca2e1c3281b79204509e7d022b09e50f",
+      "bytes": 5046,
+      "site_repo_file": "papers/memcd-2604.23552v1/2fcd0b114aa02069b379848be14fb0c4ca2e1c3281b79204509e7d022b09e50f.webp",
+      "site_sha256": "2fcd0b114aa02069b379848be14fb0c4ca2e1c3281b79204509e7d022b09e50f",
+      "site_bytes": 5046,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=4"
+    },
+    {
+      "figure_id": "memcd-eq-3",
+      "kind": "equation",
+      "caption": "原式3.7：一致性目标。",
+      "page": 4,
+      "rect": [
+        173,
+        402,
+        542,
+        435
+      ],
+      "width": 1182,
+      "height": 106,
+      "sha256": "0a81a139fce0d90b7faca5ff639580f7ce94c2219833a142338edf2fa2558d34",
+      "bytes": 6078,
+      "site_repo_file": "papers/memcd-2604.23552v1/0a81a139fce0d90b7faca5ff639580f7ce94c2219833a142338edf2fa2558d34.webp",
+      "site_sha256": "0a81a139fce0d90b7faca5ff639580f7ce94c2219833a142338edf2fa2558d34",
+      "site_bytes": 6078,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=4"
+    },
+    {
+      "figure_id": "memcd-eq-4",
+      "kind": "equation",
+      "caption": "原式5.2：二次形式。",
+      "page": 8,
+      "rect": [
+        149,
+        436,
+        542,
+        474
+      ],
+      "width": 1259,
+      "height": 122,
+      "sha256": "7fbe15ea7b15b714af5432c0b663cb69ba651dabf660e894b8c7c8d1a28c426d",
+      "bytes": 8154,
+      "site_repo_file": "papers/memcd-2604.23552v1/7fbe15ea7b15b714af5432c0b663cb69ba651dabf660e894b8c7c8d1a28c426d.webp",
+      "site_sha256": "7fbe15ea7b15b714af5432c0b663cb69ba651dabf660e894b8c7c8d1a28c426d",
+      "site_bytes": 8154,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=8"
+    },
+    {
+      "figure_id": "memcd-eq-5",
+      "kind": "equation",
+      "caption": "原式5.3：特征增量的二阶矩。",
+      "page": 8,
+      "rect": [
+        218,
+        496,
+        542,
+        536
+      ],
+      "width": 1038,
+      "height": 129,
+      "sha256": "7598de594cfa94ae03a131ebbdefae23c7d87a843a431070815239301799324f",
+      "bytes": 4456,
+      "site_repo_file": "papers/memcd-2604.23552v1/7598de594cfa94ae03a131ebbdefae23c7d87a843a431070815239301799324f.webp",
+      "site_sha256": "7598de594cfa94ae03a131ebbdefae23c7d87a843a431070815239301799324f",
+      "site_bytes": 4456,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=8"
+    },
+    {
+      "figure_id": "memcd-eq-6",
+      "kind": "equation",
+      "caption": "原式5.5：教师收敛读出层。",
+      "page": 9,
+      "rect": [
+        246,
+        380,
+        542,
+        421
+      ],
+      "width": 948,
+      "height": 132,
+      "sha256": "1d14bf7a9d29df84dd5d1b491b25cbf413bd0a6c8e60f9ca09e57c9e746fc0fd",
+      "bytes": 2930,
+      "site_repo_file": "papers/memcd-2604.23552v1/1d14bf7a9d29df84dd5d1b491b25cbf413bd0a6c8e60f9ca09e57c9e746fc0fd.webp",
+      "site_sha256": "1d14bf7a9d29df84dd5d1b491b25cbf413bd0a6c8e60f9ca09e57c9e746fc0fd",
+      "site_bytes": 2930,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=9"
+    },
+    {
+      "figure_id": "memcd-eq-7",
+      "kind": "equation",
+      "caption": "原式5.8：非各向同性结构和各向同性偏移。",
+      "page": 10,
+      "rect": [
+        178,
+        390,
+        542,
+        416
+      ],
+      "width": 1166,
+      "height": 84,
+      "sha256": "316c1e2321deb1faec1270c33ebf7fcf2aa1db441e4205220e009e36726650dd",
+      "bytes": 5490,
+      "site_repo_file": "papers/memcd-2604.23552v1/316c1e2321deb1faec1270c33ebf7fcf2aa1db441e4205220e009e36726650dd.webp",
+      "site_sha256": "316c1e2321deb1faec1270c33ebf7fcf2aa1db441e4205220e009e36726650dd",
+      "site_bytes": 5490,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=10"
+    },
+    {
+      "figure_id": "memcd-eq-8",
+      "kind": "equation",
+      "caption": "原式5.9：方向可见性和逆曲率项。",
+      "page": 11,
+      "rect": [
+        149,
+        440,
+        542,
+        462
+      ],
+      "width": 1259,
+      "height": 71,
+      "sha256": "1b13e19465c883470bc9b567e7401a7842169a4610c96a7883f244b043d3daaf",
+      "bytes": 4136,
+      "site_repo_file": "papers/memcd-2604.23552v1/1b13e19465c883470bc9b567e7401a7842169a4610c96a7883f244b043d3daaf.webp",
+      "site_sha256": "1b13e19465c883470bc9b567e7401a7842169a4610c96a7883f244b043d3daaf",
+      "site_bytes": 4136,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=11"
+    },
+    {
+      "figure_id": "memcd-eq-9",
+      "kind": "equation",
+      "caption": "原式5.10：有符号响应。",
+      "page": 11,
+      "rect": [
+        231,
+        499,
+        542,
+        525
+      ],
+      "width": 996,
+      "height": 84,
+      "sha256": "770bc8bdb16d71df3eb6d9c38c060b890f9a36e96ad54e39bf6413a6879c5743",
+      "bytes": 3198,
+      "site_repo_file": "papers/memcd-2604.23552v1/770bc8bdb16d71df3eb6d9c38c060b890f9a36e96ad54e39bf6413a6879c5743.webp",
+      "site_sha256": "770bc8bdb16d71df3eb6d9c38c060b890f9a36e96ad54e39bf6413a6879c5743",
+      "site_bytes": 3198,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=11"
+    },
+    {
+      "figure_id": "memcd-eq-10",
+      "kind": "equation",
+      "caption": "原式B.11：数值诊断使用ridge。",
+      "page": 22,
+      "rect": [
+        147,
+        126,
+        542,
+        144
+      ],
+      "width": 1265,
+      "height": 58,
+      "sha256": "fae314cb35d386f4ef6439101c7f9fda6a4f615878f0af251ca474d7d0a53a1b",
+      "bytes": 2664,
+      "site_repo_file": "papers/memcd-2604.23552v1/fae314cb35d386f4ef6439101c7f9fda6a4f615878f0af251ca474d7d0a53a1b.webp",
+      "site_sha256": "fae314cb35d386f4ef6439101c7f9fda6a4f615878f0af251ca474d7d0a53a1b",
+      "site_bytes": 2664,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=22"
+    },
+    {
+      "figure_id": "memcd-eq-11",
+      "kind": "equation",
+      "caption": "原式C.11：特征二阶矩分解。",
+      "page": 27,
+      "rect": [
+        137,
+        609,
+        542,
+        650
+      ],
+      "width": 1297,
+      "height": 132,
+      "sha256": "2dc54e01df302743c48fa7f9506974128e5a8e818a20705b60c4db8e66cb1874",
+      "bytes": 7842,
+      "site_repo_file": "papers/memcd-2604.23552v1/2dc54e01df302743c48fa7f9506974128e5a8e818a20705b60c4db8e66cb1874.webp",
+      "site_sha256": "2dc54e01df302743c48fa7f9506974128e5a8e818a20705b60c4db8e66cb1874",
+      "site_bytes": 7842,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=27"
+    },
+    {
+      "figure_id": "memcd-eq-12",
+      "kind": "equation",
+      "caption": "原式C.19及上文：此处改为不同的状态增量。",
+      "page": 29,
+      "rect": [
+        70,
+        55,
+        542,
+        127
+      ],
+      "width": 1511,
+      "height": 231,
+      "sha256": "518c8331467f2571bccf2ec195b99101c529ea6e577424f2bb57bfc97270013b",
+      "bytes": 15610,
+      "site_repo_file": "papers/memcd-2604.23552v1/518c8331467f2571bccf2ec195b99101c529ea6e577424f2bb57bfc97270013b.webp",
+      "site_sha256": "518c8331467f2571bccf2ec195b99101c529ea6e577424f2bb57bfc97270013b",
+      "site_bytes": 15610,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=29"
+    },
+    {
+      "figure_id": "memcd-eq-13",
+      "kind": "equation",
+      "caption": "原式C.25：论文的各向同性偏移表达式。",
+      "page": 29,
+      "rect": [
+        188,
+        532,
+        542,
+        595
+      ],
+      "width": 1134,
+      "height": 202,
+      "sha256": "0f494296cad6e90814f0ca366fc557ff181b54cb06df8c8abc7cf4c2efb5516d",
+      "bytes": 8796,
+      "site_repo_file": "papers/memcd-2604.23552v1/0f494296cad6e90814f0ca366fc557ff181b54cb06df8c8abc7cf4c2efb5516d.webp",
+      "site_sha256": "0f494296cad6e90814f0ca366fc557ff181b54cb06df8c8abc7cf4c2efb5516d",
+      "site_bytes": 8796,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=29"
+    },
+    {
+      "figure_id": "memcd-teach-path",
+      "kind": "teaching",
+      "caption": "自绘教学：教师给出相邻轨迹状态，学生将两个状态预测为同一个端点，而不是记住每一步输出。",
+      "page": null,
+      "rect": null,
+      "width": 1305,
+      "height": 551,
+      "sha256": "6204a8c86ae34bb2bb5e5ea516d26fd501cc659712b9aa19ebee09b36886ae74",
+      "bytes": 18512,
+      "site_repo_file": "papers/memcd-2604.23552v1/6204a8c86ae34bb2bb5e5ea516d26fd501cc659712b9aa19ebee09b36886ae74.webp",
+      "site_sha256": "6204a8c86ae34bb2bb5e5ea516d26fd501cc659712b9aa19ebee09b36886ae74",
+      "site_bytes": 18512,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=8"
+    },
+    {
+      "figure_id": "memcd-teach-curvature",
+      "kind": "teaching",
+      "caption": "自绘计算：令2η/p=.2，两个曲率.5和2的系数每步乘.9和.6；这是固定二次损失示例，不等价于真实学生的所有语义方向。",
+      "page": null,
+      "rect": null,
+      "width": 1087,
+      "height": 536,
+      "sha256": "a5e695d0c29b114e3f7cce21c209a835870ecda8889132d1ed536f2efa41fe87",
+      "bytes": 19880,
+      "site_repo_file": "papers/memcd-2604.23552v1/a5e695d0c29b114e3f7cce21c209a835870ecda8889132d1ed536f2efa41fe87.webp",
+      "site_sha256": "a5e695d0c29b114e3f7cce21c209a835870ecda8889132d1ed536f2efa41fe87",
+      "site_bytes": 19880,
+      "source_url": "https://arxiv.org/pdf/2604.23552v1#page=8"
+    }
+  ]
+}
