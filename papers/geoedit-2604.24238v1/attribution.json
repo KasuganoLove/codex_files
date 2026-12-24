@@ -1,0 +1,507 @@
+{
+  "title": "GeoEdit: Local Frames for Fast, Training-Free On-Manifold Editing in Diffusion Models",
+  "authors": [
+    "Yiming Zhang",
+    "Sitong Liu",
+    "Ke Li",
+    "Zhihong Wu",
+    "Alex Cloninger",
+    "Melvin Leok"
+  ],
+  "version": "arxiv:2604.24238v1",
+  "license": "arXiv non-exclusive distribution license; necessary attributed excerpts in noncommercial paper explanation",
+  "source_url": "https://arxiv.org/pdf/2604.24238v1",
+  "pdf_sha256": "9e6f74699bcfbbe9e67dac4a0d4b3dd5ee9ae41c782fff9fb48173d2cd8506ad",
+  "assets": [
+    {
+      "figure_id": "geoedit-fig1",
+      "kind": "paper",
+      "caption": "原图1：从扰动采样得到局部切向框架，移动和回撤交替。",
+      "page": 2,
+      "rect": [
+        312,
+        464,
+        483,
+        607
+      ],
+      "width": 412,
+      "height": 344,
+      "sha256": "b2f7ad1dc8434dba931526dd15d53bd8758ba4ccdbbcbdb7dd9b03b32dd9f57a",
+      "bytes": 24968,
+      "site_repo_file": "papers/geoedit-2604.24238v1/b2f7ad1dc8434dba931526dd15d53bd8758ba4ccdbbcbdb7dd9b03b32dd9f57a.webp",
+      "site_sha256": "b2f7ad1dc8434dba931526dd15d53bd8758ba4ccdbbcbdb7dd9b03b32dd9f57a",
+      "site_bytes": 24968,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=2"
+    },
+    {
+      "figure_id": "geoedit-fig2",
+      "kind": "paper",
+      "caption": "原图2：二维抛物线的切线估计比较。",
+      "page": 9,
+      "rect": [
+        132,
+        123,
+        305,
+        249
+      ],
+      "width": 416,
+      "height": 303,
+      "sha256": "fd4116bdd41c74cc0f6aae2ae9764f9f795d3456348c74de4560e4df3313beff",
+      "bytes": 16314,
+      "site_repo_file": "papers/geoedit-2604.24238v1/fd4116bdd41c74cc0f6aae2ae9764f9f795d3456348c74de4560e4df3313beff.webp",
+      "site_sha256": "fd4116bdd41c74cc0f6aae2ae9764f9f795d3456348c74de4560e4df3313beff",
+      "site_bytes": 16314,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=9"
+    },
+    {
+      "figure_id": "geoedit-fig3",
+      "kind": "paper",
+      "caption": "原图3：CIFAR-10秩比例随时间。",
+      "page": 9,
+      "rect": [
+        310,
+        123,
+        482,
+        249
+      ],
+      "width": 413,
+      "height": 303,
+      "sha256": "1d64c202096d86d6a63e7aedbc0de2d63eb6fe46e12b8481623990cabca75b91",
+      "bytes": 6992,
+      "site_repo_file": "papers/geoedit-2604.24238v1/1d64c202096d86d6a63e7aedbc0de2d63eb6fe46e12b8481623990cabca75b91.webp",
+      "site_sha256": "1d64c202096d86d6a63e7aedbc0de2d63eb6fe46e12b8481623990cabca75b91",
+      "site_bytes": 6992,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=9"
+    },
+    {
+      "figure_id": "geoedit-fig5",
+      "kind": "paper",
+      "caption": "原图5：CelebA-HQ三种方向的编辑序列。",
+      "page": 10,
+      "rect": [
+        133,
+        116,
+        305,
+        259
+      ],
+      "width": 413,
+      "height": 344,
+      "sha256": "41b82d8f5f00f754c77585c717f2d40eb968c91a58c362be13fe17f7fff1cb67",
+      "bytes": 126400,
+      "site_repo_file": "papers/geoedit-2604.24238v1/41b82d8f5f00f754c77585c717f2d40eb968c91a58c362be13fe17f7fff1cb67.webp",
+      "site_sha256": "41b82d8f5f00f754c77585c717f2d40eb968c91a58c362be13fe17f7fff1cb67",
+      "site_bytes": 126400,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=10"
+    },
+    {
+      "figure_id": "geoedit-fig6",
+      "kind": "paper",
+      "caption": "原图6：LSUN-church三种方向编辑序列。",
+      "page": 10,
+      "rect": [
+        309,
+        116,
+        482,
+        259
+      ],
+      "width": 416,
+      "height": 344,
+      "sha256": "3fce707fa68c43f960deaad3e24a3854f48aa430e06a8b8c6532ff1eb61d4af4",
+      "bytes": 131070,
+      "site_repo_file": "papers/geoedit-2604.24238v1/3fce707fa68c43f960deaad3e24a3854f48aa430e06a8b8c6532ff1eb61d4af4.webp",
+      "site_sha256": "3fce707fa68c43f960deaad3e24a3854f48aa430e06a8b8c6532ff1eb61d4af4",
+      "site_bytes": 131070,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=10"
+    },
+    {
+      "figure_id": "geoedit-fig7",
+      "kind": "paper",
+      "caption": "原图7：CLIP指导的目标属性变化。",
+      "page": 11,
+      "rect": [
+        133,
+        116,
+        306,
+        257
+      ],
+      "width": 416,
+      "height": 339,
+      "sha256": "4d44360d93a125076975ac9e731b603cd11f1b5934eb0a34128dd037213398f8",
+      "bytes": 132206,
+      "site_repo_file": "papers/geoedit-2604.24238v1/4d44360d93a125076975ac9e731b603cd11f1b5934eb0a34128dd037213398f8.webp",
+      "site_sha256": "4d44360d93a125076975ac9e731b603cd11f1b5934eb0a34128dd037213398f8",
+      "site_bytes": 132206,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=11"
+    },
+    {
+      "figure_id": "geoedit-fig8",
+      "kind": "paper",
+      "caption": "原图8：Stable Diffusion三方向无监督遍历。",
+      "page": 11,
+      "rect": [
+        309,
+        116,
+        482,
+        260
+      ],
+      "width": 416,
+      "height": 346,
+      "sha256": "fbe11d710f34a14aed283cd079e910ebb8f980190db4e9b6a826567b73c27d88",
+      "bytes": 159474,
+      "site_repo_file": "papers/geoedit-2604.24238v1/fbe11d710f34a14aed283cd079e910ebb8f980190db4e9b6a826567b73c27d88.webp",
+      "site_sha256": "fbe11d710f34a14aed283cd079e910ebb8f980190db4e9b6a826567b73c27d88",
+      "site_bytes": 159474,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=11"
+    },
+    {
+      "figure_id": "geoedit-fig9",
+      "kind": "paper",
+      "caption": "原图9：四步SDXL-Lightning的猫及龙。",
+      "page": 12,
+      "rect": [
+        133,
+        116,
+        303,
+        241
+      ],
+      "width": 409,
+      "height": 301,
+      "sha256": "2ca42b383b60111aee9c8cf8fcfb3a2d9ca001ee3ce66b219396dd888c4d048a",
+      "bytes": 125136,
+      "site_repo_file": "papers/geoedit-2604.24238v1/2ca42b383b60111aee9c8cf8fcfb3a2d9ca001ee3ce66b219396dd888c4d048a.webp",
+      "site_sha256": "2ca42b383b60111aee9c8cf8fcfb3a2d9ca001ee3ce66b219396dd888c4d048a",
+      "site_bytes": 125136,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=12"
+    },
+    {
+      "figure_id": "geoedit-fig10",
+      "kind": "paper",
+      "caption": "原图10：与提示词编辑组合。",
+      "page": 12,
+      "rect": [
+        310,
+        116,
+        480,
+        219
+      ],
+      "width": 408,
+      "height": 248,
+      "sha256": "16eb9f11d8a35162dacb440b1d7a5b879af83060bb875d7e83e333c67bf72b2e",
+      "bytes": 132892,
+      "site_repo_file": "papers/geoedit-2604.24238v1/16eb9f11d8a35162dacb440b1d7a5b879af83060bb875d7e83e333c67bf72b2e.webp",
+      "site_sha256": "16eb9f11d8a35162dacb440b1d7a5b879af83060bb875d7e83e333c67bf72b2e",
+      "site_bytes": 132892,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=12"
+    },
+    {
+      "figure_id": "geoedit-fig12",
+      "kind": "paper",
+      "caption": "原图12：同等回撤策略下有无切向投影。",
+      "page": 13,
+      "rect": [
+        133,
+        116,
+        306,
+        214
+      ],
+      "width": 416,
+      "height": 236,
+      "sha256": "fcf6c1182f903405a9332a93fc121de366d429464774902f511019410b9eb568",
+      "bytes": 87688,
+      "site_repo_file": "papers/geoedit-2604.24238v1/fcf6c1182f903405a9332a93fc121de366d429464774902f511019410b9eb568.webp",
+      "site_sha256": "fcf6c1182f903405a9332a93fc121de366d429464774902f511019410b9eb568",
+      "site_bytes": 87688,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=13"
+    },
+    {
+      "figure_id": "geoedit-fig13",
+      "kind": "paper",
+      "caption": "原图13：编辑步长与子空间维度消融。",
+      "page": 13,
+      "rect": [
+        309,
+        116,
+        482,
+        221
+      ],
+      "width": 416,
+      "height": 253,
+      "sha256": "9ec7e082daef6d1ce7299d333a06ca15225f33ba9c588e77e0604ab974ccaf46",
+      "bytes": 108876,
+      "site_repo_file": "papers/geoedit-2604.24238v1/9ec7e082daef6d1ce7299d333a06ca15225f33ba9c588e77e0604ab974ccaf46.webp",
+      "site_sha256": "9ec7e082daef6d1ce7299d333a06ca15225f33ba9c588e77e0604ab974ccaf46",
+      "site_bytes": 108876,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=13"
+    },
+    {
+      "figure_id": "geoedit-fig14",
+      "kind": "paper",
+      "caption": "原图14：CLIP目标随编辑迭代逐步提升。",
+      "page": 14,
+      "rect": [
+        133,
+        221,
+        306,
+        330
+      ],
+      "width": 416,
+      "height": 262,
+      "sha256": "8c326fbe5f2af938d7fa5b84bbfe914e81cabb1815726d00ef5d5b9f93892f08",
+      "bytes": 40882,
+      "site_repo_file": "papers/geoedit-2604.24238v1/8c326fbe5f2af938d7fa5b84bbfe914e81cabb1815726d00ef5d5b9f93892f08.webp",
+      "site_sha256": "8c326fbe5f2af938d7fa5b84bbfe914e81cabb1815726d00ef5d5b9f93892f08",
+      "site_bytes": 40882,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=14"
+    },
+    {
+      "figure_id": "geoedit-fig15",
+      "kind": "paper",
+      "caption": "原算法1：原算法1：初始化、SVD框架、投影、移动并回撤。",
+      "page": 8,
+      "rect": [
+        312,
+        144,
+        483,
+        435
+      ],
+      "width": 412,
+      "height": 699,
+      "sha256": "f9e7767e1432c6a3fa974d2c3a3fb57c8327a718f7b4c3ab2b5ec92fcd95a3f6",
+      "bytes": 25878,
+      "site_repo_file": "papers/geoedit-2604.24238v1/f9e7767e1432c6a3fa974d2c3a3fb57c8327a718f7b4c3ab2b5ec92fcd95a3f6.webp",
+      "site_sha256": "f9e7767e1432c6a3fa974d2c3a3fb57c8327a718f7b4c3ab2b5ec92fcd95a3f6",
+      "site_bytes": 25878,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=8"
+    },
+    {
+      "figure_id": "geoedit-tab1",
+      "kind": "paper",
+      "caption": "原表1：CelebA-HQ内容保留及分布质量。",
+      "page": 14,
+      "rect": [
+        132,
+        121,
+        482,
+        174
+      ],
+      "width": 841,
+      "height": 128,
+      "sha256": "015e3d2bf336b1f35d833473f100e4c56bf10bb3d34b41d2f66c14c5fb590d25",
+      "bytes": 8892,
+      "site_repo_file": "papers/geoedit-2604.24238v1/015e3d2bf336b1f35d833473f100e4c56bf10bb3d34b41d2f66c14c5fb590d25.webp",
+      "site_sha256": "015e3d2bf336b1f35d833473f100e4c56bf10bb3d34b41d2f66c14c5fb590d25",
+      "site_bytes": 8892,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=14"
+    },
+    {
+      "figure_id": "geoedit-tab2",
+      "kind": "paper",
+      "caption": "原表2：初始化与单次编辑墙钟耗时。",
+      "page": 14,
+      "rect": [
+        308,
+        208,
+        483,
+        278
+      ],
+      "width": 421,
+      "height": 169,
+      "sha256": "968e2babbbef2516b587531d99ff3d34b06999abe89e21fea42790e7903f2c7a",
+      "bytes": 9256,
+      "site_repo_file": "papers/geoedit-2604.24238v1/968e2babbbef2516b587531d99ff3d34b06999abe89e21fea42790e7903f2c7a.webp",
+      "site_sha256": "968e2babbbef2516b587531d99ff3d34b06999abe89e21fea42790e7903f2c7a",
+      "site_bytes": 9256,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=14"
+    },
+    {
+      "figure_id": "geoedit-eq-1",
+      "kind": "equation",
+      "caption": "原式1：原式3：概率流ODE。",
+      "page": 4,
+      "rect": [
+        190,
+        396,
+        483,
+        423
+      ],
+      "width": 938,
+      "height": 87,
+      "sha256": "bca65e21dbcff73cf04cb2b0ad762749cf6e68738d3855136934969aa0845f5d",
+      "bytes": 3644,
+      "site_repo_file": "papers/geoedit-2604.24238v1/bca65e21dbcff73cf04cb2b0ad762749cf6e68738d3855136934969aa0845f5d.webp",
+      "site_sha256": "bca65e21dbcff73cf04cb2b0ad762749cf6e68738d3855136934969aa0845f5d",
+      "site_bytes": 3644,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=4"
+    },
+    {
+      "figure_id": "geoedit-eq-2",
+      "kind": "equation",
+      "caption": "原式2：原式5：反向概率流和最近点投影。",
+      "page": 6,
+      "rect": [
+        230,
+        145,
+        483,
+        180
+      ],
+      "width": 810,
+      "height": 112,
+      "sha256": "1e7be101aadf5cfcbd5c8988d5bdaae4aa4e0d8ac8b9b73f2a682e8ccfe3669f",
+      "bytes": 4704,
+      "site_repo_file": "papers/geoedit-2604.24238v1/1e7be101aadf5cfcbd5c8988d5bdaae4aa4e0d8ac8b9b73f2a682e8ccfe3669f.webp",
+      "site_sha256": "1e7be101aadf5cfcbd5c8988d5bdaae4aa4e0d8ac8b9b73f2a682e8ccfe3669f",
+      "site_bytes": 4704,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=6"
+    },
+    {
+      "figure_id": "geoedit-eq-3",
+      "kind": "equation",
+      "caption": "原式3：中心化割线协方差。",
+      "page": 6,
+      "rect": [
+        190,
+        584,
+        431,
+        619
+      ],
+      "width": 772,
+      "height": 113,
+      "sha256": "117b96a9b977624dd8020fcd573b43c25cfb37b033d8d20600b4bc1a6a369960",
+      "bytes": 3878,
+      "site_repo_file": "papers/geoedit-2604.24238v1/117b96a9b977624dd8020fcd573b43c25cfb37b033d8d20600b4bc1a6a369960.webp",
+      "site_sha256": "117b96a9b977624dd8020fcd573b43c25cfb37b033d8d20600b4bc1a6a369960",
+      "site_bytes": 3878,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=6"
+    },
+    {
+      "figure_id": "geoedit-eq-4",
+      "kind": "equation",
+      "caption": "原式4：单边扰动的二阶Taylor展开。",
+      "page": 7,
+      "rect": [
+        184,
+        235,
+        440,
+        255
+      ],
+      "width": 820,
+      "height": 64,
+      "sha256": "4262ce957f4b89c486247dff5d8d40631d02b9f0a626bafa4645cae37e52cb51",
+      "bytes": 3290,
+      "site_repo_file": "papers/geoedit-2604.24238v1/4262ce957f4b89c486247dff5d8d40631d02b9f0a626bafa4645cae37e52cb51.webp",
+      "site_sha256": "4262ce957f4b89c486247dff5d8d40631d02b9f0a626bafa4645cae37e52cb51",
+      "site_bytes": 3290,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=7"
+    },
+    {
+      "figure_id": "geoedit-eq-5",
+      "kind": "equation",
+      "caption": "原式5：定理3：有限割线偏差上界。",
+      "page": 20,
+      "rect": [
+        172,
+        337,
+        452,
+        370
+      ],
+      "width": 897,
+      "height": 106,
+      "sha256": "2c772a53579b29b4954859df97e8dfb9cb0c960afaf31422ef8582990cab62e5",
+      "bytes": 4572,
+      "site_repo_file": "papers/geoedit-2604.24238v1/2c772a53579b29b4954859df97e8dfb9cb0c960afaf31422ef8582990cab62e5.webp",
+      "site_sha256": "2c772a53579b29b4954859df97e8dfb9cb0c960afaf31422ef8582990cab62e5",
+      "site_bytes": 4572,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=20"
+    },
+    {
+      "figure_id": "geoedit-eq-6",
+      "kind": "equation",
+      "caption": "原式6：99%方差对应最小秩。",
+      "page": 10,
+      "rect": [
+        192,
+        447,
+        434,
+        485
+      ],
+      "width": 775,
+      "height": 122,
+      "sha256": "73752435a28019055130ec88eb22fc74225c7ac02d389edd01e17966c6e63463",
+      "bytes": 4790,
+      "site_repo_file": "papers/geoedit-2604.24238v1/73752435a28019055130ec88eb22fc74225c7ac02d389edd01e17966c6e63463.webp",
+      "site_sha256": "73752435a28019055130ec88eb22fc74225c7ac02d389edd01e17966c6e63463",
+      "site_bytes": 4790,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=10"
+    },
+    {
+      "figure_id": "geoedit-eq-7",
+      "kind": "equation",
+      "caption": "原式7：CLIP归一化梯度后切向投影。",
+      "page": 11,
+      "rect": [
+        192,
+        502,
+        431,
+        532
+      ],
+      "width": 766,
+      "height": 97,
+      "sha256": "9dc052b8d04aedb47d64fa74193bff2e6c04424a34bc5708d014f34e5db77ef8",
+      "bytes": 3808,
+      "site_repo_file": "papers/geoedit-2604.24238v1/9dc052b8d04aedb47d64fa74193bff2e6c04424a34bc5708d014f34e5db77ef8.webp",
+      "site_sha256": "9dc052b8d04aedb47d64fa74193bff2e6c04424a34bc5708d014f34e5db77ef8",
+      "site_bytes": 3808,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=11"
+    },
+    {
+      "figure_id": "geoedit-eq-8",
+      "kind": "equation",
+      "caption": "原式8：原式7：证明中的投影范数表达。",
+      "page": 21,
+      "rect": [
+        205,
+        286,
+        483,
+        320
+      ],
+      "width": 890,
+      "height": 109,
+      "sha256": "1cfb51cb2968f4eabd928cd052ae4cc9d5f2efaadd4e233b1699fa1324f2ed92",
+      "bytes": 4838,
+      "site_repo_file": "papers/geoedit-2604.24238v1/1cfb51cb2968f4eabd928cd052ae4cc9d5f2efaadd4e233b1699fa1324f2ed92.webp",
+      "site_sha256": "1cfb51cb2968f4eabd928cd052ae4cc9d5f2efaadd4e233b1699fa1324f2ed92",
+      "site_bytes": 4838,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=21"
+    },
+    {
+      "figure_id": "geoedit-teach-tangent",
+      "kind": "teaching",
+      "caption": "自绘教学：抛物线y=x²在原点切线水平，h=.5割线斜率.5，h=.1斜率.1；有限扰动越小越接近真实切线。",
+      "page": null,
+      "rect": null,
+      "width": 1280,
+      "height": 640,
+      "sha256": "6cb12c2e5c2c57aa9a4c8fc1a658e60581e8101d244894fa9ca740fceb4f65d6",
+      "bytes": 22496,
+      "site_repo_file": "papers/geoedit-2604.24238v1/6cb12c2e5c2c57aa9a4c8fc1a658e60581e8101d244894fa9ca740fceb4f65d6.webp",
+      "site_sha256": "6cb12c2e5c2c57aa9a4c8fc1a658e60581e8101d244894fa9ca740fceb4f65d6",
+      "site_bytes": 22496,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=6"
+    },
+    {
+      "figure_id": "geoedit-teach-cost",
+      "kind": "teaching",
+      "caption": "自绘计算：表2固定初始化加逐次操作成本；n=1时GeoEdit 8.89s、LOCO 38.95s；n=10时13.48s、206.26s。不是64步轨迹实测。",
+      "page": null,
+      "rect": null,
+      "width": 1280,
+      "height": 640,
+      "sha256": "a451dfdb78439179a2b1ef489961a4c6305097c9d5d47163e629fc81a72119b8",
+      "bytes": 24332,
+      "site_repo_file": "papers/geoedit-2604.24238v1/a451dfdb78439179a2b1ef489961a4c6305097c9d5d47163e629fc81a72119b8.webp",
+      "site_sha256": "a451dfdb78439179a2b1ef489961a4c6305097c9d5d47163e629fc81a72119b8",
+      "site_bytes": 24332,
+      "source_url": "https://arxiv.org/pdf/2604.24238v1#page=6"
+    }
+  ]
+}
