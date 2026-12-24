@@ -1,0 +1,371 @@
+{
+  "work": "Flow matching for Sentinel-2 super-resolution: implementation, application, and implications",
+  "authors": [
+    "Dakota Hester",
+    "Vitor S. Martins",
+    "Lucas B. Ferreira",
+    "Thainara M. A. Lima",
+    "Juliana A. Araújo"
+  ],
+  "fixed_version": "2605.00367v1",
+  "source_pdf": "https://arxiv.org/pdf/2605.00367v1",
+  "original_pdf_sha256": "cb992a112ea0dc01b193cfbfa0a3a28e169d19947a9827888ff8e66c99483e58",
+  "assets": [
+    {
+      "index": 0,
+      "kind": "paper",
+      "caption": "figure-01 固定v1 PDF第6页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=6",
+      "sha256": "a2f0b62018457655418ac08df5339c3ea54bb79ef5648a14fecb0230eacaa0fb",
+      "bytes": 425862,
+      "repo_file": "papers/2605.00367v1/historical-reading/a2f0b62018457655418ac08df5339c3ea54bb79ef5648a14fecb0230eacaa0fb.png"
+    },
+    {
+      "index": 1,
+      "kind": "equation",
+      "caption": "calibration 公式，符号与解释见相邻正文",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1",
+      "sha256": "acb3e63b485da4b308003b806ecdb24c94ea24851f5166aa674c4de729ffa850",
+      "bytes": 16461,
+      "repo_file": "papers/2605.00367v1/historical-reading/acb3e63b485da4b308003b806ecdb24c94ea24851f5166aa674c4de729ffa850.svg"
+    },
+    {
+      "index": 2,
+      "kind": "paper",
+      "caption": "figure-02 固定v1 PDF第7页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=7",
+      "sha256": "9570b3bd3d969a20b7f91302776a08bfd68ca7e561d65c68afed36ada7ba7e44",
+      "bytes": 661169,
+      "repo_file": "papers/2605.00367v1/historical-reading/9570b3bd3d969a20b7f91302776a08bfd68ca7e561d65c68afed36ada7ba7e44.png"
+    },
+    {
+      "index": 3,
+      "kind": "paper",
+      "caption": "figure-03 固定v1 PDF第9页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=9",
+      "sha256": "837cd404125cd5d1228307dc9a266db3e0f46496f61d0bae30c3c9b6dcb4bcc1",
+      "bytes": 437665,
+      "repo_file": "papers/2605.00367v1/historical-reading/837cd404125cd5d1228307dc9a266db3e0f46496f61d0bae30c3c9b6dcb4bcc1.png"
+    },
+    {
+      "index": 4,
+      "kind": "paper",
+      "caption": "table-S1-a 固定v1 PDF第40页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=40",
+      "sha256": "b00b683aa4e388ad26e916d3362c955a6a91739d899fa29da3ecf95312ae4a84",
+      "bytes": 184887,
+      "repo_file": "papers/2605.00367v1/historical-reading/b00b683aa4e388ad26e916d3362c955a6a91739d899fa29da3ecf95312ae4a84.png"
+    },
+    {
+      "index": 5,
+      "kind": "paper",
+      "caption": "table-S1-b 固定v1 PDF第41页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=41",
+      "sha256": "481965acfb46cdc93c49d3f2a93a2c5a664ac993f6f083c34b9040fc1564feae",
+      "bytes": 84116,
+      "repo_file": "papers/2605.00367v1/historical-reading/481965acfb46cdc93c49d3f2a93a2c5a664ac993f6f083c34b9040fc1564feae.png"
+    },
+    {
+      "index": 6,
+      "kind": "equation",
+      "caption": "path 公式，符号与解释见相邻正文",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1",
+      "sha256": "f18e9240438255810a861450181ed97a5fa6ec09734e84a49b96e04821204100",
+      "bytes": 15245,
+      "repo_file": "papers/2605.00367v1/historical-reading/f18e9240438255810a861450181ed97a5fa6ec09734e84a49b96e04821204100.svg"
+    },
+    {
+      "index": 7,
+      "kind": "paper",
+      "caption": "figure-04 固定v1 PDF第11页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=11",
+      "sha256": "51a9b525eed03700639c6732929c43c2bd6e2345795216ddcb939ceed0d99784",
+      "bytes": 1027584,
+      "repo_file": "papers/2605.00367v1/historical-reading/51a9b525eed03700639c6732929c43c2bd6e2345795216ddcb939ceed0d99784.png"
+    },
+    {
+      "index": 8,
+      "kind": "equation",
+      "caption": "l1l2 公式，符号与解释见相邻正文",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1",
+      "sha256": "b4ab75b056b1ee97bf6999c44d3765f22acde1a08fa87884e6a442634e1681fc",
+      "bytes": 14314,
+      "repo_file": "papers/2605.00367v1/historical-reading/b4ab75b056b1ee97bf6999c44d3765f22acde1a08fa87884e6a442634e1681fc.svg"
+    },
+    {
+      "index": 9,
+      "kind": "equation",
+      "caption": "solvers 公式，符号与解释见相邻正文",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1",
+      "sha256": "8fc860210334fd95e8c89bae49e18dcbeae265472453942309fb8c769b4b003a",
+      "bytes": 18384,
+      "repo_file": "papers/2605.00367v1/historical-reading/8fc860210334fd95e8c89bae49e18dcbeae265472453942309fb8c769b4b003a.svg"
+    },
+    {
+      "index": 10,
+      "kind": "paper",
+      "caption": "table-01 固定v1 PDF第10页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=10",
+      "sha256": "8e34094ca13c85e9aa4a173da35511688cd3ed4231144f28682646f99bb67258",
+      "bytes": 48610,
+      "repo_file": "papers/2605.00367v1/historical-reading/8e34094ca13c85e9aa4a173da35511688cd3ed4231144f28682646f99bb67258.png"
+    },
+    {
+      "index": 11,
+      "kind": "equation",
+      "caption": "ddim 公式，符号与解释见相邻正文",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1",
+      "sha256": "ce3389db43f0b22b4958439b0e3963b89e02746762c0aac04e9cbb86b3971a32",
+      "bytes": 13675,
+      "repo_file": "papers/2605.00367v1/historical-reading/ce3389db43f0b22b4958439b0e3963b89e02746762c0aac04e9cbb86b3971a32.svg"
+    },
+    {
+      "index": 12,
+      "kind": "equation",
+      "caption": "psnr 公式，符号与解释见相邻正文",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1",
+      "sha256": "257ab903c3b78528c01db5d96a0f87b689bca8e8b7e272e36b757c7591eacaed",
+      "bytes": 21096,
+      "repo_file": "papers/2605.00367v1/historical-reading/257ab903c3b78528c01db5d96a0f87b689bca8e8b7e272e36b757c7591eacaed.svg"
+    },
+    {
+      "index": 13,
+      "kind": "paper",
+      "caption": "table-02 固定v1 PDF第16页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=16",
+      "sha256": "ef56846331752757612a15325a2c721c7601d4dea8dbe68e7d90082006d7a84d",
+      "bytes": 37780,
+      "repo_file": "papers/2605.00367v1/historical-reading/ef56846331752757612a15325a2c721c7601d4dea8dbe68e7d90082006d7a84d.png"
+    },
+    {
+      "index": 14,
+      "kind": "paper",
+      "caption": "table-03 固定v1 PDF第17页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=17",
+      "sha256": "6d8c1ec39f25568bad0598dc0d02fa30de78d7ed43da1eaf1de5888273c392ef",
+      "bytes": 30851,
+      "repo_file": "papers/2605.00367v1/historical-reading/6d8c1ec39f25568bad0598dc0d02fa30de78d7ed43da1eaf1de5888273c392ef.png"
+    },
+    {
+      "index": 15,
+      "kind": "paper",
+      "caption": "figure-05 固定v1 PDF第19页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=19",
+      "sha256": "a94fe2f85435497d4fdc7b3bebc542636aca6a88a9f058c5c2c3fa31f8f0ad7d",
+      "bytes": 132159,
+      "repo_file": "papers/2605.00367v1/historical-reading/a94fe2f85435497d4fdc7b3bebc542636aca6a88a9f058c5c2c3fa31f8f0ad7d.png"
+    },
+    {
+      "index": 16,
+      "kind": "paper",
+      "caption": "figure-06 固定v1 PDF第20页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=20",
+      "sha256": "8315e8c2d6a89066fcfd4385d9b7d45492e2a50826c12da00afaad6b60b93623",
+      "bytes": 97042,
+      "repo_file": "papers/2605.00367v1/historical-reading/8315e8c2d6a89066fcfd4385d9b7d45492e2a50826c12da00afaad6b60b93623.png"
+    },
+    {
+      "index": 17,
+      "kind": "paper",
+      "caption": "figure-07 固定v1 PDF第21页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=21",
+      "sha256": "fab5b7f68ac56c69f6935c1beeb8cd0994f43c1718590e2712df744913e34a40",
+      "bytes": 1165120,
+      "repo_file": "papers/2605.00367v1/historical-reading/fab5b7f68ac56c69f6935c1beeb8cd0994f43c1718590e2712df744913e34a40.png"
+    },
+    {
+      "index": 18,
+      "kind": "paper",
+      "caption": "table-04 固定v1 PDF第22页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=22",
+      "sha256": "08202f0e92ad2d801739d69a14ae15e36dc7b1f555abde65be24a78427c2ebd0",
+      "bytes": 119555,
+      "repo_file": "papers/2605.00367v1/historical-reading/08202f0e92ad2d801739d69a14ae15e36dc7b1f555abde65be24a78427c2ebd0.png"
+    },
+    {
+      "index": 19,
+      "kind": "paper",
+      "caption": "figure-08 固定v1 PDF第23页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=23",
+      "sha256": "821ec338241ba91c84996d8591b70a62caa0b7efb71450464eecf2295ca87df6",
+      "bytes": 1054749,
+      "repo_file": "papers/2605.00367v1/historical-reading/821ec338241ba91c84996d8591b70a62caa0b7efb71450464eecf2295ca87df6.png"
+    },
+    {
+      "index": 20,
+      "kind": "paper",
+      "caption": "figure-09 固定v1 PDF第24页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=24",
+      "sha256": "889d9dabab851c7e0f6a755b76f61eea8dce8071795caf60b0e7256a49eca48c",
+      "bytes": 1045113,
+      "repo_file": "papers/2605.00367v1/historical-reading/889d9dabab851c7e0f6a755b76f61eea8dce8071795caf60b0e7256a49eca48c.png"
+    },
+    {
+      "index": 21,
+      "kind": "paper",
+      "caption": "figure-10 固定v1 PDF第25页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=25",
+      "sha256": "905055162bcb57971e81eeac8f8595e85f6ada30a1a84bf4e3c7266db3c21596",
+      "bytes": 239365,
+      "repo_file": "papers/2605.00367v1/historical-reading/905055162bcb57971e81eeac8f8595e85f6ada30a1a84bf4e3c7266db3c21596.png"
+    },
+    {
+      "index": 22,
+      "kind": "paper",
+      "caption": "figure-11 固定v1 PDF第26页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=26",
+      "sha256": "91d0593888ebeffa9947e4ee17a18df2c123167db78d26353d92239d52e0d369",
+      "bytes": 881825,
+      "repo_file": "papers/2605.00367v1/historical-reading/91d0593888ebeffa9947e4ee17a18df2c123167db78d26353d92239d52e0d369.png"
+    },
+    {
+      "index": 23,
+      "kind": "paper",
+      "caption": "figure-12 固定v1 PDF第27页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=27",
+      "sha256": "6f04be777eead2a769ae54f6ed89efa1ac2f89a46c6b58594513bf4723b3abfb",
+      "bytes": 1028032,
+      "repo_file": "papers/2605.00367v1/historical-reading/6f04be777eead2a769ae54f6ed89efa1ac2f89a46c6b58594513bf4723b3abfb.png"
+    },
+    {
+      "index": 24,
+      "kind": "paper",
+      "caption": "figure-13 固定v1 PDF第28页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=28",
+      "sha256": "746ab0a068e097b4646452a81c590d9f0d75c79f9d4930d7e07e0281131dec99",
+      "bytes": 69783,
+      "repo_file": "papers/2605.00367v1/historical-reading/746ab0a068e097b4646452a81c590d9f0d75c79f9d4930d7e07e0281131dec99.png"
+    },
+    {
+      "index": 25,
+      "kind": "paper",
+      "caption": "table-05 固定v1 PDF第29页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=29",
+      "sha256": "bac67940be1357c6011e8800cb9488a613b2d21ffa74424f1562a194a2b143a6",
+      "bytes": 107072,
+      "repo_file": "papers/2605.00367v1/historical-reading/bac67940be1357c6011e8800cb9488a613b2d21ffa74424f1562a194a2b143a6.png"
+    },
+    {
+      "index": 26,
+      "kind": "paper",
+      "caption": "figure-14 固定v1 PDF第30页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=30",
+      "sha256": "034f0a1078e388377c8a99c6c8052d97a3824334877683502ee5721e8f603853",
+      "bytes": 103679,
+      "repo_file": "papers/2605.00367v1/historical-reading/034f0a1078e388377c8a99c6c8052d97a3824334877683502ee5721e8f603853.png"
+    },
+    {
+      "index": 27,
+      "kind": "paper",
+      "caption": "figure-15 固定v1 PDF第31页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=31",
+      "sha256": "38fd2b678a8d3cda49d10a564a7accafdb693831c96bd0d5fedec05fad05e353",
+      "bytes": 828142,
+      "repo_file": "papers/2605.00367v1/historical-reading/38fd2b678a8d3cda49d10a564a7accafdb693831c96bd0d5fedec05fad05e353.png"
+    },
+    {
+      "index": 28,
+      "kind": "paper",
+      "caption": "table-06 固定v1 PDF第32页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=32",
+      "sha256": "3219e6569a7e495ebb217e0cb995e7cdfafee1a48bacd6bb9b768d14707b9ad3",
+      "bytes": 53237,
+      "repo_file": "papers/2605.00367v1/historical-reading/3219e6569a7e495ebb217e0cb995e7cdfafee1a48bacd6bb9b768d14707b9ad3.png"
+    },
+    {
+      "index": 29,
+      "kind": "paper",
+      "caption": "figure-16 固定v1 PDF第32页",
+      "source_url": "https://arxiv.org/pdf/2605.00367v1#page=32",
+      "sha256": "e3403d7a51e32f7efc7f61fd468f6e86fe21c82577519b09dbb7e299d4d0e643",
+      "bytes": 446809,
+      "repo_file": "papers/2605.00367v1/historical-reading/e3403d7a51e32f7efc7f61fd468f6e86fe21c82577519b09dbb7e299d4d0e643.png"
+    }
+  ],
+  "display_transforms": [
+    {
+      "alias": "sentinel2",
+      "index": 1,
+      "raw_sha256": "acb3e63b485da4b308003b806ecdb24c94ea24851f5166aa674c4de729ffa850",
+      "raw_repo_file": "papers/2605.00367v1/historical-reading/acb3e63b485da4b308003b806ecdb24c94ea24851f5166aa674c4de729ffa850.svg",
+      "display_repo_file": "papers/2605.00367v1/historical-reading/a3fcbea078caf630b8b7faa0978193ed6fd505ed8ac39f7477d9afb6599aa310.webp",
+      "display_sha256": "a3fcbea078caf630b8b7faa0978193ed6fd505ed8ac39f7477d9afb6599aa310",
+      "display_bytes": 19990,
+      "width": 1800,
+      "height": 545,
+      "source_url": "https://arxiv.org/pdf/2605.00367v1",
+      "raw_svg_preserved": true,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "sentinel2",
+      "index": 6,
+      "raw_sha256": "f18e9240438255810a861450181ed97a5fa6ec09734e84a49b96e04821204100",
+      "raw_repo_file": "papers/2605.00367v1/historical-reading/f18e9240438255810a861450181ed97a5fa6ec09734e84a49b96e04821204100.svg",
+      "display_repo_file": "papers/2605.00367v1/historical-reading/6944c23ead36098648a4d995ded2c2cebb71a86e89a44db56486f54ba3ebfe51.webp",
+      "display_sha256": "6944c23ead36098648a4d995ded2c2cebb71a86e89a44db56486f54ba3ebfe51",
+      "display_bytes": 17550,
+      "width": 1800,
+      "height": 381,
+      "source_url": "https://arxiv.org/pdf/2605.00367v1",
+      "raw_svg_preserved": true,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "sentinel2",
+      "index": 8,
+      "raw_sha256": "b4ab75b056b1ee97bf6999c44d3765f22acde1a08fa87884e6a442634e1681fc",
+      "raw_repo_file": "papers/2605.00367v1/historical-reading/b4ab75b056b1ee97bf6999c44d3765f22acde1a08fa87884e6a442634e1681fc.svg",
+      "display_repo_file": "papers/2605.00367v1/historical-reading/ba6e07feb7d03a352182b38a63c49071a4999107a75f49f0cc13962354823b7e.webp",
+      "display_sha256": "ba6e07feb7d03a352182b38a63c49071a4999107a75f49f0cc13962354823b7e",
+      "display_bytes": 16382,
+      "width": 1800,
+      "height": 550,
+      "source_url": "https://arxiv.org/pdf/2605.00367v1",
+      "raw_svg_preserved": true,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "sentinel2",
+      "index": 9,
+      "raw_sha256": "8fc860210334fd95e8c89bae49e18dcbeae265472453942309fb8c769b4b003a",
+      "raw_repo_file": "papers/2605.00367v1/historical-reading/8fc860210334fd95e8c89bae49e18dcbeae265472453942309fb8c769b4b003a.svg",
+      "display_repo_file": "papers/2605.00367v1/historical-reading/e30ed6b8237c2a398640ee35a9c6caed92142825c2a29299aa9116e19f6c7313.webp",
+      "display_sha256": "e30ed6b8237c2a398640ee35a9c6caed92142825c2a29299aa9116e19f6c7313",
+      "display_bytes": 18786,
+      "width": 1800,
+      "height": 507,
+      "source_url": "https://arxiv.org/pdf/2605.00367v1",
+      "raw_svg_preserved": true,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "sentinel2",
+      "index": 11,
+      "raw_sha256": "ce3389db43f0b22b4958439b0e3963b89e02746762c0aac04e9cbb86b3971a32",
+      "raw_repo_file": "papers/2605.00367v1/historical-reading/ce3389db43f0b22b4958439b0e3963b89e02746762c0aac04e9cbb86b3971a32.svg",
+      "display_repo_file": "papers/2605.00367v1/historical-reading/271fb9b0ce650bcd1764b8ee3eecb7313ef75b1f5326e342cb0b438966cc9de1.webp",
+      "display_sha256": "271fb9b0ce650bcd1764b8ee3eecb7313ef75b1f5326e342cb0b438966cc9de1",
+      "display_bytes": 16536,
+      "width": 1800,
+      "height": 507,
+      "source_url": "https://arxiv.org/pdf/2605.00367v1",
+      "raw_svg_preserved": true,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "sentinel2",
+      "index": 12,
+      "raw_sha256": "257ab903c3b78528c01db5d96a0f87b689bca8e8b7e272e36b757c7591eacaed",
+      "raw_repo_file": "papers/2605.00367v1/historical-reading/257ab903c3b78528c01db5d96a0f87b689bca8e8b7e272e36b757c7591eacaed.svg",
+      "display_repo_file": "papers/2605.00367v1/historical-reading/45141e8fdcff7956810420fa976a37c7710f488047084a28e100d154ee9e88ce.webp",
+      "display_sha256": "45141e8fdcff7956810420fa976a37c7710f488047084a28e100d154ee9e88ce",
+      "display_bytes": 18614,
+      "width": 1800,
+      "height": 439,
+      "source_url": "https://arxiv.org/pdf/2605.00367v1",
+      "raw_svg_preserved": true,
+      "flattened_for_external_svg_compatibility": true
+    }
+  ]
+}
