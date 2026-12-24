@@ -1,0 +1,36 @@
+{
+  "source_version": "2609.07012v1",
+  "purpose": "SVG exact source preserved; PNG compatible rendering for atlas display",
+  "assets": [
+    {
+      "paper_id": "arxiv:2609.07012",
+      "paper_index": 153,
+      "source_version": "2609.07012v1",
+      "equation_id": "eq-1",
+      "original_vector_url": "https://raw.githubusercontent.com/KasuganoLove/codex_files/29e518d1322461d3badd8000441869eae96802c8/papers/2609.07012v1/equations/8bcaf87bfc7ac2a5b515789bdabd9c55159e8434cb84583d1a5b02d433d0b78e.svg",
+      "original_vector_sha256": "8bcaf87bfc7ac2a5b515789bdabd9c55159e8434cb84583d1a5b02d433d0b78e",
+      "original_vector_bytes": 12581,
+      "file": "assets/8bcaf87bfc7ac2a5b515789bdabd9c55159e8434cb84583d1a5b02d433d0b78e.png",
+      "repo_file": "papers/2609.07012v1/equations/f86a786eeb9ce7774320c066e8055fadcebc94bd50c8b62f583625c3ec7192c9.png",
+      "sha256": "f86a786eeb9ce7774320c066e8055fadcebc94bd50c8b62f583625c3ec7192c9",
+      "bytes": 29969,
+      "width": 850,
+      "height": 279
+    },
+    {
+      "paper_id": "arxiv:2609.07012",
+      "paper_index": 153,
+      "source_version": "2609.07012v1",
+      "equation_id": "eq-2",
+      "original_vector_url": "https://raw.githubusercontent.com/KasuganoLove/codex_files/29e518d1322461d3badd8000441869eae96802c8/papers/2609.07012v1/equations/56d4959464dd10522ae0fc15d33a5a987b6cce7aa168ad49a8b1fd5dc8aed871.svg",
+      "original_vector_sha256": "56d4959464dd10522ae0fc15d33a5a987b6cce7aa168ad49a8b1fd5dc8aed871",
+      "original_vector_bytes": 20232,
+      "file": "assets/56d4959464dd10522ae0fc15d33a5a987b6cce7aa168ad49a8b1fd5dc8aed871.png",
+      "repo_file": "papers/2609.07012v1/equations/77366d1078a5fa5596f59300c83d09a9896ebe4cb88783b6614fbdffbfccb1dd.png",
+      "sha256": "77366d1078a5fa5596f59300c83d09a9896ebe4cb88783b6614fbdffbfccb1dd",
+      "bytes": 39389,
+      "width": 850,
+      "height": 264
+    }
+  ]
+}
