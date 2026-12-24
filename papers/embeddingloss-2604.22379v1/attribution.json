@@ -1,0 +1,686 @@
+{
+  "title": "Efficient Diffusion Distillation via Embedding Loss",
+  "authors": [
+    "Jincheng Ying",
+    "Yitao Chen",
+    "Li Wenlin",
+    "Minghui Xu",
+    "Yinhao Xiao"
+  ],
+  "version": "arxiv:2604.22379v1",
+  "license": "arXiv non-exclusive distribution license; necessary attributed excerpts in noncommercial paper explanation",
+  "source_url": "https://arxiv.org/pdf/2604.22379v1",
+  "pdf_sha256": "037ed8483f43ec792b98736e8632b42db3ad07897709285fa8367e2612fddaa8",
+  "assets": [
+    {
+      "figure_id": "embeddingloss-fig1",
+      "kind": "paper",
+      "caption": "原图1：方法总览：随机网络嵌入后对真实和生成分布做MMD。",
+      "page": 4,
+      "rect": [
+        78,
+        69,
+        535,
+        302
+      ],
+      "width": 1097,
+      "height": 560,
+      "sha256": "21a6d75e984bf8e173a776a97979e8af999eb00bef882c3a880b5751362469dd",
+      "bytes": 370920,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/21a6d75e984bf8e173a776a97979e8af999eb00bef882c3a880b5751362469dd.webp",
+      "site_sha256": "21a6d75e984bf8e173a776a97979e8af999eb00bef882c3a880b5751362469dd",
+      "site_bytes": 370920,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=4"
+    },
+    {
+      "figure_id": "embeddingloss-fig2",
+      "kind": "paper",
+      "caption": "原图2：ImageNet 512²，batch2048与16的训练时间曲线。",
+      "page": 9,
+      "rect": [
+        70,
+        226,
+        542,
+        360
+      ],
+      "width": 1133,
+      "height": 322,
+      "sha256": "8b6c754cb0f79cad4c63d47cddbb2471fa7e694463fa86d62953680ad5e7699b",
+      "bytes": 29146,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/8b6c754cb0f79cad4c63d47cddbb2471fa7e694463fa86d62953680ad5e7699b.webp",
+      "site_sha256": "8b6c754cb0f79cad4c63d47cddbb2471fa7e694463fa86d62953680ad5e7699b",
+      "site_bytes": 29146,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=9"
+    },
+    {
+      "figure_id": "embeddingloss-fig3",
+      "kind": "paper",
+      "caption": "原图3：DI CIFAR-10 收敛曲线。",
+      "page": 14,
+      "rect": [
+        70,
+        235,
+        285,
+        357
+      ],
+      "width": 516,
+      "height": 293,
+      "sha256": "31b8699d8cd88546de0bc83bf66cbc61366ac918a20e59b49ac67866a1429d6b",
+      "bytes": 15578,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/31b8699d8cd88546de0bc83bf66cbc61366ac918a20e59b49ac67866a1429d6b.webp",
+      "site_sha256": "31b8699d8cd88546de0bc83bf66cbc61366ac918a20e59b49ac67866a1429d6b",
+      "site_bytes": 15578,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=14"
+    },
+    {
+      "figure_id": "embeddingloss-fig4",
+      "kind": "paper",
+      "caption": "原图4：SiD2A FFHQ 64² 收敛曲线。",
+      "page": 14,
+      "rect": [
+        326,
+        235,
+        542,
+        357
+      ],
+      "width": 519,
+      "height": 293,
+      "sha256": "05df15b38df5c94bc4f1f66b17e2c01cbb9a6c9720657325b5cac2da8169e733",
+      "bytes": 19690,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/05df15b38df5c94bc4f1f66b17e2c01cbb9a6c9720657325b5cac2da8169e733.webp",
+      "site_sha256": "05df15b38df5c94bc4f1f66b17e2c01cbb9a6c9720657325b5cac2da8169e733",
+      "site_bytes": 19690,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=14"
+    },
+    {
+      "figure_id": "embeddingloss-fig5",
+      "kind": "paper",
+      "caption": "原图5：DI+EL无条件CIFAR-10生成样本。",
+      "page": 31,
+      "rect": [
+        94,
+        175,
+        519,
+        599
+      ],
+      "width": 850,
+      "height": 848,
+      "sha256": "16167270b1b5e855b9f2067528ac121723cc5a4bbc6a6e09e59d46a61d475969",
+      "bytes": 1219468,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/16167270b1b5e855b9f2067528ac121723cc5a4bbc6a6e09e59d46a61d475969.webp",
+      "site_sha256": "16167270b1b5e855b9f2067528ac121723cc5a4bbc6a6e09e59d46a61d475969",
+      "site_bytes": 1219468,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=31"
+    },
+    {
+      "figure_id": "embeddingloss-fig6",
+      "kind": "paper",
+      "caption": "原图6：SiD2A+EL无条件CIFAR-10生成样本。",
+      "page": 32,
+      "rect": [
+        94,
+        175,
+        519,
+        599
+      ],
+      "width": 850,
+      "height": 848,
+      "sha256": "19c78b096daa0a48102d750f5940c6d272e77721c8c06dfb6eaf464021984750",
+      "bytes": 1225598,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/19c78b096daa0a48102d750f5940c6d272e77721c8c06dfb6eaf464021984750.webp",
+      "site_sha256": "19c78b096daa0a48102d750f5940c6d272e77721c8c06dfb6eaf464021984750",
+      "site_bytes": 1225598,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=32"
+    },
+    {
+      "figure_id": "embeddingloss-fig7",
+      "kind": "paper",
+      "caption": "原图7：SiD2A+EL条件CIFAR-10生成样本。",
+      "page": 33,
+      "rect": [
+        94,
+        175,
+        519,
+        599
+      ],
+      "width": 850,
+      "height": 848,
+      "sha256": "1bf57ee2aa2385460c3cac7949456614996ac463143d315a6473f8036fe89a21",
+      "bytes": 1225224,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/1bf57ee2aa2385460c3cac7949456614996ac463143d315a6473f8036fe89a21.webp",
+      "site_sha256": "1bf57ee2aa2385460c3cac7949456614996ac463143d315a6473f8036fe89a21",
+      "site_bytes": 1225224,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=33"
+    },
+    {
+      "figure_id": "embeddingloss-fig8",
+      "kind": "paper",
+      "caption": "原图8：SiD2A+EL FFHQ生成样本。",
+      "page": 34,
+      "rect": [
+        94,
+        175,
+        519,
+        599
+      ],
+      "width": 850,
+      "height": 848,
+      "sha256": "49e080cfe26db97b326a3496a7c33852f7cea81f0afee6593d0703563d36a44c",
+      "bytes": 1337602,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/49e080cfe26db97b326a3496a7c33852f7cea81f0afee6593d0703563d36a44c.webp",
+      "site_sha256": "49e080cfe26db97b326a3496a7c33852f7cea81f0afee6593d0703563d36a44c",
+      "site_bytes": 1337602,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=34"
+    },
+    {
+      "figure_id": "embeddingloss-fig9",
+      "kind": "paper",
+      "caption": "原图9：SiD2A+EL AFHQ-V2生成样本。",
+      "page": 35,
+      "rect": [
+        94,
+        175,
+        519,
+        599
+      ],
+      "width": 850,
+      "height": 848,
+      "sha256": "0b760068892be3e79f21a0c4e42a7110445098dc8bcf10388942ebd8c0e404cf",
+      "bytes": 1321190,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/0b760068892be3e79f21a0c4e42a7110445098dc8bcf10388942ebd8c0e404cf.webp",
+      "site_sha256": "0b760068892be3e79f21a0c4e42a7110445098dc8bcf10388942ebd8c0e404cf",
+      "site_bytes": 1321190,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=35"
+    },
+    {
+      "figure_id": "embeddingloss-fig10",
+      "kind": "paper",
+      "caption": "原图10：SiD2A+EL ImageNet 512²生成样本。",
+      "page": 36,
+      "rect": [
+        94,
+        175,
+        519,
+        599
+      ],
+      "width": 850,
+      "height": 848,
+      "sha256": "2a393d51406e7386c7aae57bba5384b8db7f1ff65e908cef37738999c2948f20",
+      "bytes": 943032,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/2a393d51406e7386c7aae57bba5384b8db7f1ff65e908cef37738999c2948f20.webp",
+      "site_sha256": "2a393d51406e7386c7aae57bba5384b8db7f1ff65e908cef37738999c2948f20",
+      "site_bytes": 943032,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=36"
+    },
+    {
+      "figure_id": "embeddingloss-fig11",
+      "kind": "paper",
+      "caption": "原算法1：随机初始化并冻结特征网络。",
+      "page": 7,
+      "rect": [
+        70,
+        70,
+        542,
+        334
+      ],
+      "width": 1133,
+      "height": 634,
+      "sha256": "2aad4593183ffd107c5b0d4fe8f9a06b30dd599989915757809de84e6cebfae8",
+      "bytes": 29862,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/2aad4593183ffd107c5b0d4fe8f9a06b30dd599989915757809de84e6cebfae8.webp",
+      "site_sha256": "2aad4593183ffd107c5b0d4fe8f9a06b30dd599989915757809de84e6cebfae8",
+      "site_bytes": 29862,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=7"
+    },
+    {
+      "figure_id": "embeddingloss-tab1",
+      "kind": "paper",
+      "caption": "原表1：三种辅助损失的定性比较。",
+      "page": 6,
+      "rect": [
+        190,
+        298,
+        422,
+        350
+      ],
+      "width": 557,
+      "height": 125,
+      "sha256": "5140db66771c26a60e5a6bda5ad83a8fdeaf5e7b1f1bb6093f7b6bd81e1b65a8",
+      "bytes": 7788,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/5140db66771c26a60e5a6bda5ad83a8fdeaf5e7b1f1bb6093f7b6bd81e1b65a8.webp",
+      "site_sha256": "5140db66771c26a60e5a6bda5ad83a8fdeaf5e7b1f1bb6093f7b6bd81e1b65a8",
+      "site_bytes": 7788,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=6"
+    },
+    {
+      "figure_id": "embeddingloss-tab2",
+      "kind": "paper",
+      "caption": "原表2：无条件CIFAR-10生成。",
+      "page": 8,
+      "rect": [
+        71,
+        109,
+        298,
+        334
+      ],
+      "width": 546,
+      "height": 541,
+      "sha256": "59a3844d8c1d3077cd4f285373ff44a9ce1ce1b6daa81625b4fc8a4e9523b85a",
+      "bytes": 19872,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/59a3844d8c1d3077cd4f285373ff44a9ce1ce1b6daa81625b4fc8a4e9523b85a.webp",
+      "site_sha256": "59a3844d8c1d3077cd4f285373ff44a9ce1ce1b6daa81625b4fc8a4e9523b85a",
+      "site_bytes": 19872,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=8"
+    },
+    {
+      "figure_id": "embeddingloss-tab3",
+      "kind": "paper",
+      "caption": "原表3：条件CIFAR-10生成。",
+      "page": 8,
+      "rect": [
+        318,
+        120,
+        538,
+        349
+      ],
+      "width": 529,
+      "height": 550,
+      "sha256": "83ce1fac3108a7c610d6896d7e3131b970353e3938ff99759f9273ee25151fd2",
+      "bytes": 18812,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/83ce1fac3108a7c610d6896d7e3131b970353e3938ff99759f9273ee25151fd2.webp",
+      "site_sha256": "83ce1fac3108a7c610d6896d7e3131b970353e3938ff99759f9273ee25151fd2",
+      "site_bytes": 18812,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=8"
+    },
+    {
+      "figure_id": "embeddingloss-tab4",
+      "kind": "paper",
+      "caption": "原表4：FFHQ效率与质量，注意训练量单位。",
+      "page": 8,
+      "rect": [
+        80,
+        444,
+        531,
+        568
+      ],
+      "width": 1083,
+      "height": 299,
+      "sha256": "504d51bd91a872a5022419f1ec4ea052c017625f1268d4c1c12e2393800b9518",
+      "bytes": 19560,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/504d51bd91a872a5022419f1ec4ea052c017625f1268d4c1c12e2393800b9518.webp",
+      "site_sha256": "504d51bd91a872a5022419f1ec4ea052c017625f1268d4c1c12e2393800b9518",
+      "site_bytes": 19560,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=8"
+    },
+    {
+      "figure_id": "embeddingloss-tab5",
+      "kind": "paper",
+      "caption": "原表5：ImageNet 512² XS模型，同batch对照。",
+      "page": 9,
+      "rect": [
+        182,
+        90,
+        429,
+        217
+      ],
+      "width": 594,
+      "height": 305,
+      "sha256": "89a199ab0ebf91770b87e32dfd6bab80bc49f0aeae7dfcae948d9eb3c5c2f34e",
+      "bytes": 10336,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/89a199ab0ebf91770b87e32dfd6bab80bc49f0aeae7dfcae948d9eb3c5c2f34e.webp",
+      "site_sha256": "89a199ab0ebf91770b87e32dfd6bab80bc49f0aeae7dfcae948d9eb3c5c2f34e",
+      "site_bytes": 10336,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=9"
+    },
+    {
+      "figure_id": "embeddingloss-tab6",
+      "kind": "paper",
+      "caption": "原表6：网络架构和初始化的消融。",
+      "page": 10,
+      "rect": [
+        218,
+        90,
+        395,
+        159
+      ],
+      "width": 425,
+      "height": 166,
+      "sha256": "b6c1e502bf9d48e1fe5b6d945caadaaecea4439bc7b0e255d4972371e4bdd9b4",
+      "bytes": 4966,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/b6c1e502bf9d48e1fe5b6d945caadaaecea4439bc7b0e255d4972371e4bdd9b4.webp",
+      "site_sha256": "b6c1e502bf9d48e1fe5b6d945caadaaecea4439bc7b0e255d4972371e4bdd9b4",
+      "site_bytes": 4966,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=10"
+    },
+    {
+      "figure_id": "embeddingloss-tab7",
+      "kind": "paper",
+      "caption": "原表7：一致性蒸馏小batch对照。",
+      "page": 14,
+      "rect": [
+        80,
+        463,
+        534,
+        565
+      ],
+      "width": 1090,
+      "height": 245,
+      "sha256": "3e0a414f46420eccb09b2286c2e61113a10f95ceebdb30ae4c24dc24deae2a98",
+      "bytes": 15346,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/3e0a414f46420eccb09b2286c2e61113a10f95ceebdb30ae4c24dc24deae2a98.webp",
+      "site_sha256": "3e0a414f46420eccb09b2286c2e61113a10f95ceebdb30ae4c24dc24deae2a98",
+      "site_bytes": 15346,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=14"
+    },
+    {
+      "figure_id": "embeddingloss-tab8",
+      "kind": "paper",
+      "caption": "原表8：CIFAR-10训练超参数。",
+      "page": 15,
+      "rect": [
+        70,
+        118,
+        299,
+        226
+      ],
+      "width": 550,
+      "height": 260,
+      "sha256": "43468fc63a99857d03335d9c1f7d423c614e2acdee2b3f5cfdb69a1a9d3d5399",
+      "bytes": 12564,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/43468fc63a99857d03335d9c1f7d423c614e2acdee2b3f5cfdb69a1a9d3d5399.webp",
+      "site_sha256": "43468fc63a99857d03335d9c1f7d423c614e2acdee2b3f5cfdb69a1a9d3d5399",
+      "site_bytes": 12564,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=15"
+    },
+    {
+      "figure_id": "embeddingloss-tab9",
+      "kind": "paper",
+      "caption": "原表9：FFHQ与AFHQ训练超参数。",
+      "page": 15,
+      "rect": [
+        316,
+        99,
+        540,
+        233
+      ],
+      "width": 538,
+      "height": 323,
+      "sha256": "325e8b32bbe97fa43027a76f01612b014c49f1b49387a1f9dadab651617f56f2",
+      "bytes": 12706,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/325e8b32bbe97fa43027a76f01612b014c49f1b49387a1f9dadab651617f56f2.webp",
+      "site_sha256": "325e8b32bbe97fa43027a76f01612b014c49f1b49387a1f9dadab651617f56f2",
+      "site_bytes": 12706,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=15"
+    },
+    {
+      "figure_id": "embeddingloss-tab10",
+      "kind": "paper",
+      "caption": "原表10：ImageNet 64²的生成指标与训练资源。",
+      "page": 15,
+      "rect": [
+        100,
+        285,
+        512,
+        529
+      ],
+      "width": 989,
+      "height": 586,
+      "sha256": "82185561de92b90a8b6eff086b69106bb952b37b7f96a4aa1c1b1a813f1d5ff4",
+      "bytes": 34790,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/82185561de92b90a8b6eff086b69106bb952b37b7f96a4aa1c1b1a813f1d5ff4.webp",
+      "site_sha256": "82185561de92b90a8b6eff086b69106bb952b37b7f96a4aa1c1b1a813f1d5ff4",
+      "site_bytes": 34790,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=15"
+    },
+    {
+      "figure_id": "embeddingloss-tab11",
+      "kind": "paper",
+      "caption": "原表11：AFHQ-V2效率与质量。",
+      "page": 15,
+      "rect": [
+        73,
+        584,
+        590,
+        714
+      ],
+      "width": 1241,
+      "height": 313,
+      "sha256": "c87784a907cea90f773263d25a899f8cda3374fe6d2cf97b9f19ccf837fcdfd3",
+      "bytes": 20352,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/c87784a907cea90f773263d25a899f8cda3374fe6d2cf97b9f19ccf837fcdfd3.webp",
+      "site_sha256": "c87784a907cea90f773263d25a899f8cda3374fe6d2cf97b9f19ccf837fcdfd3",
+      "site_bytes": 20352,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=15"
+    },
+    {
+      "figure_id": "embeddingloss-eq-1",
+      "kind": "equation",
+      "caption": "原式4：多个随机特征网络的MMD平均。",
+      "page": 6,
+      "rect": [
+        220,
+        166,
+        542,
+        201
+      ],
+      "width": 1031,
+      "height": 113,
+      "sha256": "273ee27299b3703322ec7d1fc07cb236dbd722b9f9c7f287be5925fd8788ac92",
+      "bytes": 4608,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/273ee27299b3703322ec7d1fc07cb236dbd722b9f9c7f287be5925fd8788ac92.webp",
+      "site_sha256": "273ee27299b3703322ec7d1fc07cb236dbd722b9f9c7f287be5925fd8788ac92",
+      "site_bytes": 4608,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=6"
+    },
+    {
+      "figure_id": "embeddingloss-eq-2",
+      "kind": "equation",
+      "caption": "原式60：实际经验MMD估计。",
+      "page": 29,
+      "rect": [
+        70,
+        341,
+        542,
+        388
+      ],
+      "width": 1511,
+      "height": 151,
+      "sha256": "91002d9ee6726fd5e6f174088a03e85e0c6cc9fcdd352aa08052e7986b247749",
+      "bytes": 12270,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/91002d9ee6726fd5e6f174088a03e85e0c6cc9fcdd352aa08052e7986b247749.webp",
+      "site_sha256": "91002d9ee6726fd5e6f174088a03e85e0c6cc9fcdd352aa08052e7986b247749",
+      "site_bytes": 12270,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=29"
+    },
+    {
+      "figure_id": "embeddingloss-eq-3",
+      "kind": "equation",
+      "caption": "原式62：RBF核。",
+      "page": 29,
+      "rect": [
+        235,
+        537,
+        542,
+        572
+      ],
+      "width": 983,
+      "height": 113,
+      "sha256": "e0b7a5c6273e32c90438244b6d3eed32673c017c6c607dda115b5646eef43689",
+      "bytes": 4102,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/e0b7a5c6273e32c90438244b6d3eed32673c017c6c607dda115b5646eef43689.webp",
+      "site_sha256": "e0b7a5c6273e32c90438244b6d3eed32673c017c6c607dda115b5646eef43689",
+      "site_bytes": 4102,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=29"
+    },
+    {
+      "figure_id": "embeddingloss-eq-4",
+      "kind": "equation",
+      "caption": "原式29：真实—生成吸引与生成—生成排斥。",
+      "page": 22,
+      "rect": [
+        70,
+        505,
+        542,
+        551
+      ],
+      "width": 1511,
+      "height": 148,
+      "sha256": "912511bef25a95ecbdb4de13ce3154ef620f11ea7b0d4f3628f3bfb927b13550",
+      "bytes": 9652,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/912511bef25a95ecbdb4de13ce3154ef620f11ea7b0d4f3628f3bfb927b13550.webp",
+      "site_sha256": "912511bef25a95ecbdb4de13ce3154ef620f11ea7b0d4f3628f3bfb927b13550",
+      "site_bytes": 9652,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=22"
+    },
+    {
+      "figure_id": "embeddingloss-eq-5",
+      "kind": "equation",
+      "caption": "原式19：论文的方差分解。",
+      "page": 18,
+      "rect": [
+        197,
+        156,
+        542,
+        182
+      ],
+      "width": 1105,
+      "height": 84,
+      "sha256": "4eb89ba6194264d60df47cc78d0213467467da0cd710fa48addaacf157695d84",
+      "bytes": 5152,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/4eb89ba6194264d60df47cc78d0213467467da0cd710fa48addaacf157695d84.webp",
+      "site_sha256": "4eb89ba6194264d60df47cc78d0213467467da0cd710fa48addaacf157695d84",
+      "site_bytes": 5152,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=18"
+    },
+    {
+      "figure_id": "embeddingloss-eq-6",
+      "kind": "equation",
+      "caption": "原式30：梯度方差限制。",
+      "page": 22,
+      "rect": [
+        161,
+        585,
+        542,
+        624
+      ],
+      "width": 1220,
+      "height": 125,
+      "sha256": "979443cf2bdb1fc24e1795a78723c46f2fd97fb93c1751f9b75c453ac699e8ac",
+      "bytes": 7122,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/979443cf2bdb1fc24e1795a78723c46f2fd97fb93c1751f9b75c453ac699e8ac.webp",
+      "site_sha256": "979443cf2bdb1fc24e1795a78723c46f2fd97fb93c1751f9b75c453ac699e8ac",
+      "site_bytes": 7122,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=22"
+    },
+    {
+      "figure_id": "embeddingloss-eq-7",
+      "kind": "equation",
+      "caption": "原式49：无约束最小方差权重。",
+      "page": 26,
+      "rect": [
+        228,
+        286,
+        542,
+        322
+      ],
+      "width": 1006,
+      "height": 116,
+      "sha256": "181ba29ffaaf22e868184bcbc47d467f9bcc70f6cfc4872c45e292b19fb45eeb",
+      "bytes": 4304,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/181ba29ffaaf22e868184bcbc47d467f9bcc70f6cfc4872c45e292b19fb45eeb.webp",
+      "site_sha256": "181ba29ffaaf22e868184bcbc47d467f9bcc70f6cfc4872c45e292b19fb45eeb",
+      "site_bytes": 4304,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=26"
+    },
+    {
+      "figure_id": "embeddingloss-eq-8",
+      "kind": "equation",
+      "caption": "原式50：加权梯度方差。",
+      "page": 26,
+      "rect": [
+        204,
+        473,
+        542,
+        495
+      ],
+      "width": 1083,
+      "height": 71,
+      "sha256": "5ffb2c28a1edb085275de04fea17b2c8eb1cf40c2e89d5fdab308e7f9344f423",
+      "bytes": 4472,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/5ffb2c28a1edb085275de04fea17b2c8eb1cf40c2e89d5fdab308e7f9344f423.webp",
+      "site_sha256": "5ffb2c28a1edb085275de04fea17b2c8eb1cf40c2e89d5fdab308e7f9344f423",
+      "site_bytes": 4472,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=26"
+    },
+    {
+      "figure_id": "embeddingloss-eq-9",
+      "kind": "equation",
+      "caption": "原式12：Fisher与KL关系写法，需要额外条件。",
+      "page": 17,
+      "rect": [
+        163,
+        168,
+        542,
+        200
+      ],
+      "width": 1214,
+      "height": 103,
+      "sha256": "e8aca03aba790ef9a86547b3ae831c2db10ed15fcc5014ed1b325989b05d2629",
+      "bytes": 5924,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/e8aca03aba790ef9a86547b3ae831c2db10ed15fcc5014ed1b325989b05d2629.webp",
+      "site_sha256": "e8aca03aba790ef9a86547b3ae831c2db10ed15fcc5014ed1b325989b05d2629",
+      "site_bytes": 5924,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=17"
+    },
+    {
+      "figure_id": "embeddingloss-eq-10",
+      "kind": "equation",
+      "caption": "原式37：对方差交叉项的假设。",
+      "page": 23,
+      "rect": [
+        262,
+        545,
+        542,
+        565
+      ],
+      "width": 897,
+      "height": 64,
+      "sha256": "4306762e7d18263a7df0dd7a99362d177b3babd82614f7f22138c7891dd30329",
+      "bytes": 2046,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/4306762e7d18263a7df0dd7a99362d177b3babd82614f7f22138c7891dd30329.webp",
+      "site_sha256": "4306762e7d18263a7df0dd7a99362d177b3babd82614f7f22138c7891dd30329",
+      "site_bytes": 2046,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=23"
+    },
+    {
+      "figure_id": "embeddingloss-teach-pairing",
+      "kind": "teaching",
+      "caption": "自绘计算：真实[0,1]与输出[1,0]边缘分布相同，完整MMD²=0，但配对MSE=1；若每个微批只有一个样本，平均MMD²≈.787。",
+      "page": null,
+      "rect": null,
+      "width": 1275,
+      "height": 600,
+      "sha256": "2029203c6bc7a05f7c76cb9e923eeb60bc0e9d886fdcf9bb8ce513e35996c6a8",
+      "bytes": 18874,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/2029203c6bc7a05f7c76cb9e923eeb60bc0e9d886fdcf9bb8ce513e35996c6a8.webp",
+      "site_sha256": "2029203c6bc7a05f7c76cb9e923eeb60bc0e9d886fdcf9bb8ce513e35996c6a8",
+      "site_bytes": 18874,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=4"
+    },
+    {
+      "figure_id": "embeddingloss-teach-bandwidth",
+      "kind": "teaching",
+      "caption": "自绘计算：相同均值但输出坍成.5，带宽不同的MMD²反应差异较大。",
+      "page": null,
+      "rect": null,
+      "width": 1125,
+      "height": 585,
+      "sha256": "2be8c63dc842139031fd817bb1f6ee627a22256f907cadb3f157b62bf36d4486",
+      "bytes": 6792,
+      "site_repo_file": "papers/embeddingloss-2604.22379v1/2be8c63dc842139031fd817bb1f6ee627a22256f907cadb3f157b62bf36d4486.webp",
+      "site_sha256": "2be8c63dc842139031fd817bb1f6ee627a22256f907cadb3f157b62bf36d4486",
+      "site_bytes": 6792,
+      "source_url": "https://arxiv.org/pdf/2604.22379v1#page=4"
+    }
+  ]
+}
