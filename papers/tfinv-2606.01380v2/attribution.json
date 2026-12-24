@@ -1,0 +1,462 @@
+{
+  "title": "Training-Free Image Inversion for One-Step Diffusion Models",
+  "authors": [
+    "Tao Wu",
+    "Senmao Li",
+    "Yaxing Wang",
+    "Shiqi Yang",
+    "Kai Wang",
+    "Joost van de Weijer"
+  ],
+  "version": "arxiv:2606.01380v2",
+  "pdf_sha256": "b46b84343aa1f99815bd2a9ca65ab5f5eb963fabc8008ba97223d2478861a5a1",
+  "source_url": "https://arxiv.org/pdf/2606.01380v2",
+  "assets": [
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-fig1",
+      "kind": "paper",
+      "caption": "原图1：错误、空、人工与LLaVA提示的注意力、反演噪声和重建比较。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=3",
+      "pdf_page": 3,
+      "crop_pdf_points": [
+        44,
+        47,
+        295,
+        395
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/4a79576ac5694bf9661160002ebc46980a1535684d6dd0cbb900c9e6edb23b0b.webp",
+      "site_sha256": "4a79576ac5694bf9661160002ebc46980a1535684d6dd0cbb900c9e6edb23b0b",
+      "site_bytes": 346518,
+      "width": 753,
+      "height": 1044
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-fig2",
+      "kind": "paper",
+      "caption": "原图2：DDIM反演步数与噪声分布、重建、编辑的权衡。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=3",
+      "pdf_page": 3,
+      "crop_pdf_points": [
+        298,
+        47,
+        551,
+        395
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/7dbfc68dd5a49c0b5756cfb6ff67ad43136b49213590ae635fa55cb6db55c95b.webp",
+      "site_sha256": "7dbfc68dd5a49c0b5756cfb6ff67ad43136b49213590ae635fa55cb6db55c95b",
+      "site_bytes": 358930,
+      "width": 759,
+      "height": 1044
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-fig3",
+      "kind": "paper",
+      "caption": "原图3：迭代噪声对齐与后缀学习；下方为固定反演结果的文本编辑流程。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        45,
+        49,
+        551,
+        397
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/75b11e3fac55e2fa9df80d6fdd1ad18678f458222f38def355e4ba2a496bb2c5.webp",
+      "site_sha256": "75b11e3fac55e2fa9df80d6fdd1ad18678f458222f38def355e4ba2a496bb2c5",
+      "site_bytes": 476552,
+      "width": 1518,
+      "height": 1044
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-fig4",
+      "kind": "paper",
+      "caption": "原图4：PIE-Bench六个定性编辑示例，与一步基线并排。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=6",
+      "pdf_page": 6,
+      "crop_pdf_points": [
+        44,
+        47,
+        552,
+        451
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/2608130e6ae12d244d20375ec0b37b029b1ff0c2a2a0e4e4034f45bc32f21178.webp",
+      "site_sha256": "2608130e6ae12d244d20375ec0b37b029b1ff0c2a2a0e4e4034f45bc32f21178",
+      "site_bytes": 1992738,
+      "width": 1524,
+      "height": 1212
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-fig5",
+      "kind": "paper",
+      "caption": "原图5：1个前缀，与1/3/5个后缀的原图重建及改对象对比。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=9",
+      "pdf_page": 9,
+      "crop_pdf_points": [
+        45,
+        48,
+        552,
+        676
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/199cf787426ce78fd61904689ca002c932ddcbb574a30b4ef8ebbd125a520cf9.webp",
+      "site_sha256": "199cf787426ce78fd61904689ca002c932ddcbb574a30b4ef8ebbd125a520cf9",
+      "site_bytes": 1376680,
+      "width": 1521,
+      "height": 1884
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-fig6",
+      "kind": "paper",
+      "caption": "原图6：长提示和重复对象词的编辑及重建示例。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=10",
+      "pdf_page": 10,
+      "crop_pdf_points": [
+        68,
+        48,
+        530,
+        361
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/2341e6478a8fbd3f77bf3c72e07cb6bf62a8338cbd9b8bcbeec29caf793e6694.webp",
+      "site_sha256": "2341e6478a8fbd3f77bf3c72e07cb6bf62a8338cbd9b8bcbeec29caf793e6694",
+      "site_bytes": 428918,
+      "width": 1386,
+      "height": 939
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-fig7",
+      "kind": "paper",
+      "caption": "原图7：对比可选注意力掩码有无的编辑效果。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=10",
+      "pdf_page": 10,
+      "crop_pdf_points": [
+        68,
+        362,
+        531,
+        564
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/35ef12ee07c4b5d7a5295ee5e5c65fdca28dac9cfeb22eda76353a09de064cc5.webp",
+      "site_sha256": "35ef12ee07c4b5d7a5295ee5e5c65fdca28dac9cfeb22eda76353a09de064cc5",
+      "site_bytes": 396684,
+      "width": 1389,
+      "height": 606
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-fig8",
+      "kind": "paper",
+      "caption": "原图8：SD-Turbo与LCM的定性跨骨干示例。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=11",
+      "pdf_page": 11,
+      "crop_pdf_points": [
+        45,
+        49,
+        296,
+        248
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/8e9b0d1e5c2129d8e23e7b5e4e4b135036b00e97483d5f1956be99b70aeb61ec.webp",
+      "site_sha256": "8e9b0d1e5c2129d8e23e7b5e4e4b135036b00e97483d5f1956be99b70aeb61ec",
+      "site_bytes": 162844,
+      "width": 753,
+      "height": 597
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-tab1",
+      "kind": "paper",
+      "caption": "原表1：在PIE-Bench 700张图像上的定量比较",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=7",
+      "pdf_page": 7,
+      "crop_pdf_points": [
+        45,
+        48,
+        552,
+        330
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/eb52af8a214267397a9b0ae512de30058b632eca6274ff51329e516da0942f7f.webp",
+      "site_sha256": "eb52af8a214267397a9b0ae512de30058b632eca6274ff51329e516da0942f7f",
+      "site_bytes": 56584,
+      "width": 1521,
+      "height": 846
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-tab2",
+      "kind": "paper",
+      "caption": "原表2：1至50次编辑用时",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=8",
+      "pdf_page": 8,
+      "crop_pdf_points": [
+        45,
+        48,
+        552,
+        138
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/283d6f30dad294f21410a2410a8859befe09f8c4164432d35d33da5d5c865211.webp",
+      "site_sha256": "283d6f30dad294f21410a2410a8859befe09f8c4164432d35d33da5d5c865211",
+      "site_bytes": 16796,
+      "width": 1521,
+      "height": 270
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-tab3",
+      "kind": "paper",
+      "caption": "原表3：注意力掩码消融",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=8",
+      "pdf_page": 8,
+      "crop_pdf_points": [
+        45,
+        142,
+        552,
+        223
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/e697ade68a140bbbaa0ce4351456e2690db5aa37f37cf31d3e391c1459855e77.webp",
+      "site_sha256": "e697ade68a140bbbaa0ce4351456e2690db5aa37f37cf31d3e391c1459855e77",
+      "site_bytes": 15334,
+      "width": 1521,
+      "height": 243
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-tab4",
+      "kind": "paper",
+      "caption": "原表4：后缀与前缀数量、人工或LLaVA提示消融",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=8",
+      "pdf_page": 8,
+      "crop_pdf_points": [
+        45,
+        231,
+        552,
+        397
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/b6914ed879e6b6a900deff5e21829b03374a7f237d6d251830714ad3ba84a300.webp",
+      "site_sha256": "b6914ed879e6b6a900deff5e21829b03374a7f237d6d251830714ad3ba84a300",
+      "site_bytes": 26554,
+      "width": 1521,
+      "height": 498
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-tab5",
+      "kind": "paper",
+      "caption": "原表5：KL权重λ消融",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=8",
+      "pdf_page": 8,
+      "crop_pdf_points": [
+        45,
+        402,
+        552,
+        523
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/0c5cf8900ac1c3ee496dbd6699b20a97cb86e22eb48748e8360304ae4c7f326b.webp",
+      "site_sha256": "0c5cf8900ac1c3ee496dbd6699b20a97cb86e22eb48748e8360304ae4c7f326b",
+      "site_bytes": 16428,
+      "width": 1521,
+      "height": 363
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-eq-1",
+      "kind": "equation",
+      "caption": "原式1：条件噪声预测训练目标。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=3",
+      "pdf_page": 3,
+      "crop_pdf_points": [
+        300,
+        726,
+        551,
+        748
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/65bdf75c69ff86964b8fd9752255f2e8872a9921d6f393c4b24395df00ae698d.webp",
+      "site_sha256": "65bdf75c69ff86964b8fd9752255f2e8872a9921d6f393c4b24395df00ae698d",
+      "site_bytes": 4456,
+      "width": 753,
+      "height": 66
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-eq-2",
+      "kind": "equation",
+      "caption": "原式2：确定性DDIM反向采样。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        46,
+        575,
+        295,
+        598
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/e1c5590d00387b534e056bca761401bbe9f375a4e58d4afb131d744ce8fdb526.webp",
+      "site_sha256": "e1c5590d00387b534e056bca761401bbe9f375a4e58d4afb131d744ce8fdb526",
+      "site_bytes": 4050,
+      "width": 747,
+      "height": 69
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-eq-3",
+      "kind": "equation",
+      "caption": "原式3：DDIM反演由当前估计走向更高噪声。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        300,
+        455,
+        551,
+        489
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/5cb377c40906c66463bb2de02bc8acbac0bc93b36c2a20e843a5be95a081d281.webp",
+      "site_sha256": "5cb377c40906c66463bb2de02bc8acbac0bc93b36c2a20e843a5be95a081d281",
+      "site_bytes": 4432,
+      "width": 753,
+      "height": 102
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-eq-4",
+      "kind": "equation",
+      "caption": "原式4：由噪声预测恢复干净latent。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        300,
+        517,
+        551,
+        544
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/124ef1d0554c154ab836f71dd05785d0b9dfc692ecb89dbcd52fd1e82b70da91.webp",
+      "site_sha256": "124ef1d0554c154ab836f71dd05785d0b9dfc692ecb89dbcd52fd1e82b70da91",
+      "site_bytes": 3828,
+      "width": 753,
+      "height": 81
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-eq-5",
+      "kind": "equation",
+      "caption": "原式5：latent重建与KL噪声分布目标。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        46,
+        425,
+        295,
+        444
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/bb27294217dd301fbccc9cdeb2931e9ce0c52c19ac2e66aab49dd2a4f4bc0205.webp",
+      "site_sha256": "bb27294217dd301fbccc9cdeb2931e9ce0c52c19ac2e66aab49dd2a4f4bc0205",
+      "site_bytes": 3204,
+      "width": 747,
+      "height": 57
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-eq-6",
+      "kind": "equation",
+      "caption": "原式6：优化输入latent，冻结生成器。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        46,
+        444,
+        295,
+        460
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/20c1538eda1963d44afde3fe0b3229fe8fc15bd180a19a0e49302dc119b36c3a.webp",
+      "site_sha256": "20c1538eda1963d44afde3fe0b3229fe8fc15bd180a19a0e49302dc119b36c3a",
+      "site_bytes": 1708,
+      "width": 747,
+      "height": 48
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-eq-7",
+      "kind": "equation",
+      "caption": "原式7：固定噪声，学习后缀使重建接近原latent。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        300,
+        70,
+        551,
+        89
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/4f37070ff94840951507d129b7a6b73569ab41d0995e9960719c0da9bdb005a2.webp",
+      "site_sha256": "4f37070ff94840951507d129b7a6b73569ab41d0995e9960719c0da9bdb005a2",
+      "site_bytes": 1580,
+      "width": 753,
+      "height": 57
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-eq-8",
+      "kind": "equation",
+      "caption": "原式8：对后缀进行梯度更新。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        300,
+        88,
+        551,
+        106
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/cd9bd7ce461230f6ddf88c435364fa4945515891e1ddec5a55e8606c5a899c43.webp",
+      "site_sha256": "cd9bd7ce461230f6ddf88c435364fa4945515891e1ddec5a55e8606c5a899c43",
+      "site_bytes": 1458,
+      "width": 753,
+      "height": 54
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-eq-9",
+      "kind": "equation",
+      "caption": "原式9：按注意力mask融合编辑与原图重建latent。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2#page=8",
+      "pdf_page": 8,
+      "crop_pdf_points": [
+        46,
+        563,
+        295,
+        587
+      ],
+      "site_repo_file": "papers/tfinv-2606.01380v2/4e93f96fe10536a946836c1174353f956a33e3465f83d918861d7ce10d6ccd2f.webp",
+      "site_sha256": "4e93f96fe10536a946836c1174353f956a33e3465f83d918861d7ce10d6ccd2f",
+      "site_bytes": 2774,
+      "width": 747,
+      "height": 72
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-teach-cost",
+      "kind": "teaching",
+      "caption": "教学例：用Table 2构造线性估算，120秒前置反演与每次约0.4秒生成。50次实测145秒，图中估算140秒。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2",
+      "pdf_page": null,
+      "crop_pdf_points": null,
+      "site_repo_file": "papers/tfinv-2606.01380v2/a9661c4ee85a29608142e0ffedb426c33ef7dca8e4357d3a819dcc3a5cd3ce3b.webp",
+      "site_sha256": "a9661c4ee85a29608142e0ffedb426c33ef7dca8e4357d3a819dcc3a5cd3ce3b",
+      "site_bytes": 30502,
+      "width": 1463,
+      "height": 722
+    },
+    {
+      "alias": "tfinv",
+      "figure_id": "tf-teach-mask",
+      "kind": "teaching",
+      "caption": "教学例：原latent (1,1)，重建(.9,1.1)，编辑(3,4)，mask(1,0)，融合(3,1.1)，背景仍有重建误差。",
+      "source_url": "https://arxiv.org/pdf/2606.01380v2",
+      "pdf_page": null,
+      "crop_pdf_points": null,
+      "site_repo_file": "papers/tfinv-2606.01380v2/94cf3f076edec729769f6876f64f802f9842628086dfab221a5a980c9a7998e4.webp",
+      "site_sha256": "94cf3f076edec729769f6876f64f802f9842628086dfab221a5a980c9a7998e4",
+      "site_bytes": 10740,
+      "width": 1440,
+      "height": 468
+    }
+  ]
+}
