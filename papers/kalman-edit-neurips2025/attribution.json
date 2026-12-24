@@ -1,0 +1,299 @@
+{
+  "title": "Enhancing Consistency of Flow-Based Image Editing through Kalman Control",
+  "authors": [
+    "Haozhe Chi",
+    "Zhicheng Sun",
+    "Yang Jin",
+    "Yi Ma",
+    "Jing Wang",
+    "Yadong Mu"
+  ],
+  "venue": "NeurIPS 2025",
+  "source_pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d01db5cd2555ba11f75da0454d57b903-Paper-Conference.pdf",
+  "source_sha256": "762f54a8c26368c686240805ef658d5e953d8dc8b32aeea95beb396466753484",
+  "assets": [
+    {
+      "id": "fig1",
+      "file": "fig1.webp",
+      "page": 2,
+      "box": [
+        106,
+        68,
+        506,
+        267
+      ],
+      "width": 1041,
+      "height": 519,
+      "bytes": 76902,
+      "sha256": "9a90c17e9afbdf4e8a0bd54007c9b6c188b31c6e024a2a74fa2fb82ee66dfe69",
+      "kind": "paper"
+    },
+    {
+      "id": "alg1",
+      "file": "alg1.webp",
+      "page": 5,
+      "box": [
+        106,
+        70,
+        506,
+        227
+      ],
+      "width": 1041,
+      "height": 409,
+      "bytes": 50372,
+      "sha256": "1f25af02f627b4badeca13c37a5e2af26a01691d6d061fe0532948c8521ebf5e",
+      "kind": "paper"
+    },
+    {
+      "id": "tab1",
+      "file": "tab1.webp",
+      "page": 6,
+      "box": [
+        106,
+        77,
+        506,
+        185
+      ],
+      "width": 1041,
+      "height": 281,
+      "bytes": 43886,
+      "sha256": "92576f98826bbf04ef4a3b39515377ca2d017e32a6a2d741665b2276fb45a85c",
+      "kind": "paper"
+    },
+    {
+      "id": "tab2",
+      "file": "tab2.webp",
+      "page": 6,
+      "box": [
+        135,
+        200,
+        476,
+        286
+      ],
+      "width": 887,
+      "height": 224,
+      "bytes": 31304,
+      "sha256": "2bb9461642042015f4fc5c74fbe8f65960a9e026f984a57ea9038a3db525c81b",
+      "kind": "paper"
+    },
+    {
+      "id": "tab3",
+      "file": "tab3.webp",
+      "page": 7,
+      "box": [
+        106,
+        77,
+        506,
+        211
+      ],
+      "width": 1041,
+      "height": 349,
+      "bytes": 47814,
+      "sha256": "030680d5eb8ae78665914337dbcd561a8b5dd46ec6ba2bffadd3987b2e51ae70",
+      "kind": "paper"
+    },
+    {
+      "id": "tab4",
+      "file": "tab4.webp",
+      "page": 7,
+      "box": [
+        106,
+        220,
+        506,
+        296
+      ],
+      "width": 1041,
+      "height": 198,
+      "bytes": 34052,
+      "sha256": "2b7fbfb7f54ded01f3a4dd1970d76bc187a12f777a912e0cf6efbeb36935ed4e",
+      "kind": "paper"
+    },
+    {
+      "id": "fig2",
+      "file": "fig2.webp",
+      "page": 8,
+      "box": [
+        106,
+        70,
+        506,
+        356
+      ],
+      "width": 1041,
+      "height": 744,
+      "bytes": 244710,
+      "sha256": "b63f1be6fef22153e65f0d97a78aa9d056282629000e40944e2d4cd5e282b302",
+      "kind": "paper"
+    },
+    {
+      "id": "tab5",
+      "file": "tab5.webp",
+      "page": 8,
+      "box": [
+        125,
+        427,
+        486,
+        482
+      ],
+      "width": 939,
+      "height": 144,
+      "bytes": 19558,
+      "sha256": "49f18f87c8a4e2248510dd21eff8de8af65892cb333736afe1bdd44f311db8b6",
+      "kind": "paper"
+    },
+    {
+      "id": "fig3",
+      "file": "fig3.webp",
+      "page": 9,
+      "box": [
+        106,
+        70,
+        506,
+        225
+      ],
+      "width": 1041,
+      "height": 403,
+      "bytes": 88318,
+      "sha256": "9805ccf75a1947529b958aa68eb369dea1345c0570d908a8e7b4287443631f98",
+      "kind": "paper"
+    },
+    {
+      "id": "fig4",
+      "file": "fig4.webp",
+      "page": 9,
+      "box": [
+        304,
+        454,
+        506,
+        539
+      ],
+      "width": 526,
+      "height": 222,
+      "bytes": 10088,
+      "sha256": "d75bbfc04380bea13b1758a25d0ab2fb0abcbfdf3c56cf2ae576a2f69c9af9d9",
+      "kind": "paper"
+    },
+    {
+      "id": "fig5",
+      "file": "fig5.webp",
+      "page": 10,
+      "box": [
+        106,
+        70,
+        506,
+        498
+      ],
+      "width": 1041,
+      "height": 1113,
+      "bytes": 193048,
+      "sha256": "87a6cb02d1266e5195f0ee9062b31efbf00f84a2f3fddacd99db24828d75346c",
+      "kind": "paper"
+    },
+    {
+      "id": "tab6",
+      "file": "tab6.webp",
+      "page": 22,
+      "box": [
+        175,
+        438,
+        435,
+        562
+      ],
+      "width": 676,
+      "height": 324,
+      "bytes": 30288,
+      "sha256": "ff23d094810403a5be8a365c62218418ec0c66abd32902d8384ac358d911d5e2",
+      "kind": "paper"
+    },
+    {
+      "id": "alg2",
+      "file": "alg2.webp",
+      "page": 23,
+      "box": [
+        106,
+        154,
+        507,
+        699
+      ],
+      "width": 1044,
+      "height": 1418,
+      "bytes": 113144,
+      "sha256": "3ab18650d9470d74a19db5a215fb67e3f7122e50c3aa86bdeedd646503eba912",
+      "kind": "paper"
+    },
+    {
+      "id": "fig6",
+      "file": "fig6.webp",
+      "page": 25,
+      "box": [
+        106,
+        68,
+        506,
+        510
+      ],
+      "width": 1041,
+      "height": 1150,
+      "bytes": 350506,
+      "sha256": "c6e61c0c0394f4076aa4d19901aaa26fde2a13f7f02f6f4bdd1cc12b84c078a1",
+      "kind": "paper"
+    },
+    {
+      "id": "fig12",
+      "file": "fig12.webp",
+      "page": 31,
+      "box": [
+        106,
+        243,
+        506,
+        498
+      ],
+      "width": 1041,
+      "height": 664,
+      "bytes": 205852,
+      "sha256": "ad6f69615ed616b185046f1f95fbdddab0211ea554695ba839a4e565a2253814",
+      "kind": "paper"
+    },
+    {
+      "id": "fig14",
+      "file": "fig14.webp",
+      "page": 33,
+      "box": [
+        106,
+        112,
+        506,
+        340
+      ],
+      "width": 1041,
+      "height": 593,
+      "bytes": 93380,
+      "sha256": "23980593342e9811d3d981edfd63c4a9e928d634dd98ef2868cb47688d468016",
+      "kind": "paper"
+    },
+    {
+      "id": "fig15",
+      "file": "fig15.webp",
+      "page": 33,
+      "box": [
+        106,
+        466,
+        506,
+        659
+      ],
+      "width": 1041,
+      "height": 503,
+      "bytes": 128522,
+      "sha256": "fd22dbfca5e0adcdd76735c3c22c200b37641d772f51e2be3fb5e5ab10a72fa2",
+      "kind": "paper"
+    },
+    {
+      "id": "teaching-kalman",
+      "file": "teaching-kalman.png",
+      "page": null,
+      "width": 1424,
+      "height": 504,
+      "bytes": 55045,
+      "sha256": "7415c497bc016e03ac73e82005a89dc12708166cf16b2025264695fcd6ad72b8",
+      "kind": "teaching"
+    }
+  ],
+  "provenance": "Paper figures and tables are cropped from the cited proceedings PDF for explanation. Teaching figure is original. Full source PDF is linked, not mirrored."
+}
