@@ -1,0 +1,705 @@
+{
+  "title": "Beyond Generative Priors: Minority Sampling with JEPA-Guided Diffusion",
+  "authors": [
+    "Sol Park",
+    "Soobin Um"
+  ],
+  "version": "arxiv:2605.24631v1",
+  "pdf_sha256": "2f3e96f5b40a80ab9a0cbc3a458d23da8f7fa3d8e6412d3629678c7ae41ce0ed",
+  "source_url": "https://arxiv.org/pdf/2605.24631v1",
+  "assets": [
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-fig1",
+      "kind": "paper",
+      "caption": "原图1：生成模型内部稀有与外部表示定义的稀有是不同目标。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=1",
+      "pdf_page": 1,
+      "crop_pdf_points": [
+        304,
+        174,
+        545,
+        446
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/9ccb9920787e31c197ee0498540fe8277303665c599fa8522fd441477b9b79b7.webp",
+      "site_sha256": "9ccb9920787e31c197ee0498540fe8277303665c599fa8522fd441477b9b79b7",
+      "site_bytes": 151952,
+      "width": 723,
+      "height": 816
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-fig2",
+      "kind": "paper",
+      "caption": "原图2：CIFAR-10两种稀有样本排名与类别分布。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        304,
+        65,
+        545,
+        369
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/e4da2c3cc93a57cf16d1c4c4d5fdf49f08632c00b1629abccc53faa4c39cab2e.webp",
+      "site_sha256": "e4da2c3cc93a57cf16d1c4c4d5fdf49f08632c00b1629abccc53faa4c39cab2e",
+      "site_bytes": 275500,
+      "width": 723,
+      "height": 912
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-fig3",
+      "kind": "paper",
+      "caption": "原图3：SDXL-Lightning在相同提示与seed下的定性比较。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=6",
+      "pdf_page": 6,
+      "crop_pdf_points": [
+        54,
+        65,
+        545,
+        387
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/6ad12b4b21b408d0411cfaff80d6b0eeee0dab86ba6970875cb64c1f42da00c1.webp",
+      "site_sha256": "6ad12b4b21b408d0411cfaff80d6b0eeee0dab86ba6970875cb64c1f42da00c1",
+      "site_bytes": 1215504,
+      "width": 1473,
+      "height": 966
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-fig4",
+      "kind": "paper",
+      "caption": "原图4：ImageNet四类样本的两种稀有性定义。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=14",
+      "pdf_page": 14,
+      "crop_pdf_points": [
+        54,
+        65,
+        545,
+        372
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/be9fda53c550288c740fda8d135a62eb346a4021553e44726978aa97119318cb.webp",
+      "site_sha256": "be9fda53c550288c740fda8d135a62eb346a4021553e44726978aa97119318cb",
+      "site_bytes": 1018686,
+      "width": 1473,
+      "height": 921
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-fig5",
+      "kind": "paper",
+      "caption": "原图5：DINOv2 Jacobian奇异值均值、方差和累计占比。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=15",
+      "pdf_page": 15,
+      "crop_pdf_points": [
+        54,
+        65,
+        545,
+        227
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/b0312c3e7bbeb029fcfe3516fe85e529495ad510bae9b08d389a1f632d147d95.webp",
+      "site_sha256": "b0312c3e7bbeb029fcfe3516fe85e529495ad510bae9b08d389a1f632d147d95",
+      "site_bytes": 51434,
+      "width": 1473,
+      "height": 486
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-fig6",
+      "kind": "paper",
+      "caption": "原图6：CelebA无条件生成样例。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=18",
+      "pdf_page": 18,
+      "crop_pdf_points": [
+        54,
+        75,
+        545,
+        697
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/6d2dbe294834a53c8fba13e06b1fd1faf11ec948fe06e8b98b28e0096576f063.webp",
+      "site_sha256": "6d2dbe294834a53c8fba13e06b1fd1faf11ec948fe06e8b98b28e0096576f063",
+      "site_bytes": 2607070,
+      "width": 1473,
+      "height": 1866
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-fig7",
+      "kind": "paper",
+      "caption": "原图7：ImageNet类别条件生成样例。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=19",
+      "pdf_page": 19,
+      "crop_pdf_points": [
+        54,
+        75,
+        545,
+        690
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/2d71b252a1047cd2463c1c6fba1b2c0b1f93feffe4b6404eb4add62621bfef53.webp",
+      "site_sha256": "2d71b252a1047cd2463c1c6fba1b2c0b1f93feffe4b6404eb4add62621bfef53",
+      "site_bytes": 2489638,
+      "width": 1473,
+      "height": 1845
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-fig8",
+      "kind": "paper",
+      "caption": "原图8：SDv1.5生成样例，比较三个采样器。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=20",
+      "pdf_page": 20,
+      "crop_pdf_points": [
+        54,
+        76,
+        545,
+        695
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/2c2c6767d71b192cacb8a2dc0b3a0f88bea6cc259bd0ac24a8c47f0dea03ef60.webp",
+      "site_sha256": "2c2c6767d71b192cacb8a2dc0b3a0f88bea6cc259bd0ac24a8c47f0dea03ef60",
+      "site_bytes": 2358732,
+      "width": 1473,
+      "height": 1857
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-fig9",
+      "kind": "paper",
+      "caption": "原图9：SDXL-Lightning更多定性样例。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=21",
+      "pdf_page": 21,
+      "crop_pdf_points": [
+        54,
+        76,
+        545,
+        696
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/57777da3bc6798ce66c0be49a790f51488d15ffac1747832c0b3ef62818c21d3.webp",
+      "site_sha256": "57777da3bc6798ce66c0be49a790f51488d15ffac1747832c0b3ef62818c21d3",
+      "site_bytes": 2045898,
+      "width": 1473,
+      "height": 1860
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-tab1",
+      "kind": "paper",
+      "caption": "原表1：CelebA及ImageNet定量比较",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=7",
+      "pdf_page": 7,
+      "crop_pdf_points": [
+        54,
+        65,
+        545,
+        173
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/6bd7ac3404dc9626f417271a26bb2cfc481f43b257640ea754fbe62ca6409d12.webp",
+      "site_sha256": "6bd7ac3404dc9626f417271a26bb2cfc481f43b257640ea754fbe62ca6409d12",
+      "site_bytes": 45484,
+      "width": 1473,
+      "height": 324
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-tab2",
+      "kind": "paper",
+      "caption": "原表2：SDv1.5和SDXL-Lightning文本生成比较",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=7",
+      "pdf_page": 7,
+      "crop_pdf_points": [
+        54,
+        175,
+        545,
+        272
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/238318b6e8ea2562e1af6b442bb04baa7d18e1cfde2bbbbdfe0cfa073fdd1cd4.webp",
+      "site_sha256": "238318b6e8ea2562e1af6b442bb04baa7d18e1cfde2bbbbdfe0cfa073fdd1cd4",
+      "site_bytes": 46920,
+      "width": 1473,
+      "height": 291
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-tab3",
+      "kind": "paper",
+      "caption": "原表3：引导强度、延迟比例、秩及编码器选择",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=8",
+      "pdf_page": 8,
+      "crop_pdf_points": [
+        54,
+        65,
+        545,
+        225
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/3ea773ee1db0fbf0ba295d0219f0c10e8443a585147cf36322a2bbf7cb9f11c0.webp",
+      "site_sha256": "3ea773ee1db0fbf0ba295d0219f0c10e8443a585147cf36322a2bbf7cb9f11c0",
+      "site_bytes": 55506,
+      "width": 1473,
+      "height": 480
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-tab4",
+      "kind": "paper",
+      "caption": "原表4：下游分类的合成图增强",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=8",
+      "pdf_page": 8,
+      "crop_pdf_points": [
+        304,
+        232,
+        545,
+        352
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/293a74ab32d76b9a06f10f2393f3ec85fc9ffbf9249da87ac466d502df2fdcf3.webp",
+      "site_sha256": "293a74ab32d76b9a06f10f2393f3ec85fc9ffbf9249da87ac466d502df2fdcf3",
+      "site_bytes": 31508,
+      "width": 723,
+      "height": 360
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-tab5",
+      "kind": "paper",
+      "caption": "原表5：RSVD及截断误差分解",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=15",
+      "pdf_page": 15,
+      "crop_pdf_points": [
+        54,
+        229,
+        545,
+        348
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/57555e75ff3b35ab2ba5f5fe7d4408ce73acbbb1bc21afb232d7bfe91efe3c4c.webp",
+      "site_sha256": "57555e75ff3b35ab2ba5f5fe7d4408ce73acbbb1bc21afb232d7bfe91efe3c4c",
+      "site_bytes": 35054,
+      "width": 1473,
+      "height": 357
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-tab6",
+      "kind": "paper",
+      "caption": "原表6：SDv1.5实际单图时间",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=15",
+      "pdf_page": 15,
+      "crop_pdf_points": [
+        296,
+        576,
+        545,
+        672
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/75ce6d761e14516d436bd30959e9452963108931c383c79af49401692bd76a98.webp",
+      "site_sha256": "75ce6d761e14516d436bd30959e9452963108931c383c79af49401692bd76a98",
+      "site_bytes": 20592,
+      "width": 747,
+      "height": 288
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-tab7",
+      "kind": "paper",
+      "caption": "原表7：31位参与者的成对偏好",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=16",
+      "pdf_page": 16,
+      "crop_pdf_points": [
+        296,
+        500,
+        545,
+        604
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/d02003d1a3338e9690d2c50f542a61f45c893f992691a5817165fd4d8846c4e8.webp",
+      "site_sha256": "d02003d1a3338e9690d2c50f542a61f45c893f992691a5817165fd4d8846c4e8",
+      "site_bytes": 17320,
+      "width": 747,
+      "height": 312
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-alg1",
+      "kind": "paper",
+      "caption": "原算法1：先走常规扩散步，在后半程的指定时间间隔做负JEPA-SCORE修正。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        305,
+        65,
+        545,
+        258
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/e2b058cf9bb06e697724fac522fcebf79bef00dbf0f3a2b0a2af6115bbb270d6.webp",
+      "site_sha256": "e2b058cf9bb06e697724fac522fcebf79bef00dbf0f3a2b0a2af6115bbb270d6",
+      "site_bytes": 27638,
+      "width": 720,
+      "height": 579
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-1",
+      "kind": "equation",
+      "caption": "原式1：向干净样本逐步加噪。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=3",
+      "pdf_page": 3,
+      "crop_pdf_points": [
+        54,
+        474,
+        293,
+        493
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/01be54531b6d2c8d4ae145f28f93b7df9c596c0ffc59975d0eacd07ef014145a.webp",
+      "site_sha256": "01be54531b6d2c8d4ae145f28f93b7df9c596c0ffc59975d0eacd07ef014145a",
+      "site_bytes": 3064,
+      "width": 717,
+      "height": 57
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-2",
+      "kind": "equation",
+      "caption": "原式2：模型定义反向条件高斯。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=3",
+      "pdf_page": 3,
+      "crop_pdf_points": [
+        54,
+        576,
+        293,
+        595
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/e199217b30904921dd07d0a0cd24f166bbd90887cfcbfb2a7ec6f0d037286f60.webp",
+      "site_sha256": "e199217b30904921dd07d0a0cd24f166bbd90887cfcbfb2a7ec6f0d037286f60",
+      "site_bytes": 3284,
+      "width": 717,
+      "height": 57
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-3",
+      "kind": "equation",
+      "caption": "原式3：反向采样。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=3",
+      "pdf_page": 3,
+      "crop_pdf_points": [
+        305,
+        151,
+        545,
+        172
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/764866622b828aa67a25acb9585944124d93ec40ff8dcf4268ad64e34c3cbe71.webp",
+      "site_sha256": "764866622b828aa67a25acb9585944124d93ec40ff8dcf4268ad64e34c3cbe71",
+      "site_bytes": 3790,
+      "width": 720,
+      "height": 63
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-4",
+      "kind": "equation",
+      "caption": "原式4：加入外部能量的梯度方向。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=3",
+      "pdf_page": 3,
+      "crop_pdf_points": [
+        305,
+        273,
+        545,
+        294
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/1510b69555901459f242abea7711075a8e8b4e371097f198078f81ccc0648436.webp",
+      "site_sha256": "1510b69555901459f242abea7711075a8e8b4e371097f198078f81ccc0648436",
+      "site_bytes": 3714,
+      "width": 720,
+      "height": 63
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-5",
+      "kind": "equation",
+      "caption": "原式5：JEPA-SCORE为Jacobian正奇异值对数之和。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=3",
+      "pdf_page": 3,
+      "crop_pdf_points": [
+        305,
+        446,
+        545,
+        483
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/b3b6ccf57ab33a7acba507959f7b51b8cbd364e2306bf32576abb07905e8c477.webp",
+      "site_sha256": "b3b6ccf57ab33a7acba507959f7b51b8cbd364e2306bf32576abb07905e8c477",
+      "site_bytes": 3444,
+      "width": 720,
+      "height": 111
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-6",
+      "kind": "equation",
+      "caption": "原式6：生成模型先验下的低密度。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        54,
+        207,
+        293,
+        225
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/b6deb9b22c3f7bbe38d5cf8e449caaa1241b768f2793850140277440c745e024.webp",
+      "site_sha256": "b6deb9b22c3f7bbe38d5cf8e449caaa1241b768f2793850140277440c745e024",
+      "site_bytes": 3054,
+      "width": 717,
+      "height": 54
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-7",
+      "kind": "equation",
+      "caption": "原式7：外部JEPA表示诱导的低密度。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        54,
+        546,
+        293,
+        564
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/23402f07495fada4342d7e0b542fec2e2f3c587793f17d11ce5f8e6b96e6c828.webp",
+      "site_sha256": "23402f07495fada4342d7e0b542fec2e2f3c587793f17d11ce5f8e6b96e6c828",
+      "site_bytes": 3054,
+      "width": 717,
+      "height": 54
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-8",
+      "kind": "equation",
+      "caption": "原式8：RSVD压缩Jacobian的前k奇异值对数和。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        54,
+        216,
+        293,
+        254
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/84bda7da6e5df4dcbd30e391b2f2864bf4aed0baf6a678b22d6fdb84c2893e11.webp",
+      "site_sha256": "84bda7da6e5df4dcbd30e391b2f2864bf4aed0baf6a678b22d6fdb84c2893e11",
+      "site_bytes": 3896,
+      "width": 717,
+      "height": 114
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-9",
+      "kind": "equation",
+      "caption": "原式9：单侧误差上界分为随机SVD误差及截断误差。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        54,
+        403,
+        293,
+        422
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/773365cd38fc7147e92f4e97131bbff09d57719ddc2442648339badcc98e82c0.webp",
+      "site_sha256": "773365cd38fc7147e92f4e97131bbff09d57719ddc2442648339badcc98e82c0",
+      "site_bytes": 3388,
+      "width": 717,
+      "height": 57
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-10",
+      "kind": "equation",
+      "caption": "原式10：RSVD误差上界，依赖遗漏奇异值与已有奇异值。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        54,
+        457,
+        293,
+        492
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/9f88d639b3131f0336997b83cc84f6be47dc432b36a27393856c321c9b058b5c.webp",
+      "site_sha256": "9f88d639b3131f0336997b83cc84f6be47dc432b36a27393856c321c9b058b5c",
+      "site_bytes": 6238,
+      "width": 717,
+      "height": 105
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-11",
+      "kind": "equation",
+      "caption": "原式11：截断尾部上界。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        54,
+        530,
+        293,
+        565
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/56458e333b2195d26884cc26152cd8124dcda779a5eb8a78ab6abcf2d8ce9fd2.webp",
+      "site_sha256": "56458e333b2195d26884cc26152cd8124dcda779a5eb8a78ab6abcf2d8ce9fd2",
+      "site_bytes": 5378,
+      "width": 717,
+      "height": 105
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-12",
+      "kind": "equation",
+      "caption": "原式12：以负JEPA-SCORE梯度改变扩散状态。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=6",
+      "pdf_page": 6,
+      "crop_pdf_points": [
+        54,
+        449,
+        293,
+        469
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/48b4f69de0032c3115d8a54bd425d2be5d8352f3467f443b0c813d4e85b6d045.webp",
+      "site_sha256": "48b4f69de0032c3115d8a54bd425d2be5d8352f3467f443b0c813d4e85b6d045",
+      "site_bytes": 2942,
+      "width": 717,
+      "height": 60
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-projection",
+      "kind": "equation",
+      "caption": "原文RSVD压缩：Q转置乘Jacobian，在较小的矩阵上做SVD。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        54,
+        105,
+        293,
+        175
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/82556f2b4e5b4c98c40a0e973f8079cf27e692a0c29561753185b4c22670c161.webp",
+      "site_sha256": "82556f2b4e5b4c98c40a0e973f8079cf27e692a0c29561753185b4c22670c161",
+      "site_bytes": 6696,
+      "width": 717,
+      "height": 210
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-detach",
+      "kind": "equation",
+      "caption": "原文stop-gradient投影：不沿随机SVD的Q回传，但仍求Jacobian对当前图像的导数。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        305,
+        652,
+        545,
+        691
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/33f69a03dc986715ffd9ad7c562496e36e644def5f2d911540a10757b28f8dcc.webp",
+      "site_sha256": "33f69a03dc986715ffd9ad7c562496e36e644def5f2d911540a10757b28f8dcc",
+      "site_bytes": 4952,
+      "width": 720,
+      "height": 117
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-eq-24",
+      "kind": "equation",
+      "caption": "原式24：截断误差分为样本依赖残差与偏置项。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=14",
+      "pdf_page": 14,
+      "crop_pdf_points": [
+        54,
+        590,
+        545,
+        610
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/318eac13b675dd237f5841ee97f158dc83efc16d55f6e0c1f0302ce79fe9211a.webp",
+      "site_sha256": "318eac13b675dd237f5841ee97f158dc83efc16d55f6e0c1f0302ce79fe9211a",
+      "site_bytes": 3064,
+      "width": 1473,
+      "height": 60
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-proof-a",
+      "kind": "paper",
+      "caption": "附录A：Eq.13–16，精确分离随机SVD与截断项。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=12",
+      "pdf_page": 12,
+      "crop_pdf_points": [
+        54,
+        66,
+        545,
+        387
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/584886019afd10311f4cf6a000c941e2d968a3ff2ee7710f3ecbf3ca4a3920fd.webp",
+      "site_sha256": "584886019afd10311f4cf6a000c941e2d968a3ff2ee7710f3ecbf3ca4a3920fd",
+      "site_bytes": 56560,
+      "width": 1473,
+      "height": 963
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-proof-b",
+      "kind": "paper",
+      "caption": "附录A：Eq.17–19，谱范数与Weyl不等式约束前k项。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=12",
+      "pdf_page": 12,
+      "crop_pdf_points": [
+        54,
+        389,
+        545,
+        707
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/1aac2ad3bd01570785492f9217d809ec63a415c54f2dfaaf327fd409832d5ad2.webp",
+      "site_sha256": "1aac2ad3bd01570785492f9217d809ec63a415c54f2dfaaf327fd409832d5ad2",
+      "site_bytes": 51340,
+      "width": 1473,
+      "height": 954
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-proof-c",
+      "kind": "paper",
+      "caption": "附录A：Eq.20–23及最终式，Jensen和Eckart–Young–Mirsky界定尾项。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1#page=13",
+      "pdf_page": 13,
+      "crop_pdf_points": [
+        54,
+        65,
+        545,
+        510
+      ],
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/f70d9c3f9bf2948df5bc629bdbac1de7a7647a138777bba017c24948133468c2.webp",
+      "site_sha256": "f70d9c3f9bf2948df5bc629bdbac1de7a7647a138777bba017c24948133468c2",
+      "site_bytes": 61998,
+      "width": 1473,
+      "height": 1335
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-teach-rank",
+      "kind": "teaching",
+      "caption": "教学反例：前2项的排序与全谱对数和可相反；截断保序依赖尾部在样本之间的变化足够小。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1",
+      "pdf_page": null,
+      "crop_pdf_points": null,
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/f7f49df0726500066a2b33966dacee7ea4e79b1dd0368148ae8bf854b4c34e8b.webp",
+      "site_sha256": "f7f49df0726500066a2b33966dacee7ea4e79b1dd0368148ae8bf854b4c34e8b",
+      "site_bytes": 10196,
+      "width": 1520,
+      "height": 722
+    },
+    {
+      "alias": "jepa-minority",
+      "figure_id": "jm-teach-jacobian",
+      "kind": "teaching",
+      "caption": "教学示意：相同邻域经不同局部Jacobian被拉伸或压扁，对数体积变化是奇异值对数之和；它不是直接观测的现实频率。",
+      "source_url": "https://arxiv.org/pdf/2605.24631v1",
+      "pdf_page": null,
+      "crop_pdf_points": null,
+      "site_repo_file": "papers/jepa-minority-2605.24631v1/c5012abe70e69f6ba204c10b653334e228b00922d838b83e64b899cd7bd542e0.webp",
+      "site_sha256": "c5012abe70e69f6ba204c10b653334e228b00922d838b83e64b899cd7bd542e0",
+      "site_bytes": 21762,
+      "width": 1615,
+      "height": 570
+    }
+  ]
+}
