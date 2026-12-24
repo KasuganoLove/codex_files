@@ -1,0 +1,352 @@
+{
+  "title": "Eliminating VAE for Fast and High-Resolution Generative Detail Restoration",
+  "authors": [
+    "Yan Wang",
+    "Shijie Zhao",
+    "Junlin Li",
+    "Li Zhang"
+  ],
+  "official_sources": [
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/hash/acb7ce5aab6e134300a2361dd90a501f-Abstract-Conference.html",
+    "https://arxiv.org/abs/2602.10630"
+  ],
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=3",
+      "original_sha256": "05b2723f2c1e077a4eff63e75c6fdfc378c01c30ecc50a89ba7ba106f2adc706",
+      "original_bytes": 27158,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/05b2723f2c1e077a4eff63e75c6fdfc378c01c30ecc50a89ba7ba106f2adc706.webp",
+      "site_sha256": "05b2723f2c1e077a4eff63e75c6fdfc378c01c30ecc50a89ba7ba106f2adc706"
+    },
+    {
+      "id": "tab1",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=3",
+      "original_sha256": "427877f123cff5440ac8508abb3ddfd3a7cc9435a5dc50de5e5ce680f9350dbc",
+      "original_bytes": 18288,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/427877f123cff5440ac8508abb3ddfd3a7cc9435a5dc50de5e5ce680f9350dbc.webp",
+      "site_sha256": "427877f123cff5440ac8508abb3ddfd3a7cc9435a5dc50de5e5ce680f9350dbc"
+    },
+    {
+      "id": "eq-shuffle",
+      "kind": "equation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf",
+      "original_sha256": "12e45244a6bdb8a35ade4c34cf769948d3591c5248e546d598ad0f79411827ed",
+      "original_bytes": 19775,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/b050b88e9777c4e88ab224b2d8e0d85f0a745716a33668ef206118ae83a9c199.png",
+      "site_sha256": "b050b88e9777c4e88ab224b2d8e0d85f0a745716a33668ef206118ae83a9c199",
+      "vector_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/12e45244a6bdb8a35ade4c34cf769948d3591c5248e546d598ad0f79411827ed.svg",
+      "vector_sha256": "12e45244a6bdb8a35ade4c34cf769948d3591c5248e546d598ad0f79411827ed"
+    },
+    {
+      "id": "teaching-shuffle",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf",
+      "original_sha256": "9baf1a792eab780270c01dcc49f0a9487590a92e698e92f840981fb06b108d1c",
+      "original_bytes": 7482,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/9baf1a792eab780270c01dcc49f0a9487590a92e698e92f840981fb06b108d1c.webp",
+      "site_sha256": "9baf1a792eab780270c01dcc49f0a9487590a92e698e92f840981fb06b108d1c"
+    },
+    {
+      "id": "fig4",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=5",
+      "original_sha256": "a1ed68d5387f1d4a2dfce51e5af05c07cc1e38d73db29333b9bf08d338b8ffca",
+      "original_bytes": 145046,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/a1ed68d5387f1d4a2dfce51e5af05c07cc1e38d73db29333b9bf08d338b8ffca.webp",
+      "site_sha256": "a1ed68d5387f1d4a2dfce51e5af05c07cc1e38d73db29333b9bf08d338b8ffca"
+    },
+    {
+      "id": "algorithm1",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=14",
+      "original_sha256": "6a1e0a62b9b11773246adef79bc3fbfae63297990103899a07d1012b1c5438a8",
+      "original_bytes": 52040,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/6a1e0a62b9b11773246adef79bc3fbfae63297990103899a07d1012b1c5438a8.webp",
+      "site_sha256": "6a1e0a62b9b11773246adef79bc3fbfae63297990103899a07d1012b1c5438a8"
+    },
+    {
+      "id": "eq-stage1",
+      "kind": "equation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf",
+      "original_sha256": "44249bad601a1c48d3e7e0c5c820bd3ef363bbe5e323ca2dd297e1b3009ebac2",
+      "original_bytes": 21879,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/669e3f7b86ebac9776e0ae40e87507d0526302758e920f0ca1881b04391d1197.png",
+      "site_sha256": "669e3f7b86ebac9776e0ae40e87507d0526302758e920f0ca1881b04391d1197",
+      "vector_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/44249bad601a1c48d3e7e0c5c820bd3ef363bbe5e323ca2dd297e1b3009ebac2.svg",
+      "vector_sha256": "44249bad601a1c48d3e7e0c5c820bd3ef363bbe5e323ca2dd297e1b3009ebac2"
+    },
+    {
+      "id": "eq-stage2",
+      "kind": "equation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf",
+      "original_sha256": "a9529fde84b4c5d723910c59741fa4b2f4eca87f54084fc0176c6eb484241641",
+      "original_bytes": 27955,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/51e16838eae117bd2bda09012bd956452dae76e4c0e10020ba0def8ffaaf132d.png",
+      "site_sha256": "51e16838eae117bd2bda09012bd956452dae76e4c0e10020ba0def8ffaaf132d",
+      "vector_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/a9529fde84b4c5d723910c59741fa4b2f4eca87f54084fc0176c6eb484241641.svg",
+      "vector_sha256": "a9529fde84b4c5d723910c59741fa4b2f4eca87f54084fc0176c6eb484241641"
+    },
+    {
+      "id": "fig2",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=4",
+      "original_sha256": "9f1c88f8644fe316726afdf0a9c74ca7a9463ac15dd6929a2f2eaf0f6fd993d7",
+      "original_bytes": 40542,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/9f1c88f8644fe316726afdf0a9c74ca7a9463ac15dd6929a2f2eaf0f6fd993d7.webp",
+      "site_sha256": "9f1c88f8644fe316726afdf0a9c74ca7a9463ac15dd6929a2f2eaf0f6fd993d7"
+    },
+    {
+      "id": "fig3",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=4",
+      "original_sha256": "6b483d103652c98f99a5447ec32ecde4a51d82e5f6377110e3faa29b29084262",
+      "original_bytes": 463510,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/6b483d103652c98f99a5447ec32ecde4a51d82e5f6377110e3faa29b29084262.webp",
+      "site_sha256": "6b483d103652c98f99a5447ec32ecde4a51d82e5f6377110e3faa29b29084262"
+    },
+    {
+      "id": "fig5",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=5",
+      "original_sha256": "37bcdd10fc2ccb750285d34b5e8644d0b2365cc96c1f884495e30885c31fd6ab",
+      "original_bytes": 184710,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/37bcdd10fc2ccb750285d34b5e8644d0b2365cc96c1f884495e30885c31fd6ab.webp",
+      "site_sha256": "37bcdd10fc2ccb750285d34b5e8644d0b2365cc96c1f884495e30885c31fd6ab"
+    },
+    {
+      "id": "eq-randpad",
+      "kind": "equation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf",
+      "original_sha256": "7c2c75e07e9041a6015c7c9638f91bc8c3ae15b60ffca88cd52c37c7a88178f4",
+      "original_bytes": 16157,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/23da680f4d0237a53be4b393e02015dc208ff1795e580acf72b2a251f44329b8.png",
+      "site_sha256": "23da680f4d0237a53be4b393e02015dc208ff1795e580acf72b2a251f44329b8",
+      "vector_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/7c2c75e07e9041a6015c7c9638f91bc8c3ae15b60ffca88cd52c37c7a88178f4.svg",
+      "vector_sha256": "7c2c75e07e9041a6015c7c9638f91bc8c3ae15b60ffca88cd52c37c7a88178f4"
+    },
+    {
+      "id": "fig10",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=15",
+      "original_sha256": "6d851c20ebd264910c523ca0972948fb596e6fb33b77fb363b1494bf94bebb27",
+      "original_bytes": 16788,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/6d851c20ebd264910c523ca0972948fb596e6fb33b77fb363b1494bf94bebb27.webp",
+      "site_sha256": "6d851c20ebd264910c523ca0972948fb596e6fb33b77fb363b1494bf94bebb27"
+    },
+    {
+      "id": "eq-mfs",
+      "kind": "equation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf",
+      "original_sha256": "067f679009f92d7e36d0171336a32ce9a3af8345bb2e7eb437ecdaa0870dd556",
+      "original_bytes": 24555,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/1d78f5e3390b54cba0f41dd4946acd2fe62fe52421bf7c7bda7a526479fecbd0.png",
+      "site_sha256": "1d78f5e3390b54cba0f41dd4946acd2fe62fe52421bf7c7bda7a526479fecbd0",
+      "vector_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/067f679009f92d7e36d0171336a32ce9a3af8345bb2e7eb437ecdaa0870dd556.svg",
+      "vector_sha256": "067f679009f92d7e36d0171336a32ce9a3af8345bb2e7eb437ecdaa0870dd556"
+    },
+    {
+      "id": "eq-guidance",
+      "kind": "equation",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf",
+      "original_sha256": "5d671f0e3fc434d2304ed9ba475c557ca7e1b3c5897c11f7779e441f63053d63",
+      "original_bytes": 16648,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/aec4ec3125f2e8742cf5e56fb44ea3cabc60485765304a8dd1dedb77185c0529.png",
+      "site_sha256": "aec4ec3125f2e8742cf5e56fb44ea3cabc60485765304a8dd1dedb77185c0529",
+      "vector_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/5d671f0e3fc434d2304ed9ba475c557ca7e1b3c5897c11f7779e441f63053d63.svg",
+      "vector_sha256": "5d671f0e3fc434d2304ed9ba475c557ca7e1b3c5897c11f7779e441f63053d63"
+    },
+    {
+      "id": "fig11",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=15",
+      "original_sha256": "5f523f85cd89341b897af6d5b40f7e99aa23971b6cb05cf72d99d2e54fedf722",
+      "original_bytes": 21298,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/5f523f85cd89341b897af6d5b40f7e99aa23971b6cb05cf72d99d2e54fedf722.webp",
+      "site_sha256": "5f523f85cd89341b897af6d5b40f7e99aa23971b6cb05cf72d99d2e54fedf722"
+    },
+    {
+      "id": "teaching-padding-alignment",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf",
+      "original_sha256": "c9d0cc3cf2a883c0492a58baff192d48edf63f403a6249da63ee0ecb3a3ff595",
+      "original_bytes": 23342,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/c9d0cc3cf2a883c0492a58baff192d48edf63f403a6249da63ee0ecb3a3ff595.webp",
+      "site_sha256": "c9d0cc3cf2a883c0492a58baff192d48edf63f403a6249da63ee0ecb3a3ff595"
+    },
+    {
+      "id": "tab7",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=9",
+      "original_sha256": "48db27f910ed38a0a1f02f8011d2d6ab740039b762647afcf43391ad5ba74fc0",
+      "original_bytes": 31600,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/48db27f910ed38a0a1f02f8011d2d6ab740039b762647afcf43391ad5ba74fc0.webp",
+      "site_sha256": "48db27f910ed38a0a1f02f8011d2d6ab740039b762647afcf43391ad5ba74fc0"
+    },
+    {
+      "id": "fig12",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=16",
+      "original_sha256": "6877569e27e55a9ec30a19bdedf494fdf60d197369663d4caacc6146ad3c928f",
+      "original_bytes": 293844,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/6877569e27e55a9ec30a19bdedf494fdf60d197369663d4caacc6146ad3c928f.webp",
+      "site_sha256": "6877569e27e55a9ec30a19bdedf494fdf60d197369663d4caacc6146ad3c928f"
+    },
+    {
+      "id": "fig13",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=16",
+      "original_sha256": "59214bcf33b646ba88bd82777c4d8fae5e47c2155e437c589cd1d06b54de60ca",
+      "original_bytes": 18146,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/59214bcf33b646ba88bd82777c4d8fae5e47c2155e437c589cd1d06b54de60ca.webp",
+      "site_sha256": "59214bcf33b646ba88bd82777c4d8fae5e47c2155e437c589cd1d06b54de60ca"
+    },
+    {
+      "id": "fig14",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=16",
+      "original_sha256": "a6b5098293a02f11d32eca0273548800971bf91146448392cc2f06cf2f30652f",
+      "original_bytes": 580034,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/a6b5098293a02f11d32eca0273548800971bf91146448392cc2f06cf2f30652f.webp",
+      "site_sha256": "a6b5098293a02f11d32eca0273548800971bf91146448392cc2f06cf2f30652f"
+    },
+    {
+      "id": "tab8",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=15",
+      "original_sha256": "35b0aa1e30854a3d54ecbb60b335daeb3ab593f1537c60333a5a4ff68ab63901",
+      "original_bytes": 12010,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/35b0aa1e30854a3d54ecbb60b335daeb3ab593f1537c60333a5a4ff68ab63901.webp",
+      "site_sha256": "35b0aa1e30854a3d54ecbb60b335daeb3ab593f1537c60333a5a4ff68ab63901"
+    },
+    {
+      "id": "tab6",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=9",
+      "original_sha256": "0d83665a461b3e0d804f823eb97d492fb00ceed92c3eef02f6ffe70e5707e643",
+      "original_bytes": 44510,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/0d83665a461b3e0d804f823eb97d492fb00ceed92c3eef02f6ffe70e5707e643.webp",
+      "site_sha256": "0d83665a461b3e0d804f823eb97d492fb00ceed92c3eef02f6ffe70e5707e643"
+    },
+    {
+      "id": "fig8",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=9",
+      "original_sha256": "24fad7f0f947f43173019c92a5ad8d98bb43b7516f8ca50f2945ce53b2954ad3",
+      "original_bytes": 15574,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/24fad7f0f947f43173019c92a5ad8d98bb43b7516f8ca50f2945ce53b2954ad3.webp",
+      "site_sha256": "24fad7f0f947f43173019c92a5ad8d98bb43b7516f8ca50f2945ce53b2954ad3"
+    },
+    {
+      "id": "fig9",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=9",
+      "original_sha256": "3c10ab658fbdeac008e051e7572c26685564c44d80a02ffd52fe7f165fe7a2d3",
+      "original_bytes": 176184,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/3c10ab658fbdeac008e051e7572c26685564c44d80a02ffd52fe7f165fe7a2d3.webp",
+      "site_sha256": "3c10ab658fbdeac008e051e7572c26685564c44d80a02ffd52fe7f165fe7a2d3"
+    },
+    {
+      "id": "tab2",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=8",
+      "original_sha256": "1df43eda82902752ff7472b679245566fd75f00346c129434573a1ba5e11d0e8",
+      "original_bytes": 77598,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/1df43eda82902752ff7472b679245566fd75f00346c129434573a1ba5e11d0e8.webp",
+      "site_sha256": "1df43eda82902752ff7472b679245566fd75f00346c129434573a1ba5e11d0e8"
+    },
+    {
+      "id": "tab3",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=8",
+      "original_sha256": "0c72fad2d0f077e0cff942076c4eee2dc82233ea42944e388cb46368d674d6fd",
+      "original_bytes": 51512,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/0c72fad2d0f077e0cff942076c4eee2dc82233ea42944e388cb46368d674d6fd.webp",
+      "site_sha256": "0c72fad2d0f077e0cff942076c4eee2dc82233ea42944e388cb46368d674d6fd"
+    },
+    {
+      "id": "fig6",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=7",
+      "original_sha256": "885d9c370c5b2060823fd5d001bf70d0b18d24633911ae475bbcecedeef3fd45",
+      "original_bytes": 1054218,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/885d9c370c5b2060823fd5d001bf70d0b18d24633911ae475bbcecedeef3fd45.webp",
+      "site_sha256": "885d9c370c5b2060823fd5d001bf70d0b18d24633911ae475bbcecedeef3fd45"
+    },
+    {
+      "id": "fig7",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=8",
+      "original_sha256": "ed1c261c0d9a7d34cf4b9917829440c005bbb0c7de3654fa30014d8fec5d473e",
+      "original_bytes": 10028,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/ed1c261c0d9a7d34cf4b9917829440c005bbb0c7de3654fa30014d8fec5d473e.webp",
+      "site_sha256": "ed1c261c0d9a7d34cf4b9917829440c005bbb0c7de3654fa30014d8fec5d473e"
+    },
+    {
+      "id": "tab9",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=17",
+      "original_sha256": "048b146d91ad2b6f9e0089bffd51d397a836384709709ca15ddab392fbbbaa51",
+      "original_bytes": 54490,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/048b146d91ad2b6f9e0089bffd51d397a836384709709ca15ddab392fbbbaa51.webp",
+      "site_sha256": "048b146d91ad2b6f9e0089bffd51d397a836384709709ca15ddab392fbbbaa51"
+    },
+    {
+      "id": "tab10",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=17",
+      "original_sha256": "2b747c549af7e291b5f8c9d1c2028dd6fc72081bcb1f6bcf24ae0e46f9495c9b",
+      "original_bytes": 36786,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/2b747c549af7e291b5f8c9d1c2028dd6fc72081bcb1f6bcf24ae0e46f9495c9b.webp",
+      "site_sha256": "2b747c549af7e291b5f8c9d1c2028dd6fc72081bcb1f6bcf24ae0e46f9495c9b"
+    },
+    {
+      "id": "tab11",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=18",
+      "original_sha256": "a3dee6b33eeccd9a4678ddd3de6a56b39c4cd5766bfabd80883732f33023994a",
+      "original_bytes": 35842,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/a3dee6b33eeccd9a4678ddd3de6a56b39c4cd5766bfabd80883732f33023994a.webp",
+      "site_sha256": "a3dee6b33eeccd9a4678ddd3de6a56b39c4cd5766bfabd80883732f33023994a"
+    },
+    {
+      "id": "fig16",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=18",
+      "original_sha256": "e8ba2dafafcff80271f24569f5eb16d784498b73cc3b46b9314a786f7066d74e",
+      "original_bytes": 935996,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/e8ba2dafafcff80271f24569f5eb16d784498b73cc3b46b9314a786f7066d74e.webp",
+      "site_sha256": "e8ba2dafafcff80271f24569f5eb16d784498b73cc3b46b9314a786f7066d74e"
+    },
+    {
+      "id": "tab4",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=9",
+      "original_sha256": "3ddb2c8223e2d8ece6f6782823c74fc504d717c675707903f55365c898d9848e",
+      "original_bytes": 14804,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/3ddb2c8223e2d8ece6f6782823c74fc504d717c675707903f55365c898d9848e.webp",
+      "site_sha256": "3ddb2c8223e2d8ece6f6782823c74fc504d717c675707903f55365c898d9848e"
+    },
+    {
+      "id": "tab5",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=9",
+      "original_sha256": "b9d90a5eeec1346ba9ed341d1eef4aa8e2052ac0359d9a48d1354d297f129300",
+      "original_bytes": 11304,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/b9d90a5eeec1346ba9ed341d1eef4aa8e2052ac0359d9a48d1354d297f129300.webp",
+      "site_sha256": "b9d90a5eeec1346ba9ed341d1eef4aa8e2052ac0359d9a48d1354d297f129300"
+    },
+    {
+      "id": "fig15",
+      "kind": "figure",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/acb7ce5aab6e134300a2361dd90a501f-Paper-Conference.pdf#page=16",
+      "original_sha256": "e5183fea5729ffcb2f9ce7e250a5201293ffb2661e966397cceb2989a595fe63",
+      "original_bytes": 34028,
+      "site_repo_file": "papers/gendr-pix-iclr2026-acb7ce5aab6e134300a2361dd90a501f/e5183fea5729ffcb2f9ce7e250a5201293ffb2661e966397cceb2989a595fe63.webp",
+      "site_sha256": "e5183fea5729ffcb2f9ce7e250a5201293ffb2661e966397cceb2989a595fe63"
+    }
+  ]
+}

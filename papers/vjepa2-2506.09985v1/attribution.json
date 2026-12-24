@@ -1,0 +1,401 @@
+{
+  "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+  "authors": [
+    "Mahmoud Assran",
+    "Adrien Bardes",
+    "David Fan",
+    "Quentin Garrido",
+    "Russell Howes",
+    "Mojtaba Komeili",
+    "Matthew Muckley",
+    "Ammar Rizvi",
+    "Claire Roberts",
+    "Koustuv Sinha",
+    "Artem Zholus",
+    "Sergio Arnaud",
+    "Abha Gejji",
+    "Ada Martin",
+    "Francois Robert Hogan",
+    "Daniel Dugas",
+    "Piotr Bojanowski",
+    "Vasil Khalidov",
+    "Patrick Labatut",
+    "Francisco Massa",
+    "Marc Szafraniec",
+    "Kapil Krishnakumar",
+    "Yong Li",
+    "Xiaodong Ma",
+    "Sarath Chandar",
+    "Franziska Meier",
+    "Yann LeCun",
+    "Michael Rabbat",
+    "Nicolas Ballas"
+  ],
+  "official_sources": [
+    "https://arxiv.org/pdf/2506.09985v1",
+    "https://arxiv.org/abs/2506.09985v1",
+    "https://github.com/facebookresearch/vjepa2/tree/204698b45b3712590f06245fbfba32d3be539812",
+    "https://github.com/facebookresearch/vjepa2/blob/204698b45b3712590f06245fbfba32d3be539812/README.md#models"
+  ],
+  "assets": [
+    {
+      "id": "vjepa2-overview",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=2",
+      "original_sha256": "12f524ad6e2b84b4910d21b908e725c947d18328fc3b6849080c6290f2bfe32d",
+      "original_bytes": 127902,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/12f524ad6e2b84b4910d21b908e725c947d18328fc3b6849080c6290f2bfe32d.webp",
+      "site_sha256": "12f524ad6e2b84b4910d21b908e725c947d18328fc3b6849080c6290f2bfe32d"
+    },
+    {
+      "id": "vjepa2-objects",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1",
+      "original_sha256": "03465ba462541abf5bd5e492b337ec6930d862b6487b71fd67eb346b30b7b6d2",
+      "original_bytes": 11025,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/0ba1d62642cf8b84e6c320b420545400f8af471b894b2f734205223abba4a18e.png",
+      "site_sha256": "0ba1d62642cf8b84e6c320b420545400f8af471b894b2f734205223abba4a18e",
+      "vector_repo_file": "papers/vjepa2-2506.09985v1/03465ba462541abf5bd5e492b337ec6930d862b6487b71fd67eb346b30b7b6d2.svg",
+      "vector_sha256": "03465ba462541abf5bd5e492b337ec6930d862b6487b71fd67eb346b30b7b6d2"
+    },
+    {
+      "id": "vjepa2-training",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=4",
+      "original_sha256": "0bba23a36eaa178b7223b538951622a482ccd6eadaa940982191a9785224efaa",
+      "original_bytes": 95378,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/0bba23a36eaa178b7223b538951622a482ccd6eadaa940982191a9785224efaa.webp",
+      "site_sha256": "0bba23a36eaa178b7223b538951622a482ccd6eadaa940982191a9785224efaa"
+    },
+    {
+      "id": "vjepa2-jepa",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1",
+      "original_sha256": "5eba20e158ee820928bd8720f5086c6a20168cd292638032a6a92e809946ed23",
+      "original_bytes": 13743,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/f426d05b6684da7a2eb1a133a392eb0b7c8287d0526c07d39c3431fa17af46a8.png",
+      "site_sha256": "f426d05b6684da7a2eb1a133a392eb0b7c8287d0526c07d39c3431fa17af46a8",
+      "vector_repo_file": "papers/vjepa2-2506.09985v1/5eba20e158ee820928bd8720f5086c6a20168cd292638032a6a92e809946ed23.svg",
+      "vector_sha256": "5eba20e158ee820928bd8720f5086c6a20168cd292638032a6a92e809946ed23"
+    },
+    {
+      "id": "vjepa2-ema",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1",
+      "original_sha256": "ff50d6a865f44e9426bf2fda663e7aa24ca1c5375c18646977146f0fe1079e27",
+      "original_bytes": 8334,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/1782e5a864fa3d4c9731928dd8880b5ae72ae4431d72b961c1f17564778823bf.png",
+      "site_sha256": "1782e5a864fa3d4c9731928dd8880b5ae72ae4431d72b961c1f17564778823bf",
+      "vector_repo_file": "papers/vjepa2-2506.09985v1/ff50d6a865f44e9426bf2fda663e7aa24ca1c5375c18646977146f0fe1079e27.svg",
+      "vector_sha256": "ff50d6a865f44e9426bf2fda663e7aa24ca1c5375c18646977146f0fe1079e27"
+    },
+    {
+      "id": "vjepa2-gradient-teaching",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1",
+      "original_sha256": "c5d76298f1f84824048a82bc42d9a97b7abe8f64dfe9f142a7804ece3ce3acef",
+      "original_bytes": 135188,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/a52df4b92dcac22110f222c402d49e2c0d5e9b129bccb774daaf9cf79249ca07.webp",
+      "site_sha256": "a52df4b92dcac22110f222c402d49e2c0d5e9b129bccb774daaf9cf79249ca07",
+      "vector_repo_file": "papers/vjepa2-2506.09985v1/c5d76298f1f84824048a82bc42d9a97b7abe8f64dfe9f142a7804ece3ce3acef.svg",
+      "vector_sha256": "c5d76298f1f84824048a82bc42d9a97b7abe8f64dfe9f142a7804ece3ce3acef"
+    },
+    {
+      "id": "vjepa2-scaling",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=8",
+      "original_sha256": "1ed9e10ce32920c8e307aaafdfd6800b0ad061a6df90670f5f98c9a6b2a1a354",
+      "original_bytes": 33392,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/1ed9e10ce32920c8e307aaafdfd6800b0ad061a6df90670f5f98c9a6b2a1a354.webp",
+      "site_sha256": "1ed9e10ce32920c8e307aaafdfd6800b0ad061a6df90670f5f98c9a6b2a1a354"
+    },
+    {
+      "id": "vjepa2-curation",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1",
+      "original_sha256": "e87ec2ebd6b209a788ab9f8d076621d91d90b8741011a45ef64feddc44d29ba3",
+      "original_bytes": 5740,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/17629c5e2ec32d3b045ea3fa84f29aecf05f21c4438646b86c49d134341f11dc.png",
+      "site_sha256": "17629c5e2ec32d3b045ea3fa84f29aecf05f21c4438646b86c49d134341f11dc",
+      "vector_repo_file": "papers/vjepa2-2506.09985v1/e87ec2ebd6b209a788ab9f8d076621d91d90b8741011a45ef64feddc44d29ba3.svg",
+      "vector_sha256": "e87ec2ebd6b209a788ab9f8d076621d91d90b8741011a45ef64feddc44d29ba3"
+    },
+    {
+      "id": "vjepa2-curation-table",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=35",
+      "original_sha256": "82744c9c0bc6da58f2c797611dc51ad3e9106c5dbef10c5f0f2c69b221aa3e64",
+      "original_bytes": 29182,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/82744c9c0bc6da58f2c797611dc51ad3e9106c5dbef10c5f0f2c69b221aa3e64.webp",
+      "site_sha256": "82744c9c0bc6da58f2c797611dc51ad3e9106c5dbef10c5f0f2c69b221aa3e64"
+    },
+    {
+      "id": "vjepa2-curation-long",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=36",
+      "original_sha256": "29f16774f77a09cd6bd25f441e7c4505de1ac99311ca0b0e88f48e4a6ff98689",
+      "original_bytes": 19088,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/29f16774f77a09cd6bd25f441e7c4505de1ac99311ca0b0e88f48e4a6ff98689.webp",
+      "site_sha256": "29f16774f77a09cd6bd25f441e7c4505de1ac99311ca0b0e88f48e4a6ff98689"
+    },
+    {
+      "id": "vjepa2-duration-eval",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=37",
+      "original_sha256": "b96178a9acc8c5d251b4ddbfa1a7feb5a3828b728447270470364bc422652355",
+      "original_bytes": 16596,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/b96178a9acc8c5d251b4ddbfa1a7feb5a3828b728447270470364bc422652355.webp",
+      "site_sha256": "b96178a9acc8c5d251b4ddbfa1a7feb5a3828b728447270470364bc422652355"
+    },
+    {
+      "id": "vjepa2-ac-loss",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=10",
+      "original_sha256": "cbe83be1b3914a1d5a274a659f04b2bdaa5c0f9945b96cb09b6f3754aa8c9cbc",
+      "original_bytes": 140874,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/cbe83be1b3914a1d5a274a659f04b2bdaa5c0f9945b96cb09b6f3754aa8c9cbc.webp",
+      "site_sha256": "cbe83be1b3914a1d5a274a659f04b2bdaa5c0f9945b96cb09b6f3754aa8c9cbc"
+    },
+    {
+      "id": "vjepa2-tf",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1",
+      "original_sha256": "0f064860fc95ce4d9ab6a784f5e2a35085cc6643cfb6838d502e65c18215c8b9",
+      "original_bytes": 13353,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/551793607fa882ff1458d23367a29d4a7049e3b4d03f205639ec0a599b02ac1b.png",
+      "site_sha256": "551793607fa882ff1458d23367a29d4a7049e3b4d03f205639ec0a599b02ac1b",
+      "vector_repo_file": "papers/vjepa2-2506.09985v1/0f064860fc95ce4d9ab6a784f5e2a35085cc6643cfb6838d502e65c18215c8b9.svg",
+      "vector_sha256": "0f064860fc95ce4d9ab6a784f5e2a35085cc6643cfb6838d502e65c18215c8b9"
+    },
+    {
+      "id": "vjepa2-rollout",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1",
+      "original_sha256": "2fa2eebe433ca818bf0d762f44cc0e9fc11dd3e9b3828a8f6ca199486fed2d86",
+      "original_bytes": 10462,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/c98d2011b1cb73f0b61f94ae4a2236889d7d009d388ba07ad7d1e570a899481e.png",
+      "site_sha256": "c98d2011b1cb73f0b61f94ae4a2236889d7d009d388ba07ad7d1e570a899481e",
+      "vector_repo_file": "papers/vjepa2-2506.09985v1/2fa2eebe433ca818bf0d762f44cc0e9fc11dd3e9b3828a8f6ca199486fed2d86.svg",
+      "vector_sha256": "2fa2eebe433ca818bf0d762f44cc0e9fc11dd3e9b3828a8f6ca199486fed2d86"
+    },
+    {
+      "id": "vjepa2-total",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1",
+      "original_sha256": "efc92be41409c24920d821f19a220a3fb18624f8474fae1aa33492806a144ee8",
+      "original_bytes": 7483,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/55137ffd7dc7569b3a601f9c6cdeecc61e5fdb50dc00935963d024b451717f1d.png",
+      "site_sha256": "55137ffd7dc7569b3a601f9c6cdeecc61e5fdb50dc00935963d024b451717f1d",
+      "vector_repo_file": "papers/vjepa2-2506.09985v1/efc92be41409c24920d821f19a220a3fb18624f8474fae1aa33492806a144ee8.svg",
+      "vector_sha256": "efc92be41409c24920d821f19a220a3fb18624f8474fae1aa33492806a144ee8"
+    },
+    {
+      "id": "vjepa2-mpc",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=11",
+      "original_sha256": "7f07b2321817d17ff0616990a4e7fda8392b21825e6a3fee856c3164d990eb1b",
+      "original_bytes": 50306,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/7f07b2321817d17ff0616990a4e7fda8392b21825e6a3fee856c3164d990eb1b.webp",
+      "site_sha256": "7f07b2321817d17ff0616990a4e7fda8392b21825e6a3fee856c3164d990eb1b"
+    },
+    {
+      "id": "vjepa2-energy",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1",
+      "original_sha256": "0e1d292f3d56660d0d1af3a945208f7732347fb436278bfa11ee8d7c9f932b26",
+      "original_bytes": 11126,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/f78b15d8494a833e843ff10cb1190db88708ca7bed496c65336582250be29db7.png",
+      "site_sha256": "f78b15d8494a833e843ff10cb1190db88708ca7bed496c65336582250be29db7",
+      "vector_repo_file": "papers/vjepa2-2506.09985v1/0e1d292f3d56660d0d1af3a945208f7732347fb436278bfa11ee8d7c9f932b26.svg",
+      "vector_sha256": "0e1d292f3d56660d0d1af3a945208f7732347fb436278bfa11ee8d7c9f932b26"
+    },
+    {
+      "id": "vjepa2-choose",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1",
+      "original_sha256": "79de6b23ed67c8a6eec7b14c216a6ae089a1abb91b1de1c08118e5c603193f82",
+      "original_bytes": 12342,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/2eb9efb8f912b94156f4cde80bf02d956aa6e034233696259d5126defb7e1ffa.png",
+      "site_sha256": "2eb9efb8f912b94156f4cde80bf02d956aa6e034233696259d5126defb7e1ffa",
+      "vector_repo_file": "papers/vjepa2-2506.09985v1/79de6b23ed67c8a6eec7b14c216a6ae089a1abb91b1de1c08118e5c603193f82.svg",
+      "vector_sha256": "79de6b23ed67c8a6eec7b14c216a6ae089a1abb91b1de1c08118e5c603193f82"
+    },
+    {
+      "id": "vjepa2-cem",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1",
+      "original_sha256": "34026fe4c24015922e9302e80b4e70da1caba1b70838ecc8d386ac6035e82560",
+      "original_bytes": 13845,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/2128e926f2f777547a839a4faf9ed5defcd99cdcce1f07fe92eed39f005aa42b.png",
+      "site_sha256": "2128e926f2f777547a839a4faf9ed5defcd99cdcce1f07fe92eed39f005aa42b",
+      "vector_repo_file": "papers/vjepa2-2506.09985v1/34026fe4c24015922e9302e80b4e70da1caba1b70838ecc8d386ac6035e82560.svg",
+      "vector_sha256": "34026fe4c24015922e9302e80b4e70da1caba1b70838ecc8d386ac6035e82560"
+    },
+    {
+      "id": "vjepa2-mpc-teaching",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1",
+      "original_sha256": "fdca7d36d54087f29565c942a5ce6bdb852bafcb43f0e30f4d63ac38a5efecab",
+      "original_bytes": 138074,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/43cd5cdc8e00cae129af32a2051f8486ac78925c436727c56e6cfc2a57dd13ef.webp",
+      "site_sha256": "43cd5cdc8e00cae129af32a2051f8486ac78925c436727c56e6cfc2a57dd13ef",
+      "vector_repo_file": "papers/vjepa2-2506.09985v1/fdca7d36d54087f29565c942a5ce6bdb852bafcb43f0e30f4d63ac38a5efecab.svg",
+      "vector_sha256": "fdca7d36d54087f29565c942a5ce6bdb852bafcb43f0e30f4d63ac38a5efecab"
+    },
+    {
+      "id": "vjepa2-robot-sequence",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=14",
+      "original_sha256": "2eadb7026b69882056eeab4dc2f7f2016635cfaf46957319d88ed8052ee4505b",
+      "original_bytes": 709296,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/2eadb7026b69882056eeab4dc2f7f2016635cfaf46957319d88ed8052ee4505b.webp",
+      "site_sha256": "2eadb7026b69882056eeab4dc2f7f2016635cfaf46957319d88ed8052ee4505b"
+    },
+    {
+      "id": "vjepa2-robot-table",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=14",
+      "original_sha256": "3d7d5a597b4aa919e4b323e759b732bd0bdca268719fedd3958e1262bd027d8b",
+      "original_bytes": 39424,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/3d7d5a597b4aa919e4b323e759b732bd0bdca268719fedd3958e1262bd027d8b.webp",
+      "site_sha256": "3d7d5a597b4aa919e4b323e759b732bd0bdca268719fedd3958e1262bd027d8b"
+    },
+    {
+      "id": "vjepa2-planning-table",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=15",
+      "original_sha256": "f0a21e8b3008d984159da02110e77cace3dacd0ff18d5b577b1acf6c6e87aebe",
+      "original_bytes": 53914,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/f0a21e8b3008d984159da02110e77cace3dacd0ff18d5b577b1acf6c6e87aebe.webp",
+      "site_sha256": "f0a21e8b3008d984159da02110e77cace3dacd0ff18d5b577b1acf6c6e87aebe"
+    },
+    {
+      "id": "vjepa2-reach",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=12",
+      "original_sha256": "7ed9db4172d340637142f48928a9aa04f3ab23001aa083ceefe22ba092f2d857",
+      "original_bytes": 287146,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/7ed9db4172d340637142f48928a9aa04f3ab23001aa083ceefe22ba092f2d857.webp",
+      "site_sha256": "7ed9db4172d340637142f48928a9aa04f3ab23001aa083ceefe22ba092f2d857"
+    },
+    {
+      "id": "vjepa2-camera",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=40",
+      "original_sha256": "f95fea8ab5298aff190dfa24dcff851eedea918af03aac50b90e5a2c2beaa883",
+      "original_bytes": 22590,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/f95fea8ab5298aff190dfa24dcff851eedea918af03aac50b90e5a2c2beaa883.webp",
+      "site_sha256": "f95fea8ab5298aff190dfa24dcff851eedea918af03aac50b90e5a2c2beaa883"
+    },
+    {
+      "id": "vjepa2-calibration",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1",
+      "original_sha256": "1dca536f58958cc6df424b9ceb379b1a003b3f3d08fda72f8a27876f109d39e3",
+      "original_bytes": 9949,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/c150aa4c246f3d9e581673c4d88a02c631d39af9b8f7969d30637475efce138c.png",
+      "site_sha256": "c150aa4c246f3d9e581673c4d88a02c631d39af9b8f7969d30637475efce138c",
+      "vector_repo_file": "papers/vjepa2-2506.09985v1/1dca536f58958cc6df424b9ceb379b1a003b3f3d08fda72f8a27876f109d39e3.svg",
+      "vector_sha256": "1dca536f58958cc6df424b9ceb379b1a003b3f3d08fda72f8a27876f109d39e3"
+    },
+    {
+      "id": "vjepa2-energy-landscape",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=13",
+      "original_sha256": "2379ee30661580480c8131a8d20cb855b3552bafc30e81dd1a8d8c5609101e8d",
+      "original_bytes": 81398,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/2379ee30661580480c8131a8d20cb855b3552bafc30e81dd1a8d8c5609101e8d.webp",
+      "site_sha256": "2379ee30661580480c8131a8d20cb855b3552bafc30e81dd1a8d8c5609101e8d"
+    },
+    {
+      "id": "vjepa2-decoded",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=39",
+      "original_sha256": "617044b1c394bc43c42e1ac8c23d02aa482858f478834383d304baeab827d642",
+      "original_bytes": 714832,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/617044b1c394bc43c42e1ac8c23d02aa482858f478834383d304baeab827d642.webp",
+      "site_sha256": "617044b1c394bc43c42e1ac8c23d02aa482858f478834383d304baeab827d642"
+    },
+    {
+      "id": "vjepa2-classification",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=16",
+      "original_sha256": "35015fc8a998ca2915aa896cf4eea032cc65a1fd3a7fdf65ff84e326b4ec0e0f",
+      "original_bytes": 109094,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/35015fc8a998ca2915aa896cf4eea032cc65a1fd3a7fdf65ff84e326b4ec0e0f.webp",
+      "site_sha256": "35015fc8a998ca2915aa896cf4eea032cc65a1fd3a7fdf65ff84e326b4ec0e0f"
+    },
+    {
+      "id": "vjepa2-probe-table",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=43",
+      "original_sha256": "f512bfc5045ab6cc03f4fe65fa35730a2c76e5dbc915b13e58eadabfe922725b",
+      "original_bytes": 42522,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/f512bfc5045ab6cc03f4fe65fa35730a2c76e5dbc915b13e58eadabfe922725b.webp",
+      "site_sha256": "f512bfc5045ab6cc03f4fe65fa35730a2c76e5dbc915b13e58eadabfe922725b"
+    },
+    {
+      "id": "vjepa2-anticipation-table",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=17",
+      "original_sha256": "74cc20ee6748ac7df51ab73d39b636ac1ba2893c7873cdf5ca7f39d48f606e50",
+      "original_bytes": 40498,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/74cc20ee6748ac7df51ab73d39b636ac1ba2893c7873cdf5ca7f39d48f606e50.webp",
+      "site_sha256": "74cc20ee6748ac7df51ab73d39b636ac1ba2893c7873cdf5ca7f39d48f606e50"
+    },
+    {
+      "id": "vjepa2-anticipation-inputs",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=44",
+      "original_sha256": "a755c3fe7e6e7ddd6af30596672ddffda53b4c53a6ae282f0a2b75a631e581ce",
+      "original_bytes": 27992,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/a755c3fe7e6e7ddd6af30596672ddffda53b4c53a6ae282f0a2b75a631e581ce.webp",
+      "site_sha256": "a755c3fe7e6e7ddd6af30596672ddffda53b4c53a6ae282f0a2b75a631e581ce"
+    },
+    {
+      "id": "vjepa2-anticipation-fail",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=18",
+      "original_sha256": "29279148e4588a93219c76946177d473ce0aa4f7a734e029dc551ba4451c4572",
+      "original_bytes": 379290,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/29279148e4588a93219c76946177d473ce0aa4f7a734e029dc551ba4451c4572.webp",
+      "site_sha256": "29279148e4588a93219c76946177d473ce0aa4f7a734e029dc551ba4451c4572"
+    },
+    {
+      "id": "vjepa2-long-anticipation",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=45",
+      "original_sha256": "3e4dfbac1f8ec2c5f967e5f6b58a6285d9fe5d2f35a3ce5404503e774b27ac07",
+      "original_bytes": 35330,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/3e4dfbac1f8ec2c5f967e5f6b58a6285d9fe5d2f35a3ce5404503e774b27ac07.webp",
+      "site_sha256": "3e4dfbac1f8ec2c5f967e5f6b58a6285d9fe5d2f35a3ce5404503e774b27ac07"
+    },
+    {
+      "id": "vjepa2-qa-control",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=20",
+      "original_sha256": "28ce299738aa8db1a593e07720abbbe3246032849240b38ac9802a758e4c42e8",
+      "original_bytes": 42396,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/28ce299738aa8db1a593e07720abbbe3246032849240b38ac9802a758e4c42e8.webp",
+      "site_sha256": "28ce299738aa8db1a593e07720abbbe3246032849240b38ac9802a758e4c42e8"
+    },
+    {
+      "id": "vjepa2-qa-scale",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=21",
+      "original_sha256": "8431d7ae1e8996353b21ee49bbe11e5bc612998c0d3f5ab5cbec1db2417be7cc",
+      "original_bytes": 59978,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/8431d7ae1e8996353b21ee49bbe11e5bc612998c0d3f5ab5cbec1db2417be7cc.webp",
+      "site_sha256": "8431d7ae1e8996353b21ee49bbe11e5bc612998c0d3f5ab5cbec1db2417be7cc"
+    },
+    {
+      "id": "vjepa2-qa-duration",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=47",
+      "original_sha256": "f1dc4e0186d5639eb2c8ab575dd0d8d0551cdc8383326521de939818faec4523",
+      "original_bytes": 16686,
+      "site_repo_file": "papers/vjepa2-2506.09985v1/f1dc4e0186d5639eb2c8ab575dd0d8d0551cdc8383326521de939818faec4523.webp",
+      "site_sha256": "f1dc4e0186d5639eb2c8ab575dd0d8d0551cdc8383326521de939818faec4523"
+    }
+  ]
+}
