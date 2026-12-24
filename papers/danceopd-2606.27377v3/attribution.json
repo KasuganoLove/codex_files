@@ -1,0 +1,619 @@
+{
+  "title": "DanceOPD: On-Policy Generative Field Distillation",
+  "authors": [
+    "Wei Zhou",
+    "Xiongwei Zhu",
+    "Zelin Xu",
+    "Bo Dong",
+    "Lixue Gong",
+    "Yongyuan Liang",
+    "Meng Chu",
+    "Leigang Qu",
+    "Lingdong Kong",
+    "Wei Liu",
+    "Tat-Seng Chua"
+  ],
+  "version": "arxiv:2606.27377v3",
+  "pdf_sha256": "eb434e408426ee13c7311a2b781f3b0af3d14ade35f80dc68bd8118924b887bc",
+  "source_url": "https://arxiv.org/pdf/2606.27377v3",
+  "assets": [
+    {
+      "alias": "danceopd",
+      "figure_id": "do-fig1",
+      "kind": "paper",
+      "caption": "原图1：能力组合对照与训练成本；读右图时分别看两项能力和点大小。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=1",
+      "pdf_page": 1,
+      "crop_pdf_points": [
+        67,
+        548,
+        545,
+        749
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/12d0a0142e72446ca4436b4c6eecfb85095b151afc62b1bb4e2073a330642fcf.webp",
+      "site_sha256": "12d0a0142e72446ca4436b4c6eecfb85095b151afc62b1bb4e2073a330642fcf",
+      "site_bytes": 123794,
+      "width": 1434,
+      "height": 603
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-fig2",
+      "kind": "paper",
+      "caption": "原图2：生成与编辑的综合选例。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=2",
+      "pdf_page": 2,
+      "crop_pdf_points": [
+        67,
+        80,
+        545,
+        734
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/5ca916080af7ec30c7f20dd696c58adffef28dd1f81e11e1fe4e176a9e9d63a2.webp",
+      "site_sha256": "5ca916080af7ec30c7f20dd696c58adffef28dd1f81e11e1fe4e176a9e9d63a2",
+      "site_bytes": 2876492,
+      "width": 1434,
+      "height": 1962
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-fig3",
+      "kind": "paper",
+      "caption": "原图3：每个样本选一个教师，在学生轨迹的低噪声状态比较速度。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=7",
+      "pdf_page": 7,
+      "crop_pdf_points": [
+        67,
+        92,
+        545,
+        351
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/eaa202f4b6ee37b0dae1fc96e5e2088c89bfdf45b81bce577e8b223172e6c655.webp",
+      "site_sha256": "eaa202f4b6ee37b0dae1fc96e5e2088c89bfdf45b81bce577e8b223172e6c655",
+      "site_bytes": 106396,
+      "width": 1434,
+      "height": 777
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-fig4",
+      "kind": "paper",
+      "caption": "原图4：写实场吸收、CFG吸收及rollout步数诊断。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=11",
+      "pdf_page": 11,
+      "crop_pdf_points": [
+        67,
+        365,
+        545,
+        519
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/6d9a062e6e22199bd95af4be9f38972506be2afb18707f6807c6938d83a7416a.webp",
+      "site_sha256": "6d9a062e6e22199bd95af4be9f38972506be2afb18707f6807c6938d83a7416a",
+      "site_bytes": 72488,
+      "width": 1434,
+      "height": 462
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-fig5",
+      "kind": "paper",
+      "caption": "原图5：苹果材质、钢琴环境与皮椅照明的编辑对照。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=12",
+      "pdf_page": 12,
+      "crop_pdf_points": [
+        67,
+        94,
+        545,
+        686
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/c047d5d447a53445c34faeb828aedfa517f91768fd86b249723172d4409028a9.webp",
+      "site_sha256": "c047d5d447a53445c34faeb828aedfa517f91768fd86b249723172d4409028a9",
+      "site_bytes": 1479774,
+      "width": 1434,
+      "height": 1776
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-fig6",
+      "kind": "paper",
+      "caption": "原图6：保留文生图的视觉表现。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=13",
+      "pdf_page": 13,
+      "crop_pdf_points": [
+        67,
+        66,
+        545,
+        731
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/54ddbb73b28faef9ca906d06da6b73a66c4244205a17d5fca32c8fe555da422d.webp",
+      "site_sha256": "54ddbb73b28faef9ca906d06da6b73a66c4244205a17d5fca32c8fe555da422d",
+      "site_bytes": 2180328,
+      "width": 1434,
+      "height": 1995
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-fig7",
+      "kind": "paper",
+      "caption": "原图7：写实场吸收的同类选例。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=15",
+      "pdf_page": 15,
+      "crop_pdf_points": [
+        67,
+        92,
+        545,
+        438
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/5f1044ce0e2c97414d892ad2a3d4a3c2e6d243848387dc8b9a4e50074c4fa51e.webp",
+      "site_sha256": "5f1044ce0e2c97414d892ad2a3d4a3c2e6d243848387dc8b9a4e50074c4fa51e",
+      "site_bytes": 1206440,
+      "width": 1434,
+      "height": 1038
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-fig8",
+      "kind": "paper",
+      "caption": "原图8：路由、优化步与密集查询消融。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=16",
+      "pdf_page": 16,
+      "crop_pdf_points": [
+        67,
+        94,
+        545,
+        234
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/96a2b1c7f4c2506db24819615e07287d70fcbef0d8706846ceabfebada7e2bdd.webp",
+      "site_sha256": "96a2b1c7f4c2506db24819615e07287d70fcbef0d8706846ceabfebada7e2bdd",
+      "site_bytes": 33972,
+      "width": 1434,
+      "height": 420
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-fig9",
+      "kind": "paper",
+      "caption": "原图9：时间位置、初始化与查询数消融。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=16",
+      "pdf_page": 16,
+      "crop_pdf_points": [
+        67,
+        238,
+        545,
+        374
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/0b61527af86ebd7650af2c3114022928e79ac4a77610e36a6e1ba4f040887076.webp",
+      "site_sha256": "0b61527af86ebd7650af2c3114022928e79ac4a77610e36a6e1ba4f040887076",
+      "site_bytes": 43772,
+      "width": 1434,
+      "height": 408
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-fig10",
+      "kind": "paper",
+      "caption": "原图10：从Base到1000、2000、3000、4000训练步的编辑变化。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=17",
+      "pdf_page": 17,
+      "crop_pdf_points": [
+        67,
+        66,
+        545,
+        729
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/f84b8d247febacdab9ce978ca44b437f097da8aaea4d1ed1999f44304586edba.webp",
+      "site_sha256": "f84b8d247febacdab9ce978ca44b437f097da8aaea4d1ed1999f44304586edba",
+      "site_bytes": 2639372,
+      "width": 1434,
+      "height": 1989
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-fig11",
+      "kind": "paper",
+      "caption": "原图11：未训练过的参考组图和视角任务定性选例。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=19",
+      "pdf_page": 19,
+      "crop_pdf_points": [
+        67,
+        100,
+        545,
+        734
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/5208bc82eb5b4475acb59368e5dbed637c7b25f179bcd3d623805dfc22ad5b94.webp",
+      "site_sha256": "5208bc82eb5b4475acb59368e5dbed637c7b25f179bcd3d623805dfc22ad5b94",
+      "site_bytes": 1374898,
+      "width": 1434,
+      "height": 1902
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-fig12",
+      "kind": "paper",
+      "caption": "原图12：全局场景和风格编辑。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=34",
+      "pdf_page": 34,
+      "crop_pdf_points": [
+        67,
+        150,
+        545,
+        674
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/9260eec4dc7b755515863b0f03f7bfc66df583059401328c6d19554a3c20095f.webp",
+      "site_sha256": "9260eec4dc7b755515863b0f03f7bfc66df583059401328c6d19554a3c20095f",
+      "site_bytes": 2233104,
+      "width": 1434,
+      "height": 1572
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-fig13",
+      "kind": "paper",
+      "caption": "原图13：服装颜色材质及室内重布置。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=35",
+      "pdf_page": 35,
+      "crop_pdf_points": [
+        67,
+        150,
+        545,
+        674
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/77c28074f291c6f6f7a92ce9064d28e57dd292b7f58287c7c3a7f69d1e9f431a.webp",
+      "site_sha256": "77c28074f291c6f6f7a92ce9064d28e57dd292b7f58287c7c3a7f69d1e9f431a",
+      "site_bytes": 1520332,
+      "width": 1434,
+      "height": 1572
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-fig14",
+      "kind": "paper",
+      "caption": "原图14：一个水瓶接受不同编辑指令。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=36",
+      "pdf_page": 36,
+      "crop_pdf_points": [
+        67,
+        54,
+        545,
+        729
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/43efa4ae895d2e3d733c8b26763f5892d6343ba08abeb60077c6d42e68126b56.webp",
+      "site_sha256": "43efa4ae895d2e3d733c8b26763f5892d6343ba08abeb60077c6d42e68126b56",
+      "site_bytes": 1424144,
+      "width": 1434,
+      "height": 2025
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-tab1",
+      "kind": "paper",
+      "caption": "原表1：与既有OPD方法的特征比较。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=6",
+      "pdf_page": 6,
+      "crop_pdf_points": [
+        67,
+        95,
+        545,
+        261
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/ebad631791dadf160b94ce510e9b9fb87aa0149dea43cec759185625e9019539.webp",
+      "site_sha256": "ebad631791dadf160b94ce510e9b9fb87aa0149dea43cec759185625e9019539",
+      "site_bytes": 44562,
+      "width": 1434,
+      "height": 498
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-tab2",
+      "kind": "paper",
+      "caption": "原表2：两类能力组合的完整量化结果。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=11",
+      "pdf_page": 11,
+      "crop_pdf_points": [
+        67,
+        90,
+        545,
+        350
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/53098d261a20407991e552a03e37a1c79fe62f8252987227862bdf440c65fa96.webp",
+      "site_sha256": "53098d261a20407991e552a03e37a1c79fe62f8252987227862bdf440c65fa96",
+      "site_bytes": 77576,
+      "width": 1434,
+      "height": 780
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-tab3",
+      "kind": "paper",
+      "caption": "原表3：Beta分布与噪声时间方向。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=23",
+      "pdf_page": 23,
+      "crop_pdf_points": [
+        67,
+        96,
+        545,
+        216
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/e74bad4908d4bec6b3550fb58f6c541d0a80e847047b6a1c999a9a56f31d23dd.webp",
+      "site_sha256": "e74bad4908d4bec6b3550fb58f6c541d0a80e847047b6a1c999a9a56f31d23dd",
+      "site_bytes": 32592,
+      "width": 1434,
+      "height": 360
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-tab4",
+      "kind": "paper",
+      "caption": "原表4：每步计算成本的组成。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=27",
+      "pdf_page": 27,
+      "crop_pdf_points": [
+        67,
+        96,
+        545,
+        195
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/18546bbc6dc49e64e1f1d217302956d1d943ce10841a5ef97b714b9810a8c953.webp",
+      "site_sha256": "18546bbc6dc49e64e1f1d217302956d1d943ce10841a5ef97b714b9810a8c953",
+      "site_bytes": 32260,
+      "width": 1434,
+      "height": 297
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-tab6",
+      "kind": "paper",
+      "caption": "原表6：训练与推理CFG相乘的诊断。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=30",
+      "pdf_page": 30,
+      "crop_pdf_points": [
+        67,
+        95,
+        545,
+        198
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/fa3541f2b18f990ff784ac87ad3814fefc80e69772b4d359812b458a58297921.webp",
+      "site_sha256": "fa3541f2b18f990ff784ac87ad3814fefc80e69772b4d359812b458a58297921",
+      "site_bytes": 29350,
+      "width": 1434,
+      "height": 309
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-tab7",
+      "kind": "paper",
+      "caption": "原表7：路由、目标函数、查询数、ODE/SDE的完整对照。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=31",
+      "pdf_page": 31,
+      "crop_pdf_points": [
+        67,
+        95,
+        545,
+        367
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/21474973a4de7a20507ab25948be6a2b5f37d481ddf4589f349273e81a970444.webp",
+      "site_sha256": "21474973a4de7a20507ab25948be6a2b5f37d481ddf4589f349273e81a970444",
+      "site_bytes": 70488,
+      "width": 1434,
+      "height": 816
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-tab8",
+      "kind": "paper",
+      "caption": "原表8：时间与初始化消融。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=31",
+      "pdf_page": 31,
+      "crop_pdf_points": [
+        67,
+        378,
+        545,
+        695
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/97d4e0df1aa93daf758c39795f3f2ae17772cbf8868e09b2806c87d9b864755f.webp",
+      "site_sha256": "97d4e0df1aa93daf758c39795f3f2ae17772cbf8868e09b2806c87d9b864755f",
+      "site_bytes": 62718,
+      "width": 1434,
+      "height": 951
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-tab9",
+      "kind": "paper",
+      "caption": "原表9：固定评测协议，改变训练rollout离散步数。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=32",
+      "pdf_page": 32,
+      "crop_pdf_points": [
+        67,
+        101,
+        545,
+        345
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/1b98472055423df91ff783d48d4d008738adf0cb94d16a9aa1809d4a706b0d40.webp",
+      "site_sha256": "1b98472055423df91ff783d48d4d008738adf0cb94d16a9aa1809d4a706b0d40",
+      "site_bytes": 52000,
+      "width": 1434,
+      "height": 732
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-algo1",
+      "kind": "paper",
+      "caption": "原算法1：选路由、学生无梯度rollout、查询教师、更新学生。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=9",
+      "pdf_page": 9,
+      "crop_pdf_points": [
+        67,
+        96,
+        545,
+        269
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/186be0fddbedc135a83dcf0f27d78b62eb7b19cde5721a79da9aa6a6590064cf.webp",
+      "site_sha256": "186be0fddbedc135a83dcf0f27d78b62eb7b19cde5721a79da9aa6a6590064cf",
+      "site_bytes": 42502,
+      "width": 1434,
+      "height": 519
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-teach-route",
+      "kind": "teaching",
+      "caption": "教学图（假设）：两个方向+1和−1平均为0；按照样本意图单独选择一个教师，不要求同一样本同时走两条路。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3",
+      "pdf_page": null,
+      "crop_pdf_points": null,
+      "site_repo_file": "papers/danceopd-2606.27377v3/a2c5f814d7021c16d80f36230f33f3bcfdb11300117762a7cdaf4cca1d5376e3.webp",
+      "site_sha256": "a2c5f814d7021c16d80f36230f33f3bcfdb11300117762a7cdaf4cca1d5376e3",
+      "site_bytes": 16322,
+      "width": 1478,
+      "height": 475
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-teach-beta",
+      "kind": "teaching",
+      "caption": "教学图：Beta(5,2)在归一化轨迹坐标s上偏向干净端，物理扩散时间t与s方向相反。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3",
+      "pdf_page": null,
+      "crop_pdf_points": null,
+      "site_repo_file": "papers/danceopd-2606.27377v3/d4e010e3bb09250408e8d79b773d5b2fafc8e4a47ced542774cbc8c73bcab820.webp",
+      "site_sha256": "d4e010e3bb09250408e8d79b773d5b2fafc8e4a47ced542774cbc8c73bcab820",
+      "site_bytes": 26364,
+      "width": 1427,
+      "height": 525
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-tab5",
+      "kind": "paper",
+      "caption": "原表5：默认训练超参数（含梯度累积4）。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=29",
+      "pdf_page": 29,
+      "crop_pdf_points": [
+        67,
+        95,
+        545,
+        294
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/217d1fbdcd50d36240aea60dc5ee9c2f6e27078cb9c1d7cf1c061efbb2f3f94b.webp",
+      "site_sha256": "217d1fbdcd50d36240aea60dc5ee9c2f6e27078cb9c1d7cf1c061efbb2f3f94b",
+      "site_bytes": 35474,
+      "width": 1674,
+      "height": 697
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-eq-route",
+      "kind": "equation",
+      "caption": "Eq.2：先从路由概率π抽教师m，再从对应数据分布D_m采样任务条件与载荷。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=8",
+      "pdf_page": 8,
+      "crop_pdf_points": [
+        236,
+        210,
+        546,
+        229
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/da421dcd02df7482383a783d62c836980c3702cc4e1a1c03ac26b0e759e17b05.webp",
+      "site_sha256": "da421dcd02df7482383a783d62c836980c3702cc4e1a1c03ac26b0e759e17b05",
+      "site_bytes": 3020,
+      "width": 1085,
+      "height": 67
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-eq-rollout",
+      "kind": "equation",
+      "caption": "Eq.4：从初始噪声z_T沿当前学生速度场rollout；查询状态停止梯度。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=8",
+      "pdf_page": 8,
+      "crop_pdf_points": [
+        216,
+        508,
+        546,
+        532
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/d5afee24dc5a8b459c365618192270e3f1796546cafd326435faee9534a5f1c5.webp",
+      "site_sha256": "d5afee24dc5a8b459c365618192270e3f1796546cafd326435faee9534a5f1c5",
+      "site_bytes": 3738,
+      "width": 1155,
+      "height": 84
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-eq-query",
+      "kind": "equation",
+      "caption": "Eq.5：每条学生轨迹只取K=1个状态，s按语义端偏置分布采样，t=t(s)。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=9",
+      "pdf_page": 9,
+      "crop_pdf_points": [
+        223,
+        330,
+        546,
+        348
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/ef4e3ef5f862efdb723244e03375c73cc5a32ad1dc07ef20b0ad01f8dc26af1c.webp",
+      "site_sha256": "ef4e3ef5f862efdb723244e03375c73cc5a32ad1dc07ef20b0ad01f8dc26af1c",
+      "site_bytes": 2958,
+      "width": 1131,
+      "height": 63
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-eq-mse",
+      "kind": "equation",
+      "caption": "Eq.6：在同一停止梯度的学生状态、同一时间和条件下，匹配学生与选中冻结教师的速度向量。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=9",
+      "pdf_page": 9,
+      "crop_pdf_points": [
+        115,
+        562,
+        546,
+        589
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/e5ddfbf93d97af1c9a410f0a7e97a275f828899a9bbe945f4a5d9118d9005840.webp",
+      "site_sha256": "e5ddfbf93d97af1c9a410f0a7e97a275f828899a9bbe945f4a5d9118d9005840",
+      "site_bytes": 7492,
+      "width": 1509,
+      "height": 95
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-eq-cfg",
+      "kind": "equation",
+      "caption": "Eq.44：理想仿射近似下，训练时吸收的CFG α 与推理时β相乘。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=26",
+      "pdf_page": 26,
+      "crop_pdf_points": [
+        181,
+        170,
+        546,
+        194
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/de9385d7cff3ab4e56f388cbaa3ef417bff48bdc605df110edb9befe6fa292b6.webp",
+      "site_sha256": "de9385d7cff3ab4e56f388cbaa3ef417bff48bdc605df110edb9befe6fa292b6",
+      "site_bytes": 4586,
+      "width": 1278,
+      "height": 84
+    },
+    {
+      "alias": "danceopd",
+      "figure_id": "do-eq-corr",
+      "kind": "equation",
+      "caption": "Eq.45：等方差且任意两查询等相关ρ，K条梯度残差均值的方差为σ²[1+(K−1)ρ]/K。",
+      "source_url": "https://arxiv.org/pdf/2606.27377v3#page=26",
+      "pdf_page": 26,
+      "crop_pdf_points": [
+        113,
+        310,
+        546,
+        350
+      ],
+      "site_repo_file": "papers/danceopd-2606.27377v3/a9e6409ef4fd2f56357a842e87188df9c58918357fb0f99da2f9dccd2a8fb56c.webp",
+      "site_sha256": "a9e6409ef4fd2f56357a842e87188df9c58918357fb0f99da2f9dccd2a8fb56c",
+      "site_bytes": 5820,
+      "width": 1516,
+      "height": 140
+    }
+  ]
+}
