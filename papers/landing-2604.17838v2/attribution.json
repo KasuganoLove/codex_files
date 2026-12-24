@@ -1,0 +1,249 @@
+{
+  "title": "Efficient Diffusion Models under Nonconvex Equality and Inequality Constraints via Landing",
+  "authors": [
+    "Kijung Jeon",
+    "Michael Muehlebach",
+    "Molei Tao"
+  ],
+  "source_version": "arXiv:2604.17838v2",
+  "source_pdf": "https://arxiv.org/pdf/2604.17838v2",
+  "source_pdf_sha256": "bc0b319d619fe3c7e160c8c26a1073f3bb428bd40488ff102e0e483e781a3bc7",
+  "official_paper": "https://proceedings.mlr.press/v306/jeon26d.html",
+  "purpose": "Select original figures/algorithm/table excerpts for scholarly commentary and attribution. No full paper uploaded. Rights remain with respective authors. Teaching illustration is original.",
+  "figures": [
+    {
+      "id": "fig1",
+      "page": 6,
+      "clip_pt": [
+        307,
+        62,
+        543,
+        197
+      ],
+      "file": "fig1.webp",
+      "sha256": "c9a3cb6577952ebdf2b39b6d0e9d9041f56768c9cfff167b0fa1a601230b88e9",
+      "bytes": 18956,
+      "width": 591,
+      "height": 338,
+      "source_url": "https://arxiv.org/pdf/2604.17838v2#page=6",
+      "transformation": "Original PDF figure region rasterized 180 dpi; no substantive edits"
+    },
+    {
+      "id": "tab1",
+      "page": 7,
+      "clip_pt": [
+        54,
+        66,
+        543,
+        330
+      ],
+      "file": "tab1.webp",
+      "sha256": "4b7a9198789acecb452e6c7b57dd8f125e68d8fe631eccf5693a0b78b4d2739b",
+      "bytes": 161802,
+      "width": 1223,
+      "height": 660,
+      "source_url": "https://arxiv.org/pdf/2604.17838v2#page=7",
+      "transformation": "Original PDF figure region rasterized 180 dpi; no substantive edits"
+    },
+    {
+      "id": "tab2",
+      "page": 7,
+      "clip_pt": [
+        54,
+        339,
+        292,
+        542
+      ],
+      "file": "tab2.webp",
+      "sha256": "9330a3ab2899193061f7c5232516c5f216944720a4f389da168ff66adaa020b3",
+      "bytes": 59242,
+      "width": 595,
+      "height": 508,
+      "source_url": "https://arxiv.org/pdf/2604.17838v2#page=7",
+      "transformation": "Original PDF figure region rasterized 180 dpi; no substantive edits"
+    },
+    {
+      "id": "fig2",
+      "page": 8,
+      "clip_pt": [
+        54,
+        65,
+        543,
+        164
+      ],
+      "file": "fig2.webp",
+      "sha256": "aa7f5e941a35f11d5b3d46ddb08486defcb244e178d024eb14649b0840e84ff7",
+      "bytes": 41082,
+      "width": 1223,
+      "height": 248,
+      "source_url": "https://arxiv.org/pdf/2604.17838v2#page=8",
+      "transformation": "Original PDF figure region rasterized 180 dpi; no substantive edits"
+    },
+    {
+      "id": "fig4",
+      "page": 9,
+      "clip_pt": [
+        306,
+        65,
+        543,
+        187
+      ],
+      "file": "fig4.webp",
+      "sha256": "eba800e72f03661ab06275ad51f9e681ed0010db6823dcc659e12425f18d3b7d",
+      "bytes": 24190,
+      "width": 593,
+      "height": 306,
+      "source_url": "https://arxiv.org/pdf/2604.17838v2#page=9",
+      "transformation": "Original PDF figure region rasterized 180 dpi; no substantive edits"
+    },
+    {
+      "id": "fig5",
+      "page": 17,
+      "clip_pt": [
+        145,
+        492,
+        452,
+        687
+      ],
+      "file": "fig5.webp",
+      "sha256": "0de5e900a61af3df267629fc8200bd1dfe2a0e6fed68f2a3e4aa9d5d60f0de5d",
+      "bytes": 27286,
+      "width": 768,
+      "height": 488,
+      "source_url": "https://arxiv.org/pdf/2604.17838v2#page=17",
+      "transformation": "Original PDF figure region rasterized 180 dpi; no substantive edits"
+    },
+    {
+      "id": "alg1",
+      "page": 19,
+      "clip_pt": [
+        54,
+        66,
+        543,
+        730
+      ],
+      "file": "alg1.webp",
+      "sha256": "1977a7875dc97d50ea980d1460dd442570a04aa3bc13c2b6997e8991590c4d73",
+      "bytes": 204910,
+      "width": 1223,
+      "height": 1660,
+      "source_url": "https://arxiv.org/pdf/2604.17838v2#page=19",
+      "transformation": "Original PDF figure region rasterized 180 dpi; no substantive edits"
+    },
+    {
+      "id": "alg2",
+      "page": 20,
+      "clip_pt": [
+        54,
+        66,
+        543,
+        730
+      ],
+      "file": "alg2.webp",
+      "sha256": "f799e50919dfdfd09b9b9a2a3ba41836b7294b8f6e9c11f86b1b383ddeafaa7d",
+      "bytes": 238092,
+      "width": 1223,
+      "height": 1660,
+      "source_url": "https://arxiv.org/pdf/2604.17838v2#page=20",
+      "transformation": "Original PDF figure region rasterized 180 dpi; no substantive edits"
+    },
+    {
+      "id": "fig6",
+      "page": 55,
+      "clip_pt": [
+        54,
+        147,
+        543,
+        415
+      ],
+      "file": "fig6.webp",
+      "sha256": "9d586ced70045c4610bf493b2743e71c7bf38b25c843c7e5f249d6c72ee79d13",
+      "bytes": 113488,
+      "width": 1223,
+      "height": 671,
+      "source_url": "https://arxiv.org/pdf/2604.17838v2#page=55",
+      "transformation": "Original PDF figure region rasterized 180 dpi; no substantive edits"
+    },
+    {
+      "id": "fig7",
+      "page": 55,
+      "clip_pt": [
+        54,
+        468,
+        543,
+        609
+      ],
+      "file": "fig7.webp",
+      "sha256": "f9993cee8c64a566d350d7531ca3216d3469bd0f0ac5a94a4f33f6fb941a09c3",
+      "bytes": 55562,
+      "width": 1223,
+      "height": 353,
+      "source_url": "https://arxiv.org/pdf/2604.17838v2#page=55",
+      "transformation": "Original PDF figure region rasterized 180 dpi; no substantive edits"
+    },
+    {
+      "id": "fig8",
+      "page": 56,
+      "clip_pt": [
+        54,
+        77,
+        543,
+        642
+      ],
+      "file": "fig8.webp",
+      "sha256": "4d0c658f8827dca02bdd5983864553b3b3d87edcac54d2936c78371c50cefdf5",
+      "bytes": 99414,
+      "width": 1223,
+      "height": 1413,
+      "source_url": "https://arxiv.org/pdf/2604.17838v2#page=56",
+      "transformation": "Original PDF figure region rasterized 180 dpi; no substantive edits"
+    },
+    {
+      "id": "tab11",
+      "page": 57,
+      "clip_pt": [
+        82,
+        246,
+        515,
+        728
+      ],
+      "file": "tab11.webp",
+      "sha256": "9c17d1efd41a2d6ffc648c9d5fe2775233a6ba3be209aa14decaaa9cc854d525",
+      "bytes": 120674,
+      "width": 1083,
+      "height": 1205,
+      "source_url": "https://arxiv.org/pdf/2604.17838v2#page=57",
+      "transformation": "Original PDF figure region rasterized 180 dpi; no substantive edits"
+    },
+    {
+      "id": "fig9",
+      "page": 58,
+      "clip_pt": [
+        54,
+        285,
+        543,
+        464
+      ],
+      "file": "fig9.webp",
+      "sha256": "5e7ae7589237392d3ceb967268389e4f3a05948c45326ece3c8ce35ff1321924",
+      "bytes": 61286,
+      "width": 1223,
+      "height": 448,
+      "source_url": "https://arxiv.org/pdf/2604.17838v2#page=58",
+      "transformation": "Original PDF figure region rasterized 180 dpi; no substantive edits"
+    },
+    {
+      "id": "teaching-circle",
+      "page": null,
+      "clip_pt": null,
+      "file": "teaching-circle.png",
+      "sha256": "1b15986096cab78e50146382f2a637acabc2e2cfc8ad9656009b14fe7dde3c02",
+      "bytes": 80591,
+      "width": 1445,
+      "height": 748,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2604.17838v2",
+      "transformation": "Original explanatory construction, h=x1²+x2²−1 and tangent proposal u=(0,.35)."
+    }
+  ]
+}
