@@ -1,0 +1,465 @@
+{
+  "title": "PhyCo: Learning Controllable Physical Priors for Generative Motion",
+  "authors": [
+    "Sriram Narayanan",
+    "Ziyu Jiang",
+    "Srinivasa G. Narasimhan",
+    "Manmohan Chandraker"
+  ],
+  "version": "arxiv:2604.28169v1",
+  "license": "CC BY 4.0; https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://arxiv.org/pdf/2604.28169v1",
+  "pdf_sha256": "91a89a029cf1d1c22e187079ca6d4573c3cc0ba2ee9b83ba3999a125ab0167db",
+  "assets": [
+    {
+      "figure_id": "phyco-fig1",
+      "kind": "paper",
+      "caption": "原图1：四类物理属性高、中、低及组合运动。",
+      "page": 1,
+      "rect": [
+        56,
+        222,
+        556,
+        485
+      ],
+      "width": 1201,
+      "height": 632,
+      "sha256": "549ea7afe998d77c4e46f7ed2e4306309725f726d31bf26504ccfcf6fd14da03",
+      "bytes": 673954,
+      "site_repo_file": "papers/phyco-2604.28169v1/549ea7afe998d77c4e46f7ed2e4306309725f726d31bf26504ccfcf6fd14da03.webp",
+      "site_sha256": "549ea7afe998d77c4e46f7ed2e4306309725f726d31bf26504ccfcf6fd14da03",
+      "site_bytes": 673954,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=1"
+    },
+    {
+      "figure_id": "phyco-fig2",
+      "kind": "paper",
+      "caption": "原图2：两阶段训练：扩散监督与VLM奖励。",
+      "page": 3,
+      "rect": [
+        55,
+        69,
+        557,
+        267
+      ],
+      "width": 1205,
+      "height": 476,
+      "sha256": "863bb8e83ed76426ef44ca52735def0875aaf0cba1d241934c7fe45bbbbdebd9",
+      "bytes": 256506,
+      "site_repo_file": "papers/phyco-2604.28169v1/863bb8e83ed76426ef44ca52735def0875aaf0cba1d241934c7fe45bbbbdebd9.webp",
+      "site_sha256": "863bb8e83ed76426ef44ca52735def0875aaf0cba1d241934c7fe45bbbbdebd9",
+      "site_bytes": 256506,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=3"
+    },
+    {
+      "figure_id": "phyco-fig3",
+      "kind": "paper",
+      "caption": "原图3：模拟数据8类示例。",
+      "page": 4,
+      "rect": [
+        316,
+        69,
+        556,
+        289
+      ],
+      "width": 577,
+      "height": 529,
+      "sha256": "7f6f285ecd36778cc905f98cae659e7f492dd12d5932128fe71cdf8c4a93712e",
+      "bytes": 262126,
+      "site_repo_file": "papers/phyco-2604.28169v1/7f6f285ecd36778cc905f98cae659e7f492dd12d5932128fe71cdf8c4a93712e.webp",
+      "site_sha256": "7f6f285ecd36778cc905f98cae659e7f492dd12d5932128fe71cdf8c4a93712e",
+      "site_bytes": 262126,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=4"
+    },
+    {
+      "figure_id": "phyco-fig4",
+      "kind": "paper",
+      "caption": "原图4：摩擦、恢复系数、形变与外力定性控制。",
+      "page": 7,
+      "rect": [
+        56,
+        69,
+        557,
+        477
+      ],
+      "width": 1203,
+      "height": 980,
+      "sha256": "b078c2bb70b881187057ed982e101dd31c9bf75068a2545bb11349754e9bf92c",
+      "bytes": 1159890,
+      "site_repo_file": "papers/phyco-2604.28169v1/b078c2bb70b881187057ed982e101dd31c9bf75068a2545bb11349754e9bf92c.webp",
+      "site_sha256": "b078c2bb70b881187057ed982e101dd31c9bf75068a2545bb11349754e9bf92c",
+      "site_bytes": 1159890,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=7"
+    },
+    {
+      "figure_id": "phyco-fig5",
+      "kind": "paper",
+      "caption": "原图5：同一场景多个属性的组合控制。",
+      "page": 8,
+      "rect": [
+        56,
+        68,
+        557,
+        250
+      ],
+      "width": 1203,
+      "height": 437,
+      "sha256": "ea38c130c67baa138a3900e5fe5fc3f54168ddb62a17defb4d3ae6cf8a576853",
+      "bytes": 426830,
+      "site_repo_file": "papers/phyco-2604.28169v1/ea38c130c67baa138a3900e5fe5fc3f54168ddb62a17defb4d3ae6cf8a576853.webp",
+      "site_sha256": "ea38c130c67baa138a3900e5fe5fc3f54168ddb62a17defb4d3ae6cf8a576853",
+      "site_bytes": 426830,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=8"
+    },
+    {
+      "figure_id": "phyco-fig6",
+      "kind": "paper",
+      "caption": "原图6：与基线定性比较。",
+      "page": 8,
+      "rect": [
+        56,
+        300,
+        297,
+        520
+      ],
+      "width": 579,
+      "height": 528,
+      "sha256": "6fbbe19dafdc51aef8c8d1c1a7388534f1e6ab99c0cb129f8bd2fbdc6f3e3674",
+      "bytes": 294506,
+      "site_repo_file": "papers/phyco-2604.28169v1/6fbbe19dafdc51aef8c8d1c1a7388534f1e6ab99c0cb129f8bd2fbdc6f3e3674.webp",
+      "site_sha256": "6fbbe19dafdc51aef8c8d1c1a7388534f1e6ab99c0cb129f8bd2fbdc6f3e3674",
+      "site_bytes": 294506,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=8"
+    },
+    {
+      "figure_id": "phyco-fig7",
+      "kind": "paper",
+      "caption": "原图7：ControlNet与VLM奖励消融。",
+      "page": 8,
+      "rect": [
+        56,
+        558,
+        297,
+        683
+      ],
+      "width": 579,
+      "height": 301,
+      "sha256": "3e9c5f89d2ed1290d167007b0c70267f32ffe46d935ea27514532b1b895c8cf4",
+      "bytes": 167226,
+      "site_repo_file": "papers/phyco-2604.28169v1/3e9c5f89d2ed1290d167007b0c70267f32ffe46d935ea27514532b1b895c8cf4.webp",
+      "site_sha256": "3e9c5f89d2ed1290d167007b0c70267f32ffe46d935ea27514532b1b895c8cf4",
+      "site_bytes": 167226,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=8"
+    },
+    {
+      "figure_id": "phyco-fig8",
+      "kind": "paper",
+      "caption": "原图8：跨艺术风格首帧。",
+      "page": 12,
+      "rect": [
+        56,
+        265,
+        297,
+        340
+      ],
+      "width": 579,
+      "height": 180,
+      "sha256": "4d50b397b213dddf6437634e81aea122a81be0d371bc6bd10d7a4b5d3ae78352",
+      "bytes": 97672,
+      "site_repo_file": "papers/phyco-2604.28169v1/4d50b397b213dddf6437634e81aea122a81be0d371bc6bd10d7a4b5d3ae78352.webp",
+      "site_sha256": "4d50b397b213dddf6437634e81aea122a81be0d371bc6bd10d7a4b5d3ae78352",
+      "site_bytes": 97672,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=12"
+    },
+    {
+      "figure_id": "phyco-fig9",
+      "kind": "paper",
+      "caption": "原图9：Physics-IQ定性例子。",
+      "page": 13,
+      "rect": [
+        316,
+        68,
+        556,
+        276
+      ],
+      "width": 577,
+      "height": 500,
+      "sha256": "dfdc32603296adfb69576e6228f9f0d21aeb07933d2c800605d9b180b19d5e6b",
+      "bytes": 287774,
+      "site_repo_file": "papers/phyco-2604.28169v1/dfdc32603296adfb69576e6228f9f0d21aeb07933d2c800605d9b180b19d5e6b.webp",
+      "site_sha256": "dfdc32603296adfb69576e6228f9f0d21aeb07933d2c800605d9b180b19d5e6b",
+      "site_bytes": 287774,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=13"
+    },
+    {
+      "figure_id": "phyco-fig10",
+      "kind": "paper",
+      "caption": "原图10：Wan2.2文本微调结果。",
+      "page": 14,
+      "rect": [
+        56,
+        68,
+        556,
+        188
+      ],
+      "width": 1201,
+      "height": 289,
+      "sha256": "c6a5f02294fb18585dde2f793e7460e5450caf4f8326cdf3c9618b0e77be1c56",
+      "bytes": 319114,
+      "site_repo_file": "papers/phyco-2604.28169v1/c6a5f02294fb18585dde2f793e7460e5450caf4f8326cdf3c9618b0e77be1c56.webp",
+      "site_sha256": "c6a5f02294fb18585dde2f793e7460e5450caf4f8326cdf3c9618b0e77be1c56",
+      "site_bytes": 319114,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=14"
+    },
+    {
+      "figure_id": "phyco-fig11",
+      "kind": "paper",
+      "caption": "原图11：训练帧率对闪烁的影响。",
+      "page": 14,
+      "rect": [
+        56,
+        215,
+        297,
+        319
+      ],
+      "width": 579,
+      "height": 250,
+      "sha256": "93767bc35ba3432486942709353b0767d5aed557bcec938e20918439cccc9233",
+      "bytes": 113192,
+      "site_repo_file": "papers/phyco-2604.28169v1/93767bc35ba3432486942709353b0767d5aed557bcec938e20918439cccc9233.webp",
+      "site_sha256": "93767bc35ba3432486942709353b0767d5aed557bcec938e20918439cccc9233",
+      "site_bytes": 113192,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=14"
+    },
+    {
+      "figure_id": "phyco-fig12",
+      "kind": "paper",
+      "caption": "原图12：人工评估界面。",
+      "page": 14,
+      "rect": [
+        56,
+        358,
+        297,
+        490
+      ],
+      "width": 579,
+      "height": 317,
+      "sha256": "3a7fe3c3b6e7a2c63b1a4759c6015f21e699980af1ede86c8946589c081381a6",
+      "bytes": 65760,
+      "site_repo_file": "papers/phyco-2604.28169v1/3a7fe3c3b6e7a2c63b1a4759c6015f21e699980af1ede86c8946589c081381a6.webp",
+      "site_sha256": "3a7fe3c3b6e7a2c63b1a4759c6015f21e699980af1ede86c8946589c081381a6",
+      "site_bytes": 65760,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=14"
+    },
+    {
+      "figure_id": "phyco-fig13",
+      "kind": "paper",
+      "caption": "原图13：外力方向蓝色扇形。",
+      "page": 14,
+      "rect": [
+        316,
+        219,
+        556,
+        270
+      ],
+      "width": 577,
+      "height": 123,
+      "sha256": "3c1ac798319a112e56c56c868a536d4a872e980c8952c046395f495ceac20dc7",
+      "bytes": 47922,
+      "site_repo_file": "papers/phyco-2604.28169v1/3c1ac798319a112e56c56c868a536d4a872e980c8952c046395f495ceac20dc7.webp",
+      "site_sha256": "3c1ac798319a112e56c56c868a536d4a872e980c8952c046395f495ceac20dc7",
+      "site_bytes": 47922,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=14"
+    },
+    {
+      "figure_id": "phyco-fig14",
+      "kind": "paper",
+      "caption": "原图14：附录VLM问题模板。",
+      "page": 15,
+      "rect": [
+        55,
+        69,
+        557,
+        710
+      ],
+      "width": 1205,
+      "height": 1539,
+      "sha256": "d02db1e6ee808dfe5dd7be7109ab4a25551b4aae93f350116c3b0da3c27d8206",
+      "bytes": 111178,
+      "site_repo_file": "papers/phyco-2604.28169v1/d02db1e6ee808dfe5dd7be7109ab4a25551b4aae93f350116c3b0da3c27d8206.webp",
+      "site_sha256": "d02db1e6ee808dfe5dd7be7109ab4a25551b4aae93f350116c3b0da3c27d8206",
+      "site_bytes": 111178,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=15"
+    },
+    {
+      "figure_id": "phyco-tab1",
+      "kind": "paper",
+      "caption": "原表1：模拟数据集对照。",
+      "page": 2,
+      "rect": [
+        316,
+        69,
+        556,
+        175
+      ],
+      "width": 577,
+      "height": 255,
+      "sha256": "51e8b44a66c678c30abb410696191436f44774102baf3935dd21c476cf3f6173",
+      "bytes": 14384,
+      "site_repo_file": "papers/phyco-2604.28169v1/51e8b44a66c678c30abb410696191436f44774102baf3935dd21c476cf3f6173.webp",
+      "site_sha256": "51e8b44a66c678c30abb410696191436f44774102baf3935dd21c476cf3f6173",
+      "site_bytes": 14384,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=2"
+    },
+    {
+      "figure_id": "phyco-tab2",
+      "kind": "paper",
+      "caption": "原表2：Physics-IQ按帧长和物理类别比较。",
+      "page": 6,
+      "rect": [
+        56,
+        68,
+        556,
+        242
+      ],
+      "width": 1201,
+      "height": 418,
+      "sha256": "fa7e56555da344afd688cb92c616730db4487ec0aaa9a11deba1e26239c6de6b",
+      "bytes": 25722,
+      "site_repo_file": "papers/phyco-2604.28169v1/fa7e56555da344afd688cb92c616730db4487ec0aaa9a11deba1e26239c6de6b.webp",
+      "site_sha256": "fa7e56555da344afd688cb92c616730db4487ec0aaa9a11deba1e26239c6de6b",
+      "site_bytes": 25722,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=6"
+    },
+    {
+      "figure_id": "phyco-tab3",
+      "kind": "paper",
+      "caption": "原表3：人工2AFC物理真实度。",
+      "page": 6,
+      "rect": [
+        56,
+        581,
+        297,
+        641
+      ],
+      "width": 579,
+      "height": 145,
+      "sha256": "73b400fee7f78b64f15fbe89378f2f5f23b1be982a52371e563ffa525a721e74",
+      "bytes": 10202,
+      "site_repo_file": "papers/phyco-2604.28169v1/73b400fee7f78b64f15fbe89378f2f5f23b1be982a52371e563ffa525a721e74.webp",
+      "site_sha256": "73b400fee7f78b64f15fbe89378f2f5f23b1be982a52371e563ffa525a721e74",
+      "site_bytes": 10202,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=6"
+    },
+    {
+      "figure_id": "phyco-tab4",
+      "kind": "paper",
+      "caption": "原表4：五类控制误差消融。",
+      "page": 6,
+      "rect": [
+        316,
+        276,
+        556,
+        338
+      ],
+      "width": 577,
+      "height": 150,
+      "sha256": "88e36792b7889714c09b157d338eeeb1807dc3fe45692796600facc07b5e9c7b",
+      "bytes": 8564,
+      "site_repo_file": "papers/phyco-2604.28169v1/88e36792b7889714c09b157d338eeeb1807dc3fe45692796600facc07b5e9c7b.webp",
+      "site_sha256": "88e36792b7889714c09b157d338eeeb1807dc3fe45692796600facc07b5e9c7b",
+      "site_bytes": 8564,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=6"
+    },
+    {
+      "figure_id": "phyco-tab5",
+      "kind": "paper",
+      "caption": "原表5：FVMD运动分布距离。",
+      "page": 13,
+      "rect": [
+        56,
+        478,
+        297,
+        535
+      ],
+      "width": 579,
+      "height": 137,
+      "sha256": "81e609328cf65ccd19a5284cdbea752763eda4ece71072c18551e9a2d25080bb",
+      "bytes": 12356,
+      "site_repo_file": "papers/phyco-2604.28169v1/81e609328cf65ccd19a5284cdbea752763eda4ece71072c18551e9a2d25080bb.webp",
+      "site_sha256": "81e609328cf65ccd19a5284cdbea752763eda4ece71072c18551e9a2d25080bb",
+      "site_bytes": 12356,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=13"
+    },
+    {
+      "figure_id": "phyco-tab6",
+      "kind": "paper",
+      "caption": "原表6：Wan2.2文本微调。",
+      "page": 13,
+      "rect": [
+        316,
+        299,
+        556,
+        347
+      ],
+      "width": 577,
+      "height": 116,
+      "sha256": "8031df38d0bdb89b9bd641b794b1d3254797379277d9b98b3b587b47a4797854",
+      "bytes": 6494,
+      "site_repo_file": "papers/phyco-2604.28169v1/8031df38d0bdb89b9bd641b794b1d3254797379277d9b98b3b587b47a4797854.webp",
+      "site_sha256": "8031df38d0bdb89b9bd641b794b1d3254797379277d9b98b3b587b47a4797854",
+      "site_bytes": 6494,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=13"
+    },
+    {
+      "figure_id": "phyco-eq-1",
+      "kind": "equation",
+      "caption": "原式1：VLM正确/错误答复logit差的二元交叉熵。",
+      "page": 5,
+      "rect": [
+        317,
+        531,
+        556,
+        567
+      ],
+      "width": 766,
+      "height": 116,
+      "sha256": "949e527eb6483996edc32b9ad5ebc00ee86054fcd4ed403e625bb455b5cf8171",
+      "bytes": 3238,
+      "site_repo_file": "papers/phyco-2604.28169v1/949e527eb6483996edc32b9ad5ebc00ee86054fcd4ed403e625bb455b5cf8171.webp",
+      "site_sha256": "949e527eb6483996edc32b9ad5ebc00ee86054fcd4ed403e625bb455b5cf8171",
+      "site_bytes": 3238,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=5"
+    },
+    {
+      "figure_id": "phyco-teach-reward",
+      "kind": "teaching",
+      "caption": "自绘教学：正确答复logit减错误答复logit为-2、0、2时，损失约2.127、.693、.127。非实验数据。",
+      "page": null,
+      "rect": null,
+      "width": 1280,
+      "height": 640,
+      "sha256": "92cf96c79b10874614f06922fc1b2e65aad6df831dacfed45552e695d35c96da",
+      "bytes": 19386,
+      "site_repo_file": "papers/phyco-2604.28169v1/92cf96c79b10874614f06922fc1b2e65aad6df831dacfed45552e695d35c96da.webp",
+      "site_sha256": "92cf96c79b10874614f06922fc1b2e65aad6df831dacfed45552e695d35c96da",
+      "site_bytes": 19386,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=6"
+    },
+    {
+      "figure_id": "phyco-teach-friction",
+      "kind": "teaching",
+      "caption": "自绘教学：水平面滑块初始速度3 m/s，简化恒定动摩擦模型，μ=.2与.7产生不同停止时间。非作者实验。",
+      "page": null,
+      "rect": null,
+      "width": 1280,
+      "height": 640,
+      "sha256": "b2ebe6819112773a65e448eedecc5aae2ed2b6a0b12d3d6ba88a984111adf63a",
+      "bytes": 14304,
+      "site_repo_file": "papers/phyco-2604.28169v1/b2ebe6819112773a65e448eedecc5aae2ed2b6a0b12d3d6ba88a984111adf63a.webp",
+      "site_sha256": "b2ebe6819112773a65e448eedecc5aae2ed2b6a0b12d3d6ba88a984111adf63a",
+      "site_bytes": 14304,
+      "source_url": "https://arxiv.org/pdf/2604.28169v1#page=6"
+    }
+  ]
+}
