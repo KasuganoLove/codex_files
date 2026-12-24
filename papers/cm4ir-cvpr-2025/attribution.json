@@ -1,0 +1,452 @@
+{
+  "title": "Zero-Shot Image Restoration Using Few-Step Guidance of Consistency Models (and Beyond)",
+  "authors": [
+    "Tomer Garber",
+    "Tom Tirer"
+  ],
+  "official_sources": [
+    "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf",
+    "https://github.com/tirer-lab/CM4IR/tree/e5fe0a02ea63184a26ac34a1c504818d26b3c592",
+    "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf",
+    "https://openaccess.thecvf.com/content/CVPR2025/html/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.html",
+    "https://arxiv.org/abs/2412.20596"
+  ],
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf#page=1",
+      "original_sha256": "125f60e8ce8af37369201730bf17225199185bc5b9ca077116d6420b7d3947c2",
+      "original_bytes": 1655008,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/b3d8c3a64aae2b04bfdc536c442c19880af2dafc3583329ada249b49e8eb901d.webp",
+      "site_sha256": "b3d8c3a64aae2b04bfdc536c442c19880af2dafc3583329ada249b49e8eb901d",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/125f60e8ce8af37369201730bf17225199185bc5b9ca077116d6420b7d3947c2.svg",
+      "vector_sha256": "125f60e8ce8af37369201730bf17225199185bc5b9ca077116d6420b7d3947c2"
+    },
+    {
+      "id": "fig2",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf#page=1",
+      "original_sha256": "5a996d4d0203cf5f8f225a5c5657c17a13da7b2338033a06c1e23a6f6a57c424",
+      "original_bytes": 1656199,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/e494d71918adef19971f679b011ebfcbee1464ee84079a0a79c93b478c399733.webp",
+      "site_sha256": "e494d71918adef19971f679b011ebfcbee1464ee84079a0a79c93b478c399733",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/5a996d4d0203cf5f8f225a5c5657c17a13da7b2338033a06c1e23a6f6a57c424.svg",
+      "vector_sha256": "5a996d4d0203cf5f8f225a5c5657c17a13da7b2338033a06c1e23a6f6a57c424"
+    },
+    {
+      "id": "eq-loop",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf",
+      "original_sha256": "080eb93afb87b3b1854aa5e4f48fec8b58dbdf678e99da8560ddcd2e0e8371c6",
+      "original_bytes": 22656,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/efad383d21198621037eb39e8cd13d381a5ed48c8da0204e65e5d337dc5264e8.png",
+      "site_sha256": "efad383d21198621037eb39e8cd13d381a5ed48c8da0204e65e5d337dc5264e8",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/080eb93afb87b3b1854aa5e4f48fec8b58dbdf678e99da8560ddcd2e0e8371c6.svg",
+      "vector_sha256": "080eb93afb87b3b1854aa5e4f48fec8b58dbdf678e99da8560ddcd2e0e8371c6"
+    },
+    {
+      "id": "algorithm1",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf#page=5",
+      "original_sha256": "9b1f184117d277352a66242622c60aff07482498258c73b1ae9dde198d646d2c",
+      "original_bytes": 551039,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/d8a1657bec6fb75c4d3e65f58f9e3bdeba51388713fcbbc49df3212c2bc2fb7e.webp",
+      "site_sha256": "d8a1657bec6fb75c4d3e65f58f9e3bdeba51388713fcbbc49df3212c2bc2fb7e",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/9b1f184117d277352a66242622c60aff07482498258c73b1ae9dde198d646d2c.svg",
+      "vector_sha256": "9b1f184117d277352a66242622c60aff07482498258c73b1ae9dde198d646d2c"
+    },
+    {
+      "id": "teaching-loop",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf",
+      "original_sha256": "6bf806491f8917eafd70c3e20d64387315220c54b7d0118b40bb5c9ed9fb7e12",
+      "original_bytes": 26976,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/6bf806491f8917eafd70c3e20d64387315220c54b7d0118b40bb5c9ed9fb7e12.webp",
+      "site_sha256": "6bf806491f8917eafd70c3e20d64387315220c54b7d0118b40bb5c9ed9fb7e12"
+    },
+    {
+      "id": "eq-bp",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf",
+      "original_sha256": "197bcdec7830ef21d0e44e141b0b446bc2d79f688c187a8dd632fa952d6a2094",
+      "original_bytes": 16216,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/6dfde45d69e1739e9c96c7885fcfa3986472eda6b72bc5356e3821dacabe107f.png",
+      "site_sha256": "6dfde45d69e1739e9c96c7885fcfa3986472eda6b72bc5356e3821dacabe107f",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/197bcdec7830ef21d0e44e141b0b446bc2d79f688c187a8dd632fa952d6a2094.svg",
+      "vector_sha256": "197bcdec7830ef21d0e44e141b0b446bc2d79f688c187a8dd632fa952d6a2094"
+    },
+    {
+      "id": "eq-sign",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf",
+      "original_sha256": "b6dc742a78e2c903a6416ebd65bb66fe17dad757ab509040fac22d66ae5a1811",
+      "original_bytes": 19633,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/4c2cdebf04c5bd0fda6ad67d5aed313e4cbd24b6aede4297cb136a62ec2d1049.png",
+      "site_sha256": "4c2cdebf04c5bd0fda6ad67d5aed313e4cbd24b6aede4297cb136a62ec2d1049",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/b6dc742a78e2c903a6416ebd65bb66fe17dad757ab509040fac22d66ae5a1811.svg",
+      "vector_sha256": "b6dc742a78e2c903a6416ebd65bb66fe17dad757ab509040fac22d66ae5a1811"
+    },
+    {
+      "id": "teaching-sign",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf",
+      "original_sha256": "c468e4b8eb738a8c5cffca63061b9f1d8eda71332a7dce094cfe75abdabe983b",
+      "original_bytes": 12762,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/c468e4b8eb738a8c5cffca63061b9f1d8eda71332a7dce094cfe75abdabe983b.webp",
+      "site_sha256": "c468e4b8eb738a8c5cffca63061b9f1d8eda71332a7dce094cfe75abdabe983b"
+    },
+    {
+      "id": "eq-proof",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf",
+      "original_sha256": "dfb75eac627cd290f9da8a4226eede63f5d61e022a03f6b887a1a36ced8b2342",
+      "original_bytes": 23532,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/317e96e343b64db882e375b51bed762467996f6395621529411912a09917bea6.png",
+      "site_sha256": "317e96e343b64db882e375b51bed762467996f6395621529411912a09917bea6",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/dfb75eac627cd290f9da8a4226eede63f5d61e022a03f6b887a1a36ced8b2342.svg",
+      "vector_sha256": "dfb75eac627cd290f9da8a4226eede63f5d61e022a03f6b887a1a36ced8b2342"
+    },
+    {
+      "id": "tab2",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf#page=6",
+      "original_sha256": "d7b19602f628d0e81569ee518cc1f134b27f8a448f6ee483001b2a4eebf2f35d",
+      "original_bytes": 560232,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/cefb9f1efb82f5b3b75c9c1325164d8f5f9e5c1c426f46fb68acf1930941632c.webp",
+      "site_sha256": "cefb9f1efb82f5b3b75c9c1325164d8f5f9e5c1c426f46fb68acf1930941632c",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/d7b19602f628d0e81569ee518cc1f134b27f8a448f6ee483001b2a4eebf2f35d.svg",
+      "vector_sha256": "d7b19602f628d0e81569ee518cc1f134b27f8a448f6ee483001b2a4eebf2f35d"
+    },
+    {
+      "id": "tab3",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf#page=6",
+      "original_sha256": "4b0b7e304ebe63f5f7ce5e9e4ed665dc66cd4bdd05a5c6d39f63c971138cbdcd",
+      "original_bytes": 561513,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/e67d5909327a09d7ff55b4bdd3fa6e9d9c73f47093f8f305b764c705867a6a82.webp",
+      "site_sha256": "e67d5909327a09d7ff55b4bdd3fa6e9d9c73f47093f8f305b764c705867a6a82",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/4b0b7e304ebe63f5f7ce5e9e4ed665dc66cd4bdd05a5c6d39f63c971138cbdcd.svg",
+      "vector_sha256": "4b0b7e304ebe63f5f7ce5e9e4ed665dc66cd4bdd05a5c6d39f63c971138cbdcd"
+    },
+    {
+      "id": "fig3",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf#page=7",
+      "original_sha256": "a333de9299a3f12bfd45864e8e9ce3eb90d59ed0ac8d42591d4a319b71e9386e",
+      "original_bytes": 2567397,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/8e49c76368fe19fa9ddd0004b7930cdc2c890c89e14e122feb61b6f8eb37ea92.webp",
+      "site_sha256": "8e49c76368fe19fa9ddd0004b7930cdc2c890c89e14e122feb61b6f8eb37ea92",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/a333de9299a3f12bfd45864e8e9ce3eb90d59ed0ac8d42591d4a319b71e9386e.svg",
+      "vector_sha256": "a333de9299a3f12bfd45864e8e9ce3eb90d59ed0ac8d42591d4a319b71e9386e"
+    },
+    {
+      "id": "fig4",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf#page=7",
+      "original_sha256": "ba1d651d01c344ed94c0bc4f0d95e8f2c17543bfddf1cd12d07fa300fc314240",
+      "original_bytes": 2567985,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/285fb21f83c249c43320ef3f14b2b0efd426a735bd5bc806b2e51af65c716e37.webp",
+      "site_sha256": "285fb21f83c249c43320ef3f14b2b0efd426a735bd5bc806b2e51af65c716e37",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/ba1d651d01c344ed94c0bc4f0d95e8f2c17543bfddf1cd12d07fa300fc314240.svg",
+      "vector_sha256": "ba1d651d01c344ed94c0bc4f0d95e8f2c17543bfddf1cd12d07fa300fc314240"
+    },
+    {
+      "id": "fig5",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf#page=7",
+      "original_sha256": "b4debd449511f1a15591dcb4a101be5ce7bb7a18229202d8749fbd39756f6f73",
+      "original_bytes": 2568783,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/98d0916e8eab19ddda887d312d3dae64c6f3b51cfa5acd1a66359664faef5ea9.webp",
+      "site_sha256": "98d0916e8eab19ddda887d312d3dae64c6f3b51cfa5acd1a66359664faef5ea9",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/b4debd449511f1a15591dcb4a101be5ce7bb7a18229202d8749fbd39756f6f73.svg",
+      "vector_sha256": "b4debd449511f1a15591dcb4a101be5ce7bb7a18229202d8749fbd39756f6f73"
+    },
+    {
+      "id": "fig9",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=5",
+      "original_sha256": "94cd0eac1865155ae707335d84b45fd9a807fb62104c3067322ac965b86d682a",
+      "original_bytes": 2521326,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/68300189165c0ca22b03d19c2dbc4513326f1b4c2e941411589b298b134bcd01.webp",
+      "site_sha256": "68300189165c0ca22b03d19c2dbc4513326f1b4c2e941411589b298b134bcd01",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/94cd0eac1865155ae707335d84b45fd9a807fb62104c3067322ac965b86d682a.svg",
+      "vector_sha256": "94cd0eac1865155ae707335d84b45fd9a807fb62104c3067322ac965b86d682a"
+    },
+    {
+      "id": "fig10",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=5",
+      "original_sha256": "f1fb2990ffda7db60b7523f7e1626a3461abb4f64fd66b0d07bd0e417476a667",
+      "original_bytes": 2521841,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/a9e37c9f5ebb3d2d4de454129d7cfcadeb34a56d9489030e58f30ebfd518fa15.webp",
+      "site_sha256": "a9e37c9f5ebb3d2d4de454129d7cfcadeb34a56d9489030e58f30ebfd518fa15",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/f1fb2990ffda7db60b7523f7e1626a3461abb4f64fd66b0d07bd0e417476a667.svg",
+      "vector_sha256": "f1fb2990ffda7db60b7523f7e1626a3461abb4f64fd66b0d07bd0e417476a667"
+    },
+    {
+      "id": "fig11",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=6",
+      "original_sha256": "a0a6a39c94f98f2f40fab6a331bdce97441b79bedae7b9181e3c8772786287a4",
+      "original_bytes": 3007531,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/fff8096ed2f7df405014d94149df90f1150814bab8b26d4a7732be22bf1f1350.webp",
+      "site_sha256": "fff8096ed2f7df405014d94149df90f1150814bab8b26d4a7732be22bf1f1350",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/a0a6a39c94f98f2f40fab6a331bdce97441b79bedae7b9181e3c8772786287a4.svg",
+      "vector_sha256": "a0a6a39c94f98f2f40fab6a331bdce97441b79bedae7b9181e3c8772786287a4"
+    },
+    {
+      "id": "fig12",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=6",
+      "original_sha256": "1b32ee3cefdb57bc18172a366a0e74a467e403adf7473218ea59597d3905294f",
+      "original_bytes": 3007708,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/c2ec470a3bab0c7dd638afcba44299fe5c694c2e242582aecbcb8a2a5f89c0c4.webp",
+      "site_sha256": "c2ec470a3bab0c7dd638afcba44299fe5c694c2e242582aecbcb8a2a5f89c0c4",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/1b32ee3cefdb57bc18172a366a0e74a467e403adf7473218ea59597d3905294f.svg",
+      "vector_sha256": "1b32ee3cefdb57bc18172a366a0e74a467e403adf7473218ea59597d3905294f"
+    },
+    {
+      "id": "tab10",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=4",
+      "original_sha256": "7b20b9b89cc70bd5124ade15278947932bbea5995bc6e689eb9e18da0ef1cc54",
+      "original_bytes": 276840,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/5faf63a1e7e0caf6ebb1a86d9a0b4c522746f98a51efe67a019d0a5a7547630d.webp",
+      "site_sha256": "5faf63a1e7e0caf6ebb1a86d9a0b4c522746f98a51efe67a019d0a5a7547630d",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/7b20b9b89cc70bd5124ade15278947932bbea5995bc6e689eb9e18da0ef1cc54.svg",
+      "vector_sha256": "7b20b9b89cc70bd5124ade15278947932bbea5995bc6e689eb9e18da0ef1cc54"
+    },
+    {
+      "id": "tab11",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=4",
+      "original_sha256": "3cf1e1b8ade8edb7b779bb2e3947dfa01dac149ddb20f3005b61a461925f020e",
+      "original_bytes": 277179,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/c66455b86094184983df66919436151a662f8a850d99a38efc7448537baa6add.webp",
+      "site_sha256": "c66455b86094184983df66919436151a662f8a850d99a38efc7448537baa6add",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/3cf1e1b8ade8edb7b779bb2e3947dfa01dac149ddb20f3005b61a461925f020e.svg",
+      "vector_sha256": "3cf1e1b8ade8edb7b779bb2e3947dfa01dac149ddb20f3005b61a461925f020e"
+    },
+    {
+      "id": "fig13",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=6",
+      "original_sha256": "b7ecbdd4bdc5bae4c83f34179519606009e5d096b8ae6402f98c756f344f49a2",
+      "original_bytes": 3008000,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/8ae2649547b6dbbe67d53d88fed452391cc342adfde7fdc9844aba5bb2c808f4.webp",
+      "site_sha256": "8ae2649547b6dbbe67d53d88fed452391cc342adfde7fdc9844aba5bb2c808f4",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/b7ecbdd4bdc5bae4c83f34179519606009e5d096b8ae6402f98c756f344f49a2.svg",
+      "vector_sha256": "b7ecbdd4bdc5bae4c83f34179519606009e5d096b8ae6402f98c756f344f49a2"
+    },
+    {
+      "id": "fig14",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=7",
+      "original_sha256": "91e94b85ad90a9172a0b22b0f2b9db062b7c0342869d8836deb34561d7a06feb",
+      "original_bytes": 2261822,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/575086ababed887f841f025e2de5d1d85524b12be892d1d7534a2736935b587c.webp",
+      "site_sha256": "575086ababed887f841f025e2de5d1d85524b12be892d1d7534a2736935b587c",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/91e94b85ad90a9172a0b22b0f2b9db062b7c0342869d8836deb34561d7a06feb.svg",
+      "vector_sha256": "91e94b85ad90a9172a0b22b0f2b9db062b7c0342869d8836deb34561d7a06feb"
+    },
+    {
+      "id": "fig15",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=7",
+      "original_sha256": "937f20095529fdb1599905ff729c6819962150c28e771d36deb16ea935e7c565",
+      "original_bytes": 2262091,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/5e2d0738735467a63d40294e1d094e5cc145dedc8821e02253bf43d0016e42b1.webp",
+      "site_sha256": "5e2d0738735467a63d40294e1d094e5cc145dedc8821e02253bf43d0016e42b1",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/937f20095529fdb1599905ff729c6819962150c28e771d36deb16ea935e7c565.svg",
+      "vector_sha256": "937f20095529fdb1599905ff729c6819962150c28e771d36deb16ea935e7c565"
+    },
+    {
+      "id": "fig16",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=7",
+      "original_sha256": "083667f71cf0737ca68a909a4b9069578f2ef4ddf24a63ab9d1fff5cf4c72e4a",
+      "original_bytes": 2262239,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/bdbb103e6d3dec6adbf4e5898445c812de5d234b801de76788a0979f778f5d93.webp",
+      "site_sha256": "bdbb103e6d3dec6adbf4e5898445c812de5d234b801de76788a0979f778f5d93",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/083667f71cf0737ca68a909a4b9069578f2ef4ddf24a63ab9d1fff5cf4c72e4a.svg",
+      "vector_sha256": "083667f71cf0737ca68a909a4b9069578f2ef4ddf24a63ab9d1fff5cf4c72e4a"
+    },
+    {
+      "id": "fig17",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=8",
+      "original_sha256": "e5718b00b5be9dce2cdefd423a69ab878f68c62f1a7205ac6e012e51e7ed89ab",
+      "original_bytes": 1629494,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/4028f4e74ef3e0c326e0ead4205f1b5af48d213b9b59fb20a4ebda095d389335.webp",
+      "site_sha256": "4028f4e74ef3e0c326e0ead4205f1b5af48d213b9b59fb20a4ebda095d389335",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/e5718b00b5be9dce2cdefd423a69ab878f68c62f1a7205ac6e012e51e7ed89ab.svg",
+      "vector_sha256": "e5718b00b5be9dce2cdefd423a69ab878f68c62f1a7205ac6e012e51e7ed89ab"
+    },
+    {
+      "id": "fig18",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=8",
+      "original_sha256": "ded89c61d7f6ae18639faa37c702f13ffd317b1a747fb0049b6454113b471f22",
+      "original_bytes": 1629490,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/963caa5d7c0d6fcf03034ae5491786db92a6c9b573833d6f2e9f6611427d8b00.webp",
+      "site_sha256": "963caa5d7c0d6fcf03034ae5491786db92a6c9b573833d6f2e9f6611427d8b00",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/ded89c61d7f6ae18639faa37c702f13ffd317b1a747fb0049b6454113b471f22.svg",
+      "vector_sha256": "ded89c61d7f6ae18639faa37c702f13ffd317b1a747fb0049b6454113b471f22"
+    },
+    {
+      "id": "tab1",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf#page=6",
+      "original_sha256": "203b86ca9c2c6a03aa94d3b473eb5d71082d00f8b3a2ff11225e5b0a32f33cc4",
+      "original_bytes": 559590,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/bf4df424ea1689c2a7d8ddf30d44b868a16902a8f173436d25e5c705232209d8.webp",
+      "site_sha256": "bf4df424ea1689c2a7d8ddf30d44b868a16902a8f173436d25e5c705232209d8",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/203b86ca9c2c6a03aa94d3b473eb5d71082d00f8b3a2ff11225e5b0a32f33cc4.svg",
+      "vector_sha256": "203b86ca9c2c6a03aa94d3b473eb5d71082d00f8b3a2ff11225e5b0a32f33cc4"
+    },
+    {
+      "id": "fig7",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=2",
+      "original_sha256": "ed204af4105aab0d667bc9b3cf831b0ae0300a61e6e85074a2ab4bc1e4feff58",
+      "original_bytes": 490539,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/79feec88013a7fb4eeaa4d972ff865868e07eb2a777ad2a4b9d3bd611725e9fb.webp",
+      "site_sha256": "79feec88013a7fb4eeaa4d972ff865868e07eb2a777ad2a4b9d3bd611725e9fb",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/ed204af4105aab0d667bc9b3cf831b0ae0300a61e6e85074a2ab4bc1e4feff58.svg",
+      "vector_sha256": "ed204af4105aab0d667bc9b3cf831b0ae0300a61e6e85074a2ab4bc1e4feff58"
+    },
+    {
+      "id": "tab5",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=2",
+      "original_sha256": "e63e27b8567bdb61520881b011691facf72c60898f541fe30c31e3fa255051a3",
+      "original_bytes": 491923,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/7b9ffe68e971e2bf6d930c7d1bc63c5f0c404213cb5ad2fb7c6ab65986fb49bf.webp",
+      "site_sha256": "7b9ffe68e971e2bf6d930c7d1bc63c5f0c404213cb5ad2fb7c6ab65986fb49bf",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/e63e27b8567bdb61520881b011691facf72c60898f541fe30c31e3fa255051a3.svg",
+      "vector_sha256": "e63e27b8567bdb61520881b011691facf72c60898f541fe30c31e3fa255051a3"
+    },
+    {
+      "id": "eq-schedule",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf",
+      "original_sha256": "3507711e578ac3652e21200f927b08b85868aca39a0df485d246a47ac58ccb76",
+      "original_bytes": 14982,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/8efbbc81032ce30d7cb3888e571b686d201f7a90336982ab38451c07872997da.png",
+      "site_sha256": "8efbbc81032ce30d7cb3888e571b686d201f7a90336982ab38451c07872997da",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/3507711e578ac3652e21200f927b08b85868aca39a0df485d246a47ac58ccb76.svg",
+      "vector_sha256": "3507711e578ac3652e21200f927b08b85868aca39a0df485d246a47ac58ccb76"
+    },
+    {
+      "id": "fig8",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=2",
+      "original_sha256": "5b25ad59a03d0298c97c67317c2b318c11c261241a2f723bfc355e7cd496c7f1",
+      "original_bytes": 492792,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/2f35b66e0c8375b905b5f291e41a3e76abc3e9e2dd44dfb7c31c2a44cdccbe02.webp",
+      "site_sha256": "2f35b66e0c8375b905b5f291e41a3e76abc3e9e2dd44dfb7c31c2a44cdccbe02",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/5b25ad59a03d0298c97c67317c2b318c11c261241a2f723bfc355e7cd496c7f1.svg",
+      "vector_sha256": "5b25ad59a03d0298c97c67317c2b318c11c261241a2f723bfc355e7cd496c7f1"
+    },
+    {
+      "id": "tab6",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=3",
+      "original_sha256": "4fc52434d493797868ad6b967ccf36efa1f06c76857b5ae4630f0b53708f9ff5",
+      "original_bytes": 410847,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/6fe5ea61aec468bcef7fca0377d933e2ca9cc053003e638b4beb648e0cebe6e4.webp",
+      "site_sha256": "6fe5ea61aec468bcef7fca0377d933e2ca9cc053003e638b4beb648e0cebe6e4",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/4fc52434d493797868ad6b967ccf36efa1f06c76857b5ae4630f0b53708f9ff5.svg",
+      "vector_sha256": "4fc52434d493797868ad6b967ccf36efa1f06c76857b5ae4630f0b53708f9ff5"
+    },
+    {
+      "id": "tab7",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=3",
+      "original_sha256": "ace8188942979bc8cca241e212f6742a52143cdd4fb78165cc77373dc0b810c2",
+      "original_bytes": 411263,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/618ad50db78c6b9532d42b33909208f94f5a90375126521b2816418d37049266.webp",
+      "site_sha256": "618ad50db78c6b9532d42b33909208f94f5a90375126521b2816418d37049266",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/ace8188942979bc8cca241e212f6742a52143cdd4fb78165cc77373dc0b810c2.svg",
+      "vector_sha256": "ace8188942979bc8cca241e212f6742a52143cdd4fb78165cc77373dc0b810c2"
+    },
+    {
+      "id": "tab8",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=3",
+      "original_sha256": "92f2ea93a4e4bcb89f201db36bad4351604e033d5a9b9e262ab39db1a198e650",
+      "original_bytes": 412916,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/43685bd9ecafb40d639df08092c769b27705d8a3a3bc56bcba9e2e1227ee03f1.webp",
+      "site_sha256": "43685bd9ecafb40d639df08092c769b27705d8a3a3bc56bcba9e2e1227ee03f1",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/92f2ea93a4e4bcb89f201db36bad4351604e033d5a9b9e262ab39db1a198e650.svg",
+      "vector_sha256": "92f2ea93a4e4bcb89f201db36bad4351604e033d5a9b9e262ab39db1a198e650"
+    },
+    {
+      "id": "tab4",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf#page=8",
+      "original_sha256": "953ef549ccb7727c217c63711c61178a7264e9e707fefb9020d9d63e21f97e5d",
+      "original_bytes": 885906,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/19828154b6d43799ec6af96401fcb5b7dee5b75e38c32fac0471c4b2862a8e57.webp",
+      "site_sha256": "19828154b6d43799ec6af96401fcb5b7dee5b75e38c32fac0471c4b2862a8e57",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/953ef549ccb7727c217c63711c61178a7264e9e707fefb9020d9d63e21f97e5d.svg",
+      "vector_sha256": "953ef549ccb7727c217c63711c61178a7264e9e707fefb9020d9d63e21f97e5d"
+    },
+    {
+      "id": "tab9",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=4",
+      "original_sha256": "d9fd3924340174b08fe79875804437640bc85c591d0c69f0b7acddcc72298544",
+      "original_bytes": 275188,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/d6a7b16dd2448e92e2889dae456f442a9910a83e1648950100d86764dd92f1b9.webp",
+      "site_sha256": "d6a7b16dd2448e92e2889dae456f442a9910a83e1648950100d86764dd92f1b9",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/d9fd3924340174b08fe79875804437640bc85c591d0c69f0b7acddcc72298544.svg",
+      "vector_sha256": "d9fd3924340174b08fe79875804437640bc85c591d0c69f0b7acddcc72298544"
+    },
+    {
+      "id": "fig6",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Garber_Zero-Shot_Image_Restoration_Using_Few-Step_Guidance_of_Consistency_Models_and_CVPR_2025_paper.pdf#page=8",
+      "original_sha256": "a01a454c60512026db21fff6c907cf5a838e587089e9e0d1bc38ff72a18fdaad",
+      "original_bytes": 885172,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/8a30093d90df20e31754e0d0b216d4d8c8ac2b2b49d9a4579f8fd424d2b07eed.webp",
+      "site_sha256": "8a30093d90df20e31754e0d0b216d4d8c8ac2b2b49d9a4579f8fd424d2b07eed",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/a01a454c60512026db21fff6c907cf5a838e587089e9e0d1bc38ff72a18fdaad.svg",
+      "vector_sha256": "a01a454c60512026db21fff6c907cf5a838e587089e9e0d1bc38ff72a18fdaad"
+    },
+    {
+      "id": "fig19",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=9",
+      "original_sha256": "c9a06469aa7daa98e9902203107b47c20aa842831fe117a096784182159b6792",
+      "original_bytes": 1469603,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/0ccabcfdca210397c603b65aa314f958ec7c10ec5650b09bb1af9040cca2f9f1.webp",
+      "site_sha256": "0ccabcfdca210397c603b65aa314f958ec7c10ec5650b09bb1af9040cca2f9f1",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/c9a06469aa7daa98e9902203107b47c20aa842831fe117a096784182159b6792.svg",
+      "vector_sha256": "c9a06469aa7daa98e9902203107b47c20aa842831fe117a096784182159b6792"
+    },
+    {
+      "id": "fig20",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=9",
+      "original_sha256": "72d43dc6eb6ec125ae6a5c607e75b6da2c72c72d93d68a9f9e35803b67d25dec",
+      "original_bytes": 1469756,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/059ec17f5e5a527ad226eaa5cdc8216d7433eb3599233886aad2765eab0bc5f5.webp",
+      "site_sha256": "059ec17f5e5a527ad226eaa5cdc8216d7433eb3599233886aad2765eab0bc5f5",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/72d43dc6eb6ec125ae6a5c607e75b6da2c72c72d93d68a9f9e35803b67d25dec.svg",
+      "vector_sha256": "72d43dc6eb6ec125ae6a5c607e75b6da2c72c72d93d68a9f9e35803b67d25dec"
+    },
+    {
+      "id": "fig21",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Garber_Zero-Shot_Image_Restoration_CVPR_2025_supplemental.pdf#page=9",
+      "original_sha256": "7b4494d2ab7fc9b3b046b783c600f6a62e27d5afaa42d3cdc57fbf296044978a",
+      "original_bytes": 1469907,
+      "site_repo_file": "papers/cm4ir-cvpr-2025/0e9d777e9d6bee39c4083eff7a5af416323a7f8f574e86fb679c3f1f9f734014.webp",
+      "site_sha256": "0e9d777e9d6bee39c4083eff7a5af416323a7f8f574e86fb679c3f1f9f734014",
+      "vector_repo_file": "papers/cm4ir-cvpr-2025/7b4494d2ab7fc9b3b046b783c600f6a62e27d5afaa42d3cdc57fbf296044978a.svg",
+      "vector_sha256": "7b4494d2ab7fc9b3b046b783c600f6a62e27d5afaa42d3cdc57fbf296044978a"
+    }
+  ]
+}
