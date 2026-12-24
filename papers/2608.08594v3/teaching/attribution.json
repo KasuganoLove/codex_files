@@ -1,0 +1,219 @@
+{
+  "title": "SDDBMs: Soft Denoising Diffusion Bridge Models",
+  "authors": [
+    "Shiyi Qi",
+    "Kun He",
+    "Mingmou Liu"
+  ],
+  "official_source": "https://arxiv.org/pdf/2608.08594v3",
+  "assets": [
+    {
+      "figure_id": "teaching-flow-1",
+      "kind": "teaching",
+      "original_sha256": "c293eaff909f59d55768965e5f8028dab7bd115cd58cdfeed54c9dfbbccc1a37",
+      "vector_repo_file": "papers/2608.08594v3/teaching/c293eaff909f59d55768965e5f8028dab7bd115cd58cdfeed54c9dfbbccc1a37.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/faa320c1d279f6f0fe0f7b14de767470edea08649e5af69ed56b2ab21c83621a.png",
+      "png_sha256": "faa320c1d279f6f0fe0f7b14de767470edea08649e5af69ed56b2ab21c83621a"
+    },
+    {
+      "figure_id": "teaching-flow-2",
+      "kind": "teaching",
+      "original_sha256": "b1e2aa0f09653663b59773a0520d74f5e52b22d1acfde06865718cf4d2d91c18",
+      "vector_repo_file": "papers/2608.08594v3/teaching/b1e2aa0f09653663b59773a0520d74f5e52b22d1acfde06865718cf4d2d91c18.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/4b2330287c46749605247cf5951c7796329af669d47215189e65896d1b453ea3.png",
+      "png_sha256": "4b2330287c46749605247cf5951c7796329af669d47215189e65896d1b453ea3"
+    },
+    {
+      "figure_id": "eq-forward",
+      "kind": "equation",
+      "original_sha256": "dc69783019dcd8bbb250156dc8e522069b1037009b2c7f036741033cba31de3e",
+      "vector_repo_file": "papers/2608.08594v3/teaching/dc69783019dcd8bbb250156dc8e522069b1037009b2c7f036741033cba31de3e.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/8f6318c0465ca321e35f105bf9c7a49962ad72b91387e2762d7fe7b3b27f843a.png",
+      "png_sha256": "8f6318c0465ca321e35f105bf9c7a49962ad72b91387e2762d7fe7b3b27f843a"
+    },
+    {
+      "figure_id": "eq-base",
+      "kind": "equation",
+      "original_sha256": "7f79777ba0e51b2d5b2a85d88047fd332b113fac11adc7540c433b8ae69295f2",
+      "vector_repo_file": "papers/2608.08594v3/teaching/7f79777ba0e51b2d5b2a85d88047fd332b113fac11adc7540c433b8ae69295f2.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/d54176fc62a35dbba5c05972b9384c8201895a9224193faf2d805d2360f47cf7.png",
+      "png_sha256": "d54176fc62a35dbba5c05972b9384c8201895a9224193faf2d805d2360f47cf7"
+    },
+    {
+      "figure_id": "eq-linearproof",
+      "kind": "equation",
+      "original_sha256": "9263efba66e0568887cd0390d88ff368989f9f9a89941d1b5bd37a2199e74228",
+      "vector_repo_file": "papers/2608.08594v3/teaching/9263efba66e0568887cd0390d88ff368989f9f9a89941d1b5bd37a2199e74228.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/b6f6505cfe70a2ed5f314eaf3dcb15145e5efedc49a378a1d0ab11dd2083d166.png",
+      "png_sha256": "b6f6505cfe70a2ed5f314eaf3dcb15145e5efedc49a378a1d0ab11dd2083d166"
+    },
+    {
+      "figure_id": "eq-covproof",
+      "kind": "equation",
+      "original_sha256": "80227cc42190ca880c82a0897c5cfa8a71dbdd4cbf7400827eea0c2611b3de37",
+      "vector_repo_file": "papers/2608.08594v3/teaching/80227cc42190ca880c82a0897c5cfa8a71dbdd4cbf7400827eea0c2611b3de37.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/4a34cbba338e8e1445312d481a50977209b82466cf51f88de8166ac3bd2311e9.png",
+      "png_sha256": "4a34cbba338e8e1445312d481a50977209b82466cf51f88de8166ac3bd2311e9"
+    },
+    {
+      "figure_id": "eq-weight",
+      "kind": "equation",
+      "original_sha256": "df16b203396bed93e51f9e6032be3f655f432356580b05fe98dc8234107f5ae2",
+      "vector_repo_file": "papers/2608.08594v3/teaching/df16b203396bed93e51f9e6032be3f655f432356580b05fe98dc8234107f5ae2.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/84c11cd3f5903de1abcdb72649867655b4c8534f81f04df33c430391bb87d29b.png",
+      "png_sha256": "84c11cd3f5903de1abcdb72649867655b4c8534f81f04df33c430391bb87d29b"
+    },
+    {
+      "figure_id": "eq-precision",
+      "kind": "equation",
+      "original_sha256": "0b79b37e4d48add3c5176661d2b6ad0ffad314383152d113847f459d24e148b6",
+      "vector_repo_file": "papers/2608.08594v3/teaching/0b79b37e4d48add3c5176661d2b6ad0ffad314383152d113847f459d24e148b6.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/a8f9d8db5dda0e21ff0aea413abaf7a4bd6e3ebc4b114372ca87e0eb4e17380b.png",
+      "png_sha256": "a8f9d8db5dda0e21ff0aea413abaf7a4bd6e3ebc4b114372ca87e0eb4e17380b"
+    },
+    {
+      "figure_id": "eq-calibration",
+      "kind": "equation",
+      "original_sha256": "9c505dd5670f631280a67642b7c7196f7344f5cef3f4ec004ae81d78cb4f568b",
+      "vector_repo_file": "papers/2608.08594v3/teaching/9c505dd5670f631280a67642b7c7196f7344f5cef3f4ec004ae81d78cb4f568b.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/656bd5cf1546b6f6589b101bf2f2ec1da44a549238d8722e52fe07690119ef78.png",
+      "png_sha256": "656bd5cf1546b6f6589b101bf2f2ec1da44a549238d8722e52fe07690119ef78"
+    },
+    {
+      "figure_id": "eq-hfunction",
+      "kind": "equation",
+      "original_sha256": "76961c36aea9df7df368fd2c28efa8c295df49361b6f72ef4f0153d5d40eefcf",
+      "vector_repo_file": "papers/2608.08594v3/teaching/76961c36aea9df7df368fd2c28efa8c295df49361b6f72ef4f0153d5d40eefcf.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/29f769c7ffd9158661044d7700ac3bacc4dd16358ddb89f6986724317da934d2.png",
+      "png_sha256": "29f769c7ffd9158661044d7700ac3bacc4dd16358ddb89f6986724317da934d2"
+    },
+    {
+      "figure_id": "eq-hscore",
+      "kind": "equation",
+      "original_sha256": "dfce3416052647a965d3fc0182d178f9025da6d813cf9599430b65974967a087",
+      "vector_repo_file": "papers/2608.08594v3/teaching/dfce3416052647a965d3fc0182d178f9025da6d813cf9599430b65974967a087.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/ab64da0f1c3042fcc0b52b6ef6bb3a897a9c6dee306220aeb3604ccc98f522be.png",
+      "png_sha256": "ab64da0f1c3042fcc0b52b6ef6bb3a897a9c6dee306220aeb3604ccc98f522be"
+    },
+    {
+      "figure_id": "eq-drift",
+      "kind": "equation",
+      "original_sha256": "196513960cd56f0f8cc97e79e863c41ebdf33bee270aef6cdacd5b1e0a5c1b8d",
+      "vector_repo_file": "papers/2608.08594v3/teaching/196513960cd56f0f8cc97e79e863c41ebdf33bee270aef6cdacd5b1e0a5c1b8d.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/0eab1e1efbb61c65d32af31aebf0e6f96c8a5023ccbc172acc3e2472b85bfb42.png",
+      "png_sha256": "0eab1e1efbb61c65d32af31aebf0e6f96c8a5023ccbc172acc3e2472b85bfb42"
+    },
+    {
+      "figure_id": "eq-mean",
+      "kind": "equation",
+      "original_sha256": "1cc661a5f0d0da462dfedc8100ebfd0f6cc410f525cf7a17bbd4ac03c82da4e1",
+      "vector_repo_file": "papers/2608.08594v3/teaching/1cc661a5f0d0da462dfedc8100ebfd0f6cc410f525cf7a17bbd4ac03c82da4e1.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/e4dad7485276909ee0de7f85200f20e339b6f23eb7a7b361f920c101020d652e.png",
+      "png_sha256": "e4dad7485276909ee0de7f85200f20e339b6f23eb7a7b361f920c101020d652e"
+    },
+    {
+      "figure_id": "eq-variance",
+      "kind": "equation",
+      "original_sha256": "36b0a52d3f167db5536f5b90075b0eff6dd16f3dd6fb9eabf97f6c120a49b1e1",
+      "vector_repo_file": "papers/2608.08594v3/teaching/36b0a52d3f167db5536f5b90075b0eff6dd16f3dd6fb9eabf97f6c120a49b1e1.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/048557b3e40744ad7f2bcf648be4654b808f51be3d13ab2ea7e35729f6ea6ea7.png",
+      "png_sha256": "048557b3e40744ad7f2bcf648be4654b808f51be3d13ab2ea7e35729f6ea6ea7"
+    },
+    {
+      "figure_id": "eq-affine",
+      "kind": "equation",
+      "original_sha256": "57b18ca9b608d9d0932db0304a0df229280db6f3bf6292a1a5aa7a692733ad2d",
+      "vector_repo_file": "papers/2608.08594v3/teaching/57b18ca9b608d9d0932db0304a0df229280db6f3bf6292a1a5aa7a692733ad2d.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/6f2fa16f8770d425f8a2f6c416a982b4d9f3cbec911ed1f18ca850f266aa1e20.png",
+      "png_sha256": "6f2fa16f8770d425f8a2f6c416a982b4d9f3cbec911ed1f18ca850f266aa1e20"
+    },
+    {
+      "figure_id": "eq-x0free",
+      "kind": "equation",
+      "original_sha256": "c97eda4f6d47fc0d84ad3763995de3535be57abf8c0733958d98bc7b09659690",
+      "vector_repo_file": "papers/2608.08594v3/teaching/c97eda4f6d47fc0d84ad3763995de3535be57abf8c0733958d98bc7b09659690.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/3be837f4e5bb6d9d2647423f0fd2a80bcdb3392c42342dcb8b7297bdfd4bd3c3.png",
+      "png_sha256": "3be837f4e5bb6d9d2647423f0fd2a80bcdb3392c42342dcb8b7297bdfd4bd3c3"
+    },
+    {
+      "figure_id": "eq-momentmatch",
+      "kind": "equation",
+      "original_sha256": "ad474804e064220a44b0dec4f776f0dc3bf932987ce1c6370430954a429670f1",
+      "vector_repo_file": "papers/2608.08594v3/teaching/ad474804e064220a44b0dec4f776f0dc3bf932987ce1c6370430954a429670f1.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/d7b16af242361d26aaebf7ed05aaa96eed022adafe652cc6045caed2d0930be8.png",
+      "png_sha256": "d7b16af242361d26aaebf7ed05aaa96eed022adafe652cc6045caed2d0930be8"
+    },
+    {
+      "figure_id": "eq-eta",
+      "kind": "equation",
+      "original_sha256": "b700034c445b404473d63fdffdcfcd12afb87d636d708acc133e8208bb87016d",
+      "vector_repo_file": "papers/2608.08594v3/teaching/b700034c445b404473d63fdffdcfcd12afb87d636d708acc133e8208bb87016d.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/88aabd0910786a42782384856f4ebabe605a02b5fe699944b7f4379aff25f9d3.png",
+      "png_sha256": "88aabd0910786a42782384856f4ebabe605a02b5fe699944b7f4379aff25f9d3"
+    },
+    {
+      "figure_id": "eq-bound",
+      "kind": "equation",
+      "original_sha256": "0cd373c9b323bd79c79f97076a6b6972c7cc83a3d6f3b225da72e8545aed450d",
+      "vector_repo_file": "papers/2608.08594v3/teaching/0cd373c9b323bd79c79f97076a6b6972c7cc83a3d6f3b225da72e8545aed450d.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/c7d3bd6e693bfec809e367186f4452d95b0d86cd9d3382fbada2259a8165b429.png",
+      "png_sha256": "c7d3bd6e693bfec809e367186f4452d95b0d86cd9d3382fbada2259a8165b429"
+    },
+    {
+      "figure_id": "eq-score",
+      "kind": "equation",
+      "original_sha256": "75bc3fac82a4dd752820e63f2441b7df9cc1db1058b037c64edf4afee82bbf97",
+      "vector_repo_file": "papers/2608.08594v3/teaching/75bc3fac82a4dd752820e63f2441b7df9cc1db1058b037c64edf4afee82bbf97.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/4ea2aa65273814903afe5415a415faf27c3286ba03038929b9891cfdbf777aed.png",
+      "png_sha256": "4ea2aa65273814903afe5415a415faf27c3286ba03038929b9891cfdbf777aed"
+    },
+    {
+      "figure_id": "eq-posterior",
+      "kind": "equation",
+      "original_sha256": "47490f1274ac3138bb5a4634cafe290b2c006523dd505a2c7909c39cb2c556e6",
+      "vector_repo_file": "papers/2608.08594v3/teaching/47490f1274ac3138bb5a4634cafe290b2c006523dd505a2c7909c39cb2c556e6.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/d6747bdfb73817ed00ead7d9f7f327b7bd263bc2bacadba074c735fe7e6034b9.png",
+      "png_sha256": "d6747bdfb73817ed00ead7d9f7f327b7bd263bc2bacadba074c735fe7e6034b9"
+    },
+    {
+      "figure_id": "eq-modelmean",
+      "kind": "equation",
+      "original_sha256": "4b2ed43550718f70a73e3800827c125f6b16466cf103844f13823e2a2150d16b",
+      "vector_repo_file": "papers/2608.08594v3/teaching/4b2ed43550718f70a73e3800827c125f6b16466cf103844f13823e2a2150d16b.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/b928805eb31c2e70a7cba4abcc5c5dcbb95e8595985f8d5a275af24715d02120.png",
+      "png_sha256": "b928805eb31c2e70a7cba4abcc5c5dcbb95e8595985f8d5a275af24715d02120"
+    },
+    {
+      "figure_id": "eq-loss",
+      "kind": "equation",
+      "original_sha256": "e1788d5f91b15ba09a226e32b36bc4b91602792c5c9a364e4251e4ee93ffa7fe",
+      "vector_repo_file": "papers/2608.08594v3/teaching/e1788d5f91b15ba09a226e32b36bc4b91602792c5c9a364e4251e4ee93ffa7fe.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/d1c6584c70f684bfc02751b5f69467ef040940ede0e0218f6a5abe39244e694f.png",
+      "png_sha256": "d1c6584c70f684bfc02751b5f69467ef040940ede0e0218f6a5abe39244e694f"
+    },
+    {
+      "figure_id": "eq-initial",
+      "kind": "equation",
+      "original_sha256": "dd3f5ed13827d932aac1889d457214777d334645c0cca5804a922a4aca54089a",
+      "vector_repo_file": "papers/2608.08594v3/teaching/dd3f5ed13827d932aac1889d457214777d334645c0cca5804a922a4aca54089a.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/b65dfb666fbd14af9316c91f8574645e3e9ac3fd6ca2b3c6466f1b5c7e822cf3.png",
+      "png_sha256": "b65dfb666fbd14af9316c91f8574645e3e9ac3fd6ca2b3c6466f1b5c7e822cf3"
+    },
+    {
+      "figure_id": "eq-sampling",
+      "kind": "equation",
+      "original_sha256": "f603df5a591e7d25196b871af940603fcad3961ab2cc645ca40801a1055fd00a",
+      "vector_repo_file": "papers/2608.08594v3/teaching/f603df5a591e7d25196b871af940603fcad3961ab2cc645ca40801a1055fd00a.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/d8f8e7d7d232661b9de7960f509f6b8519584b020c2a80a3ad6a02956e1944d4.png",
+      "png_sha256": "d8f8e7d7d232661b9de7960f509f6b8519584b020c2a80a3ad6a02956e1944d4"
+    },
+    {
+      "figure_id": "eq-ode",
+      "kind": "equation",
+      "original_sha256": "ff0fea7c7565c8c88fad0308ea9d2e81c3e20a56717fb1fc56cf47c58049e13b",
+      "vector_repo_file": "papers/2608.08594v3/teaching/ff0fea7c7565c8c88fad0308ea9d2e81c3e20a56717fb1fc56cf47c58049e13b.svg",
+      "png_repo_file": "papers/2608.08594v3/teaching/e2d91dd20facaf8080dbe2838bc7432e19496eef5ffeafa2f4171b19e2c5c869.png",
+      "png_sha256": "e2d91dd20facaf8080dbe2838bc7432e19496eef5ffeafa2f4171b19e2c5c869"
+    }
+  ]
+}
