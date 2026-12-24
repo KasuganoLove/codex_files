@@ -1,0 +1,289 @@
+{
+  "title": "FaithDiff: Unleashing Diffusion Priors for Faithful Image Super-resolution",
+  "authors": [
+    "Junyang Chen",
+    "Jinshan Pan",
+    "Jiangxin Dong"
+  ],
+  "official_sources": [
+    "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf",
+    "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Chen_FaithDiff_Unleashing_Diffusion_CVPR_2025_supplemental.pdf",
+    "https://github.com/JyChen9811/FaithDiff/tree/f11af6c81a03784ba51284b5dbe9943f05b69d81/"
+  ],
+  "assets": [
+    {
+      "id": "fig6",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf#page=8",
+      "original_sha256": "da0934ec334e9bb16e908c516826ad6196aa9eca47ca3074a4ee6e6bdfe76bf6",
+      "original_bytes": 134292,
+      "site_repo_file": "papers/faithdiff-cvpr2025/da0934ec334e9bb16e908c516826ad6196aa9eca47ca3074a4ee6e6bdfe76bf6.webp",
+      "site_sha256": "da0934ec334e9bb16e908c516826ad6196aa9eca47ca3074a4ee6e6bdfe76bf6"
+    },
+    {
+      "id": "fig1",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf#page=2",
+      "original_sha256": "e3cd4df1d1dd342721073d98c56382fc6bac5f86f4f6e82135e9e962ba70ee20",
+      "original_bytes": 406158,
+      "site_repo_file": "papers/faithdiff-cvpr2025/e3cd4df1d1dd342721073d98c56382fc6bac5f86f4f6e82135e9e962ba70ee20.webp",
+      "site_sha256": "e3cd4df1d1dd342721073d98c56382fc6bac5f86f4f6e82135e9e962ba70ee20"
+    },
+    {
+      "id": "fig2",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf#page=3",
+      "original_sha256": "5d9d805477802dc54b5034652b9714a16aac8b47e920a4e769be5208af2ca1ad",
+      "original_bytes": 194332,
+      "site_repo_file": "papers/faithdiff-cvpr2025/5d9d805477802dc54b5034652b9714a16aac8b47e920a4e769be5208af2ca1ad.webp",
+      "site_sha256": "5d9d805477802dc54b5034652b9714a16aac8b47e920a4e769be5208af2ca1ad"
+    },
+    {
+      "id": "teaching-alignment",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf#page=3",
+      "original_sha256": "193b4a3cf1b361829e6ae6629228e365eed1933168d1d72e302352d8eb2f6783",
+      "original_bytes": 133362,
+      "site_repo_file": "papers/faithdiff-cvpr2025/ea7e07e496cf949e1c8913046d49c0a0208b08281c99dc034a31cd2f03cb8a68.webp",
+      "site_sha256": "ea7e07e496cf949e1c8913046d49c0a0208b08281c99dc034a31cd2f03cb8a68",
+      "vector_repo_file": "papers/faithdiff-cvpr2025/193b4a3cf1b361829e6ae6629228e365eed1933168d1d72e302352d8eb2f6783.svg",
+      "vector_sha256": "193b4a3cf1b361829e6ae6629228e365eed1933168d1d72e302352d8eb2f6783"
+    },
+    {
+      "id": "f03-alignment-shapes",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf",
+      "original_sha256": "4a227cb79ea1b44120f742a821f704240874404d120aeed838aaf1996118d0d8",
+      "original_bytes": 111165,
+      "site_repo_file": "papers/faithdiff-cvpr2025/5b6231cda3859ea34faf4b8b4a04b39b2ca43567bb29d0698aead47d3224ff8c.png",
+      "site_sha256": "5b6231cda3859ea34faf4b8b4a04b39b2ca43567bb29d0698aead47d3224ff8c",
+      "vector_repo_file": "papers/faithdiff-cvpr2025/4a227cb79ea1b44120f742a821f704240874404d120aeed838aaf1996118d0d8.svg",
+      "vector_sha256": "4a227cb79ea1b44120f742a821f704240874404d120aeed838aaf1996118d0d8"
+    },
+    {
+      "id": "f05-equation1-code",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf",
+      "original_sha256": "475cc7ef2d9fde6c76eab22e337accba607cbab774347d66ca9edead9e55b22b",
+      "original_bytes": 95669,
+      "site_repo_file": "papers/faithdiff-cvpr2025/32e0e164f5603b2b610d122b5b0f97361f5df4bc74cd330f64daebe02f6341bf.png",
+      "site_sha256": "32e0e164f5603b2b610d122b5b0f97361f5df4bc74cd330f64daebe02f6341bf",
+      "vector_repo_file": "papers/faithdiff-cvpr2025/475cc7ef2d9fde6c76eab22e337accba607cbab774347d66ca9edead9e55b22b.svg",
+      "vector_sha256": "475cc7ef2d9fde6c76eab22e337accba607cbab774347d66ca9edead9e55b22b"
+    },
+    {
+      "id": "f04-equation1-paper",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf",
+      "original_sha256": "ad12f122eb268b8520db2fd97dfaef8e8cca44b2a09243b260e3549130c59655",
+      "original_bytes": 84026,
+      "site_repo_file": "papers/faithdiff-cvpr2025/ba0f8ed5672f87dfb4b3b32486602b517b5358049b983b104f4cd6d7dc238ae2.png",
+      "site_sha256": "ba0f8ed5672f87dfb4b3b32486602b517b5358049b983b104f4cd6d7dc238ae2",
+      "vector_repo_file": "papers/faithdiff-cvpr2025/ad12f122eb268b8520db2fd97dfaef8e8cca44b2a09243b260e3549130c59655.svg",
+      "vector_sha256": "ad12f122eb268b8520db2fd97dfaef8e8cca44b2a09243b260e3549130c59655"
+    },
+    {
+      "id": "f01-forward-noise",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf",
+      "original_sha256": "2ba855230a2cc2fa3e0d29acd9f84f73191b4aa40588c75e83160352decbbdcb",
+      "original_bytes": 81292,
+      "site_repo_file": "papers/faithdiff-cvpr2025/5a03c6c14f19a1e66be14bab88b20c301ddad979de6fcdcddb2b4a7f4647ad29.png",
+      "site_sha256": "5a03c6c14f19a1e66be14bab88b20c301ddad979de6fcdcddb2b4a7f4647ad29",
+      "vector_repo_file": "papers/faithdiff-cvpr2025/2ba855230a2cc2fa3e0d29acd9f84f73191b4aa40588c75e83160352decbbdcb.svg",
+      "vector_sha256": "2ba855230a2cc2fa3e0d29acd9f84f73191b4aa40588c75e83160352decbbdcb"
+    },
+    {
+      "id": "teaching-training",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf#page=3",
+      "original_sha256": "ad03abd874ab98f1e4fdbdd6e22d0bcc8a95c46d65deb16ac0db803379773dc4",
+      "original_bytes": 117197,
+      "site_repo_file": "papers/faithdiff-cvpr2025/c33e9115cd17d8aac01cb04eefa988e971ddf7322b8d71b5760ab3310e10df6b.webp",
+      "site_sha256": "c33e9115cd17d8aac01cb04eefa988e971ddf7322b8d71b5760ab3310e10df6b",
+      "vector_repo_file": "papers/faithdiff-cvpr2025/ad03abd874ab98f1e4fdbdd6e22d0bcc8a95c46d65deb16ac0db803379773dc4.svg",
+      "vector_sha256": "ad03abd874ab98f1e4fdbdd6e22d0bcc8a95c46d65deb16ac0db803379773dc4"
+    },
+    {
+      "id": "f02-noise-loss",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf",
+      "original_sha256": "5647c592d1213fa971e2db7153945357a08827d8c9a783894dac3c446e10acb6",
+      "original_bytes": 95097,
+      "site_repo_file": "papers/faithdiff-cvpr2025/fc15ae3c91ac033b8d31e67dbf5d47f12fc1a7a1bb778c51091fd46a70e8fe62.png",
+      "site_sha256": "fc15ae3c91ac033b8d31e67dbf5d47f12fc1a7a1bb778c51091fd46a70e8fe62",
+      "vector_repo_file": "papers/faithdiff-cvpr2025/5647c592d1213fa971e2db7153945357a08827d8c9a783894dac3c446e10acb6.svg",
+      "vector_sha256": "5647c592d1213fa971e2db7153945357a08827d8c9a783894dac3c446e10acb6"
+    },
+    {
+      "id": "f07-scalar-example",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf",
+      "original_sha256": "3e54d91876f7191665e1e65d2d473f0730bd98217ea6bb7010306296ad99dc4d",
+      "original_bytes": 90730,
+      "site_repo_file": "papers/faithdiff-cvpr2025/3c0e988146c3f2e82e158aad8b62780d4c328cabaf4aa5add54eefb4bf52db43.png",
+      "site_sha256": "3c0e988146c3f2e82e158aad8b62780d4c328cabaf4aa5add54eefb4bf52db43",
+      "vector_repo_file": "papers/faithdiff-cvpr2025/3e54d91876f7191665e1e65d2d473f0730bd98217ea6bb7010306296ad99dc4d.svg",
+      "vector_sha256": "3e54d91876f7191665e1e65d2d473f0730bd98217ea6bb7010306296ad99dc4d"
+    },
+    {
+      "id": "f09-stage-updates",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf",
+      "original_sha256": "19ce54427796aad8bd4a66d54b966fddbf8fd58afa40d4e13c96e966064fe37a",
+      "original_bytes": 96361,
+      "site_repo_file": "papers/faithdiff-cvpr2025/576d616a2516c75d512c5a5f8e0335051ac490386de1e8c609e7d99705d3057f.png",
+      "site_sha256": "576d616a2516c75d512c5a5f8e0335051ac490386de1e8c609e7d99705d3057f",
+      "vector_repo_file": "papers/faithdiff-cvpr2025/19ce54427796aad8bd4a66d54b966fddbf8fd58afa40d4e13c96e966064fe37a.svg",
+      "vector_sha256": "19ce54427796aad8bd4a66d54b966fddbf8fd58afa40d4e13c96e966064fe37a"
+    },
+    {
+      "id": "f06-equation2-ddpm",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf",
+      "original_sha256": "142c25f647270af61f3611dc1986d906782f677137eaf0dffaf000413b6555fb",
+      "original_bytes": 92403,
+      "site_repo_file": "papers/faithdiff-cvpr2025/346119ddfaef24ce9eb00967f939410f264faabff30df302849a84a5bbbc2204.png",
+      "site_sha256": "346119ddfaef24ce9eb00967f939410f264faabff30df302849a84a5bbbc2204",
+      "vector_repo_file": "papers/faithdiff-cvpr2025/142c25f647270af61f3611dc1986d906782f677137eaf0dffaf000413b6555fb.svg",
+      "vector_sha256": "142c25f647270af61f3611dc1986d906782f677137eaf0dffaf000413b6555fb"
+    },
+    {
+      "id": "f08-cfg-same-lq",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf",
+      "original_sha256": "0140be6adaba1c31a383c08db4202e2883c085fbad2e33a21f79175b24462858",
+      "original_bytes": 82182,
+      "site_repo_file": "papers/faithdiff-cvpr2025/d6a77869eaa3d5138a6bab0b94eabe59c4ffc62ec69b18a375a7321120d51511.png",
+      "site_sha256": "d6a77869eaa3d5138a6bab0b94eabe59c4ffc62ec69b18a375a7321120d51511",
+      "vector_repo_file": "papers/faithdiff-cvpr2025/0140be6adaba1c31a383c08db4202e2883c085fbad2e33a21f79175b24462858.svg",
+      "vector_sha256": "0140be6adaba1c31a383c08db4202e2883c085fbad2e33a21f79175b24462858"
+    },
+    {
+      "id": "fig3",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf#page=6",
+      "original_sha256": "45d905833e4141aa680452e684e730161adb425b94edd42d7a8155681c93c00d",
+      "original_bytes": 543926,
+      "site_repo_file": "papers/faithdiff-cvpr2025/45d905833e4141aa680452e684e730161adb425b94edd42d7a8155681c93c00d.webp",
+      "site_sha256": "45d905833e4141aa680452e684e730161adb425b94edd42d7a8155681c93c00d"
+    },
+    {
+      "id": "table1",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf#page=5",
+      "original_sha256": "5bd02101dff9c49a477faba6300d8abe7bb09e1660fa41750d5a65579bf8f0d8",
+      "original_bytes": 93292,
+      "site_repo_file": "papers/faithdiff-cvpr2025/5bd02101dff9c49a477faba6300d8abe7bb09e1660fa41750d5a65579bf8f0d8.webp",
+      "site_sha256": "5bd02101dff9c49a477faba6300d8abe7bb09e1660fa41750d5a65579bf8f0d8"
+    },
+    {
+      "id": "table3",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf#page=6",
+      "original_sha256": "2ee3264ef379d4891ee8325be7593afb581301f1e1e3693d39478b31ae2f9163",
+      "original_bytes": 25640,
+      "site_repo_file": "papers/faithdiff-cvpr2025/2ee3264ef379d4891ee8325be7593afb581301f1e1e3693d39478b31ae2f9163.webp",
+      "site_sha256": "2ee3264ef379d4891ee8325be7593afb581301f1e1e3693d39478b31ae2f9163"
+    },
+    {
+      "id": "fig4",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf#page=7",
+      "original_sha256": "3416381c4b6d3b1cb3e7d1abc31b96c90f2b00017a51a21a3756093802401137",
+      "original_bytes": 1101286,
+      "site_repo_file": "papers/faithdiff-cvpr2025/3416381c4b6d3b1cb3e7d1abc31b96c90f2b00017a51a21a3756093802401137.webp",
+      "site_sha256": "3416381c4b6d3b1cb3e7d1abc31b96c90f2b00017a51a21a3756093802401137"
+    },
+    {
+      "id": "table2",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf#page=6",
+      "original_sha256": "28bd8d0364fcc18b96ed1043ce5bfffb6d50f175379075fc23e91303ce6f5d81",
+      "original_bytes": 31002,
+      "site_repo_file": "papers/faithdiff-cvpr2025/28bd8d0364fcc18b96ed1043ce5bfffb6d50f175379075fc23e91303ce6f5d81.webp",
+      "site_sha256": "28bd8d0364fcc18b96ed1043ce5bfffb6d50f175379075fc23e91303ce6f5d81"
+    },
+    {
+      "id": "table9",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Chen_FaithDiff_Unleashing_Diffusion_CVPR_2025_supplemental.pdf#page=3",
+      "original_sha256": "98e290d1caaf4d85c9df0c156895c51fa619a84c18759bcc25611489a08c4e6c",
+      "original_bytes": 29870,
+      "site_repo_file": "papers/faithdiff-cvpr2025/98e290d1caaf4d85c9df0c156895c51fa619a84c18759bcc25611489a08c4e6c.webp",
+      "site_sha256": "98e290d1caaf4d85c9df0c156895c51fa619a84c18759bcc25611489a08c4e6c"
+    },
+    {
+      "id": "tables5-6",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf#page=8",
+      "original_sha256": "48af9a7bd214856a6a4ad144de08d8da7938ce954360271c5fbd6613ac8a2f8b",
+      "original_bytes": 35522,
+      "site_repo_file": "papers/faithdiff-cvpr2025/48af9a7bd214856a6a4ad144de08d8da7938ce954360271c5fbd6613ac8a2f8b.webp",
+      "site_sha256": "48af9a7bd214856a6a4ad144de08d8da7938ce954360271c5fbd6613ac8a2f8b"
+    },
+    {
+      "id": "table10",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Chen_FaithDiff_Unleashing_Diffusion_CVPR_2025_supplemental.pdf#page=6",
+      "original_sha256": "e893e17736a0177da18d74f1d1e66e7b4c8e8c2eebafc7597e6032e07a783716",
+      "original_bytes": 16662,
+      "site_repo_file": "papers/faithdiff-cvpr2025/e893e17736a0177da18d74f1d1e66e7b4c8e8c2eebafc7597e6032e07a783716.webp",
+      "site_sha256": "e893e17736a0177da18d74f1d1e66e7b4c8e8c2eebafc7597e6032e07a783716"
+    },
+    {
+      "id": "table4",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf#page=6",
+      "original_sha256": "99c483af5e0fc1a4678f2aae8d192ca1b654e6d76764d0ae41f8867027908f55",
+      "original_bytes": 20296,
+      "site_repo_file": "papers/faithdiff-cvpr2025/99c483af5e0fc1a4678f2aae8d192ca1b654e6d76764d0ae41f8867027908f55.webp",
+      "site_sha256": "99c483af5e0fc1a4678f2aae8d192ca1b654e6d76764d0ae41f8867027908f55"
+    },
+    {
+      "id": "tables7-8",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Chen_FaithDiff_Unleashing_Diffusion_CVPR_2025_supplemental.pdf#page=3",
+      "original_sha256": "59be60d9e29a2363cd394961772be19c8c2c08f3e49d1b5de680304798115aa2",
+      "original_bytes": 45164,
+      "site_repo_file": "papers/faithdiff-cvpr2025/59be60d9e29a2363cd394961772be19c8c2c08f3e49d1b5de680304798115aa2.webp",
+      "site_sha256": "59be60d9e29a2363cd394961772be19c8c2c08f3e49d1b5de680304798115aa2"
+    },
+    {
+      "id": "tables11-12",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Chen_FaithDiff_Unleashing_Diffusion_CVPR_2025_supplemental.pdf#page=6",
+      "original_sha256": "6e15353a4bf2750b2c1d3f4077b1ab287a880f591e9813dffe1f842b0682ba19",
+      "original_bytes": 48928,
+      "site_repo_file": "papers/faithdiff-cvpr2025/6e15353a4bf2750b2c1d3f4077b1ab287a880f591e9813dffe1f842b0682ba19.webp",
+      "site_sha256": "6e15353a4bf2750b2c1d3f4077b1ab287a880f591e9813dffe1f842b0682ba19"
+    },
+    {
+      "id": "fig5",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_FaithDiff_Unleashing_Diffusion_Priors_for_Faithful_Image_Super-resolution_CVPR_2025_paper.pdf#page=8",
+      "original_sha256": "11e30553af1da22cadd58155e6ad0d5aa2aa2e726f87b8065a9482985eeefab0",
+      "original_bytes": 240184,
+      "site_repo_file": "papers/faithdiff-cvpr2025/11e30553af1da22cadd58155e6ad0d5aa2aa2e726f87b8065a9482985eeefab0.webp",
+      "site_sha256": "11e30553af1da22cadd58155e6ad0d5aa2aa2e726f87b8065a9482985eeefab0"
+    },
+    {
+      "id": "supp-fig10",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Chen_FaithDiff_Unleashing_Diffusion_CVPR_2025_supplemental.pdf#page=5",
+      "original_sha256": "40ad7aeee33630485be33ebbff3ca88fab2989bcf6182e1a5c8a032a96a06627",
+      "original_bytes": 416748,
+      "site_repo_file": "papers/faithdiff-cvpr2025/40ad7aeee33630485be33ebbff3ca88fab2989bcf6182e1a5c8a032a96a06627.webp",
+      "site_sha256": "40ad7aeee33630485be33ebbff3ca88fab2989bcf6182e1a5c8a032a96a06627"
+    },
+    {
+      "id": "supp-fig12",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Chen_FaithDiff_Unleashing_Diffusion_CVPR_2025_supplemental.pdf#page=8",
+      "original_sha256": "01c716e5edef119770bf8b94b687dbbcb76f77aaef60b318218eae11293dae26",
+      "original_bytes": 788994,
+      "site_repo_file": "papers/faithdiff-cvpr2025/01c716e5edef119770bf8b94b687dbbcb76f77aaef60b318218eae11293dae26.webp",
+      "site_sha256": "01c716e5edef119770bf8b94b687dbbcb76f77aaef60b318218eae11293dae26"
+    }
+  ]
+}

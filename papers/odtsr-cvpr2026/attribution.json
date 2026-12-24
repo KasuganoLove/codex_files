@@ -1,0 +1,281 @@
+{
+  "title": "One-Step Diffusion Transformer for Controllable Real-World Image Super-Resolution",
+  "authors": [
+    "Yushun Fang",
+    "Yuxiang Chen",
+    "Shibo Yin",
+    "Qiang Hu",
+    "Jiangchao Yao",
+    "Ya Zhang",
+    "Xiaoyun Zhang",
+    "Yanfeng Wang"
+  ],
+  "official_sources": [
+    "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf",
+    "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Fang_One-Step_Diffusion_Transformer_CVPR_2026_supplemental.pdf",
+    "https://github.com/RedMediaTech/ODTSR/tree/0baa083e2fdca4eda65e30ff29f8dd44658125f6",
+    "https://arxiv.org/abs/2511.17138"
+  ],
+  "assets": [
+    {
+      "id": "odt-fig1",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=1",
+      "original_sha256": "e2233667d4b7e30396cb28063582175511eb1d8e2a4ce3762682b76419ee93e4",
+      "original_bytes": 686730,
+      "site_repo_file": "papers/odtsr-cvpr2026/e2233667d4b7e30396cb28063582175511eb1d8e2a4ce3762682b76419ee93e4.webp",
+      "site_sha256": "e2233667d4b7e30396cb28063582175511eb1d8e2a4ce3762682b76419ee93e4"
+    },
+    {
+      "id": "odt-fig2",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=3",
+      "original_sha256": "6e935d402392ad440aeb8d7b1e069bf69d1f229f94fa3969818e541273c254a6",
+      "original_bytes": 132698,
+      "site_repo_file": "papers/odtsr-cvpr2026/6e935d402392ad440aeb8d7b1e069bf69d1f229f94fa3969818e541273c254a6.webp",
+      "site_sha256": "6e935d402392ad440aeb8d7b1e069bf69d1f229f94fa3969818e541273c254a6"
+    },
+    {
+      "id": "odt-table1",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=2",
+      "original_sha256": "ffa57c3a98154f1bb1a2773fae145e7f3f50efa0daeceb08b7699f1f9f176bc1",
+      "original_bytes": 18536,
+      "site_repo_file": "papers/odtsr-cvpr2026/ffa57c3a98154f1bb1a2773fae145e7f3f50efa0daeceb08b7699f1f9f176bc1.webp",
+      "site_sha256": "ffa57c3a98154f1bb1a2773fae145e7f3f50efa0daeceb08b7699f1f9f176bc1"
+    },
+    {
+      "id": "odt-fig3",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=4",
+      "original_sha256": "3f837be515b04b546246fa9fa7aa7dc3dddc33a8c47419e261a845ce3d7eea4e",
+      "original_bytes": 152052,
+      "site_repo_file": "papers/odtsr-cvpr2026/3f837be515b04b546246fa9fa7aa7dc3dddc33a8c47419e261a845ce3d7eea4e.webp",
+      "site_sha256": "3f837be515b04b546246fa9fa7aa7dc3dddc33a8c47419e261a845ce3d7eea4e"
+    },
+    {
+      "id": "odt-eq-source",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf",
+      "original_sha256": "aa0aa403fe521be5c172781f13173284319108292f6b4e04791526b8ab05a8f4",
+      "original_bytes": 25087,
+      "site_repo_file": "papers/odtsr-cvpr2026/0875880b80ea66f25ac0d47f0861bd0fd82a11bd76c1cd7ae1466d204cbfb215.png",
+      "site_sha256": "0875880b80ea66f25ac0d47f0861bd0fd82a11bd76c1cd7ae1466d204cbfb215",
+      "vector_repo_file": "papers/odtsr-cvpr2026/aa0aa403fe521be5c172781f13173284319108292f6b4e04791526b8ab05a8f4.svg",
+      "vector_sha256": "aa0aa403fe521be5c172781f13173284319108292f6b4e04791526b8ab05a8f4"
+    },
+    {
+      "id": "odt-sfig5",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Fang_One-Step_Diffusion_Transformer_CVPR_2026_supplemental.pdf#page=5",
+      "original_sha256": "cb75cddf9e13f9c631a9f235b67ad32f0593a1eb44f4d7f7e55b1db92f27a902",
+      "original_bytes": 95334,
+      "site_repo_file": "papers/odtsr-cvpr2026/cb75cddf9e13f9c631a9f235b67ad32f0593a1eb44f4d7f7e55b1db92f27a902.webp",
+      "site_sha256": "cb75cddf9e13f9c631a9f235b67ad32f0593a1eb44f4d7f7e55b1db92f27a902"
+    },
+    {
+      "id": "odt-sfig1",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Fang_One-Step_Diffusion_Transformer_CVPR_2026_supplemental.pdf#page=1",
+      "original_sha256": "37ad43a4dfd21b2da821a0842650add2b0e7ca160ecc2b93203836110ee77d27",
+      "original_bytes": 22542,
+      "site_repo_file": "papers/odtsr-cvpr2026/37ad43a4dfd21b2da821a0842650add2b0e7ca160ecc2b93203836110ee77d27.webp",
+      "site_sha256": "37ad43a4dfd21b2da821a0842650add2b0e7ca160ecc2b93203836110ee77d27"
+    },
+    {
+      "id": "odt-eq-faa",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf",
+      "original_sha256": "63fbd186ac8a0255c2e0e50b6bc4db12d91b44c26973784e2ba684e113a82e80",
+      "original_bytes": 24727,
+      "site_repo_file": "papers/odtsr-cvpr2026/2b8b01f736aa3c6b137685715d173e766e95fd7809a1390c5dc2409dde14166a.png",
+      "site_sha256": "2b8b01f736aa3c6b137685715d173e766e95fd7809a1390c5dc2409dde14166a",
+      "vector_repo_file": "papers/odtsr-cvpr2026/63fbd186ac8a0255c2e0e50b6bc4db12d91b44c26973784e2ba684e113a82e80.svg",
+      "vector_sha256": "63fbd186ac8a0255c2e0e50b6bc4db12d91b44c26973784e2ba684e113a82e80"
+    },
+    {
+      "id": "odt-f-teaching",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=5",
+      "original_sha256": "23b8adda0314425ffaa60cd00cd740b9cb346c29bd19840394f5936b5798b260",
+      "original_bytes": 27110,
+      "site_repo_file": "papers/odtsr-cvpr2026/23b8adda0314425ffaa60cd00cd740b9cb346c29bd19840394f5936b5798b260.webp",
+      "site_sha256": "23b8adda0314425ffaa60cd00cd740b9cb346c29bd19840394f5936b5798b260"
+    },
+    {
+      "id": "odt-eq-gan",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf",
+      "original_sha256": "0fe8057180e8cf07879dd5bac3bf67f0109bde74665e453792557fd6bcc202a2",
+      "original_bytes": 32355,
+      "site_repo_file": "papers/odtsr-cvpr2026/071fed930a7f45f1af2b38787e04c696494a595a70943df67f8a5e99b2db1185.png",
+      "site_sha256": "071fed930a7f45f1af2b38787e04c696494a595a70943df67f8a5e99b2db1185",
+      "vector_repo_file": "papers/odtsr-cvpr2026/0fe8057180e8cf07879dd5bac3bf67f0109bde74665e453792557fd6bcc202a2.svg",
+      "vector_sha256": "0fe8057180e8cf07879dd5bac3bf67f0109bde74665e453792557fd6bcc202a2"
+    },
+    {
+      "id": "odt-table2",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=5",
+      "original_sha256": "18d6b957d334675e5d8cfe29c4eb99630fe6605ee699419c3f0ece79bb203ec4",
+      "original_bytes": 57802,
+      "site_repo_file": "papers/odtsr-cvpr2026/18d6b957d334675e5d8cfe29c4eb99630fe6605ee699419c3f0ece79bb203ec4.webp",
+      "site_sha256": "18d6b957d334675e5d8cfe29c4eb99630fe6605ee699419c3f0ece79bb203ec4"
+    },
+    {
+      "id": "odt-fig4",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=7",
+      "original_sha256": "2b23212258627d1f8858c5780d9837e1089d2f5ace28bb34c07b71a02ba74d3c",
+      "original_bytes": 787642,
+      "site_repo_file": "papers/odtsr-cvpr2026/2b23212258627d1f8858c5780d9837e1089d2f5ace28bb34c07b71a02ba74d3c.webp",
+      "site_sha256": "2b23212258627d1f8858c5780d9837e1089d2f5ace28bb34c07b71a02ba74d3c"
+    },
+    {
+      "id": "odt-table3",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=6",
+      "original_sha256": "c31b3520dfe8505da8870402b998244df4c293df0ca4ea02f7a39ae68ecf76a5",
+      "original_bytes": 52940,
+      "site_repo_file": "papers/odtsr-cvpr2026/c31b3520dfe8505da8870402b998244df4c293df0ca4ea02f7a39ae68ecf76a5.webp",
+      "site_sha256": "c31b3520dfe8505da8870402b998244df4c293df0ca4ea02f7a39ae68ecf76a5"
+    },
+    {
+      "id": "odt-eq-ned",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf",
+      "original_sha256": "353652ff7967fb5248c35d22b92149a5c1ea0e4b4bbee3f55655a234176ddbac",
+      "original_bytes": 19403,
+      "site_repo_file": "papers/odtsr-cvpr2026/50327f8aa57048e72f75c5e2f971a7629178f74e31eea3f4f26e5a709fe3e9e6.png",
+      "site_sha256": "50327f8aa57048e72f75c5e2f971a7629178f74e31eea3f4f26e5a709fe3e9e6",
+      "vector_repo_file": "papers/odtsr-cvpr2026/353652ff7967fb5248c35d22b92149a5c1ea0e4b4bbee3f55655a234176ddbac.svg",
+      "vector_sha256": "353652ff7967fb5248c35d22b92149a5c1ea0e4b4bbee3f55655a234176ddbac"
+    },
+    {
+      "id": "odt-table4",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=8",
+      "original_sha256": "486a329514688b0dfc3c139003360d2a10258e4c24d26d42f49688f196e09f94",
+      "original_bytes": 19102,
+      "site_repo_file": "papers/odtsr-cvpr2026/486a329514688b0dfc3c139003360d2a10258e4c24d26d42f49688f196e09f94.webp",
+      "site_sha256": "486a329514688b0dfc3c139003360d2a10258e4c24d26d42f49688f196e09f94"
+    },
+    {
+      "id": "odt-table5",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=8",
+      "original_sha256": "3795244046e9ab838cb390f669f7a7106e0c8e3a215d703f6ed2e8e14cbdd28c",
+      "original_bytes": 18308,
+      "site_repo_file": "papers/odtsr-cvpr2026/3795244046e9ab838cb390f669f7a7106e0c8e3a215d703f6ed2e8e14cbdd28c.webp",
+      "site_sha256": "3795244046e9ab838cb390f669f7a7106e0c8e3a215d703f6ed2e8e14cbdd28c"
+    },
+    {
+      "id": "odt-stable2",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Fang_One-Step_Diffusion_Transformer_CVPR_2026_supplemental.pdf#page=3",
+      "original_sha256": "6cb245273eb684fc6080fcac9b193d12a9dd53a2ce32ddf32c371d410a3efb26",
+      "original_bytes": 21234,
+      "site_repo_file": "papers/odtsr-cvpr2026/6cb245273eb684fc6080fcac9b193d12a9dd53a2ce32ddf32c371d410a3efb26.webp",
+      "site_sha256": "6cb245273eb684fc6080fcac9b193d12a9dd53a2ce32ddf32c371d410a3efb26"
+    },
+    {
+      "id": "odt-sfig3",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Fang_One-Step_Diffusion_Transformer_CVPR_2026_supplemental.pdf#page=3",
+      "original_sha256": "d402b73375b0ea2c9e931a1aeb70da6c3a9651f818d67c844c65ff2919b05f4b",
+      "original_bytes": 549912,
+      "site_repo_file": "papers/odtsr-cvpr2026/d402b73375b0ea2c9e931a1aeb70da6c3a9651f818d67c844c65ff2919b05f4b.webp",
+      "site_sha256": "d402b73375b0ea2c9e931a1aeb70da6c3a9651f818d67c844c65ff2919b05f4b"
+    },
+    {
+      "id": "odt-stable3",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Fang_One-Step_Diffusion_Transformer_CVPR_2026_supplemental.pdf#page=3",
+      "original_sha256": "2f121d533008494200a64eb105ef0cad66c7fd073c7e3b514d5b69803abd3ce6",
+      "original_bytes": 11038,
+      "site_repo_file": "papers/odtsr-cvpr2026/2f121d533008494200a64eb105ef0cad66c7fd073c7e3b514d5b69803abd3ce6.webp",
+      "site_sha256": "2f121d533008494200a64eb105ef0cad66c7fd073c7e3b514d5b69803abd3ce6"
+    },
+    {
+      "id": "odt-sfig10",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Fang_One-Step_Diffusion_Transformer_CVPR_2026_supplemental.pdf#page=10",
+      "original_sha256": "eabb60352ab3f24f3da0aba00ee0c88ec5261b23d4b34afc0c1d5da63c0c6a43",
+      "original_bytes": 1488676,
+      "site_repo_file": "papers/odtsr-cvpr2026/eabb60352ab3f24f3da0aba00ee0c88ec5261b23d4b34afc0c1d5da63c0c6a43.webp",
+      "site_sha256": "eabb60352ab3f24f3da0aba00ee0c88ec5261b23d4b34afc0c1d5da63c0c6a43"
+    },
+    {
+      "id": "odt-table6",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=8",
+      "original_sha256": "2277f0cd2aba322c1175baae7473e8fb1432b6ab9e64b2479ebcfea7d4471808",
+      "original_bytes": 11112,
+      "site_repo_file": "papers/odtsr-cvpr2026/2277f0cd2aba322c1175baae7473e8fb1432b6ab9e64b2479ebcfea7d4471808.webp",
+      "site_sha256": "2277f0cd2aba322c1175baae7473e8fb1432b6ab9e64b2479ebcfea7d4471808"
+    },
+    {
+      "id": "odt-sfig2",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Fang_One-Step_Diffusion_Transformer_CVPR_2026_supplemental.pdf#page=2",
+      "original_sha256": "9a7b02ca2dc45abdcd84de3008f2e49fa9a32c32672ef16d90670eae8e581234",
+      "original_bytes": 123860,
+      "site_repo_file": "papers/odtsr-cvpr2026/9a7b02ca2dc45abdcd84de3008f2e49fa9a32c32672ef16d90670eae8e581234.webp",
+      "site_sha256": "9a7b02ca2dc45abdcd84de3008f2e49fa9a32c32672ef16d90670eae8e581234"
+    },
+    {
+      "id": "odt-sfig4",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Fang_One-Step_Diffusion_Transformer_CVPR_2026_supplemental.pdf#page=4",
+      "original_sha256": "88c86977a59e433e743eec62e5509495ee34655b27faa338706a6ff98b0576c1",
+      "original_bytes": 158468,
+      "site_repo_file": "papers/odtsr-cvpr2026/88c86977a59e433e743eec62e5509495ee34655b27faa338706a6ff98b0576c1.webp",
+      "site_sha256": "88c86977a59e433e743eec62e5509495ee34655b27faa338706a6ff98b0576c1"
+    },
+    {
+      "id": "odt-sfig6",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Fang_One-Step_Diffusion_Transformer_CVPR_2026_supplemental.pdf#page=6",
+      "original_sha256": "455304a0def958f64320770d7367c9d6e30be93f935333a6b0a3f306c8d4d91d",
+      "original_bytes": 1987358,
+      "site_repo_file": "papers/odtsr-cvpr2026/455304a0def958f64320770d7367c9d6e30be93f935333a6b0a3f306c8d4d91d.webp",
+      "site_sha256": "455304a0def958f64320770d7367c9d6e30be93f935333a6b0a3f306c8d4d91d"
+    },
+    {
+      "id": "odt-sfig7",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Fang_One-Step_Diffusion_Transformer_CVPR_2026_supplemental.pdf#page=7",
+      "original_sha256": "d54d7223fa579a5c9596cb5d31597412fb0b9ad15ab200f725f91a365186ef03",
+      "original_bytes": 1693516,
+      "site_repo_file": "papers/odtsr-cvpr2026/d54d7223fa579a5c9596cb5d31597412fb0b9ad15ab200f725f91a365186ef03.webp",
+      "site_sha256": "d54d7223fa579a5c9596cb5d31597412fb0b9ad15ab200f725f91a365186ef03"
+    },
+    {
+      "id": "odt-sfig8",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Fang_One-Step_Diffusion_Transformer_CVPR_2026_supplemental.pdf#page=8",
+      "original_sha256": "189f85126529145fb673b0a86ee35c39764129197a3af8144b3769bc0f9a74fc",
+      "original_bytes": 1616618,
+      "site_repo_file": "papers/odtsr-cvpr2026/189f85126529145fb673b0a86ee35c39764129197a3af8144b3769bc0f9a74fc.webp",
+      "site_sha256": "189f85126529145fb673b0a86ee35c39764129197a3af8144b3769bc0f9a74fc"
+    },
+    {
+      "id": "odt-sfig9",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Fang_One-Step_Diffusion_Transformer_CVPR_2026_supplemental.pdf#page=9",
+      "original_sha256": "d92a2ad62c6fcdb828a57cdab7ebfe4cf413051c4745274fc8642c78dd5df1b7",
+      "original_bytes": 1651674,
+      "site_repo_file": "papers/odtsr-cvpr2026/d92a2ad62c6fcdb828a57cdab7ebfe4cf413051c4745274fc8642c78dd5df1b7.webp",
+      "site_sha256": "d92a2ad62c6fcdb828a57cdab7ebfe4cf413051c4745274fc8642c78dd5df1b7"
+    },
+    {
+      "id": "odt-stable1",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Fang_One-Step_Diffusion_Transformer_CVPR_2026_supplemental.pdf#page=1",
+      "original_sha256": "0c599ace883caa567e289830a1050b4664363648af140500f6c1ab2cca8c45e6",
+      "original_bytes": 25810,
+      "site_repo_file": "papers/odtsr-cvpr2026/0c599ace883caa567e289830a1050b4664363648af140500f6c1ab2cca8c45e6.webp",
+      "site_sha256": "0c599ace883caa567e289830a1050b4664363648af140500f6c1ab2cca8c45e6"
+    }
+  ]
+}
