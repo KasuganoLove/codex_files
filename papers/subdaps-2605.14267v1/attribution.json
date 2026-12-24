@@ -1,0 +1,923 @@
+{
+  "title": "Image Restoration via Diffusion Models with Dynamic Resolution",
+  "authors": [
+    "Yang Zheng",
+    "Wen Li",
+    "Zhaoqiang Liu"
+  ],
+  "version": "arxiv:2605.14267v1",
+  "source_url": "https://arxiv.org/pdf/2605.14267v1",
+  "pdf_sha256": "b4aa4ee30693e33b3e1b327adbf51c74ba7e8f75c04ff12c5ed503f4d264caab",
+  "assets": [
+    {
+      "figure_id": "sda-fig1",
+      "kind": "paper",
+      "caption": "原图1：主流程：不同分辨率的去噪、测量一致性和重加噪。",
+      "page": 4,
+      "rect": [
+        54,
+        65,
+        545,
+        321
+      ],
+      "width": 1719,
+      "height": 897,
+      "sha256": "623583db54734190593950605963d20c1c4e179f3f04bfb043d2360bfd302be9",
+      "bytes": 919538,
+      "site_repo_file": "papers/subdaps-2605.14267v1/623583db54734190593950605963d20c1c4e179f3f04bfb043d2360bfd302be9.webp",
+      "site_sha256": "623583db54734190593950605963d20c1c4e179f3f04bfb043d2360bfd302be9",
+      "site_bytes": 919538,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=4"
+    },
+    {
+      "figure_id": "sda-fig2",
+      "kind": "paper",
+      "caption": "原图2：运动去模糊对比，关注左侧人物的手部。",
+      "page": 9,
+      "rect": [
+        54,
+        143,
+        292,
+        310
+      ],
+      "width": 833,
+      "height": 585,
+      "sha256": "ab0056a778d85ee9a2039913025ea16a712826a0e5f193b4fa919f6e5e6643df",
+      "bytes": 380128,
+      "site_repo_file": "papers/subdaps-2605.14267v1/ab0056a778d85ee9a2039913025ea16a712826a0e5f193b4fa919f6e5e6643df.webp",
+      "site_sha256": "ab0056a778d85ee9a2039913025ea16a712826a0e5f193b4fa919f6e5e6643df",
+      "site_bytes": 380128,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=9"
+    },
+    {
+      "figure_id": "sda-fig3",
+      "kind": "paper",
+      "caption": "原图3：架构细图：低分辨率先恢复结构，阶段转换后逐步处理细节。",
+      "page": 13,
+      "rect": [
+        54,
+        166,
+        545,
+        492
+      ],
+      "width": 1719,
+      "height": 1141,
+      "sha256": "9348b94953e12c77f98a397f77b1e8a51ce20445f977eb47f49ba9463bc1d37b",
+      "bytes": 508256,
+      "site_repo_file": "papers/subdaps-2605.14267v1/9348b94953e12c77f98a397f77b1e8a51ce20445f977eb47f49ba9463bc1d37b.webp",
+      "site_sha256": "9348b94953e12c77f98a397f77b1e8a51ce20445f977eb47f49ba9463bc1d37b",
+      "site_bytes": 508256,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=13"
+    },
+    {
+      "figure_id": "sda-fig4",
+      "kind": "paper",
+      "caption": "原图4：随机70%掩膜补全的整页定性比较。",
+      "page": 18,
+      "rect": [
+        54,
+        64,
+        545,
+        711
+      ],
+      "width": 1719,
+      "height": 2265,
+      "sha256": "ebf5651f5a4a5b4e3e3d82ff5a062474d12f4ca1e036419ea3915b20b907fcea",
+      "bytes": 3461696,
+      "site_repo_file": "papers/subdaps-2605.14267v1/ebf5651f5a4a5b4e3e3d82ff5a062474d12f4ca1e036419ea3915b20b907fcea.webp",
+      "site_sha256": "ebf5651f5a4a5b4e3e3d82ff5a062474d12f4ca1e036419ea3915b20b907fcea",
+      "site_bytes": 3461696,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=18"
+    },
+    {
+      "figure_id": "sda-fig5",
+      "kind": "paper",
+      "caption": "原图5：4×超分的整页定性比较。",
+      "page": 19,
+      "rect": [
+        54,
+        64,
+        545,
+        711
+      ],
+      "width": 1719,
+      "height": 2265,
+      "sha256": "9055942327ec17c86f66b424956749bcfff64de86404ffbae0af89bfd80b2220",
+      "bytes": 3931788,
+      "site_repo_file": "papers/subdaps-2605.14267v1/9055942327ec17c86f66b424956749bcfff64de86404ffbae0af89bfd80b2220.webp",
+      "site_sha256": "9055942327ec17c86f66b424956749bcfff64de86404ffbae0af89bfd80b2220",
+      "site_bytes": 3931788,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=19"
+    },
+    {
+      "figure_id": "sda-fig6",
+      "kind": "paper",
+      "caption": "原图6：高斯去模糊的整页定性比较。",
+      "page": 20,
+      "rect": [
+        54,
+        64,
+        545,
+        711
+      ],
+      "width": 1719,
+      "height": 2265,
+      "sha256": "14d36ad85bc5b168a0d35b9db6d1ad3e2e020aa5ac0b0255fd78cae66ce07994",
+      "bytes": 3299682,
+      "site_repo_file": "papers/subdaps-2605.14267v1/14d36ad85bc5b168a0d35b9db6d1ad3e2e020aa5ac0b0255fd78cae66ce07994.webp",
+      "site_sha256": "14d36ad85bc5b168a0d35b9db6d1ad3e2e020aa5ac0b0255fd78cae66ce07994",
+      "site_bytes": 3299682,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=20"
+    },
+    {
+      "figure_id": "sda-fig7",
+      "kind": "paper",
+      "caption": "原图7：运动去模糊的整页定性比较。",
+      "page": 21,
+      "rect": [
+        54,
+        64,
+        545,
+        711
+      ],
+      "width": 1719,
+      "height": 2265,
+      "sha256": "eaa9f2ca2ae5a71af20e27d9df65f60f68ff6b330b3085809d6ea3334ae14044",
+      "bytes": 3780946,
+      "site_repo_file": "papers/subdaps-2605.14267v1/eaa9f2ca2ae5a71af20e27d9df65f60f68ff6b330b3085809d6ea3334ae14044.webp",
+      "site_sha256": "eaa9f2ca2ae5a71af20e27d9df65f60f68ff6b330b3085809d6ea3334ae14044",
+      "site_bytes": 3780946,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=21"
+    },
+    {
+      "figure_id": "sda-fig8",
+      "kind": "paper",
+      "caption": "原图8：非线性去模糊的整页定性比较。",
+      "page": 22,
+      "rect": [
+        54,
+        64,
+        545,
+        711
+      ],
+      "width": 1719,
+      "height": 2265,
+      "sha256": "43a51ae9e9a10aba22dfb72115fac29e9ad7d1b1887ba109ca6c84b287e10063",
+      "bytes": 3296874,
+      "site_repo_file": "papers/subdaps-2605.14267v1/43a51ae9e9a10aba22dfb72115fac29e9ad7d1b1887ba109ca6c84b287e10063.webp",
+      "site_sha256": "43a51ae9e9a10aba22dfb72115fac29e9ad7d1b1887ba109ca6c84b287e10063",
+      "site_bytes": 3296874,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=22"
+    },
+    {
+      "figure_id": "sda-fig9",
+      "kind": "paper",
+      "caption": "原图9：HDR恢复的整页定性比较。",
+      "page": 23,
+      "rect": [
+        54,
+        64,
+        545,
+        711
+      ],
+      "width": 1719,
+      "height": 2265,
+      "sha256": "0ebef4b4edaae0a14b17df893549f61d23643854d81908e8f73cad717397fd6c",
+      "bytes": 3825278,
+      "site_repo_file": "papers/subdaps-2605.14267v1/0ebef4b4edaae0a14b17df893549f61d23643854d81908e8f73cad717397fd6c.webp",
+      "site_sha256": "0ebef4b4edaae0a14b17df893549f61d23643854d81908e8f73cad717397fd6c",
+      "site_bytes": 3825278,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=23"
+    },
+    {
+      "figure_id": "sda-tab1",
+      "kind": "paper",
+      "caption": "原表1：主表：六个任务、两个数据集、四种质量指标。",
+      "page": 8,
+      "rect": [
+        54,
+        65,
+        545,
+        481
+      ],
+      "width": 1719,
+      "height": 1457,
+      "sha256": "917db04afbb1b8d1a9f42635903292d0869f4f89e86b9a6fce94b898f10d76d2",
+      "bytes": 113688,
+      "site_repo_file": "papers/subdaps-2605.14267v1/917db04afbb1b8d1a9f42635903292d0869f4f89e86b9a6fce94b898f10d76d2.webp",
+      "site_sha256": "917db04afbb1b8d1a9f42635903292d0869f4f89e86b9a6fce94b898f10d76d2",
+      "site_bytes": 113688,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=8"
+    },
+    {
+      "figure_id": "sda-tab2",
+      "kind": "paper",
+      "caption": "原表2：HDR任务推理时间及各分辨率的显存用量。",
+      "page": 9,
+      "rect": [
+        54,
+        65,
+        545,
+        141
+      ],
+      "width": 1719,
+      "height": 267,
+      "sha256": "3283eaac17ed88e3c7a31af86445346cd815929b51913e376430b69402cfc132",
+      "bytes": 35274,
+      "site_repo_file": "papers/subdaps-2605.14267v1/3283eaac17ed88e3c7a31af86445346cd815929b51913e376430b69402cfc132.webp",
+      "site_sha256": "3283eaac17ed88e3c7a31af86445346cd815929b51913e376430b69402cfc132",
+      "site_bytes": 35274,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=9"
+    },
+    {
+      "figure_id": "sda-tab3",
+      "kind": "paper",
+      "caption": "原表3：不同分辨率模型配置下的4×超分。",
+      "page": 13,
+      "rect": [
+        54,
+        602,
+        545,
+        661
+      ],
+      "width": 1719,
+      "height": 207,
+      "sha256": "b230d6566a71c96234d08beada5f5198034707a43a171970cf1cd6d00a42fa3f",
+      "bytes": 18090,
+      "site_repo_file": "papers/subdaps-2605.14267v1/b230d6566a71c96234d08beada5f5198034707a43a171970cf1cd6d00a42fa3f.webp",
+      "site_sha256": "b230d6566a71c96234d08beada5f5198034707a43a171970cf1cd6d00a42fa3f",
+      "site_bytes": 18090,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=13"
+    },
+    {
+      "figure_id": "sda-tab4",
+      "kind": "paper",
+      "caption": "原表4：FFHQ及ImageNet微调参数。",
+      "page": 14,
+      "rect": [
+        54,
+        65,
+        545,
+        134
+      ],
+      "width": 1719,
+      "height": 242,
+      "sha256": "5fda0ae39c7b77371c113093ee83ffb7bb6d4128a18f795de4e5cabcfe4390d1",
+      "bytes": 16600,
+      "site_repo_file": "papers/subdaps-2605.14267v1/5fda0ae39c7b77371c113093ee83ffb7bb6d4128a18f795de4e5cabcfe4390d1.webp",
+      "site_sha256": "5fda0ae39c7b77371c113093ee83ffb7bb6d4128a18f795de4e5cabcfe4390d1",
+      "site_bytes": 16600,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=14"
+    },
+    {
+      "figure_id": "sda-tab5",
+      "kind": "paper",
+      "caption": "原表5：六任务NFE、内层次数及阈值。",
+      "page": 14,
+      "rect": [
+        54,
+        588,
+        545,
+        653
+      ],
+      "width": 1719,
+      "height": 228,
+      "sha256": "f211f318c78917befdf2c4b6d8bf1124558249f7eb65dfd90f7ed3a70835bfc5",
+      "bytes": 16090,
+      "site_repo_file": "papers/subdaps-2605.14267v1/f211f318c78917befdf2c4b6d8bf1124558249f7eb65dfd90f7ed3a70835bfc5.webp",
+      "site_sha256": "f211f318c78917befdf2c4b6d8bf1124558249f7eb65dfd90f7ed3a70835bfc5",
+      "site_bytes": 16090,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=14"
+    },
+    {
+      "figure_id": "sda-tab6",
+      "kind": "paper",
+      "caption": "原表6：SILO与SubDAPS++三任务比较。",
+      "page": 15,
+      "rect": [
+        54,
+        535,
+        545,
+        630
+      ],
+      "width": 1719,
+      "height": 333,
+      "sha256": "a6936aca8c34693071136619254d54a1c4ab1ac436a53e2486774be1e906e1b8",
+      "bytes": 31490,
+      "site_repo_file": "papers/subdaps-2605.14267v1/a6936aca8c34693071136619254d54a1c4ab1ac436a53e2486774be1e906e1b8.webp",
+      "site_sha256": "a6936aca8c34693071136619254d54a1c4ab1ac436a53e2486774be1e906e1b8",
+      "site_bytes": 31490,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=15"
+    },
+    {
+      "figure_id": "sda-tab7",
+      "kind": "paper",
+      "caption": "原表7：768² DIV2K高斯去模糊。",
+      "page": 16,
+      "rect": [
+        54,
+        61,
+        545,
+        132
+      ],
+      "width": 1719,
+      "height": 249,
+      "sha256": "3cee844dbc1111be28b8db45ccec13ac747c63700c6d116e7a2fb358700a542c",
+      "bytes": 24574,
+      "site_repo_file": "papers/subdaps-2605.14267v1/3cee844dbc1111be28b8db45ccec13ac747c63700c6d116e7a2fb358700a542c.webp",
+      "site_sha256": "3cee844dbc1111be28b8db45ccec13ac747c63700c6d116e7a2fb358700a542c",
+      "site_bytes": 24574,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=16"
+    },
+    {
+      "figure_id": "sda-tab8",
+      "kind": "paper",
+      "caption": "原表8：τ消融的保真与感知变化。",
+      "page": 16,
+      "rect": [
+        54,
+        264,
+        545,
+        374
+      ],
+      "width": 1719,
+      "height": 385,
+      "sha256": "36214eb599befd5558aba09cfda40779c9161c536e4c3e3d5886ac23ccb9ef5c",
+      "bytes": 25174,
+      "site_repo_file": "papers/subdaps-2605.14267v1/36214eb599befd5558aba09cfda40779c9161c536e4c3e3d5886ac23ccb9ef5c.webp",
+      "site_sha256": "36214eb599befd5558aba09cfda40779c9161c536e4c3e3d5886ac23ccb9ef5c",
+      "site_bytes": 25174,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=16"
+    },
+    {
+      "figure_id": "sda-tab9",
+      "kind": "paper",
+      "caption": "原表9：正确器消融，HDR。",
+      "page": 16,
+      "rect": [
+        54,
+        452,
+        545,
+        525
+      ],
+      "width": 1719,
+      "height": 256,
+      "sha256": "b01bf6693bc03db0be319e1b84c88229951b857cd1d1f4aa57fad3a696e5b80d",
+      "bytes": 25194,
+      "site_repo_file": "papers/subdaps-2605.14267v1/b01bf6693bc03db0be319e1b84c88229951b857cd1d1f4aa57fad3a696e5b80d.webp",
+      "site_sha256": "b01bf6693bc03db0be319e1b84c88229951b857cd1d1f4aa57fad3a696e5b80d",
+      "site_bytes": 25194,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=16"
+    },
+    {
+      "figure_id": "sda-tab10",
+      "kind": "paper",
+      "caption": "原表10：动态分辨率与全分辨率++的对照。",
+      "page": 17,
+      "rect": [
+        54,
+        426,
+        545,
+        599
+      ],
+      "width": 1719,
+      "height": 606,
+      "sha256": "b2bd53c725931c361aaeb595e27dd5da19474c4f318941cc7e1e368d70a2bf8a",
+      "bytes": 40864,
+      "site_repo_file": "papers/subdaps-2605.14267v1/b2bd53c725931c361aaeb595e27dd5da19474c4f318941cc7e1e368d70a2bf8a.webp",
+      "site_sha256": "b2bd53c725931c361aaeb595e27dd5da19474c4f318941cc7e1e368d70a2bf8a",
+      "site_bytes": 40864,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=17"
+    },
+    {
+      "figure_id": "sda-eq-1",
+      "kind": "equation",
+      "caption": "原式1：观测模型。",
+      "page": 1,
+      "rect": [
+        306,
+        239,
+        545,
+        260
+      ],
+      "width": 837,
+      "height": 74,
+      "sha256": "e6d76b3d96384a7bd05ead8789968cdddf7da81762d659a9ae6e9ccedcd8cfe5",
+      "bytes": 2016,
+      "site_repo_file": "papers/subdaps-2605.14267v1/e6d76b3d96384a7bd05ead8789968cdddf7da81762d659a9ae6e9ccedcd8cfe5.webp",
+      "site_sha256": "e6d76b3d96384a7bd05ead8789968cdddf7da81762d659a9ae6e9ccedcd8cfe5",
+      "site_bytes": 2016,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=1"
+    },
+    {
+      "figure_id": "sda-eq-5-6",
+      "kind": "equation",
+      "caption": "原式5-6：反向SDE与概率流ODE；含中间解释。",
+      "page": 3,
+      "rect": [
+        305,
+        561,
+        545,
+        691
+      ],
+      "width": 841,
+      "height": 456,
+      "sha256": "f24021298dd66817057fe050c23de2a32467d681b0c324e7a07b2ef9b3cd4932",
+      "bytes": 32530,
+      "site_repo_file": "papers/subdaps-2605.14267v1/f24021298dd66817057fe050c23de2a32467d681b0c324e7a07b2ef9b3cd4932.webp",
+      "site_sha256": "f24021298dd66817057fe050c23de2a32467d681b0c324e7a07b2ef9b3cd4932",
+      "site_bytes": 32530,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=3"
+    },
+    {
+      "figure_id": "sda-eq-7",
+      "kind": "equation",
+      "caption": "原式7：低维扩散系数。",
+      "page": 4,
+      "rect": [
+        54,
+        507,
+        292,
+        527
+      ],
+      "width": 833,
+      "height": 71,
+      "sha256": "6fa11943f03bb7fffc007fad3650c956d08fd5ad2bd0eb9c262bef3e0cb2b4ef",
+      "bytes": 3148,
+      "site_repo_file": "papers/subdaps-2605.14267v1/6fa11943f03bb7fffc007fad3650c956d08fd5ad2bd0eb9c262bef3e0cb2b4ef.webp",
+      "site_sha256": "6fa11943f03bb7fffc007fad3650c956d08fd5ad2bd0eb9c262bef3e0cb2b4ef",
+      "site_bytes": 3148,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=4"
+    },
+    {
+      "figure_id": "sda-eq-8",
+      "kind": "equation",
+      "caption": "原式8：变化分辨率时的投影漂移。",
+      "page": 4,
+      "rect": [
+        54,
+        623,
+        292,
+        659
+      ],
+      "width": 833,
+      "height": 127,
+      "sha256": "f0d740f7242de2dfb75626cb28dbe2560937c7b941d7fd4655c5d6b12ca92bee",
+      "bytes": 5094,
+      "site_repo_file": "papers/subdaps-2605.14267v1/f0d740f7242de2dfb75626cb28dbe2560937c7b941d7fd4655c5d6b12ca92bee.webp",
+      "site_sha256": "f0d740f7242de2dfb75626cb28dbe2560937c7b941d7fd4655c5d6b12ca92bee",
+      "site_bytes": 5094,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=4"
+    },
+    {
+      "figure_id": "sda-eq-9",
+      "kind": "equation",
+      "caption": "原式9：条件扩散SDE。",
+      "page": 4,
+      "rect": [
+        305,
+        644,
+        545,
+        670
+      ],
+      "width": 841,
+      "height": 91,
+      "sha256": "c55c0176b4009383b33e168cc001b938aca6d09a292e00c4996ef8ec9dacd95d",
+      "bytes": 5564,
+      "site_repo_file": "papers/subdaps-2605.14267v1/c55c0176b4009383b33e168cc001b938aca6d09a292e00c4996ef8ec9dacd95d.webp",
+      "site_sha256": "c55c0176b4009383b33e168cc001b938aca6d09a292e00c4996ef8ec9dacd95d",
+      "site_bytes": 5564,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=4"
+    },
+    {
+      "figure_id": "sda-eq-10",
+      "kind": "equation",
+      "caption": "原式10：条件score分解。",
+      "page": 5,
+      "rect": [
+        54,
+        85,
+        292,
+        110
+      ],
+      "width": 833,
+      "height": 88,
+      "sha256": "fd6e5c60153c799a4f756d337968c50a5774aae7e8fa6d701d4b02c35925ecd9",
+      "bytes": 4798,
+      "site_repo_file": "papers/subdaps-2605.14267v1/fd6e5c60153c799a4f756d337968c50a5774aae7e8fa6d701d4b02c35925ecd9.webp",
+      "site_sha256": "fd6e5c60153c799a4f756d337968c50a5774aae7e8fa6d701d4b02c35925ecd9",
+      "site_bytes": 4798,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=5"
+    },
+    {
+      "figure_id": "sda-eq-11",
+      "kind": "equation",
+      "caption": "原式11：DPS测量梯度。",
+      "page": 5,
+      "rect": [
+        54,
+        252,
+        292,
+        280
+      ],
+      "width": 833,
+      "height": 98,
+      "sha256": "1ced536f723efd1f53af1a1e69758c2fe170a60a187fd90aeebb791e8f931d0e",
+      "bytes": 4786,
+      "site_repo_file": "papers/subdaps-2605.14267v1/1ced536f723efd1f53af1a1e69758c2fe170a60a187fd90aeebb791e8f931d0e.webp",
+      "site_sha256": "1ced536f723efd1f53af1a1e69758c2fe170a60a187fd90aeebb791e8f931d0e",
+      "site_bytes": 4786,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=5"
+    },
+    {
+      "figure_id": "sda-eq-12",
+      "kind": "equation",
+      "caption": "原式12：DAPS先估计清晰图，再求近似测量一致性。",
+      "page": 5,
+      "rect": [
+        54,
+        352,
+        292,
+        378
+      ],
+      "width": 833,
+      "height": 91,
+      "sha256": "0043e484823e89ccf26c71aa532eb2017f6d35a6a8d0d88997a3502f0111ce97",
+      "bytes": 5076,
+      "site_repo_file": "papers/subdaps-2605.14267v1/0043e484823e89ccf26c71aa532eb2017f6d35a6a8d0d88997a3502f0111ce97.webp",
+      "site_sha256": "0043e484823e89ccf26c71aa532eb2017f6d35a6a8d0d88997a3502f0111ce97",
+      "site_bytes": 5076,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=5"
+    },
+    {
+      "figure_id": "sda-eq-13",
+      "kind": "equation",
+      "caption": "原式13：多分辨率数据预测训练目标。",
+      "page": 5,
+      "rect": [
+        305,
+        192,
+        546,
+        260
+      ],
+      "width": 844,
+      "height": 238,
+      "sha256": "ef819da8a8d96ebf21ae0c27802cd6977dbcb325f2ae16087f07c2f14c89ea1d",
+      "bytes": 9124,
+      "site_repo_file": "papers/subdaps-2605.14267v1/ef819da8a8d96ebf21ae0c27802cd6977dbcb325f2ae16087f07c2f14c89ea1d.webp",
+      "site_sha256": "ef819da8a8d96ebf21ae0c27802cd6977dbcb325f2ae16087f07c2f14c89ea1d",
+      "site_bytes": 9124,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=5"
+    },
+    {
+      "figure_id": "sda-eq-14",
+      "kind": "equation",
+      "caption": "原式14：SubDPS测量梯度（先上采样）。",
+      "page": 5,
+      "rect": [
+        305,
+        423,
+        545,
+        447
+      ],
+      "width": 841,
+      "height": 85,
+      "sha256": "bed594194844cb3a771dd0341c573fa3326aaac00d0d6bc888bbcbe4e32865ea",
+      "bytes": 5870,
+      "site_repo_file": "papers/subdaps-2605.14267v1/bed594194844cb3a771dd0341c573fa3326aaac00d0d6bc888bbcbe4e32865ea.webp",
+      "site_sha256": "bed594194844cb3a771dd0341c573fa3326aaac00d0d6bc888bbcbe4e32865ea",
+      "site_bytes": 5870,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=5"
+    },
+    {
+      "figure_id": "sda-eq-15",
+      "kind": "equation",
+      "caption": "原式15：分辨率变化时从上采样清晰估计重新加噪。",
+      "page": 5,
+      "rect": [
+        305,
+        574,
+        545,
+        600
+      ],
+      "width": 841,
+      "height": 91,
+      "sha256": "4c14d1cf8a4670f3b5bc3a3d0f10b9373d4c2c63d203c179c0c70dde49adf80d",
+      "bytes": 5036,
+      "site_repo_file": "papers/subdaps-2605.14267v1/4c14d1cf8a4670f3b5bc3a3d0f10b9373d4c2c63d203c179c0c70dde49adf80d.webp",
+      "site_sha256": "4c14d1cf8a4670f3b5bc3a3d0f10b9373d4c2c63d203c179c0c70dde49adf80d",
+      "site_bytes": 5036,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=5"
+    },
+    {
+      "figure_id": "sda-eq-16",
+      "kind": "equation",
+      "caption": "原式16：SubDAPS的观测一致性目标。",
+      "page": 6,
+      "rect": [
+        54,
+        139,
+        293,
+        161
+      ],
+      "width": 837,
+      "height": 78,
+      "sha256": "f8fb2d6b15bd43ebb95168fbf32b3e275bbf9915608f2b56d4e925e61a748271",
+      "bytes": 4556,
+      "site_repo_file": "papers/subdaps-2605.14267v1/f8fb2d6b15bd43ebb95168fbf32b3e275bbf9915608f2b56d4e925e61a748271.webp",
+      "site_sha256": "f8fb2d6b15bd43ebb95168fbf32b3e275bbf9915608f2b56d4e925e61a748271",
+      "site_bytes": 4556,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=6"
+    },
+    {
+      "figure_id": "sda-eq-17",
+      "kind": "equation",
+      "caption": "原式17：SubDAPS上采样并重加噪。",
+      "page": 6,
+      "rect": [
+        54,
+        247,
+        293,
+        269
+      ],
+      "width": 837,
+      "height": 78,
+      "sha256": "325febe03877d80497ae78b036447e50f14c4892a55f1e0a47105fd1c3f7e6dd",
+      "bytes": 4516,
+      "site_repo_file": "papers/subdaps-2605.14267v1/325febe03877d80497ae78b036447e50f14c4892a55f1e0a47105fd1c3f7e6dd.webp",
+      "site_sha256": "325febe03877d80497ae78b036447e50f14c4892a55f1e0a47105fd1c3f7e6dd",
+      "site_bytes": 4516,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=6"
+    },
+    {
+      "figure_id": "sda-eq-18",
+      "kind": "equation",
+      "caption": "原式18：全分辨率收敛后的确定性更新。",
+      "page": 6,
+      "rect": [
+        54,
+        656,
+        293,
+        689
+      ],
+      "width": 837,
+      "height": 116,
+      "sha256": "0fd9e84f2ba328160fd8d916d88728484f300e8e3ba93ef6f1b8851b19b26630",
+      "bytes": 3666,
+      "site_repo_file": "papers/subdaps-2605.14267v1/0fd9e84f2ba328160fd8d916d88728484f300e8e3ba93ef6f1b8851b19b26630.webp",
+      "site_sha256": "0fd9e84f2ba328160fd8d916d88728484f300e8e3ba93ef6f1b8851b19b26630",
+      "site_bytes": 3666,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=6"
+    },
+    {
+      "figure_id": "sda-eq-19",
+      "kind": "equation",
+      "caption": "原式19：后验正确器。",
+      "page": 6,
+      "rect": [
+        305,
+        190,
+        545,
+        254
+      ],
+      "width": 841,
+      "height": 224,
+      "sha256": "539e275f59ee6d237f5503a640e2472764f600756fe862befa0ea2a824210f37",
+      "bytes": 6472,
+      "site_repo_file": "papers/subdaps-2605.14267v1/539e275f59ee6d237f5503a640e2472764f600756fe862befa0ea2a824210f37.webp",
+      "site_sha256": "539e275f59ee6d237f5503a640e2472764f600756fe862befa0ea2a824210f37",
+      "site_bytes": 6472,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=6"
+    },
+    {
+      "figure_id": "sda-eq-20",
+      "kind": "equation",
+      "caption": "原式20：共轭梯度内层线搜索。",
+      "page": 6,
+      "rect": [
+        305,
+        455,
+        545,
+        482
+      ],
+      "width": 841,
+      "height": 95,
+      "sha256": "125e07f4723efca02e6dd327ba2e994b66bc7b18d2193dae629b888422d98547",
+      "bytes": 4450,
+      "site_repo_file": "papers/subdaps-2605.14267v1/125e07f4723efca02e6dd327ba2e994b66bc7b18d2193dae629b888422d98547.webp",
+      "site_sha256": "125e07f4723efca02e6dd327ba2e994b66bc7b18d2193dae629b888422d98547",
+      "site_bytes": 4450,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=6"
+    },
+    {
+      "figure_id": "sda-eq-21",
+      "kind": "equation",
+      "caption": "原式21：局部线性化前向算子。",
+      "page": 6,
+      "rect": [
+        305,
+        552,
+        545,
+        575
+      ],
+      "width": 841,
+      "height": 81,
+      "sha256": "1bb7b86e653db67b4d9fa410e1e3ab53152bb5d07f76a057bd7340603b01f3ca",
+      "bytes": 4800,
+      "site_repo_file": "papers/subdaps-2605.14267v1/1bb7b86e653db67b4d9fa410e1e3ab53152bb5d07f76a057bd7340603b01f3ca.webp",
+      "site_sha256": "1bb7b86e653db67b4d9fa410e1e3ab53152bb5d07f76a057bd7340603b01f3ca",
+      "site_bytes": 4800,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=6"
+    },
+    {
+      "figure_id": "sda-eq-22",
+      "kind": "equation",
+      "caption": "原式22：纸面线搜索公式。",
+      "page": 6,
+      "rect": [
+        305,
+        619,
+        545,
+        640
+      ],
+      "width": 841,
+      "height": 74,
+      "sha256": "734d4c382206c9f4d034c114e78008d85ecdb686ae4aee34dc291140d23faf20",
+      "bytes": 3756,
+      "site_repo_file": "papers/subdaps-2605.14267v1/734d4c382206c9f4d034c114e78008d85ecdb686ae4aee34dc291140d23faf20.webp",
+      "site_sha256": "734d4c382206c9f4d034c114e78008d85ecdb686ae4aee34dc291140d23faf20",
+      "site_bytes": 3756,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=6"
+    },
+    {
+      "figure_id": "sda-eq-23-24",
+      "kind": "equation",
+      "caption": "原式23-24：更新与梯度；式24符号需同算法4及代码核对。",
+      "page": 6,
+      "rect": [
+        305,
+        678,
+        545,
+        718
+      ],
+      "width": 841,
+      "height": 140,
+      "sha256": "634ab1f70a14f5ea52cc1003a4e78d32ecbce1822e9af7cd04066d3c46dab3f0",
+      "bytes": 6094,
+      "site_repo_file": "papers/subdaps-2605.14267v1/634ab1f70a14f5ea52cc1003a4e78d32ecbce1822e9af7cd04066d3c46dab3f0.webp",
+      "site_sha256": "634ab1f70a14f5ea52cc1003a4e78d32ecbce1822e9af7cd04066d3c46dab3f0",
+      "site_bytes": 6094,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=6"
+    },
+    {
+      "figure_id": "sda-eq-25",
+      "kind": "equation",
+      "caption": "原式25：Fletcher-Reeves方向更新。",
+      "page": 7,
+      "rect": [
+        54,
+        474,
+        293,
+        509
+      ],
+      "width": 837,
+      "height": 123,
+      "sha256": "2b1c36625d1dd0887da24a0ee87e8c1b816465555c4d7aa8f2c8c896ed61e9fa",
+      "bytes": 2870,
+      "site_repo_file": "papers/subdaps-2605.14267v1/2b1c36625d1dd0887da24a0ee87e8c1b816465555c4d7aa8f2c8c896ed61e9fa.webp",
+      "site_sha256": "2b1c36625d1dd0887da24a0ee87e8c1b816465555c4d7aa8f2c8c896ed61e9fa",
+      "site_bytes": 2870,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=7"
+    },
+    {
+      "figure_id": "sda-alg1",
+      "kind": "paper",
+      "caption": "原算法1：SubDAPS++完整采样。",
+      "page": 7,
+      "rect": [
+        54,
+        66,
+        292,
+        412
+      ],
+      "width": 833,
+      "height": 1211,
+      "sha256": "9bda226276f8684aae95d7cb1a35b00dcad7b97e931f13a1c58f453eaac4f679",
+      "bytes": 53216,
+      "site_repo_file": "papers/subdaps-2605.14267v1/9bda226276f8684aae95d7cb1a35b00dcad7b97e931f13a1c58f453eaac4f679.webp",
+      "site_sha256": "9bda226276f8684aae95d7cb1a35b00dcad7b97e931f13a1c58f453eaac4f679",
+      "site_bytes": 53216,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=7"
+    },
+    {
+      "figure_id": "sda-alg2",
+      "kind": "paper",
+      "caption": "原算法2：SubDPS。",
+      "page": 14,
+      "rect": [
+        54,
+        193,
+        545,
+        425
+      ],
+      "width": 1719,
+      "height": 813,
+      "sha256": "b3f8355b7058553df7fc5dd6e5484a69dee2fdf9c3ce35fc52fc65692b81d9fc",
+      "bytes": 39808,
+      "site_repo_file": "papers/subdaps-2605.14267v1/b3f8355b7058553df7fc5dd6e5484a69dee2fdf9c3ce35fc52fc65692b81d9fc.webp",
+      "site_sha256": "b3f8355b7058553df7fc5dd6e5484a69dee2fdf9c3ce35fc52fc65692b81d9fc",
+      "site_bytes": 39808,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=14"
+    },
+    {
+      "figure_id": "sda-alg3",
+      "kind": "paper",
+      "caption": "原算法3：SubDAPS。",
+      "page": 15,
+      "rect": [
+        54,
+        66,
+        545,
+        278
+      ],
+      "width": 1719,
+      "height": 742,
+      "sha256": "37a16432492ebde45bee3cdce42a02f5401eb855e1de2f47542297e8faba031d",
+      "bytes": 50050,
+      "site_repo_file": "papers/subdaps-2605.14267v1/37a16432492ebde45bee3cdce42a02f5401eb855e1de2f47542297e8faba031d.webp",
+      "site_sha256": "37a16432492ebde45bee3cdce42a02f5401eb855e1de2f47542297e8faba031d",
+      "site_bytes": 50050,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=15"
+    },
+    {
+      "figure_id": "sda-alg4",
+      "kind": "paper",
+      "caption": "原算法4：共轭梯度内层。",
+      "page": 15,
+      "rect": [
+        54,
+        284,
+        545,
+        497
+      ],
+      "width": 1719,
+      "height": 746,
+      "sha256": "0b5360089d3242ea994971bb4f35446bbc453fdad1c93457c6ea9a118cd5c7aa",
+      "bytes": 38200,
+      "site_repo_file": "papers/subdaps-2605.14267v1/0b5360089d3242ea994971bb4f35446bbc453fdad1c93457c6ea9a118cd5c7aa.webp",
+      "site_sha256": "0b5360089d3242ea994971bb4f35446bbc453fdad1c93457c6ea9a118cd5c7aa",
+      "site_bytes": 38200,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=15"
+    },
+    {
+      "figure_id": "sda-alg5",
+      "kind": "paper",
+      "caption": "原算法5：全分辨率SubDAPS-F++。",
+      "page": 17,
+      "rect": [
+        54,
+        66,
+        545,
+        421
+      ],
+      "width": 1719,
+      "height": 1243,
+      "sha256": "7b30f3798dc5972fd8a686b9df4c0589d2d50ca87756b0c8fd107d8bc463c1b8",
+      "bytes": 57396,
+      "site_repo_file": "papers/subdaps-2605.14267v1/7b30f3798dc5972fd8a686b9df4c0589d2d50ca87756b0c8fd107d8bc463c1b8.webp",
+      "site_sha256": "7b30f3798dc5972fd8a686b9df4c0589d2d50ca87756b0c8fd107d8bc463c1b8",
+      "site_bytes": 57396,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=17"
+    },
+    {
+      "figure_id": "sda-teach-cg",
+      "kind": "teaching",
+      "caption": "教学图：带二分之一损失的精确线搜索到x=3；不改变分母而直接换用未除2梯度到x=6。",
+      "page": null,
+      "rect": null,
+      "width": 1260,
+      "height": 630,
+      "sha256": "7215d4423192d8d006059fe9249479ee6e07d1e22cb9bf9d529494aefb5bb045",
+      "bytes": 20412,
+      "site_repo_file": "papers/subdaps-2605.14267v1/7215d4423192d8d006059fe9249479ee6e07d1e22cb9bf9d529494aefb5bb045.webp",
+      "site_sha256": "7215d4423192d8d006059fe9249479ee6e07d1e22cb9bf9d529494aefb5bb045",
+      "site_bytes": 20412,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=6"
+    },
+    {
+      "figure_id": "sda-teach-cost",
+      "kind": "teaching",
+      "caption": "教学图：空间点数比例不是实测速度；右侧是原表2与附录I实际秒数。",
+      "page": null,
+      "rect": null,
+      "width": 1584,
+      "height": 594,
+      "sha256": "3605a598a461e70bd57da7c952680962f472a55a54c8cadd418a593c144032e4",
+      "bytes": 19506,
+      "site_repo_file": "papers/subdaps-2605.14267v1/3605a598a461e70bd57da7c952680962f472a55a54c8cadd418a593c144032e4.webp",
+      "site_sha256": "3605a598a461e70bd57da7c952680962f472a55a54c8cadd418a593c144032e4",
+      "site_bytes": 19506,
+      "source_url": "https://arxiv.org/pdf/2605.14267v1#page=6"
+    }
+  ]
+}
