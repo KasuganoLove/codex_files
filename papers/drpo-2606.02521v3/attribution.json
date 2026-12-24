@@ -1,0 +1,820 @@
+{
+  "title": "Drifting Preference Optimization for One-Step Generative Models",
+  "authors": [
+    "Zhou Jiang",
+    "Yandong Wen",
+    "Zhen Liu"
+  ],
+  "version": "arxiv:2606.02521v3",
+  "pdf_sha256": "70f5d9d63e0d794751f5bfa7f0502ae6bfde7c872cd3e783934ea6149d8eab75",
+  "source_url": "https://arxiv.org/pdf/2606.02521v3",
+  "assets": [
+    {
+      "alias": "drpo",
+      "figure_id": "dp-fig1",
+      "kind": "paper",
+      "caption": "原图1：局部偏好吸引、排斥与参考场组成目标；右侧固定提示的训练过程。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=2",
+      "pdf_page": 2,
+      "crop_pdf_points": [
+        106,
+        70,
+        507,
+        289
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/848fbef456f711146eb499ff26e77d63f309e152286f243431680032fe9e9650.webp",
+      "site_sha256": "848fbef456f711146eb499ff26e77d63f309e152286f243431680032fe9e9650",
+      "site_bytes": 384178,
+      "width": 1203,
+      "height": 657
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-fig2",
+      "kind": "paper",
+      "caption": "原图2：外部Qwen3-VL配对偏好，红DrPO、蓝比较法，判别允许平局。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=7",
+      "pdf_page": 7,
+      "crop_pdf_points": [
+        106,
+        240,
+        507,
+        377
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/deae5a9b5f7c4f368d4259e8b9f52b705084c91a6e20dc2c4846d58ca7471d73.webp",
+      "site_sha256": "deae5a9b5f7c4f368d4259e8b9f52b705084c91a6e20dc2c4846d58ca7471d73",
+      "site_bytes": 28364,
+      "width": 1203,
+      "height": 411
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-fig3",
+      "kind": "paper",
+      "caption": "原图3：SD-Turbo奖励训练曲线。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=6",
+      "pdf_page": 6,
+      "crop_pdf_points": [
+        355,
+        600,
+        507,
+        725
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/dd8d2ab0d240272797b8f566f883892ac229e6e03c893e239b13545b8d30f0e4.webp",
+      "site_sha256": "dd8d2ab0d240272797b8f566f883892ac229e6e03c893e239b13545b8d30f0e4",
+      "site_bytes": 16676,
+      "width": 456,
+      "height": 375
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-fig4",
+      "kind": "paper",
+      "caption": "原图4：SDXL-Turbo同prompt、seed的生成选例。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=8",
+      "pdf_page": 8,
+      "crop_pdf_points": [
+        106,
+        265,
+        507,
+        619
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/0ff8e0dde38d1d769365df93903648357cb878b55bc88071752b63983ea3a8d2.webp",
+      "site_sha256": "0ff8e0dde38d1d769365df93903648357cb878b55bc88071752b63983ea3a8d2",
+      "site_bytes": 948780,
+      "width": 1203,
+      "height": 1062
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-fig5",
+      "kind": "paper",
+      "caption": "原图5：HPSv3训练效率与匹配有效批次192的壁钟曲线。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=7",
+      "pdf_page": 7,
+      "crop_pdf_points": [
+        275,
+        474,
+        507,
+        574
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/f41877712902062b940652297d43f804ad317ad8f6830367bf0f4a08a2d90bee.webp",
+      "site_sha256": "f41877712902062b940652297d43f804ad317ad8f6830367bf0f4a08a2d90bee",
+      "site_bytes": 21300,
+      "width": 696,
+      "height": 300
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-fig6",
+      "kind": "paper",
+      "caption": "原图6：SD-Turbo同提示的选例。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=9",
+      "pdf_page": 9,
+      "crop_pdf_points": [
+        106,
+        65,
+        507,
+        374
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/d2add5d39f90c7eda25842d48e2ecbb5104022dedcbf6e1a9bb339bc7503f960.webp",
+      "site_sha256": "d2add5d39f90c7eda25842d48e2ecbb5104022dedcbf6e1a9bb339bc7503f960",
+      "site_bytes": 874814,
+      "width": 1203,
+      "height": 927
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-fig7",
+      "kind": "paper",
+      "caption": "原图7：同提示修改目标reward后的结果。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=9",
+      "pdf_page": 9,
+      "crop_pdf_points": [
+        106,
+        380,
+        507,
+        596
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/d3daa4f4d53dab7a2363c6a00a5fbaeb7500741f7b29294e31f8cd0809e0cf70.webp",
+      "site_sha256": "d3daa4f4d53dab7a2363c6a00a5fbaeb7500741f7b29294e31f8cd0809e0cf70",
+      "site_bytes": 871906,
+      "width": 1203,
+      "height": 648
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-fig8",
+      "kind": "paper",
+      "caption": "原图8：计数和属性绑定的GenEval选例。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=10",
+      "pdf_page": 10,
+      "crop_pdf_points": [
+        300,
+        65,
+        507,
+        197
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/ccc61e5bb4b2d033eb3abd6772c6e9e6cc9eb9362ec00e525f4eb383b5ab5765.webp",
+      "site_sha256": "ccc61e5bb4b2d033eb3abd6772c6e9e6cc9eb9362ec00e525f4eb383b5ab5765",
+      "site_bytes": 191574,
+      "width": 621,
+      "height": 396
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-fig9",
+      "kind": "paper",
+      "caption": "原图9：离线偏好训练收敛曲线。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=8",
+      "pdf_page": 8,
+      "crop_pdf_points": [
+        365,
+        625,
+        507,
+        743
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/801c467a1d32401ffdc87ccc779edfa7255e910035d6b14a9098848b3230fb06.webp",
+      "site_sha256": "801c467a1d32401ffdc87ccc779edfa7255e910035d6b14a9098848b3230fb06",
+      "site_bytes": 14686,
+      "width": 426,
+      "height": 354
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-fig10",
+      "kind": "paper",
+      "caption": "原图10：有无参考漂移的训练样本。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=9",
+      "pdf_page": 9,
+      "crop_pdf_points": [
+        321,
+        600,
+        507,
+        685
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/9ebafa5047cc87770d1284e25699d3a24934b421bd515ad2659c58822fe95bab.webp",
+      "site_sha256": "9ebafa5047cc87770d1284e25699d3a24934b421bd515ad2659c58822fe95bab",
+      "site_bytes": 115930,
+      "width": 558,
+      "height": 255
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-figA3",
+      "kind": "paper",
+      "caption": "原附图A3：完整reward定性矩阵，seed42。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=20",
+      "pdf_page": 20,
+      "crop_pdf_points": [
+        106,
+        195,
+        507,
+        518
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/131223377b6ac43e09e6405206479bbc7278d7ed74288b3ec218dbe8949cdbf7.webp",
+      "site_sha256": "131223377b6ac43e09e6405206479bbc7278d7ed74288b3ec218dbe8949cdbf7",
+      "site_bytes": 1287374,
+      "width": 1203,
+      "height": 969
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-figA4",
+      "kind": "paper",
+      "caption": "原附图A4：SD-Turbo完整定性比较，seed42。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=21",
+      "pdf_page": 21,
+      "crop_pdf_points": [
+        106,
+        65,
+        507,
+        688
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/ac24e3ca77660a3791c34bdfea85b41e16de40ac6a680a7566fe2ba77bf2a56d.webp",
+      "site_sha256": "ac24e3ca77660a3791c34bdfea85b41e16de40ac6a680a7566fe2ba77bf2a56d",
+      "site_bytes": 1714068,
+      "width": 1203,
+      "height": 1869
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-figA5",
+      "kind": "paper",
+      "caption": "原附图A5：VLM判别的成对生成样例。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=22",
+      "pdf_page": 22,
+      "crop_pdf_points": [
+        106,
+        65,
+        507,
+        615
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/b47bf2b8922a6d4ad43c850570cb1cea05a9c4346155b6c9b1945f3cc512051f.webp",
+      "site_sha256": "b47bf2b8922a6d4ad43c850570cb1cea05a9c4346155b6c9b1945f3cc512051f",
+      "site_bytes": 1110606,
+      "width": 1203,
+      "height": 1650
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-figA6",
+      "kind": "paper",
+      "caption": "原附图A6：额外成对生成样例。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=23",
+      "pdf_page": 23,
+      "crop_pdf_points": [
+        106,
+        65,
+        507,
+        606
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/cb9debde47969608daa61539fc13aa3bbdbf2ac586f656d1bd957d2f5f8b0e5f.webp",
+      "site_sha256": "cb9debde47969608daa61539fc13aa3bbdbf2ac586f656d1bd957d2f5f8b0e5f",
+      "site_bytes": 1229668,
+      "width": 1203,
+      "height": 1623
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-figA7",
+      "kind": "paper",
+      "caption": "原附图A7：额外成对生成样例。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=24",
+      "pdf_page": 24,
+      "crop_pdf_points": [
+        106,
+        65,
+        507,
+        606
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/3b880c7daf945155ecacd514cfa2806400c474b4986bfb3518fa5868f981f500.webp",
+      "site_sha256": "3b880c7daf945155ecacd514cfa2806400c474b4986bfb3518fa5868f981f500",
+      "site_bytes": 1231398,
+      "width": 1203,
+      "height": 1623
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-figA8",
+      "kind": "paper",
+      "caption": "原附图A8：额外成对生成样例。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=25",
+      "pdf_page": 25,
+      "crop_pdf_points": [
+        106,
+        65,
+        507,
+        606
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/6bc9e741971ee93ec88c865b4453439ffa3b052a02d4958ad0af2a05fcf58b6f.webp",
+      "site_sha256": "6bc9e741971ee93ec88c865b4453439ffa3b052a02d4958ad0af2a05fcf58b6f",
+      "site_bytes": 1037188,
+      "width": 1203,
+      "height": 1623
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-tab1",
+      "kind": "paper",
+      "caption": "原表1：SDXL-Turbo量化比较",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=7",
+      "pdf_page": 7,
+      "crop_pdf_points": [
+        106,
+        68,
+        507,
+        236
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/a0423163b175a10cd81453b79cd123e0a09b0ad727320d649ee4a5847cd282c4.webp",
+      "site_sha256": "a0423163b175a10cd81453b79cd123e0a09b0ad727320d649ee4a5847cd282c4",
+      "site_bytes": 40844,
+      "width": 1203,
+      "height": 504
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-tab2",
+      "kind": "paper",
+      "caption": "原表2：SD-Turbo量化比较",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=8",
+      "pdf_page": 8,
+      "crop_pdf_points": [
+        106,
+        68,
+        507,
+        236
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/40abb19aaddd7c87e99c9892a215312bd3203bfcc654412cb5192e2c6450e7b3.webp",
+      "site_sha256": "40abb19aaddd7c87e99c9892a215312bd3203bfcc654412cb5192e2c6450e7b3",
+      "site_bytes": 35824,
+      "width": 1203,
+      "height": 504
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-tab3",
+      "kind": "paper",
+      "caption": "原表3：GenEval各子任务",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=10",
+      "pdf_page": 10,
+      "crop_pdf_points": [
+        106,
+        65,
+        293,
+        179
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/2cd0e5658c13f9d60ca40c797614b1a2280f90b0390b3e9e3e37a7e394491a8d.webp",
+      "site_sha256": "2cd0e5658c13f9d60ca40c797614b1a2280f90b0390b3e9e3e37a7e394491a8d",
+      "site_bytes": 11432,
+      "width": 561,
+      "height": 342
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-tab4",
+      "kind": "paper",
+      "caption": "原表4：候选数、特征、核、权重消融",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=10",
+      "pdf_page": 10,
+      "crop_pdf_points": [
+        106,
+        206,
+        507,
+        295
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/82e16262b9b29206609d2833610636c4d2089f544896d4b73dd297ddfb244210.webp",
+      "site_sha256": "82e16262b9b29206609d2833610636c4d2089f544896d4b73dd297ddfb244210",
+      "site_bytes": 31256,
+      "width": 1203,
+      "height": 267
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-tab5",
+      "kind": "paper",
+      "caption": "原表5：参考约束对比",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=9",
+      "pdf_page": 9,
+      "crop_pdf_points": [
+        106,
+        603,
+        316,
+        678
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/4c29af45ce67a8025a15f25c2fe8de0d0996942797ee8d476c735dc45c32876b.webp",
+      "site_sha256": "4c29af45ce67a8025a15f25c2fe8de0d0996942797ee8d476c735dc45c32876b",
+      "site_bytes": 12306,
+      "width": 630,
+      "height": 225
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-tabA6",
+      "kind": "paper",
+      "caption": "原表A6：目标reward交叉评价",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=15",
+      "pdf_page": 15,
+      "crop_pdf_points": [
+        106,
+        617,
+        507,
+        723
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/e7e45b6fb58c34fb6d280b86b2775610768746c30c525691a1b4c6fa79984ea0.webp",
+      "site_sha256": "e7e45b6fb58c34fb6d280b86b2775610768746c30c525691a1b4c6fa79984ea0",
+      "site_bytes": 24442,
+      "width": 1203,
+      "height": 318
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-alg1",
+      "kind": "paper",
+      "caption": "原算法1：在线训练",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        106,
+        366,
+        507,
+        566
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/5a7b68aa283b7ef982b3f2fdcb1173108a8a28b8159f5d21064b6075d0b8d504.webp",
+      "site_sha256": "5a7b68aa283b7ef982b3f2fdcb1173108a8a28b8159f5d21064b6075d0b8d504",
+      "site_bytes": 38028,
+      "width": 1203,
+      "height": 600
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-algA2",
+      "kind": "paper",
+      "caption": "原算法A2：实际Drift Field构造",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=14",
+      "pdf_page": 14,
+      "crop_pdf_points": [
+        106,
+        350,
+        507,
+        496
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/c405c8c10fe3e9a4c8d95efcd128955862789ce149f1294e5ba6e5cf89cb04e2.webp",
+      "site_sha256": "c405c8c10fe3e9a4c8d95efcd128955862789ce149f1294e5ba6e5cf89cb04e2",
+      "site_bytes": 24218,
+      "width": 1203,
+      "height": 438
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-algA3",
+      "kind": "paper",
+      "caption": "原算法A3：离线DPO一阶段近似",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=18",
+      "pdf_page": 18,
+      "crop_pdf_points": [
+        106,
+        70,
+        507,
+        224
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/65b6759c676a5de818c05800c3ef7b99ada53ed6c71b9f3775a2fc2580112342.webp",
+      "site_sha256": "65b6759c676a5de818c05800c3ef7b99ada53ed6c71b9f3775a2fc2580112342",
+      "site_bytes": 32052,
+      "width": 1203,
+      "height": 462
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-algA4",
+      "kind": "paper",
+      "caption": "原算法A4：GRPO一阶段近似",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=19",
+      "pdf_page": 19,
+      "crop_pdf_points": [
+        106,
+        296,
+        507,
+        496
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/abb2f61acb9b02ea2453b5800c120a72f34eac84386ead8ae1a08a0aa1efbf0f.webp",
+      "site_sha256": "abb2f61acb9b02ea2453b5800c120a72f34eac84386ead8ae1a08a0aa1efbf0f",
+      "site_bytes": 36224,
+      "width": 1203,
+      "height": 600
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-drift",
+      "kind": "equation",
+      "caption": "原式1：吸引正锚点与排斥负锚点",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=3",
+      "pdf_page": 3,
+      "crop_pdf_points": [
+        150,
+        408,
+        507,
+        430
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/750cc19f2f9b8df6947c4b8a72390369b5f2f23e0c69085271563c20d112d212.webp",
+      "site_sha256": "750cc19f2f9b8df6947c4b8a72390369b5f2f23e0c69085271563c20d112d212",
+      "site_bytes": 4376,
+      "width": 1071,
+      "height": 66
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-grad",
+      "kind": "equation",
+      "caption": "原式3：特征速度通过生成器Jacobian更新参数",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=3",
+      "pdf_page": 3,
+      "crop_pdf_points": [
+        202,
+        504,
+        507,
+        525
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/bc4d9197b5fa40f288c6f2c6dbfa5404105b6adae7564cc55e45c1345c1f2dbb.webp",
+      "site_sha256": "bc4d9197b5fa40f288c6f2c6dbfa5404105b6adae7564cc55e45c1345c1f2dbb",
+      "site_bytes": 3836,
+      "width": 915,
+      "height": 63
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-soft",
+      "kind": "equation",
+      "caption": "原式8：软RL奖励和参考KL",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        179,
+        190,
+        507,
+        218
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/3fc670fb242304631571566e3d6918a1c9a8e12f9721c5b74a9b5135ba2c8f00.webp",
+      "site_sha256": "3fc670fb242304631571566e3d6918a1c9a8e12f9721c5b74a9b5135ba2c8f00",
+      "site_bytes": 5080,
+      "width": 984,
+      "height": 84
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-dipole",
+      "kind": "equation",
+      "caption": "原式9：log dipole reward为正负核差",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        160,
+        348,
+        507,
+        386
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/f939c91f314da9294d163f8c4fb6e76205f0a67508ee93be5db56b3bea7fad29.webp",
+      "site_sha256": "f939c91f314da9294d163f8c4fb6e76205f0a67508ee93be5db56b3bea7fad29",
+      "site_bytes": 5412,
+      "width": 1041,
+      "height": 114
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-dipole-grad",
+      "kind": "equation",
+      "caption": "原式10：解析dipole reward梯度",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        137,
+        436,
+        507,
+        475
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/4107ff054fd527c83a72aa71f5cf157611a6b7a87b038697db6d87e5def64e5e.webp",
+      "site_sha256": "4107ff054fd527c83a72aa71f5cf157611a6b7a87b038697db6d87e5def64e5e",
+      "site_bytes": 6170,
+      "width": 1110,
+      "height": 117
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-pathwise",
+      "kind": "equation",
+      "caption": "原式11：理想特征空间路径梯度",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        158,
+        588,
+        507,
+        609
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/af8a63821f51d36f02ff4153df0823d839647fae564b595129f0556723f9cf21.webp",
+      "site_sha256": "af8a63821f51d36f02ff4153df0823d839647fae564b595129f0556723f9cf21",
+      "site_bytes": 4436,
+      "width": 1047,
+      "height": 63
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-ref",
+      "kind": "equation",
+      "caption": "原式14：参考与当前均值漂移差",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        210,
+        97,
+        507,
+        117
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/4de0e01ba4094ba784d246c0af0d6ae94bb5f74693ace607b51e627332297474.webp",
+      "site_sha256": "4de0e01ba4094ba784d246c0af0d6ae94bb5f74693ace607b51e627332297474",
+      "site_bytes": 2468,
+      "width": 891,
+      "height": 60
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-combine",
+      "kind": "equation",
+      "caption": "原式15：偏好场加λ参考场",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        220,
+        126,
+        507,
+        149
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/e986c1290821118dc15518f44ddecf40e5553afc2bebd8db093249b5f347895b.webp",
+      "site_sha256": "e986c1290821118dc15518f44ddecf40e5553afc2bebd8db093249b5f347895b",
+      "site_bytes": 2804,
+      "width": 861,
+      "height": 69
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-target",
+      "kind": "equation",
+      "caption": "原式16：detach目标",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        245,
+        164,
+        507,
+        185
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/e5c54a311c349c51696c764f54d841ca16b1e0adb7d4f5d17141de90f6b794f1.webp",
+      "site_sha256": "e5c54a311c349c51696c764f54d841ca16b1e0adb7d4f5d17141de90f6b794f1",
+      "site_bytes": 2720,
+      "width": 786,
+      "height": 63
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-loss",
+      "kind": "equation",
+      "caption": "原式17：回归损失",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        210,
+        194,
+        507,
+        229
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/9c17c1c8d8209285f24be33cc15a7c2bee51642558301ed4c44ebc6738bc3299.webp",
+      "site_sha256": "9c17c1c8d8209285f24be33cc15a7c2bee51642558301ed4c44ebc6738bc3299",
+      "site_bytes": 3490,
+      "width": 891,
+      "height": 105
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-normalization",
+      "kind": "equation",
+      "caption": "原式19：每次调用估计特征距离尺度",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=14",
+      "pdf_page": 14,
+      "crop_pdf_points": [
+        200,
+        623,
+        507,
+        655
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/4728ca870530cc83be4053e08abbff93ed6864f3de53bc3ca2a53dee41b5134d.webp",
+      "site_sha256": "4728ca870530cc83be4053e08abbff93ed6864f3de53bc3ca2a53dee41b5134d",
+      "site_bytes": 4390,
+      "width": 921,
+      "height": 96
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-affinity",
+      "kind": "equation",
+      "caption": "原式22：按query和support双向归一化",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=15",
+      "pdf_page": 15,
+      "crop_pdf_points": [
+        195,
+        137,
+        507,
+        162
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/45ed5080131f51bc1443fed70046d3c4109046f16aeb157f5635f95f467d536e.webp",
+      "site_sha256": "45ed5080131f51bc1443fed70046d3c4109046f16aeb157f5635f95f467d536e",
+      "site_bytes": 5512,
+      "width": 936,
+      "height": 75
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-crossmass",
+      "kind": "equation",
+      "caption": "原式24：交叉质量乘加权锚点",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=15",
+      "pdf_page": 15,
+      "crop_pdf_points": [
+        195,
+        275,
+        507,
+        308
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/5552765603dbfcc0233d2a183fab40e617fefed08d637e834c85ca4ba66b991d.webp",
+      "site_sha256": "5552765603dbfcc0233d2a183fab40e617fefed08d637e834c85ca4ba66b991d",
+      "site_bytes": 4306,
+      "width": 936,
+      "height": 99
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-rms",
+      "kind": "equation",
+      "caption": "原式25：各半径的RMS归一化",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=15",
+      "pdf_page": 15,
+      "crop_pdf_points": [
+        216,
+        379,
+        507,
+        417
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/e3df55b8a0925afc474994f47e974bde7ed5009783f13093f731aabb908d0ad2.webp",
+      "site_sha256": "e3df55b8a0925afc474994f47e974bde7ed5009783f13093f731aabb908d0ad2",
+      "site_bytes": 5446,
+      "width": 873,
+      "height": 114
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-eq-multiscale",
+      "kind": "equation",
+      "caption": "原式26：多半径方向相加",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3#page=15",
+      "pdf_page": 15,
+      "crop_pdf_points": [
+        271,
+        425,
+        507,
+        454
+      ],
+      "site_repo_file": "papers/drpo-2606.02521v3/bf3fb4028d17e193b7361da1628550a0e0d6fa02bb5117e8342f6f66b43a4e62.webp",
+      "site_sha256": "bf3fb4028d17e193b7361da1628550a0e0d6fa02bb5117e8342f6f66b43a4e62",
+      "site_bytes": 2110,
+      "width": 708,
+      "height": 87
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-teach-dipole",
+      "kind": "teaching",
+      "caption": "教学例：正锚点+1，负锚点−1，Gaussian核σ=1；z=0的解析偏好梯度为2e⁻¹/²≈1.213。远离两锚点方向衰减。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3",
+      "pdf_page": null,
+      "crop_pdf_points": null,
+      "site_repo_file": "papers/drpo-2606.02521v3/c628f9293ca1326069c936f5e149db23c8162c393bc3ea0f02603de0b61748f0.webp",
+      "site_sha256": "c628f9293ca1326069c936f5e149db23c8162c393bc3ea0f02603de0b61748f0",
+      "site_bytes": 35892,
+      "width": 1440,
+      "height": 576
+    },
+    {
+      "alias": "drpo",
+      "figure_id": "dp-teach-crossmass",
+      "kind": "teaching",
+      "caption": "教学例：正负亲和质量0.6与0.8，归一化质心0.8与−1；交叉质量公式在RMS归一化前得到0.864。假设数值，不是论文实验。",
+      "source_url": "https://arxiv.org/pdf/2606.02521v3",
+      "pdf_page": null,
+      "crop_pdf_points": null,
+      "site_repo_file": "papers/drpo-2606.02521v3/9f15e91a0114d9300d39733e927b9e907cd7264e7c5d34f5e45fab3a5aa70dac.webp",
+      "site_sha256": "9f15e91a0114d9300d39733e927b9e907cd7264e7c5d34f5e45fab3a5aa70dac",
+      "site_bytes": 8568,
+      "width": 1440,
+      "height": 468
+    }
+  ]
+}
