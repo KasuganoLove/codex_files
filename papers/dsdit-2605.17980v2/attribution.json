@@ -1,0 +1,587 @@
+{
+  "title": "Learning to Balance: Decoupled Siamese Diffusion Transformer for Reference-Based Remote Sensing Image Super-Resolution",
+  "authors": [
+    "Bin Luo",
+    "Runmin Dong",
+    "Zhaoyang Luo",
+    "Jinxiao Zhang",
+    "Jiyao Zhao",
+    "Fan Wei",
+    "Haohuan Fu"
+  ],
+  "version": "arxiv:2605.17980v2",
+  "source_url": "https://arxiv.org/pdf/2605.17980v2",
+  "pdf_sha256": "eb2ab6cd0ab2d31b6036f19a2fe2bc9ef7f19f832d362806497d3358c32d0795",
+  "assets": [
+    {
+      "figure_id": "dsd-fig1",
+      "kind": "paper",
+      "caption": "原图1：总流程、共享QKV的双路注意力和逐块权重。",
+      "page": 6,
+      "rect": [
+        131,
+        115,
+        484,
+        427
+      ],
+      "width": 1236,
+      "height": 1093,
+      "sha256": "9ac308c54a71a559de680127cf06bbdeaae5761b74a3386c96bcae2ac452081b",
+      "bytes": 191304,
+      "site_repo_file": "papers/dsdit-2605.17980v2/9ac308c54a71a559de680127cf06bbdeaae5761b74a3386c96bcae2ac452081b.webp",
+      "site_sha256": "9ac308c54a71a559de680127cf06bbdeaae5761b74a3386c96bcae2ac452081b",
+      "site_bytes": 191304,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=6"
+    },
+    {
+      "figure_id": "dsd-fig2",
+      "kind": "paper",
+      "caption": "原图2：SECOND及FUSU 8×、16×定性对比。",
+      "page": 12,
+      "rect": [
+        131,
+        114,
+        484,
+        435
+      ],
+      "width": 1236,
+      "height": 1124,
+      "sha256": "fb94aaf5f65762b3ad5b16a20972ef7ebdc9aacd3decc81b0c440335bbd36251",
+      "bytes": 1141652,
+      "site_repo_file": "papers/dsdit-2605.17980v2/fb94aaf5f65762b3ad5b16a20972ef7ebdc9aacd3decc81b0c440335bbd36251.webp",
+      "site_sha256": "fb94aaf5f65762b3ad5b16a20972ef7ebdc9aacd3decc81b0c440335bbd36251",
+      "site_bytes": 1141652,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=12"
+    },
+    {
+      "figure_id": "dsd-fig3",
+      "kind": "paper",
+      "caption": "原图3：SECOND 16×各模块消融。",
+      "page": 14,
+      "rect": [
+        131,
+        114,
+        484,
+        218
+      ],
+      "width": 1236,
+      "height": 364,
+      "sha256": "29a788566951185864026c4c41f084a789ee58d6ee9fac3cf625de9f8ca5dbcc",
+      "bytes": 389276,
+      "site_repo_file": "papers/dsdit-2605.17980v2/29a788566951185864026c4c41f084a789ee58d6ee9fac3cf625de9f8ca5dbcc.webp",
+      "site_sha256": "29a788566951185864026c4c41f084a789ee58d6ee9fac3cf625de9f8ca5dbcc",
+      "site_bytes": 389276,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=14"
+    },
+    {
+      "figure_id": "dsd-fig4",
+      "kind": "paper",
+      "caption": "原图4：三模态直接联合注意力 M³-DiT。",
+      "page": 20,
+      "rect": [
+        204,
+        362,
+        411,
+        495
+      ],
+      "width": 725,
+      "height": 466,
+      "sha256": "65dd546ebfa945b5b8104b19e8cad33e3333e630af426ff761042404f1f3621e",
+      "bytes": 20570,
+      "site_repo_file": "papers/dsdit-2605.17980v2/65dd546ebfa945b5b8104b19e8cad33e3333e630af426ff761042404f1f3621e.webp",
+      "site_sha256": "65dd546ebfa945b5b8104b19e8cad33e3333e630af426ff761042404f1f3621e",
+      "site_bytes": 20570,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=20"
+    },
+    {
+      "figure_id": "dsd-fig5",
+      "kind": "paper",
+      "caption": "原图5：SECOND 16×引导系数扫描。",
+      "page": 22,
+      "rect": [
+        131,
+        111,
+        484,
+        378
+      ],
+      "width": 1236,
+      "height": 935,
+      "sha256": "0ff013c55ab4fff86944bbba6d857fe1059a9a0cdaef7071a30769be0c9f757b",
+      "bytes": 1189334,
+      "site_repo_file": "papers/dsdit-2605.17980v2/0ff013c55ab4fff86944bbba6d857fe1059a9a0cdaef7071a30769be0c9f757b.webp",
+      "site_sha256": "0ff013c55ab4fff86944bbba6d857fe1059a9a0cdaef7071a30769be0c9f757b",
+      "site_bytes": 1189334,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=22"
+    },
+    {
+      "figure_id": "dsd-fig6",
+      "kind": "paper",
+      "caption": "原图6：SECOND 8×的三个作者定性对照。",
+      "page": 24,
+      "rect": [
+        131,
+        113,
+        484,
+        629
+      ],
+      "width": 1236,
+      "height": 1807,
+      "sha256": "b15e19f48665bac81461603a679da645e7efc620cc6ce64b9fa382b73ddb27ee",
+      "bytes": 1905048,
+      "site_repo_file": "papers/dsdit-2605.17980v2/b15e19f48665bac81461603a679da645e7efc620cc6ce64b9fa382b73ddb27ee.webp",
+      "site_sha256": "b15e19f48665bac81461603a679da645e7efc620cc6ce64b9fa382b73ddb27ee",
+      "site_bytes": 1905048,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=24"
+    },
+    {
+      "figure_id": "dsd-fig7",
+      "kind": "paper",
+      "caption": "原图7：SECOND 16×的三个作者定性对照。",
+      "page": 25,
+      "rect": [
+        131,
+        113,
+        484,
+        629
+      ],
+      "width": 1236,
+      "height": 1807,
+      "sha256": "b366ca3ce3b43656781b6783b43f5ab6c2d42e39693ec4880b87a2f52723fe49",
+      "bytes": 1703282,
+      "site_repo_file": "papers/dsdit-2605.17980v2/b366ca3ce3b43656781b6783b43f5ab6c2d42e39693ec4880b87a2f52723fe49.webp",
+      "site_sha256": "b366ca3ce3b43656781b6783b43f5ab6c2d42e39693ec4880b87a2f52723fe49",
+      "site_bytes": 1703282,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=25"
+    },
+    {
+      "figure_id": "dsd-fig8",
+      "kind": "paper",
+      "caption": "原图8：FUSU 8×的三个作者定性对照。",
+      "page": 26,
+      "rect": [
+        131,
+        113,
+        484,
+        629
+      ],
+      "width": 1236,
+      "height": 1807,
+      "sha256": "87a8bdd2bb8b54f8eed0221231e608fcafa19c6e35ee3e9afc6f29ff0cf571bb",
+      "bytes": 2195852,
+      "site_repo_file": "papers/dsdit-2605.17980v2/87a8bdd2bb8b54f8eed0221231e608fcafa19c6e35ee3e9afc6f29ff0cf571bb.webp",
+      "site_sha256": "87a8bdd2bb8b54f8eed0221231e608fcafa19c6e35ee3e9afc6f29ff0cf571bb",
+      "site_bytes": 2195852,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=26"
+    },
+    {
+      "figure_id": "dsd-fig9",
+      "kind": "paper",
+      "caption": "原图9：FUSU 16×的三个作者定性对照。",
+      "page": 27,
+      "rect": [
+        131,
+        113,
+        484,
+        629
+      ],
+      "width": 1236,
+      "height": 1807,
+      "sha256": "927dbb61743fd608a1443bb40e61d2837c89976bbd00a3a07315108927f3764b",
+      "bytes": 1810384,
+      "site_repo_file": "papers/dsdit-2605.17980v2/927dbb61743fd608a1443bb40e61d2837c89976bbd00a3a07315108927f3764b.webp",
+      "site_sha256": "927dbb61743fd608a1443bb40e61d2837c89976bbd00a3a07315108927f3764b",
+      "site_bytes": 1810384,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=27"
+    },
+    {
+      "figure_id": "dsd-tab1",
+      "kind": "paper",
+      "caption": "原表1：SECOND与FUSU四个设置的指标。",
+      "page": 10,
+      "rect": [
+        131,
+        115,
+        484,
+        419
+      ],
+      "width": 1236,
+      "height": 1065,
+      "sha256": "25aceb4a7fe775755f365f3cd27a7335ee0e96667375719f0cc051e31176e53b",
+      "bytes": 64090,
+      "site_repo_file": "papers/dsdit-2605.17980v2/25aceb4a7fe775755f365f3cd27a7335ee0e96667375719f0cc051e31176e53b.webp",
+      "site_sha256": "25aceb4a7fe775755f365f3cd27a7335ee0e96667375719f0cc051e31176e53b",
+      "site_bytes": 64090,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=10"
+    },
+    {
+      "figure_id": "dsd-tab2",
+      "kind": "paper",
+      "caption": "原表2：CNAM-CD与真实双传感器实验。",
+      "page": 11,
+      "rect": [
+        131,
+        115,
+        484,
+        348
+      ],
+      "width": 1236,
+      "height": 816,
+      "sha256": "a369fe1d75b62f36d36bf65807d555c4ab2586c82ee2e56c0ad0b80bbf21e652",
+      "bytes": 48452,
+      "site_repo_file": "papers/dsdit-2605.17980v2/a369fe1d75b62f36d36bf65807d555c4ab2586c82ee2e56c0ad0b80bbf21e652.webp",
+      "site_sha256": "a369fe1d75b62f36d36bf65807d555c4ab2586c82ee2e56c0ad0b80bbf21e652",
+      "site_bytes": 48452,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=11"
+    },
+    {
+      "figure_id": "dsd-tab3",
+      "kind": "paper",
+      "caption": "原表3：双路注意力、PLW及自动引导消融。",
+      "page": 14,
+      "rect": [
+        131,
+        248,
+        484,
+        424
+      ],
+      "width": 1236,
+      "height": 616,
+      "sha256": "a222cd8a58ae528b6b95d58f23b3106e811bee92196f61f05e58038dd5c7cffe",
+      "bytes": 32948,
+      "site_repo_file": "papers/dsdit-2605.17980v2/a222cd8a58ae528b6b95d58f23b3106e811bee92196f61f05e58038dd5c7cffe.webp",
+      "site_sha256": "a222cd8a58ae528b6b95d58f23b3106e811bee92196f61f05e58038dd5c7cffe",
+      "site_bytes": 32948,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=14"
+    },
+    {
+      "figure_id": "dsd-tab4",
+      "kind": "paper",
+      "caption": "原表4：独立注入、直接相加、逐块融合比较。",
+      "page": 15,
+      "rect": [
+        131,
+        115,
+        484,
+        217
+      ],
+      "width": 1236,
+      "height": 358,
+      "sha256": "f2b58b2bc71b948d436c4e3aaa9d9db8bab5f3a055cfbf935082748e8cd0d67a",
+      "bytes": 22168,
+      "site_repo_file": "papers/dsdit-2605.17980v2/f2b58b2bc71b948d436c4e3aaa9d9db8bab5f3a055cfbf935082748e8cd0d67a.webp",
+      "site_sha256": "f2b58b2bc71b948d436c4e3aaa9d9db8bab5f3a055cfbf935082748e8cd0d67a",
+      "site_bytes": 22168,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=15"
+    },
+    {
+      "figure_id": "dsd-tab5",
+      "kind": "paper",
+      "caption": "原表5：引导系数对PSNR、LPIPS与无参考指标的影响。",
+      "page": 21,
+      "rect": [
+        131,
+        115,
+        484,
+        334
+      ],
+      "width": 1236,
+      "height": 767,
+      "sha256": "7e5985aebb01e63e119a1c8441b781da7faafabfe883f60799d6438aa4f89d00",
+      "bytes": 36568,
+      "site_repo_file": "papers/dsdit-2605.17980v2/7e5985aebb01e63e119a1c8441b781da7faafabfe883f60799d6438aa4f89d00.webp",
+      "site_sha256": "7e5985aebb01e63e119a1c8441b781da7faafabfe883f60799d6438aa4f89d00",
+      "site_bytes": 36568,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=21"
+    },
+    {
+      "figure_id": "dsd-tab6",
+      "kind": "paper",
+      "caption": "原表6：AG与PAG、SEG、ICG比较。",
+      "page": 21,
+      "rect": [
+        131,
+        358,
+        484,
+        464
+      ],
+      "width": 1236,
+      "height": 371,
+      "sha256": "6e4c542954abdccc41775a3a849d2f37f91687ea98e26e2efb53c6ca07ef73bb",
+      "bytes": 26614,
+      "site_repo_file": "papers/dsdit-2605.17980v2/6e4c542954abdccc41775a3a849d2f37f91687ea98e26e2efb53c6ca07ef73bb.webp",
+      "site_sha256": "6e4c542954abdccc41775a3a849d2f37f91687ea98e26e2efb53c6ca07ef73bb",
+      "site_bytes": 26614,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=21"
+    },
+    {
+      "figure_id": "dsd-tab7",
+      "kind": "paper",
+      "caption": "原表7：512²、A100、40步的实际计算代价。",
+      "page": 23,
+      "rect": [
+        131,
+        277,
+        484,
+        382
+      ],
+      "width": 1236,
+      "height": 368,
+      "sha256": "7cceb5b3feda6d933434262a888fee327302e0a79569fe50b6469d9ebc5d3c71",
+      "bytes": 22028,
+      "site_repo_file": "papers/dsdit-2605.17980v2/7cceb5b3feda6d933434262a888fee327302e0a79569fe50b6469d9ebc5d3c71.webp",
+      "site_sha256": "7cceb5b3feda6d933434262a888fee327302e0a79569fe50b6469d9ebc5d3c71",
+      "site_bytes": 22028,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=23"
+    },
+    {
+      "figure_id": "dsd-eq-1",
+      "kind": "equation",
+      "caption": "原式1：线性插值。",
+      "page": 5,
+      "rect": [
+        131,
+        649,
+        484,
+        670
+      ],
+      "width": 1236,
+      "height": 74,
+      "sha256": "b2fd8799dc9c73d0f910d01738ab2c809d129cf33c1bec2b7edd2512ce28161a",
+      "bytes": 2648,
+      "site_repo_file": "papers/dsdit-2605.17980v2/b2fd8799dc9c73d0f910d01738ab2c809d129cf33c1bec2b7edd2512ce28161a.webp",
+      "site_sha256": "b2fd8799dc9c73d0f910d01738ab2c809d129cf33c1bec2b7edd2512ce28161a",
+      "site_bytes": 2648,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=5"
+    },
+    {
+      "figure_id": "dsd-eq-2",
+      "kind": "equation",
+      "caption": "原式2：速度MSE训练。",
+      "page": 6,
+      "rect": [
+        131,
+        533,
+        484,
+        558
+      ],
+      "width": 1236,
+      "height": 88,
+      "sha256": "33855c78cff0db398482ed173487f3e6e6faa1aac07877f69252e0e1e762c33c",
+      "bytes": 4094,
+      "site_repo_file": "papers/dsdit-2605.17980v2/33855c78cff0db398482ed173487f3e6e6faa1aac07877f69252e0e1e762c33c.webp",
+      "site_sha256": "33855c78cff0db398482ed173487f3e6e6faa1aac07877f69252e0e1e762c33c",
+      "site_bytes": 4094,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=6"
+    },
+    {
+      "figure_id": "dsd-eq-3",
+      "kind": "equation",
+      "caption": "原式3：噪声与LR双向注意力。",
+      "page": 7,
+      "rect": [
+        131,
+        400,
+        484,
+        424
+      ],
+      "width": 1236,
+      "height": 84,
+      "sha256": "5ea39f59af46f0008c86e3cc9bbfeb3d53186c535b3653c8443803e0fc28cbc1",
+      "bytes": 5940,
+      "site_repo_file": "papers/dsdit-2605.17980v2/5ea39f59af46f0008c86e3cc9bbfeb3d53186c535b3653c8443803e0fc28cbc1.webp",
+      "site_sha256": "5ea39f59af46f0008c86e3cc9bbfeb3d53186c535b3653c8443803e0fc28cbc1",
+      "site_bytes": 5940,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=7"
+    },
+    {
+      "figure_id": "dsd-eq-4",
+      "kind": "equation",
+      "caption": "原式4：噪声与参考双向注意力。",
+      "page": 7,
+      "rect": [
+        131,
+        499,
+        484,
+        524
+      ],
+      "width": 1236,
+      "height": 88,
+      "sha256": "66562a4b64ef72d95b3f6eeb92614f40159beb36c2a57be1edd91dab89a28597",
+      "bytes": 5370,
+      "site_repo_file": "papers/dsdit-2605.17980v2/66562a4b64ef72d95b3f6eeb92614f40159beb36c2a57be1edd91dab89a28597.webp",
+      "site_sha256": "66562a4b64ef72d95b3f6eeb92614f40159beb36c2a57be1edd91dab89a28597",
+      "site_bytes": 5370,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=7"
+    },
+    {
+      "figure_id": "dsd-eq-5",
+      "kind": "equation",
+      "caption": "原式5：两条噪声输出相加。",
+      "page": 7,
+      "rect": [
+        131,
+        538,
+        484,
+        561
+      ],
+      "width": 1236,
+      "height": 81,
+      "sha256": "08c0a4a42220301e8987ce604d6a02cd151edc2b175322d01d921a49e21b5c05",
+      "bytes": 1790,
+      "site_repo_file": "papers/dsdit-2605.17980v2/08c0a4a42220301e8987ce604d6a02cd151edc2b175322d01d921a49e21b5c05.webp",
+      "site_sha256": "08c0a4a42220301e8987ce604d6a02cd151edc2b175322d01d921a49e21b5c05",
+      "site_bytes": 1790,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=7"
+    },
+    {
+      "figure_id": "dsd-eq-6",
+      "kind": "equation",
+      "caption": "原式6：逐块权重和零初始化投影。",
+      "page": 8,
+      "rect": [
+        198,
+        312,
+        484,
+        335
+      ],
+      "width": 1001,
+      "height": 81,
+      "sha256": "4da0222c93609a31f863507e00a5cbcebab0d0d43721a54ac9d53bdd46d88d0f",
+      "bytes": 4408,
+      "site_repo_file": "papers/dsdit-2605.17980v2/4da0222c93609a31f863507e00a5cbcebab0d0d43721a54ac9d53bdd46d88d0f.webp",
+      "site_sha256": "4da0222c93609a31f863507e00a5cbcebab0d0d43721a54ac9d53bdd46d88d0f",
+      "site_bytes": 4408,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=8"
+    },
+    {
+      "figure_id": "dsd-eq-7",
+      "kind": "equation",
+      "caption": "原式7：参考注意力缩放系数。",
+      "page": 8,
+      "rect": [
+        131,
+        543,
+        484,
+        566
+      ],
+      "width": 1236,
+      "height": 81,
+      "sha256": "48da34678efd75c6d45ebd1064f758c46094e6bd860e5c6d89ab5bf1adfc5f29",
+      "bytes": 1920,
+      "site_repo_file": "papers/dsdit-2605.17980v2/48da34678efd75c6d45ebd1064f758c46094e6bd860e5c6d89ab5bf1adfc5f29.webp",
+      "site_sha256": "48da34678efd75c6d45ebd1064f758c46094e6bd860e5c6d89ab5bf1adfc5f29",
+      "site_bytes": 1920,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=8"
+    },
+    {
+      "figure_id": "dsd-eq-8",
+      "kind": "equation",
+      "caption": "原式8：自动引导速度外推。",
+      "page": 8,
+      "rect": [
+        131,
+        646,
+        484,
+        671
+      ],
+      "width": 1236,
+      "height": 88,
+      "sha256": "8660962ac0b494f5dd3ed12c4a74580b506396bd288f0b5252334e0d18e4f408",
+      "bytes": 4362,
+      "site_repo_file": "papers/dsdit-2605.17980v2/8660962ac0b494f5dd3ed12c4a74580b506396bd288f0b5252334e0d18e4f408.webp",
+      "site_sha256": "8660962ac0b494f5dd3ed12c4a74580b506396bd288f0b5252334e0d18e4f408",
+      "site_bytes": 4362,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=8"
+    },
+    {
+      "figure_id": "dsd-eq-9",
+      "kind": "equation",
+      "caption": "原式9：独立注入。",
+      "page": 14,
+      "rect": [
+        131,
+        523,
+        484,
+        546
+      ],
+      "width": 1236,
+      "height": 81,
+      "sha256": "c35e09902b256ffccc600c5664ed053e2d709e93160f377646139116eea5a34e",
+      "bytes": 3804,
+      "site_repo_file": "papers/dsdit-2605.17980v2/c35e09902b256ffccc600c5664ed053e2d709e93160f377646139116eea5a34e.webp",
+      "site_sha256": "c35e09902b256ffccc600c5664ed053e2d709e93160f377646139116eea5a34e",
+      "site_bytes": 3804,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=14"
+    },
+    {
+      "figure_id": "dsd-eq-10",
+      "kind": "equation",
+      "caption": "原式10：直接相加注入。",
+      "page": 14,
+      "rect": [
+        131,
+        577,
+        484,
+        600
+      ],
+      "width": 1236,
+      "height": 81,
+      "sha256": "885e3dcf18ebe9e1e57533f9b2f18be7a62ba1bf1a4ef5e37dcb8f569e9ace91",
+      "bytes": 3104,
+      "site_repo_file": "papers/dsdit-2605.17980v2/885e3dcf18ebe9e1e57533f9b2f18be7a62ba1bf1a4ef5e37dcb8f569e9ace91.webp",
+      "site_sha256": "885e3dcf18ebe9e1e57533f9b2f18be7a62ba1bf1a4ef5e37dcb8f569e9ace91",
+      "site_bytes": 3104,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=14"
+    },
+    {
+      "figure_id": "dsd-eq-11",
+      "kind": "equation",
+      "caption": "原式11：三模态一次联合注意力。",
+      "page": 20,
+      "rect": [
+        131,
+        270,
+        484,
+        294
+      ],
+      "width": 1236,
+      "height": 84,
+      "sha256": "360461f29177e67cc455518613b2d7222de83a1105b7554cc1a65535307f7289",
+      "bytes": 6092,
+      "site_repo_file": "papers/dsdit-2605.17980v2/360461f29177e67cc455518613b2d7222de83a1105b7554cc1a65535307f7289.webp",
+      "site_sha256": "360461f29177e67cc455518613b2d7222de83a1105b7554cc1a65535307f7289",
+      "site_bytes": 6092,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=20"
+    },
+    {
+      "figure_id": "dsd-teach-softmax",
+      "kind": "teaching",
+      "caption": "教学图：固定噪声query的logits=[0,1,3]，在联合softmax里LR权重0.114；单独LR路径里LR权重0.731。两个输出后续相加，不是归一化为一个总和。",
+      "page": null,
+      "rect": null,
+      "width": 1475,
+      "height": 558,
+      "sha256": "7ce3364816a27c76b2f7e897c8fe33241ccfa788ab184efc323b9e5fd7154cbb",
+      "bytes": 9248,
+      "site_repo_file": "papers/dsdit-2605.17980v2/7ce3364816a27c76b2f7e897c8fe33241ccfa788ab184efc323b9e5fd7154cbb.webp",
+      "site_sha256": "7ce3364816a27c76b2f7e897c8fe33241ccfa788ab184efc323b9e5fd7154cbb",
+      "site_bytes": 9248,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=7"
+    },
+    {
+      "figure_id": "dsd-teach-guidance",
+      "kind": "teaching",
+      "caption": "教学图：原表5绘制，ω=1.2感知相似度最佳，但PSNR从1起持续下降，MUSIQ继续升高。",
+      "page": null,
+      "rect": null,
+      "width": 1620,
+      "height": 558,
+      "sha256": "242e4b64f749d7b72e8d08c714fc4f661a6f973e0db964c56a12a8888535a3a2",
+      "bytes": 23714,
+      "site_repo_file": "papers/dsdit-2605.17980v2/242e4b64f749d7b72e8d08c714fc4f661a6f973e0db964c56a12a8888535a3a2.webp",
+      "site_sha256": "242e4b64f749d7b72e8d08c714fc4f661a6f973e0db964c56a12a8888535a3a2",
+      "site_bytes": 23714,
+      "source_url": "https://arxiv.org/pdf/2605.17980v2#page=7"
+    }
+  ]
+}
