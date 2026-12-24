@@ -1,0 +1,185 @@
+{
+  "work": "RepFlow: Reciprocal Supervision Improves Generation and Representation in Flow Models",
+  "authors": [
+    "Weili Zeng",
+    "Feng Tian",
+    "Shengqi Liu",
+    "Yichao Yan"
+  ],
+  "fixed_version": "2609.33217v1",
+  "source_pdf": "https://arxiv.org/pdf/2609.33217v1",
+  "original_pdf_sha256": "80daed297c77930eb652c9c970cbcb49c484a1eb35fdcbddea238645d8a9a96b",
+  "assets": [
+    {
+      "index": 0,
+      "kind": "paper",
+      "caption": "RepFlow原图2，子图1，原生尺寸4354×1425",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "f2c9693f95d855640387b8acb28112f892bdb57c32609f756f2bf7c36183eb95",
+      "bytes": 2127300,
+      "repo_file": "papers/2609.33217v1/historical-reading/f2c9693f95d855640387b8acb28112f892bdb57c32609f756f2bf7c36183eb95.webp"
+    },
+    {
+      "index": 1,
+      "kind": "equation",
+      "caption": "$x_t=(1-t)x_0+tx_1,\\quad t:1\\to0,\\quad \\tau=1-t$",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "bac2e5956dae09fd1aa57af126136011ef31260c7ccd9578e7fa0df8af7b2154",
+      "bytes": 6668,
+      "repo_file": "papers/2609.33217v1/historical-reading/bac2e5956dae09fd1aa57af126136011ef31260c7ccd9578e7fa0df8af7b2154.svg"
+    },
+    {
+      "index": 2,
+      "kind": "paper",
+      "caption": "RepFlow原图3，子图1，原生尺寸3492×1769",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "a1cccbfcb7fb121d0ed2985dfcd3c5fffda7408ef9c496270d3eeb61682aeb20",
+      "bytes": 633920,
+      "repo_file": "papers/2609.33217v1/historical-reading/a1cccbfcb7fb121d0ed2985dfcd3c5fffda7408ef9c496270d3eeb61682aeb20.webp"
+    },
+    {
+      "index": 3,
+      "kind": "equation",
+      "caption": "$\\mathcal{L}_{G2R}=\\mathbb{E}\\left[\\frac{1}{|\\mathcal{M}|}\\sum_{i\\in\\mathcal{M}}\\ell_{SL1}(\\widehat{Y}_{t,i},\\mathrm{sg}(Y_{t,i}))\\right]$",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "fa699db23237233ca13d7db2c4ae240620ce576bf87468247941b226d0bb20ef",
+      "bytes": 14581,
+      "repo_file": "papers/2609.33217v1/historical-reading/fa699db23237233ca13d7db2c4ae240620ce576bf87468247941b226d0bb20ef.svg"
+    },
+    {
+      "index": 4,
+      "kind": "equation",
+      "caption": "$\\mathcal{L}_{R2G}=\\mathbb{E}\\left[\\frac{1}{N}\\sum_{i=1}^{N}(1-\\langle\\nu(Z_i),\\mathrm{sg}(\\nu(V_i))\\rangle)\\right]$",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "f7cc625807f5d66c8634423b9b2a924478d8be54a31a45cc1a36a64073b2e6b9",
+      "bytes": 12063,
+      "repo_file": "papers/2609.33217v1/historical-reading/f7cc625807f5d66c8634423b9b2a924478d8be54a31a45cc1a36a64073b2e6b9.svg"
+    },
+    {
+      "index": 5,
+      "kind": "equation",
+      "caption": "$\\mathbb{E}\\Vert Y-f\\Vert^2=\\mathbb{E}\\,\\mathrm{Tr}\\,\\mathrm{Var}[Y|U,T]+\\mathbb{E}\\Vert f-\\mathbb{E}[Y|U,T]\\Vert^2$",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "3695b1dad8cfc4f402eb9e76f3b5c27ef1d7fa9d51f17c9096b655b6f60f4e78",
+      "bytes": 9037,
+      "repo_file": "papers/2609.33217v1/historical-reading/3695b1dad8cfc4f402eb9e76f3b5c27ef1d7fa9d51f17c9096b655b6f60f4e78.svg"
+    },
+    {
+      "index": 6,
+      "kind": "equation",
+      "caption": "$\\mathcal{L}_{FD}=\\Vert\\mu_r-\\mu_g\\Vert^2+\\mathrm{Tr}\\left(\\Sigma_r+\\Sigma_g-2(\\Sigma_r^{1/2}\\Sigma_g\\Sigma_r^{1/2})^{1/2}\\right)$",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "6c256dfe4759207a3a74d557b502f3cc93e9eef5069a7c3b706827d84196822f",
+      "bytes": 11598,
+      "repo_file": "papers/2609.33217v1/historical-reading/6c256dfe4759207a3a74d557b502f3cc93e9eef5069a7c3b706827d84196822f.svg"
+    },
+    {
+      "index": 7,
+      "kind": "paper",
+      "caption": "RepFlow原图4，子图1，原生尺寸3724×1327",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "620d77d5f95694d885653ea9f146392964ed728607c1d0165c9612bd4539452a",
+      "bytes": 103164,
+      "repo_file": "papers/2609.33217v1/historical-reading/620d77d5f95694d885653ea9f146392964ed728607c1d0165c9612bd4539452a.webp"
+    },
+    {
+      "index": 8,
+      "kind": "paper",
+      "caption": "RepFlow原图5，子图1，原生尺寸1938×1370",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "12948c2b359fe3cd82cd8132f1e0074914c6dc1d89f0bd861e61be5b3706789c",
+      "bytes": 23200,
+      "repo_file": "papers/2609.33217v1/historical-reading/12948c2b359fe3cd82cd8132f1e0074914c6dc1d89f0bd861e61be5b3706789c.webp"
+    },
+    {
+      "index": 9,
+      "kind": "paper",
+      "caption": "RepFlow原图5，子图2，原生尺寸1938×1370",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "15d418533a105b9ef17a69627ce90e258cd569109f7e813af682e6d534772336",
+      "bytes": 23038,
+      "repo_file": "papers/2609.33217v1/historical-reading/15d418533a105b9ef17a69627ce90e258cd569109f7e813af682e6d534772336.webp"
+    },
+    {
+      "index": 10,
+      "kind": "paper",
+      "caption": "RepFlow原图6，子图1，原生尺寸2809×1714",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "1576ff6c5997146be5d807bf6a5f2a2f07a22b642bc98f69fb5cbb8cdcca8d2b",
+      "bytes": 277248,
+      "repo_file": "papers/2609.33217v1/historical-reading/1576ff6c5997146be5d807bf6a5f2a2f07a22b642bc98f69fb5cbb8cdcca8d2b.webp"
+    },
+    {
+      "index": 11,
+      "kind": "paper",
+      "caption": "RepFlow原图6，子图2，原生尺寸2809×1714",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "03ebdc10a0116bfc9562a2f4a2f8c0818c4415c8c93f1aac9645bbd49ca96ba3",
+      "bytes": 281012,
+      "repo_file": "papers/2609.33217v1/historical-reading/03ebdc10a0116bfc9562a2f4a2f8c0818c4415c8c93f1aac9645bbd49ca96ba3.webp"
+    },
+    {
+      "index": 12,
+      "kind": "paper",
+      "caption": "RepFlow原图7，子图1，原生尺寸2282×655",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "566305a2f236b6555bc1007a97d0217b99dd03bdeed7355575fd4d29cd3dd375",
+      "bytes": 2664066,
+      "repo_file": "papers/2609.33217v1/historical-reading/566305a2f236b6555bc1007a97d0217b99dd03bdeed7355575fd4d29cd3dd375.webp"
+    },
+    {
+      "index": 13,
+      "kind": "paper",
+      "caption": "RepFlow原图11，子图1，原生尺寸1280×1109",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "f6ad30e065ee495e71f9f7ced272eb143bd7e5029b58f067dc99c57bbbd352eb",
+      "bytes": 720364,
+      "repo_file": "papers/2609.33217v1/historical-reading/f6ad30e065ee495e71f9f7ced272eb143bd7e5029b58f067dc99c57bbbd352eb.jpg"
+    },
+    {
+      "index": 14,
+      "kind": "paper",
+      "caption": "RepFlow原图11，子图2，原生尺寸1280×1109",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "e0728775e747194f3d4b2e1635cb3142b0e14b0903a337b092bbff757d815ebb",
+      "bytes": 701794,
+      "repo_file": "papers/2609.33217v1/historical-reading/e0728775e747194f3d4b2e1635cb3142b0e14b0903a337b092bbff757d815ebb.jpg"
+    },
+    {
+      "index": 15,
+      "kind": "paper",
+      "caption": "RepFlow原图11，子图3，原生尺寸1280×1109",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "fd374fd20c4ee7b0346d0451a749a86a34df4b31c1d9bbcfbdf70461b296cd10",
+      "bytes": 671769,
+      "repo_file": "papers/2609.33217v1/historical-reading/fd374fd20c4ee7b0346d0451a749a86a34df4b31c1d9bbcfbdf70461b296cd10.jpg"
+    },
+    {
+      "index": 16,
+      "kind": "paper",
+      "caption": "RepFlow原图11，子图4，原生尺寸1280×1109",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "ff532a346ce4ea2905949beaa3f17b45a9fdb23c7a6c3089f54892206481a73b",
+      "bytes": 710745,
+      "repo_file": "papers/2609.33217v1/historical-reading/ff532a346ce4ea2905949beaa3f17b45a9fdb23c7a6c3089f54892206481a73b.jpg"
+    },
+    {
+      "index": 17,
+      "kind": "paper",
+      "caption": "RepFlow原图11，子图5，原生尺寸1280×1109",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "7d0a58ea0d976cb52f47a0ed061594ea50291ccb4d6ea18c66a8192c9dd63dbb",
+      "bytes": 841251,
+      "repo_file": "papers/2609.33217v1/historical-reading/7d0a58ea0d976cb52f47a0ed061594ea50291ccb4d6ea18c66a8192c9dd63dbb.jpg"
+    },
+    {
+      "index": 18,
+      "kind": "paper",
+      "caption": "RepFlow原图11，子图6，原生尺寸1280×1109",
+      "source_url": "https://arxiv.org/pdf/2609.33217v1",
+      "sha256": "fbb8d64c1355558ed6a5acb34746495fa1f84105f24b3273da0b79c9242579f2",
+      "bytes": 599962,
+      "repo_file": "papers/2609.33217v1/historical-reading/fbb8d64c1355558ed6a5acb34746495fa1f84105f24b3273da0b79c9242579f2.jpg"
+    }
+  ]
+}

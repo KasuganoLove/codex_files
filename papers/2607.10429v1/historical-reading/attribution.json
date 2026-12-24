@@ -1,0 +1,258 @@
+{
+  "work": "Data-efficient continuous conditional denoising diffusion model for microstructure generation",
+  "authors": [
+    "Tarakram Ramgopal",
+    "Gowtham Nimmal Haribabu",
+    "Hussein Farahani",
+    "Cornelis Bos",
+    "Siddhant Kumar"
+  ],
+  "fixed_version": "2607.10429v1",
+  "source_pdf": "https://arxiv.org/pdf/2607.10429v1",
+  "original_pdf_sha256": "7822bf3928395c5eab05837e19ce183bb50a1a8ef9725c0a572ebc5df4d78462",
+  "assets": [
+    {
+      "index": 0,
+      "kind": "paper",
+      "caption": "原图1：单通道四个数值同时编码相与边界；下方按平均锰含量展示不同微结构。先看四类编码，再看条带随条件出现。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "8ec4997c0ce6e92a571ee93bac5d25814bea8f4d015fdcbd7aa86cd0e25f0ade",
+      "bytes": 404319,
+      "repo_file": "papers/2607.10429v1/historical-reading/8ec4997c0ce6e92a571ee93bac5d25814bea8f4d015fdcbd7aa86cd0e25f0ade.svg"
+    },
+    {
+      "index": 1,
+      "kind": "paper",
+      "caption": "原图2：向右加噪，反向逐步生成；扩散步不是材料冷却的物理时间。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "1d4275a375db0aee90da3cac8e4e50210b2ae18a77cea8f2ed96c8f1cb1cba84",
+      "bytes": 1001248,
+      "repo_file": "papers/2607.10429v1/historical-reading/1d4275a375db0aee90da3cac8e4e50210b2ae18a77cea8f2ed96c8f1cb1cba84.svg"
+    },
+    {
+      "index": 2,
+      "kind": "equation",
+      "caption": "X0和Xt是1×256×256图像，展平后65536维；Hy是65536×65536对角矩阵，只需存65536个对角值。αt=1−βt，ᾱt为前t步乘积。第一/三行为原式12/5，第二行为对角高斯重参数化推导。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "71d31bc09ad7ce343bbd02daf610dfc6f9282d98256224c9cf2fb9c7fb18a5f5",
+      "bytes": 19427,
+      "repo_file": "papers/2607.10429v1/historical-reading/71d31bc09ad7ce343bbd02daf610dfc6f9282d98256224c9cf2fb9c7fb18a5f5.svg"
+    },
+    {
+      "index": 3,
+      "kind": "equation",
+      "caption": "t≥2时由贝叶斯条件高斯得到真实后验；将真实X0替换为网络预测Fθ，便得到学习的反向均值。网络直接预测干净X0，不是噪声ε或速度v。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "819e5c00603a147a42080d4ae2730ee7a2d5779000f012f744a370b285710b05",
+      "bytes": 19223,
+      "repo_file": "papers/2607.10429v1/historical-reading/819e5c00603a147a42080d4ae2730ee7a2d5779000f012f744a370b285710b05.svg"
+    },
+    {
+      "index": 4,
+      "kind": "paper",
+      "caption": "原图3：先训练图像特征到条件，再训练条件到特征；后者通过冻结的条件预测器构成回环。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "3e52efd1a530fe51c43eea3d201cda9c956288ed077c3cd15b32008c9bac321e",
+      "bytes": 481671,
+      "repo_file": "papers/2607.10429v1/historical-reading/3e52efd1a530fe51c43eea3d201cda9c956288ed077c3cd15b32008c9bac321e.svg"
+    },
+    {
+      "index": 5,
+      "kind": "paper",
+      "caption": "原图5：条件与扩散步经嵌入调制U-Net的残差块；网络预测干净图像，再交给采样器。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "76a871dc1b910d03e7bd298890e479ecf737abbff19eddac96f405235801cc93",
+      "bytes": 508384,
+      "repo_file": "papers/2607.10429v1/historical-reading/76a871dc1b910d03e7bd298890e479ecf737abbff19eddac96f405235801cc93.svg"
+    },
+    {
+      "index": 6,
+      "kind": "equation",
+      "caption": "H1为预训练特征提取器；第二行只更新H3，损失梯度穿过固定H2。hΞ支路同构。回归回环只约束输出标签，不能唯一决定高维嵌入。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "3ea75e2ce563bc8d8b2289cd997dd0fa965b0ff5cd6b99a16be8ae71b39fe9a4",
+      "bytes": 13961,
+      "repo_file": "papers/2607.10429v1/historical-reading/3ea75e2ce563bc8d8b2289cd997dd0fa965b0ff5cd6b99a16be8ae71b39fe9a4.svg"
+    },
+    {
+      "index": 7,
+      "kind": "teaching",
+      "caption": "第一行是原文将KL时间权重c设为1后的马氏误差；第二行是两像素教学例。同样.2误差，在噪声方差4的位置权重只为1/4。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "dc44734a365236a0f352a532daf86069692a18b0e1148afb8741e04cbb2c80f2",
+      "bytes": 15549,
+      "repo_file": "papers/2607.10429v1/historical-reading/dc44734a365236a0f352a532daf86069692a18b0e1148afb8741e04cbb2c80f2.svg"
+    },
+    {
+      "index": 8,
+      "kind": "teaching",
+      "caption": "自绘两像素算例：噪声标准差是1和2，损失权重是1和1/4。不是论文实验或学到的方差图。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "553c37ba2c3abbc8fe05354aa4e72ce82f3b1dcb3f7905cf1f550df3e247e55e",
+      "bytes": 39395,
+      "repo_file": "papers/2607.10429v1/historical-reading/553c37ba2c3abbc8fe05354aa4e72ce82f3b1dcb3f7905cf1f550df3e247e55e.png"
+    },
+    {
+      "index": 9,
+      "kind": "paper",
+      "caption": "原图4：查询条件不必等于训练标签，半径κ内的图像可提供监督。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "c8de87a8af194724ccf5905d94409976bd84f5ac4892b7ceaf85190854fb8b3c",
+      "bytes": 753320,
+      "repo_file": "papers/2607.10429v1/historical-reading/c8de87a8af194724ccf5905d94409976bd84f5ac4892b7ceaf85190854fb8b3c.svg"
+    },
+    {
+      "index": 10,
+      "kind": "equation",
+      "caption": "先选原始标签yj再加高斯扰动得到查询y；只有标签yi距y不超过κ的训练图Xi贡献监督。加噪和误差权重都采用查询y对应的Hy。省略的正常数不改变argmin。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "08d50fc4dfdb2e9c302c241af3c0fd6307ab83f36694f866e79c04b9d22b66fe",
+      "bytes": 24471,
+      "repo_file": "papers/2607.10429v1/historical-reading/08d50fc4dfdb2e9c302c241af3c0fd6307ab83f36694f866e79c04b9d22b66fe.svg"
+    },
+    {
+      "index": 11,
+      "kind": "teaching",
+      "caption": "自绘标签线：绿色窗口半径κ=.00024，最右侧样本不参加此查询的损失。不是数据集抽样结果。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "3a0cf75ffc8d4c20c928dd543f6f0c3d720364edaa6dfe45fd1a18507a6d7837",
+      "bytes": 38755,
+      "repo_file": "papers/2607.10429v1/historical-reading/3a0cf75ffc8d4c20c928dd543f6f0c3d720364edaa6dfe45fd1a18507a6d7837.png"
+    },
+    {
+      "index": 12,
+      "kind": "equation",
+      "caption": "有限标签集、连续高斯扰动且有限损失下，恰好命中某一个标签的概率为0。这是所写公式的数学检查，不是运行作者训练的结果。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "c5ffa92e1c560d07a88d6ba361c7aafc68e403fb8b267fb6c10699be7a0b0a0d",
+      "bytes": 12956,
+      "repo_file": "papers/2607.10429v1/historical-reading/c5ffa92e1c560d07a88d6ba361c7aafc68e403fb8b267fb6c10699be7a0b0a0d.svg"
+    },
+    {
+      "index": 13,
+      "kind": "teaching",
+      "caption": "第一行是原式26，第二行是单像素教学例。Γ=1为条件分支自身；Γ>1沿两分支差异继续前推。不是将两幅输出按凸权重平均。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "993bf3d776d8abfdea6607cefc08f1651b4134ec9f514fd6bd55018e712e41da",
+      "bytes": 14712,
+      "repo_file": "papers/2607.10429v1/historical-reading/993bf3d776d8abfdea6607cefc08f1651b4134ec9f514fd6bd55018e712e41da.svg"
+    },
+    {
+      "index": 14,
+      "kind": "teaching",
+      "caption": "依据原式5/12/26重画的信息流。只指出条件仍可经噪声进入，不宣称测得信息泄漏量或特定性能影响。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "47ee1dbe68e2fe40ac25dab7d90a729850080af665d57eee3dc70982f07cb8a3",
+      "bytes": 62511,
+      "repo_file": "papers/2607.10429v1/historical-reading/47ee1dbe68e2fe40ac25dab7d90a729850080af665d57eee3dc70982f07cb8a3.png"
+    },
+    {
+      "index": 15,
+      "kind": "paper",
+      "caption": "原式27–29：式27新增噪声写N(0,I)，而前面的反向协方差含H_y；式28使用没有上横线的α。两处按原样保留，等待实现澄清。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "e6289480ae6426870e85635ade6dd37a585bc68b9eb6537eba1f746eb3633ef8",
+      "bytes": 422251,
+      "repo_file": "papers/2607.10429v1/historical-reading/e6289480ae6426870e85635ade6dd37a585bc68b9eb6537eba1f746eb3633ef8.svg"
+    },
+    {
+      "index": 16,
+      "kind": "equation",
+      "caption": "确定性DDIM把当前预测的干净图与同一估计噪声组合到更低噪声层。这里s<t显式表示选中的前一时间，便于解释跳步；原式29写t−1，但未给250步到1000步的完整索引映射。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "3c1bcc9411fdb885c222e3baa197c9ebdabb0fb3d2dce8c2ac0cd58747acd108",
+      "bytes": 12258,
+      "repo_file": "papers/2607.10429v1/historical-reading/3c1bcc9411fdb885c222e3baa197c9ebdabb0fb3d2dce8c2ac0cd58747acd108.svg"
+    },
+    {
+      "index": 17,
+      "kind": "paper",
+      "caption": "原图A.19：每个条件的图像数很不均匀；标签密度与每标签重复次数都会进入训练权重。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "4b9c8b9e6f23620ae49f7e0146156a57449bba00c61fb856af481694847447e2",
+      "bytes": 429399,
+      "repo_file": "papers/2607.10429v1/historical-reading/4b9c8b9e6f23620ae49f7e0146156a57449bba00c61fb856af481694847447e2.svg"
+    },
+    {
+      "index": 18,
+      "kind": "equation",
+      "caption": "条件性计算：按原式字面并将ydomain解释为物理长度。若作者另用坐标定义需提供；此处未修补仿真数据。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "0b1fc02592ef1d9f4ec4a391b2bd7f5ad39d9595235ea5e93944bc32c1f4b1b6",
+      "bytes": 18806,
+      "repo_file": "papers/2607.10429v1/historical-reading/0b1fc02592ef1d9f4ec4a391b2bd7f5ad39d9595235ea5e93944bc32c1f4b1b6.svg"
+    },
+    {
+      "index": 19,
+      "kind": "paper",
+      "caption": "原图D.21：条件数746→500→250→100→50。保留所选条件的全部图像，故总图像数也一起变化。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "caf94339d933084a95021d03ba42aff7540ee8f92fc83f88650531f05e4993b5",
+      "bytes": 4027061,
+      "repo_file": "papers/2607.10429v1/historical-reading/caf94339d933084a95021d03ba42aff7540ee8f92fc83f88650531f05e4993b5.svg"
+    },
+    {
+      "index": 20,
+      "kind": "paper",
+      "caption": "原图D.22：约4万→2万→1万→5千→1千图像；小数据时开放边界增多，不能宣称1千张已充分解决任务。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "7f0e5ed89451f090ea0f473990204798f6de3d5d2153f5f64b4820dc45587469",
+      "bytes": 5320568,
+      "repo_file": "papers/2607.10429v1/historical-reading/7f0e5ed89451f090ea0f473990204798f6de3d5d2153f5f64b4820dc45587469.svg"
+    },
+    {
+      "index": 21,
+      "kind": "paper",
+      "caption": "原图6：同一条件下比较形貌、相图与二点自相关。上下图来自不同随机样本，不要求晶粒逐像素相同。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "8eb08a11169b3ee952547ff87e603243c08a12b2c231070358680c8636d404a1",
+      "bytes": 590557,
+      "repo_file": "papers/2607.10429v1/historical-reading/8eb08a11169b3ee952547ff87e603243c08a12b2c231070358680c8636d404a1.svg"
+    },
+    {
+      "index": 22,
+      "kind": "paper",
+      "caption": "原图8：晶粒尺寸/数量分布、条带指标、相界组成与相分数；高锰端仍有偏差。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "cd1f5ef4f7c305e895c11b41c2e4a6f913db6a1184d760c7fe3bc590e540e00f",
+      "bytes": 730710,
+      "repo_file": "papers/2607.10429v1/historical-reading/cd1f5ef4f7c305e895c11b41c2e4a6f913db6a1184d760c7fe3bc590e540e00f.svg"
+    },
+    {
+      "index": 23,
+      "kind": "paper",
+      "caption": "原图15：去掉邻域训练后的统计比较。按图内图例读灰色GT、红色完整模型、蓝色消融；原图题的红色描述不够一致。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "78bf4ebe2075159b9872306593c984f63f5b04ed307d17ef43951aaf3ee86325",
+      "bytes": 942122,
+      "repo_file": "papers/2607.10429v1/historical-reading/78bf4ebe2075159b9872306593c984f63f5b04ed307d17ef43951aaf3ee86325.svg"
+    },
+    {
+      "index": 24,
+      "kind": "paper",
+      "caption": "原图18：红圈指出开放晶界。一个小缺口可能合并两个晶粒，视觉差很小而统计差很大。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "a4f5909523fdee161b96cde015ac94cd14e7269773ce85aeb6338e47498d9318",
+      "bytes": 432525,
+      "repo_file": "papers/2607.10429v1/historical-reading/a4f5909523fdee161b96cde015ac94cd14e7269773ce85aeb6338e47498d9318.svg"
+    },
+    {
+      "index": 25,
+      "kind": "paper",
+      "caption": "原图11：1000次生成的平均采样时间，DDIM约4倍加速；柱上没有精确数值，不反推假精度。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "07e2f82948e717d330ef53398ecf160cb5531714fa4b9d322e51a65056b7998a",
+      "bytes": 360329,
+      "repo_file": "papers/2607.10429v1/historical-reading/07e2f82948e717d330ef53398ecf160cb5531714fa4b9d322e51a65056b7998a.svg"
+    },
+    {
+      "index": 26,
+      "kind": "paper",
+      "caption": "原表E.1/E.2：超参数、硬件与成本的确切来源。100000在原文写epochs，缺batch size，不能擅改为steps。",
+      "source_url": "https://arxiv.org/pdf/2607.10429v1",
+      "sha256": "de608ca2bda748350a1d4144d553b5e03e58eefd8ddfeca4248fee039416318f",
+      "bytes": 266446,
+      "repo_file": "papers/2607.10429v1/historical-reading/de608ca2bda748350a1d4144d553b5e03e58eefd8ddfeca4248fee039416318f.svg"
+    }
+  ]
+}

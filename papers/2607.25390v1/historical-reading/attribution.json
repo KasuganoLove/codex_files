@@ -1,0 +1,228 @@
+{
+  "work": "Noise-Free One-Step LoRA for Task-Driven Image Restoration with Diffusion Priors",
+  "authors": [
+    "Jaeha Kim",
+    "Kyoung Mu Lee"
+  ],
+  "fixed_version": "2607.25390v1",
+  "source_pdf": "https://arxiv.org/pdf/2607.25390v1",
+  "original_pdf_sha256": "1ef8ed90be659dd2a5fc3aebb9f22fe4965175f38243ebb2784f10e7df6f593c",
+  "assets": [
+    {
+      "index": 0,
+      "kind": "paper",
+      "caption": "原图1：同一猫图的两次EDTR输出可出现不同局部纹理；这是示例，不是波动概率估计。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "37bd3443525ada1e131b72256c89e2cf603bd79d13a23f355c8f36afa94acbf6",
+      "bytes": 882216,
+      "repo_file": "papers/2607.25390v1/historical-reading/37bd3443525ada1e131b72256c89e2cf603bd79d13a23f355c8f36afa94acbf6.svg"
+    },
+    {
+      "index": 1,
+      "kind": "paper",
+      "caption": "原图2：SwinIR预恢复、冻结SD、LoRA和色彩校正组成G；H与判别器只在各自阶段更新。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "fb55a724402c83b501e51a35a41e560ac93c519c81b8fdd0777928f6e2be9ba6",
+      "bytes": 693369,
+      "repo_file": "papers/2607.25390v1/historical-reading/fb55a724402c83b501e51a35a41e560ac93c519c81b8fdd0777928f6e2be9ba6.svg"
+    },
+    {
+      "index": 2,
+      "kind": "equation",
+      "caption": "r,d为RGB图；z为VAE缩放后的潜变量；s取checkpoint配置。固定公开配置t*=200，空文本嵌入仍需计算。第二行是公开实现的eps到clean-latent换算，不是论文新提出的扩散训练损失。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "71fb780c241fe372c6a74badd7eeb2c15b5c7b4a250024532f80721b71989f45",
+      "bytes": 32109,
+      "repo_file": "papers/2607.25390v1/historical-reading/71fb780c241fe372c6a74badd7eeb2c15b5c7b4a250024532f80721b71989f45.svg"
+    },
+    {
+      "index": 3,
+      "kind": "equation",
+      "caption": "k表示LoRA秩。LoRA改的是UNet内部变换，原骨干不更新；rank64配置也适配卷积、投影和前馈模块，不只注意力。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "eac60c0136b66b4d9578619343f67bfc105ff5b9221b7684e4c5828dd8a80906",
+      "bytes": 22972,
+      "repo_file": "papers/2607.25390v1/historical-reading/eac60c0136b66b4d9578619343f67bfc105ff5b9221b7684e4c5828dd8a80906.svg"
+    },
+    {
+      "index": 4,
+      "kind": "equation",
+      "caption": "H是当前任务网络，H̄是HQ预训练的固定任务老师；公开实现以目标层的元素平均L1再平均两网络。更新G时两套H权重冻结，但对恢复图的梯度穿过它们和VAE解码器，最终更新LoRA。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "8c6965a4119f20f6baf48b287a9df91c69fabd759b1d5257cdc7332a1586a82d",
+      "bytes": 18932,
+      "repo_file": "papers/2607.25390v1/historical-reading/8c6965a4119f20f6baf48b287a9df91c69fabd759b1d5257cdc7332a1586a82d.svg"
+    },
+    {
+      "index": 5,
+      "kind": "teaching",
+      "caption": "自绘梯度路径：只画G更新阶段，GT特征提供比较目标；训练H时用新的恢复图并停止对G求导。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "3f4ca95b2c6d355964b6bf0ba8ccf43c6288d42a532019ca1b6cb76168c6a15c",
+      "bytes": 102333,
+      "repo_file": "papers/2607.25390v1/historical-reading/3f4ca95b2c6d355964b6bf0ba8ccf43c6288d42a532019ca1b6cb76168c6a15c.png"
+    },
+    {
+      "index": 6,
+      "kind": "equation",
+      "caption": "先更新G，再用更新后的G重新算恢复图；这次no_grad切断G梯度。H看到半批恢复图和半批HQ，标签仍与各样本对应。不同任务的标准损失、特征层与γ分别配置。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "571e6dd9915e9d0a2922d0e400bbe82b10461e39d20062ebc1a92219ee07a412",
+      "bytes": 18832,
+      "repo_file": "papers/2607.25390v1/historical-reading/571e6dd9915e9d0a2922d0e400bbe82b10461e39d20062ebc1a92219ee07a412.svg"
+    },
+    {
+      "index": 7,
+      "kind": "paper",
+      "caption": "原图3：GAN微调时同时参考冻结的预GAN恢复器；蓝色分支提供任务特征锚点。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "2a6ae48c93e985f7541c3ac4de0d4599ec1682ea1dde84849285a44e1a8c6958",
+      "bytes": 539592,
+      "repo_file": "papers/2607.25390v1/historical-reading/2a6ae48c93e985f7541c3ac4de0d4599ec1682ea1dde84849285a44e1a8c6958.svg"
+    },
+    {
+      "index": 8,
+      "kind": "equation",
+      "caption": "先用任务特征训练G*，再拷贝其权重并冻结作为参照。GAN让输出更像HQ图分布，Lreg让任务特征少偏离已经会做任务的版本；不是把G*所有像素强制复制回来。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "48431d0f084dfe927629477650137a136beb7c66bfb8cdc8fd35dce5133f2c55",
+      "bytes": 15147,
+      "repo_file": "papers/2607.25390v1/historical-reading/48431d0f084dfe927629477650137a136beb7c66bfb8cdc8fd35dce5133f2c55.svg"
+    },
+    {
+      "index": 9,
+      "kind": "paper",
+      "caption": "原表4–6：GAN折中、多次随机预测聚合、一步恢复近邻；不能混用不同EDTR设置。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "39c77b920be256dcbfc46b7073303d3f1477a50cd656d081a703739da8971319",
+      "bytes": 466400,
+      "repo_file": "papers/2607.25390v1/historical-reading/39c77b920be256dcbfc46b7073303d3f1477a50cd656d081a703739da8971319.svg"
+    },
+    {
+      "index": 10,
+      "kind": "paper",
+      "caption": "原表1：三项任务、三种图像指标及LQ检测未收敛注释均保留。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "ac0319f81fbdf94826ddcf4d89ed175e07be3927dab48ac9b1f08c09c8d35c32",
+      "bytes": 531218,
+      "repo_file": "papers/2607.25390v1/historical-reading/ac0319f81fbdf94826ddcf4d89ed175e07be3927dab48ac9b1f08c09c8d35c32.svg"
+    },
+    {
+      "index": 11,
+      "kind": "paper",
+      "caption": "原图4–5：上半部鸟类分类，下半部飞机分割。HQ真值标注与HQ网络预测分开，黑色Dont Care不是背景真值。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "55c8a0da3af38fc21332f471cc3c02e8208194fed7d146d815ff0e1a5321beae",
+      "bytes": 2865220,
+      "repo_file": "papers/2607.25390v1/historical-reading/55c8a0da3af38fc21332f471cc3c02e8208194fed7d146d815ff0e1a5321beae.svg"
+    },
+    {
+      "index": 12,
+      "kind": "paper",
+      "caption": "原图6：沙发检测示例；HQ网络也可漏检，HQ Upper Bound只是参考设置，非数学上界。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "427a633709061502eed29b58b244a5014cd1cace6124b5d7e1e490bd399cf410",
+      "bytes": 2059222,
+      "repo_file": "papers/2607.25390v1/historical-reading/427a633709061502eed29b58b244a5014cd1cace6124b5d7e1e490bd399cf410.svg"
+    },
+    {
+      "index": 13,
+      "kind": "paper",
+      "caption": "原表2–3：适配器×噪声消融与输入敏感性，不含GAN微调。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "d5a91f2b5271e2e2e79d78bb9d6a0b3f0f655cf4d40a6414c4859ac36ece630e",
+      "bytes": 452747,
+      "repo_file": "papers/2607.25390v1/historical-reading/d5a91f2b5271e2e2e79d78bb9d6a0b3f0f655cf4d40a6414c4859ac36ece630e.svg"
+    },
+    {
+      "index": 14,
+      "kind": "paper",
+      "caption": "原表S2：rank360参数匹配与原版ControlNet；后者检测有+0.1，不能说每个格都下降。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "211c1f2193c9f5a2d0e545be944dca28692789ea0374601cc870ed8388f4be77",
+      "bytes": 421337,
+      "repo_file": "papers/2607.25390v1/historical-reading/211c1f2193c9f5a2d0e545be944dca28692789ea0374601cc870ed8388f4be77.svg"
+    },
+    {
+      "index": 15,
+      "kind": "paper",
+      "caption": "原图7：真实LQ的汽车与摩托车示例使用COCO重训模型；无逐像素HQ真值对照。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "cd54df15ae127b0a7a7b3fc5d9911db4f1bc7c0f93f326a78b875f1a61980a79",
+      "bytes": 1177392,
+      "repo_file": "papers/2607.25390v1/historical-reading/cd54df15ae127b0a7a7b3fc5d9911db4f1bc7c0f93f326a78b875f1a61980a79.svg"
+    },
+    {
+      "index": 16,
+      "kind": "paper",
+      "caption": "原表S3：COCO重训后在合成退化验证集的量化结果，区别于真实图定性例子。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "ba0b625d099122a855df7ad5f043e3b338b881006562c6c5a822b056a4df89c7",
+      "bytes": 422633,
+      "repo_file": "papers/2607.25390v1/historical-reading/ba0b625d099122a855df7ad5f043e3b338b881006562c6c5a822b056a4df89c7.svg"
+    },
+    {
+      "index": 17,
+      "kind": "paper",
+      "caption": "原表S4：只交换恢复器的跨任务测试，任务头固定。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "1d4130e2fc095913bed2c237138d16d5549835df11028543c5d8a9c370d50890",
+      "bytes": 416969,
+      "repo_file": "papers/2607.25390v1/historical-reading/1d4130e2fc095913bed2c237138d16d5549835df11028543c5d8a9c370d50890.svg"
+    },
+    {
+      "index": 18,
+      "kind": "paper",
+      "caption": "原表S5：VOC恢复器迁移到COCO，后者仍提供HQ训练的目标域检测器。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "6e146154314a93db3e3edf8a31fe1c5d885854504d1f4aef527e424233f5b76d",
+      "bytes": 417448,
+      "repo_file": "papers/2607.25390v1/historical-reading/6e146154314a93db3e3edf8a31fe1c5d885854504d1f4aef527e424233f5b76d.svg"
+    },
+    {
+      "index": 19,
+      "kind": "paper",
+      "caption": "原图8：WESTIN、Resurfacing和standstill的恢复及OCR预测；下面正文区分视觉可辨认与整体准确率。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "cd3be7a822464a9ec7bce399048104123f3e6d6850f7d3ef0be24bccc66ba4b2",
+      "bytes": 591871,
+      "repo_file": "papers/2607.25390v1/historical-reading/cd3be7a822464a9ec7bce399048104123f3e6d6850f7d3ef0be24bccc66ba4b2.svg"
+    },
+    {
+      "index": 20,
+      "kind": "paper",
+      "caption": "原表7：OCR词准确率与位置字符准确率；25.7%距HQ的95.7%仍很远。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "9450ded01c2130012813d5ba871656b9d631cc03d6bfc459559f4df0c5a890f0",
+      "bytes": 592557,
+      "repo_file": "papers/2607.25390v1/historical-reading/9450ded01c2130012813d5ba871656b9d631cc03d6bfc459559f4df0c5a890f0.svg"
+    },
+    {
+      "index": 21,
+      "kind": "paper",
+      "caption": "原表S1：灰字冻结参数，黑字可训练参数；计时排除下游任务网络。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "c547f0ec3a2c838af53d7719537e5683aca60d6560ad92f6d4f100d1cc8b5ca3",
+      "bytes": 398197,
+      "repo_file": "papers/2607.25390v1/historical-reading/c547f0ec3a2c838af53d7719537e5683aca60d6560ad92f6d4f100d1cc8b5ca3.svg"
+    },
+    {
+      "index": 22,
+      "kind": "teaching",
+      "caption": "第二行取一个低通特征值为.5的教学方向v，不是作者滤波器实测频率。它说明非幂等低通不构成互补正交频带；第一行才是代码五层线性滤波的结构恒等式。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "27e80ba095807b2910281dc70f546204ba983549cc1769c33e4589ff6da8c930",
+      "bytes": 12099,
+      "repo_file": "papers/2607.25390v1/historical-reading/27e80ba095807b2910281dc70f546204ba983549cc1769c33e4589ff6da8c930.svg"
+    },
+    {
+      "index": 23,
+      "kind": "teaching",
+      "caption": "自绘示意：颜色只标记不同输入词，不代表识别结果；每格256×64，8行2列组成512×512。是否存在邻词影响须进一步交换批内词实测。",
+      "source_url": "https://arxiv.org/pdf/2607.25390v1",
+      "sha256": "80d0afc0ebfc27066e8cb67f4db058474788e86ed93174cc83882b7567201e7b",
+      "bytes": 73170,
+      "repo_file": "papers/2607.25390v1/historical-reading/80d0afc0ebfc27066e8cb67f4db058474788e86ed93174cc83882b7567201e7b.png"
+    }
+  ]
+}
