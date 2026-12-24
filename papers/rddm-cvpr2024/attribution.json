@@ -1,0 +1,315 @@
+{
+  "title": "Residual Denoising Diffusion Models",
+  "authors": [
+    "Jiawei Liu",
+    "Qiang Wang",
+    "Huijie Fan",
+    "Yinong Wang",
+    "Yandong Tang",
+    "Liangqiong Qu"
+  ],
+  "official_sources": [
+    "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.html",
+    "https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.pdf",
+    "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf",
+    "https://arxiv.org/abs/2308.13712",
+    "https://github.com/nachifur/RDDM"
+  ],
+  "assets": [
+    {
+      "id": "rddm-fig3",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.pdf#page=3",
+      "original_sha256": "1cecfc10de651ba1f0190e4d939d29a5c0269bcc6045cba33ef8cf5e1d097d11",
+      "original_bytes": 173530,
+      "site_repo_file": "papers/rddm-cvpr2024/1cecfc10de651ba1f0190e4d939d29a5c0269bcc6045cba33ef8cf5e1d097d11.webp",
+      "site_sha256": "1cecfc10de651ba1f0190e4d939d29a5c0269bcc6045cba33ef8cf5e1d097d11"
+    },
+    {
+      "id": "rddm-fig2",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.pdf#page=2",
+      "original_sha256": "d522fc62f8377bbdd2ad5ba75106a624aaaced1662e45c965a8f4e334005c66d",
+      "original_bytes": 59396,
+      "site_repo_file": "papers/rddm-cvpr2024/d522fc62f8377bbdd2ad5ba75106a624aaaced1662e45c965a8f4e334005c66d.webp",
+      "site_sha256": "d522fc62f8377bbdd2ad5ba75106a624aaaced1662e45c965a8f4e334005c66d"
+    },
+    {
+      "id": "rddm-eq1",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.html",
+      "original_sha256": "5636ef1251fffc527c415d10928758b73bcf9d7d4be6506f041f0f15a7455abd",
+      "original_bytes": 18540,
+      "site_repo_file": "papers/rddm-cvpr2024/29108ad3d72a3d2c04b197962b57f800d4f0070e4c79aa8063f17225cf3d6f07.png",
+      "site_sha256": "29108ad3d72a3d2c04b197962b57f800d4f0070e4c79aa8063f17225cf3d6f07",
+      "vector_repo_file": "papers/rddm-cvpr2024/5636ef1251fffc527c415d10928758b73bcf9d7d4be6506f041f0f15a7455abd.svg",
+      "vector_sha256": "5636ef1251fffc527c415d10928758b73bcf9d7d4be6506f041f0f15a7455abd"
+    },
+    {
+      "id": "rddm-eq2",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.html",
+      "original_sha256": "9ffbd08c0ad953bb70edada5166013bd08a2ca9d2941f19eb05ba39afd0e52e6",
+      "original_bytes": 17125,
+      "site_repo_file": "papers/rddm-cvpr2024/9610a9500e1906e441073246ce504afb901e8b5fb4bcf956f972c0adf06a0ff2.png",
+      "site_sha256": "9610a9500e1906e441073246ce504afb901e8b5fb4bcf956f972c0adf06a0ff2",
+      "vector_repo_file": "papers/rddm-cvpr2024/9ffbd08c0ad953bb70edada5166013bd08a2ca9d2941f19eb05ba39afd0e52e6.svg",
+      "vector_sha256": "9ffbd08c0ad953bb70edada5166013bd08a2ca9d2941f19eb05ba39afd0e52e6"
+    },
+    {
+      "id": "rddm-fig1",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.pdf#page=1",
+      "original_sha256": "51d57dfea93b43386d9e01789004d8449d15657af9d3fc30b06c386ba847359a",
+      "original_bytes": 11604,
+      "site_repo_file": "papers/rddm-cvpr2024/51d57dfea93b43386d9e01789004d8449d15657af9d3fc30b06c386ba847359a.webp",
+      "site_sha256": "51d57dfea93b43386d9e01789004d8449d15657af9d3fc30b06c386ba847359a"
+    },
+    {
+      "id": "rddm-fig4",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.pdf#page=6",
+      "original_sha256": "cfb546d85a6e9477f31b5b3a267bb47a4a7ada9862dae45f13a639655f5517eb",
+      "original_bytes": 25170,
+      "site_repo_file": "papers/rddm-cvpr2024/cfb546d85a6e9477f31b5b3a267bb47a4a7ada9862dae45f13a639655f5517eb.webp",
+      "site_sha256": "cfb546d85a6e9477f31b5b3a267bb47a4a7ada9862dae45f13a639655f5517eb"
+    },
+    {
+      "id": "rddm-teaching",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.pdf#page=4",
+      "original_sha256": "049048b9e7bfc4ebc1253dfdc5d9df787d409adf7a3f35c15d342441f5daed61",
+      "original_bytes": 37272,
+      "site_repo_file": "papers/rddm-cvpr2024/049048b9e7bfc4ebc1253dfdc5d9df787d409adf7a3f35c15d342441f5daed61.webp",
+      "site_sha256": "049048b9e7bfc4ebc1253dfdc5d9df787d409adf7a3f35c15d342441f5daed61"
+    },
+    {
+      "id": "rddm-eq4",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.html",
+      "original_sha256": "44466259905d75aed9c25b2453b0d3956921cd78f9a4acca86a66804d7a71d3f",
+      "original_bytes": 24446,
+      "site_repo_file": "papers/rddm-cvpr2024/ed7602edf400c635ec310a2f4f74b8190ceda4659ea161e841a51ac1b766e316.png",
+      "site_sha256": "ed7602edf400c635ec310a2f4f74b8190ceda4659ea161e841a51ac1b766e316",
+      "vector_repo_file": "papers/rddm-cvpr2024/44466259905d75aed9c25b2453b0d3956921cd78f9a4acca86a66804d7a71d3f.svg",
+      "vector_sha256": "44466259905d75aed9c25b2453b0d3956921cd78f9a4acca86a66804d7a71d3f"
+    },
+    {
+      "id": "rddm-fig18",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=15",
+      "original_sha256": "6812321180a2cf4ad6cd3f948fcb32da92f8cb01b6bf6a2795603bc028b32490",
+      "original_bytes": 92236,
+      "site_repo_file": "papers/rddm-cvpr2024/6812321180a2cf4ad6cd3f948fcb32da92f8cb01b6bf6a2795603bc028b32490.webp",
+      "site_sha256": "6812321180a2cf4ad6cd3f948fcb32da92f8cb01b6bf6a2795603bc028b32490"
+    },
+    {
+      "id": "rddm-eq3",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.html",
+      "original_sha256": "897070fbe180624f1ce80b9db691126f8d340b387ac2001a7279b13153f58c09",
+      "original_bytes": 21441,
+      "site_repo_file": "papers/rddm-cvpr2024/2806b5575399c8c785073676dd194d27fd91fa690865ce1ecc740b24288890e0.png",
+      "site_sha256": "2806b5575399c8c785073676dd194d27fd91fa690865ce1ecc740b24288890e0",
+      "vector_repo_file": "papers/rddm-cvpr2024/897070fbe180624f1ce80b9db691126f8d340b387ac2001a7279b13153f58c09.svg",
+      "vector_sha256": "897070fbe180624f1ce80b9db691126f8d340b387ac2001a7279b13153f58c09"
+    },
+    {
+      "id": "rddm-eq5",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.html",
+      "original_sha256": "d5cc2fc435c2d656e8265465f8b858c2a4a9b238dd8488ef25d7fe56a4ba28a9",
+      "original_bytes": 24447,
+      "site_repo_file": "papers/rddm-cvpr2024/b0661d523aaea2dfa9fa03ad9f24fef07cb552306a4e8c1c39cc860ecf462e98.png",
+      "site_sha256": "b0661d523aaea2dfa9fa03ad9f24fef07cb552306a4e8c1c39cc860ecf462e98",
+      "vector_repo_file": "papers/rddm-cvpr2024/d5cc2fc435c2d656e8265465f8b858c2a4a9b238dd8488ef25d7fe56a4ba28a9.svg",
+      "vector_sha256": "d5cc2fc435c2d656e8265465f8b858c2a4a9b238dd8488ef25d7fe56a4ba28a9"
+    },
+    {
+      "id": "rddm-fig19",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=15",
+      "original_sha256": "4403b99adb781624262e62bcf9042f7021b7dc059c96ef9b5d59126922bc241b",
+      "original_bytes": 227672,
+      "site_repo_file": "papers/rddm-cvpr2024/4403b99adb781624262e62bcf9042f7021b7dc059c96ef9b5d59126922bc241b.webp",
+      "site_sha256": "4403b99adb781624262e62bcf9042f7021b7dc059c96ef9b5d59126922bc241b"
+    },
+    {
+      "id": "rddm-fig14",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=12",
+      "original_sha256": "a549ba378260eadedf364935ea4e186e6c2403b8551f8efa9284d6e5154783b5",
+      "original_bytes": 572930,
+      "site_repo_file": "papers/rddm-cvpr2024/a549ba378260eadedf364935ea4e186e6c2403b8551f8efa9284d6e5154783b5.webp",
+      "site_sha256": "a549ba378260eadedf364935ea4e186e6c2403b8551f8efa9284d6e5154783b5"
+    },
+    {
+      "id": "rddm-fig15",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=12",
+      "original_sha256": "0e2d7e4c574308a9c7e521661668087ed89e0cfecc8ae80873b8db6b04bac05d",
+      "original_bytes": 319614,
+      "site_repo_file": "papers/rddm-cvpr2024/0e2d7e4c574308a9c7e521661668087ed89e0cfecc8ae80873b8db6b04bac05d.webp",
+      "site_sha256": "0e2d7e4c574308a9c7e521661668087ed89e0cfecc8ae80873b8db6b04bac05d"
+    },
+    {
+      "id": "rddm-fig6",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.pdf#page=7",
+      "original_sha256": "4cedb1128b09ba6504a0fdc6668df36ae192835aa187c51711e973560839ba85",
+      "original_bytes": 211810,
+      "site_repo_file": "papers/rddm-cvpr2024/4cedb1128b09ba6504a0fdc6668df36ae192835aa187c51711e973560839ba85.webp",
+      "site_sha256": "4cedb1128b09ba6504a0fdc6668df36ae192835aa187c51711e973560839ba85"
+    },
+    {
+      "id": "rddm-eq8",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.html",
+      "original_sha256": "218dee507b7e53a24b4a6ea5a7fa003b94003a1c99dc30b5b538b4327e3ba68c",
+      "original_bytes": 14077,
+      "site_repo_file": "papers/rddm-cvpr2024/35c2cfb1bebfbedf346c13745b1c596125a203ac6f211968514c06138409011c.png",
+      "site_sha256": "35c2cfb1bebfbedf346c13745b1c596125a203ac6f211968514c06138409011c",
+      "vector_repo_file": "papers/rddm-cvpr2024/218dee507b7e53a24b4a6ea5a7fa003b94003a1c99dc30b5b538b4327e3ba68c.svg",
+      "vector_sha256": "218dee507b7e53a24b4a6ea5a7fa003b94003a1c99dc30b5b538b4327e3ba68c"
+    },
+    {
+      "id": "rddm-fig16",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=13",
+      "original_sha256": "d206b4ee12fe132e65be4247b86af3e9ea632f5c0b828af642381f96fd383192",
+      "original_bytes": 488468,
+      "site_repo_file": "papers/rddm-cvpr2024/d206b4ee12fe132e65be4247b86af3e9ea632f5c0b828af642381f96fd383192.webp",
+      "site_sha256": "d206b4ee12fe132e65be4247b86af3e9ea632f5c0b828af642381f96fd383192"
+    },
+    {
+      "id": "rddm-fig17",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=14",
+      "original_sha256": "7123e0298d0927aa0e0764c1b517a0772a2fb19593b34228c9e8ae496f28d135",
+      "original_bytes": 861764,
+      "site_repo_file": "papers/rddm-cvpr2024/7123e0298d0927aa0e0764c1b517a0772a2fb19593b34228c9e8ae496f28d135.webp",
+      "site_sha256": "7123e0298d0927aa0e0764c1b517a0772a2fb19593b34228c9e8ae496f28d135"
+    },
+    {
+      "id": "rddm-eq6",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.html",
+      "original_sha256": "84b434637c079c19a2fc75089b86ad956907a8fc8a70b40bcb03063079f2bba4",
+      "original_bytes": 17936,
+      "site_repo_file": "papers/rddm-cvpr2024/f89a329c84a52115c2a4e0ebe3f4c7e1da93fd5f2a25b964f0b8b3c147d7f9b1.png",
+      "site_sha256": "f89a329c84a52115c2a4e0ebe3f4c7e1da93fd5f2a25b964f0b8b3c147d7f9b1",
+      "vector_repo_file": "papers/rddm-cvpr2024/84b434637c079c19a2fc75089b86ad956907a8fc8a70b40bcb03063079f2bba4.svg",
+      "vector_sha256": "84b434637c079c19a2fc75089b86ad956907a8fc8a70b40bcb03063079f2bba4"
+    },
+    {
+      "id": "rddm-eq7",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.html",
+      "original_sha256": "560d7acc787f018f9021949b8d3389610cc88f3a4f0c4aed383b11510584e5d8",
+      "original_bytes": 13861,
+      "site_repo_file": "papers/rddm-cvpr2024/c5b9d24b90f3ad828a2638853e2368f5332254f1c24a67b34742739ab880dcca.png",
+      "site_sha256": "c5b9d24b90f3ad828a2638853e2368f5332254f1c24a67b34742739ab880dcca",
+      "vector_repo_file": "papers/rddm-cvpr2024/560d7acc787f018f9021949b8d3389610cc88f3a4f0c4aed383b11510584e5d8.svg",
+      "vector_sha256": "560d7acc787f018f9021949b8d3389610cc88f3a4f0c4aed383b11510584e5d8"
+    },
+    {
+      "id": "rddm-fig8",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=4",
+      "original_sha256": "71c09ace7aab8a69ac1ca0061e0d886efe9250638c7917a2d682f203a309cc65",
+      "original_bytes": 737844,
+      "site_repo_file": "papers/rddm-cvpr2024/71c09ace7aab8a69ac1ca0061e0d886efe9250638c7917a2d682f203a309cc65.webp",
+      "site_sha256": "71c09ace7aab8a69ac1ca0061e0d886efe9250638c7917a2d682f203a309cc65"
+    },
+    {
+      "id": "rddm-fig5",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.pdf#page=6",
+      "original_sha256": "fe83098f8e002f755460372a42d0fcc23f4796590919dd345303008ed7b831b2",
+      "original_bytes": 122884,
+      "site_repo_file": "papers/rddm-cvpr2024/fe83098f8e002f755460372a42d0fcc23f4796590919dd345303008ed7b831b2.webp",
+      "site_sha256": "fe83098f8e002f755460372a42d0fcc23f4796590919dd345303008ed7b831b2"
+    },
+    {
+      "id": "rddm-fig7",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.pdf#page=8",
+      "original_sha256": "28ca046dcd3593a3ecc93871d431d97abdd6504ffe18e74919574008d2650064",
+      "original_bytes": 589602,
+      "site_repo_file": "papers/rddm-cvpr2024/28ca046dcd3593a3ecc93871d431d97abdd6504ffe18e74919574008d2650064.webp",
+      "site_sha256": "28ca046dcd3593a3ecc93871d431d97abdd6504ffe18e74919574008d2650064"
+    },
+    {
+      "id": "rddm-fig9",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=9",
+      "original_sha256": "c1350c8e7ce1c1f067de4d51d99c6a673605adfc3cf6bf1264b20a63df5782f4",
+      "original_bytes": 393284,
+      "site_repo_file": "papers/rddm-cvpr2024/c1350c8e7ce1c1f067de4d51d99c6a673605adfc3cf6bf1264b20a63df5782f4.webp",
+      "site_sha256": "c1350c8e7ce1c1f067de4d51d99c6a673605adfc3cf6bf1264b20a63df5782f4"
+    },
+    {
+      "id": "rddm-fig10",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=9",
+      "original_sha256": "ed6905e98775aa2640e2c1a74399b3d046f44c9e9e8be444d603922293c1fd41",
+      "original_bytes": 419066,
+      "site_repo_file": "papers/rddm-cvpr2024/ed6905e98775aa2640e2c1a74399b3d046f44c9e9e8be444d603922293c1fd41.webp",
+      "site_sha256": "ed6905e98775aa2640e2c1a74399b3d046f44c9e9e8be444d603922293c1fd41"
+    },
+    {
+      "id": "rddm-fig11",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=10",
+      "original_sha256": "c0df671ba2e8b9556e88a534c388911c1b680f96d09276abfd680dd9325de63a",
+      "original_bytes": 575902,
+      "site_repo_file": "papers/rddm-cvpr2024/c0df671ba2e8b9556e88a534c388911c1b680f96d09276abfd680dd9325de63a.webp",
+      "site_sha256": "c0df671ba2e8b9556e88a534c388911c1b680f96d09276abfd680dd9325de63a"
+    },
+    {
+      "id": "rddm-fig12",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=11",
+      "original_sha256": "84eb621866f1edbb36a18c6a9b0641c74ac2ba0106afd65dd4252cb00bbde3d6",
+      "original_bytes": 363864,
+      "site_repo_file": "papers/rddm-cvpr2024/84eb621866f1edbb36a18c6a9b0641c74ac2ba0106afd65dd4252cb00bbde3d6.webp",
+      "site_sha256": "84eb621866f1edbb36a18c6a9b0641c74ac2ba0106afd65dd4252cb00bbde3d6"
+    },
+    {
+      "id": "rddm-fig13",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=11",
+      "original_sha256": "5f83f371539f061b5b980a0b6552a5eedd3458a378910075e612ddbb021d1800",
+      "original_bytes": 569640,
+      "site_repo_file": "papers/rddm-cvpr2024/5f83f371539f061b5b980a0b6552a5eedd3458a378910075e612ddbb021d1800.webp",
+      "site_sha256": "5f83f371539f061b5b980a0b6552a5eedd3458a378910075e612ddbb021d1800"
+    },
+    {
+      "id": "rddm-fig20",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=16",
+      "original_sha256": "a4e42ad6cf561b7dac25179dbc59c26e6ecf08e6a28b351919976298ca786b14",
+      "original_bytes": 531708,
+      "site_repo_file": "papers/rddm-cvpr2024/a4e42ad6cf561b7dac25179dbc59c26e6ecf08e6a28b351919976298ca786b14.webp",
+      "site_sha256": "a4e42ad6cf561b7dac25179dbc59c26e6ecf08e6a28b351919976298ca786b14"
+    },
+    {
+      "id": "rddm-fig21",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=16",
+      "original_sha256": "3984f43a073ecdf47677da58358c986d298a054311a53fdd1292aff6cad8754f",
+      "original_bytes": 325184,
+      "site_repo_file": "papers/rddm-cvpr2024/3984f43a073ecdf47677da58358c986d298a054311a53fdd1292aff6cad8754f.webp",
+      "site_sha256": "3984f43a073ecdf47677da58358c986d298a054311a53fdd1292aff6cad8754f"
+    },
+    {
+      "id": "rddm-fig22",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Liu_Residual_Denoising_Diffusion_CVPR_2024_supplemental.pdf#page=17",
+      "original_sha256": "50a64115858d490ef046a31bdbafe93ce4ed8b52520d94ae3053bbb6dc17541d",
+      "original_bytes": 181120,
+      "site_repo_file": "papers/rddm-cvpr2024/50a64115858d490ef046a31bdbafe93ce4ed8b52520d94ae3053bbb6dc17541d.webp",
+      "site_sha256": "50a64115858d490ef046a31bdbafe93ce4ed8b52520d94ae3053bbb6dc17541d"
+    }
+  ]
+}
