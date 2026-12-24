@@ -1,0 +1,843 @@
+{
+  "title": "KLIP: localized distribution shift detection via KL-divergence with diffusion priors in Inverse Problems",
+  "authors": [
+    "Alireza Kheirandish",
+    "Jihoon Hong",
+    "Sara Fridovich-Keil"
+  ],
+  "version": "arxiv:2605.31596v1",
+  "source_url": "https://arxiv.org/pdf/2605.31596v1",
+  "pdf_sha256": "af05fe505adf7526cbac0b0793d02793517a47b825ac8127909894579eb3f639",
+  "assets": [
+    {
+      "figure_id": "klip-fig1",
+      "kind": "paper",
+      "caption": "原图1：稀疏CT与人脸去模糊的局部异常热图。",
+      "page": 1,
+      "rect": [
+        315,
+        235,
+        556,
+        490
+      ],
+      "width": 748,
+      "height": 791,
+      "sha256": "918f1ed2567f7e00a2bb8288f88cef4992218169582d3e283511ba964f807ba8",
+      "bytes": 361122,
+      "site_repo_file": "papers/klip-2605.31596v1/918f1ed2567f7e00a2bb8288f88cef4992218169582d3e283511ba964f807ba8.webp",
+      "site_sha256": "918f1ed2567f7e00a2bb8288f88cef4992218169582d3e283511ba964f807ba8",
+      "site_bytes": 361122,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=1"
+    },
+    {
+      "figure_id": "klip-fig2",
+      "kind": "paper",
+      "caption": "原图2：观测likelihood与扩散先验共同修正状态。",
+      "page": 3,
+      "rect": [
+        56,
+        69,
+        556,
+        209
+      ],
+      "width": 1551,
+      "height": 435,
+      "sha256": "686b7d65ab9b8608019cb51a7292089cfd342d01341fd5cbe7c1f8cc03c108c3",
+      "bytes": 272762,
+      "site_repo_file": "papers/klip-2605.31596v1/686b7d65ab9b8608019cb51a7292089cfd342d01341fd5cbe7c1f8cc03c108c3.webp",
+      "site_sha256": "686b7d65ab9b8608019cb51a7292089cfd342d01341fd5cbe7c1f8cc03c108c3",
+      "site_bytes": 272762,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=3"
+    },
+    {
+      "figure_id": "klip-fig3",
+      "kind": "paper",
+      "caption": "原图3：整体KL、空间分块与时间窗口的分布分离。",
+      "page": 4,
+      "rect": [
+        56,
+        69,
+        556,
+        212
+      ],
+      "width": 1551,
+      "height": 445,
+      "sha256": "924e6e8b7a437ccdbf94366c8a0a5911e286458d3782efd5fa939b1939d02bab",
+      "bytes": 55134,
+      "site_repo_file": "papers/klip-2605.31596v1/924e6e8b7a437ccdbf94366c8a0a5911e286458d3782efd5fa939b1939d02bab.webp",
+      "site_sha256": "924e6e8b7a437ccdbf94366c8a0a5911e286458d3782efd5fa939b1939d02bab",
+      "site_bytes": 55134,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=4"
+    },
+    {
+      "figure_id": "klip-fig4",
+      "kind": "paper",
+      "caption": "原图4：CT星形和合成肿瘤的逐像素热图。",
+      "page": 6,
+      "rect": [
+        56,
+        192,
+        556,
+        348
+      ],
+      "width": 1551,
+      "height": 484,
+      "sha256": "cc6a19e128f5c38e06a44a34347278fd4ca64ef195648baf7cbe59055d0f90d9",
+      "bytes": 493910,
+      "site_repo_file": "papers/klip-2605.31596v1/cc6a19e128f5c38e06a44a34347278fd4ca64ef195648baf7cbe59055d0f90d9.webp",
+      "site_sha256": "cc6a19e128f5c38e06a44a34347278fd4ca64ef195648baf7cbe59055d0f90d9",
+      "site_bytes": 493910,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=6"
+    },
+    {
+      "figure_id": "klip-fig5",
+      "kind": "paper",
+      "caption": "原图5：人脸合成伤疤和影视角色特征。",
+      "page": 7,
+      "rect": [
+        56,
+        76,
+        556,
+        264
+      ],
+      "width": 1551,
+      "height": 584,
+      "sha256": "bf5011f7cfd8066e1532a3f6c279eeb6e76154a62dd7f6e8187f7476a035b68b",
+      "bytes": 716570,
+      "site_repo_file": "papers/klip-2605.31596v1/bf5011f7cfd8066e1532a3f6c279eeb6e76154a62dd7f6e8187f7476a035b68b.webp",
+      "site_sha256": "bf5011f7cfd8066e1532a3f6c279eeb6e76154a62dd7f6e8187f7476a035b68b",
+      "site_bytes": 716570,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=7"
+    },
+    {
+      "figure_id": "klip-fig6",
+      "kind": "paper",
+      "caption": "原图6：不同时间窗口的异常热图。",
+      "page": 8,
+      "rect": [
+        56,
+        75,
+        556,
+        283
+      ],
+      "width": 1551,
+      "height": 646,
+      "sha256": "e9afb6cd3897e3fc5911d611eb11363806431dd7a8259b195a2411bf31fab4cc",
+      "bytes": 655220,
+      "site_repo_file": "papers/klip-2605.31596v1/e9afb6cd3897e3fc5911d611eb11363806431dd7a8259b195a2411bf31fab4cc.webp",
+      "site_sha256": "e9afb6cd3897e3fc5911d611eb11363806431dd7a8259b195a2411bf31fab4cc",
+      "site_bytes": 655220,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=8"
+    },
+    {
+      "figure_id": "klip-fig7",
+      "kind": "paper",
+      "caption": "原图7：六个合成肿瘤大小与深浅设置。",
+      "page": 12,
+      "rect": [
+        56,
+        70,
+        556,
+        618
+      ],
+      "width": 1551,
+      "height": 1699,
+      "sha256": "667ed95d1f20aa4f512b244374f76a7ccc463d8a2a9f214e4fec54d6c63fe93e",
+      "bytes": 628332,
+      "site_repo_file": "papers/klip-2605.31596v1/667ed95d1f20aa4f512b244374f76a7ccc463d8a2a9f214e4fec54d6c63fe93e.webp",
+      "site_sha256": "667ed95d1f20aa4f512b244374f76a7ccc463d8a2a9f214e4fec54d6c63fe93e",
+      "site_bytes": 628332,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=12"
+    },
+    {
+      "figure_id": "klip-fig8",
+      "kind": "paper",
+      "caption": "原图8：测量模型失配、Monte Carlo采样量与区间长度对照。",
+      "page": 13,
+      "rect": [
+        315,
+        188,
+        556,
+        300
+      ],
+      "width": 748,
+      "height": 348,
+      "sha256": "2f9aefdf41e5834ff39fb78866549a00ff9b9c2502a07ce77d7766136aaaf3f5",
+      "bytes": 176582,
+      "site_repo_file": "papers/klip-2605.31596v1/2f9aefdf41e5834ff39fb78866549a00ff9b9c2502a07ce77d7766136aaaf3f5.webp",
+      "site_sha256": "2f9aefdf41e5834ff39fb78866549a00ff9b9c2502a07ce77d7766136aaaf3f5",
+      "site_bytes": 176582,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=13"
+    },
+    {
+      "figure_id": "klip-fig9",
+      "kind": "paper",
+      "caption": "原图9：合成星形异常的多个对照。",
+      "page": 16,
+      "rect": [
+        56,
+        74,
+        556,
+        372
+      ],
+      "width": 1551,
+      "height": 925,
+      "sha256": "359a34bfa2614cc00a932de4e73ae8dd5ee25ec15b7fbae65455983122314070",
+      "bytes": 680640,
+      "site_repo_file": "papers/klip-2605.31596v1/359a34bfa2614cc00a932de4e73ae8dd5ee25ec15b7fbae65455983122314070.webp",
+      "site_sha256": "359a34bfa2614cc00a932de4e73ae8dd5ee25ec15b7fbae65455983122314070",
+      "site_bytes": 680640,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=16"
+    },
+    {
+      "figure_id": "klip-fig10",
+      "kind": "paper",
+      "caption": "原图10：大深色合成病灶热图对照。",
+      "page": 16,
+      "rect": [
+        56,
+        401,
+        556,
+        694
+      ],
+      "width": 1551,
+      "height": 909,
+      "sha256": "9734e25351f9b3d1c2edf2fc4e8593d73d36ea7bbfbf001ef860fe09cea75c43",
+      "bytes": 770810,
+      "site_repo_file": "papers/klip-2605.31596v1/9734e25351f9b3d1c2edf2fc4e8593d73d36ea7bbfbf001ef860fe09cea75c43.webp",
+      "site_sha256": "9734e25351f9b3d1c2edf2fc4e8593d73d36ea7bbfbf001ef860fe09cea75c43",
+      "site_bytes": 770810,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=16"
+    },
+    {
+      "figure_id": "klip-fig11",
+      "kind": "paper",
+      "caption": "原图11：小深色合成病灶热图对照。",
+      "page": 17,
+      "rect": [
+        56,
+        70,
+        556,
+        369
+      ],
+      "width": 1551,
+      "height": 927,
+      "sha256": "c5db217d3b7b4dbaf8e96feb00ef33112f6359174b358c2f0dd4714d2eb932f4",
+      "bytes": 762844,
+      "site_repo_file": "papers/klip-2605.31596v1/c5db217d3b7b4dbaf8e96feb00ef33112f6359174b358c2f0dd4714d2eb932f4.webp",
+      "site_sha256": "c5db217d3b7b4dbaf8e96feb00ef33112f6359174b358c2f0dd4714d2eb932f4",
+      "site_bytes": 762844,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=17"
+    },
+    {
+      "figure_id": "klip-fig12",
+      "kind": "paper",
+      "caption": "原图12：大中色合成病灶热图对照。",
+      "page": 17,
+      "rect": [
+        56,
+        399,
+        556,
+        686
+      ],
+      "width": 1551,
+      "height": 891,
+      "sha256": "fb7e719aba75a3e9a495213f59922a8ec57afc554d4e0cda967b6c6f40dd8f79",
+      "bytes": 772310,
+      "site_repo_file": "papers/klip-2605.31596v1/fb7e719aba75a3e9a495213f59922a8ec57afc554d4e0cda967b6c6f40dd8f79.webp",
+      "site_sha256": "fb7e719aba75a3e9a495213f59922a8ec57afc554d4e0cda967b6c6f40dd8f79",
+      "site_bytes": 772310,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=17"
+    },
+    {
+      "figure_id": "klip-fig13",
+      "kind": "paper",
+      "caption": "原图13：小中色合成病灶热图对照。",
+      "page": 18,
+      "rect": [
+        56,
+        70,
+        556,
+        368
+      ],
+      "width": 1551,
+      "height": 924,
+      "sha256": "f4906f3c208eaa9cb340a29d388c7c1439ad26466ab2e18f4b9574aeb3dc1948",
+      "bytes": 765310,
+      "site_repo_file": "papers/klip-2605.31596v1/f4906f3c208eaa9cb340a29d388c7c1439ad26466ab2e18f4b9574aeb3dc1948.webp",
+      "site_sha256": "f4906f3c208eaa9cb340a29d388c7c1439ad26466ab2e18f4b9574aeb3dc1948",
+      "site_bytes": 765310,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=18"
+    },
+    {
+      "figure_id": "klip-fig14",
+      "kind": "paper",
+      "caption": "原图14：大浅色合成病灶热图对照。",
+      "page": 18,
+      "rect": [
+        56,
+        410,
+        556,
+        697
+      ],
+      "width": 1551,
+      "height": 890,
+      "sha256": "40f29a2d99f0e44a5e8a5a79177555d59bb2e0b3bd12bb314c109d6cd30201de",
+      "bytes": 764080,
+      "site_repo_file": "papers/klip-2605.31596v1/40f29a2d99f0e44a5e8a5a79177555d59bb2e0b3bd12bb314c109d6cd30201de.webp",
+      "site_sha256": "40f29a2d99f0e44a5e8a5a79177555d59bb2e0b3bd12bb314c109d6cd30201de",
+      "site_bytes": 764080,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=18"
+    },
+    {
+      "figure_id": "klip-fig15",
+      "kind": "paper",
+      "caption": "原图15：小浅色合成病灶热图对照。",
+      "page": 19,
+      "rect": [
+        56,
+        233,
+        556,
+        532
+      ],
+      "width": 1551,
+      "height": 928,
+      "sha256": "c6fbf9990107391e663d0eaf936f77e9df4af109dc149e0f63e23e3e7164fb08",
+      "bytes": 764498,
+      "site_repo_file": "papers/klip-2605.31596v1/c6fbf9990107391e663d0eaf936f77e9df4af109dc149e0f63e23e3e7164fb08.webp",
+      "site_sha256": "c6fbf9990107391e663d0eaf936f77e9df4af109dc149e0f63e23e3e7164fb08",
+      "site_bytes": 764498,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=19"
+    },
+    {
+      "figure_id": "klip-tab1",
+      "kind": "paper",
+      "caption": "原表1：各数据与逆问题的AUC。",
+      "page": 6,
+      "rect": [
+        56,
+        71,
+        556,
+        190
+      ],
+      "width": 1551,
+      "height": 369,
+      "sha256": "2609a3a5445222ad6dfd14db0efd25f91a6dc40088134a89b028667314f7fcd6",
+      "bytes": 37766,
+      "site_repo_file": "papers/klip-2605.31596v1/2609a3a5445222ad6dfd14db0efd25f91a6dc40088134a89b028667314f7fcd6.webp",
+      "site_sha256": "2609a3a5445222ad6dfd14db0efd25f91a6dc40088134a89b028667314f7fcd6",
+      "site_bytes": 37766,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=6"
+    },
+    {
+      "figure_id": "klip-tab2",
+      "kind": "paper",
+      "caption": "原表2：分块与时间限制消融。",
+      "page": 7,
+      "rect": [
+        315,
+        324,
+        556,
+        478
+      ],
+      "width": 748,
+      "height": 478,
+      "sha256": "1ed60cd8b60bce74b062846e52fc21f8fd942bb992a0734019064d4b121d3e54",
+      "bytes": 24032,
+      "site_repo_file": "papers/klip-2605.31596v1/1ed60cd8b60bce74b062846e52fc21f8fd942bb992a0734019064d4b121d3e54.webp",
+      "site_sha256": "1ed60cd8b60bce74b062846e52fc21f8fd942bb992a0734019064d4b121d3e54",
+      "site_bytes": 24032,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=7"
+    },
+    {
+      "figure_id": "klip-tab3",
+      "kind": "paper",
+      "caption": "原表3：星形与肿瘤调参迁移差异。",
+      "page": 7,
+      "rect": [
+        315,
+        485,
+        556,
+        622
+      ],
+      "width": 748,
+      "height": 426,
+      "sha256": "9813fd7ea028720418f68f84d7797500cb73c93305ba7b62f2d28c497a3dcf61",
+      "bytes": 24216,
+      "site_repo_file": "papers/klip-2605.31596v1/9813fd7ea028720418f68f84d7797500cb73c93305ba7b62f2d28c497a3dcf61.webp",
+      "site_sha256": "9813fd7ea028720418f68f84d7797500cb73c93305ba7b62f2d28c497a3dcf61",
+      "site_bytes": 24216,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=7"
+    },
+    {
+      "figure_id": "klip-tab4",
+      "kind": "paper",
+      "caption": "原表4：真实模糊核与假定核失配。",
+      "page": 13,
+      "rect": [
+        315,
+        71,
+        556,
+        185
+      ],
+      "width": 748,
+      "height": 354,
+      "sha256": "9b5d66ce6784808e817da5f8495e6f2533a235f132cb4905b7a403bb60c227e0",
+      "bytes": 18136,
+      "site_repo_file": "papers/klip-2605.31596v1/9b5d66ce6784808e817da5f8495e6f2533a235f132cb4905b7a403bb60c227e0.webp",
+      "site_sha256": "9b5d66ce6784808e817da5f8495e6f2533a235f132cb4905b7a403bb60c227e0",
+      "site_bytes": 18136,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=13"
+    },
+    {
+      "figure_id": "klip-tab5",
+      "kind": "paper",
+      "caption": "原表5：512² 八次CT采样的总时间。",
+      "page": 13,
+      "rect": [
+        315,
+        381,
+        556,
+        464
+      ],
+      "width": 748,
+      "height": 258,
+      "sha256": "890b214a9cd5529b8edcdcf474403e9c8b917d002c4ca06d459844d5d4284952",
+      "bytes": 16216,
+      "site_repo_file": "papers/klip-2605.31596v1/890b214a9cd5529b8edcdcf474403e9c8b917d002c4ca06d459844d5d4284952.webp",
+      "site_sha256": "890b214a9cd5529b8edcdcf474403e9c8b917d002c4ca06d459844d5d4284952",
+      "site_bytes": 16216,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=13"
+    },
+    {
+      "figure_id": "klip-tab6",
+      "kind": "paper",
+      "caption": "原表6：Monte Carlo 样本数量敏感性。",
+      "page": 14,
+      "rect": [
+        56,
+        71,
+        298,
+        184
+      ],
+      "width": 751,
+      "height": 351,
+      "sha256": "02d281b61ad98970302715fae7a57bdfa4e7926952e7e4219f0190204603ab1a",
+      "bytes": 18662,
+      "site_repo_file": "papers/klip-2605.31596v1/02d281b61ad98970302715fae7a57bdfa4e7926952e7e4219f0190204603ab1a.webp",
+      "site_sha256": "02d281b61ad98970302715fae7a57bdfa4e7926952e7e4219f0190204603ab1a",
+      "site_bytes": 18662,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=14"
+    },
+    {
+      "figure_id": "klip-tab7",
+      "kind": "paper",
+      "caption": "原表7：六种合成肿瘤的扩展AUC。",
+      "page": 15,
+      "rect": [
+        56,
+        221,
+        556,
+        566
+      ],
+      "width": 1551,
+      "height": 1070,
+      "sha256": "8c266252c94feaa84ad1e4a7a04404c09a03f1a989a3e5d60e4657ab5b407ed8",
+      "bytes": 55206,
+      "site_repo_file": "papers/klip-2605.31596v1/8c266252c94feaa84ad1e4a7a04404c09a03f1a989a3e5d60e4657ab5b407ed8.webp",
+      "site_sha256": "8c266252c94feaa84ad1e4a7a04404c09a03f1a989a3e5d60e4657ab5b407ed8",
+      "site_bytes": 55206,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=15"
+    },
+    {
+      "figure_id": "klip-eq-1",
+      "kind": "equation",
+      "caption": "原式1：前向SDE。",
+      "page": 3,
+      "rect": [
+        56,
+        344,
+        298,
+        364
+      ],
+      "width": 751,
+      "height": 63,
+      "sha256": "08ab2ec67fe1be9cc73b3073fc4ba5f4392634e46796754e1f293575fedc4dff",
+      "bytes": 2262,
+      "site_repo_file": "papers/klip-2605.31596v1/08ab2ec67fe1be9cc73b3073fc4ba5f4392634e46796754e1f293575fedc4dff.webp",
+      "site_sha256": "08ab2ec67fe1be9cc73b3073fc4ba5f4392634e46796754e1f293575fedc4dff",
+      "site_bytes": 2262,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=3"
+    },
+    {
+      "figure_id": "klip-eq-2",
+      "kind": "equation",
+      "caption": "原式2：反向SDE。",
+      "page": 3,
+      "rect": [
+        56,
+        502,
+        298,
+        526
+      ],
+      "width": 751,
+      "height": 75,
+      "sha256": "f9491ca5122d575e3211161c03539c6f06eac68e6a3b35f791131b259e502773",
+      "bytes": 4540,
+      "site_repo_file": "papers/klip-2605.31596v1/f9491ca5122d575e3211161c03539c6f06eac68e6a3b35f791131b259e502773.webp",
+      "site_sha256": "f9491ca5122d575e3211161c03539c6f06eac68e6a3b35f791131b259e502773",
+      "site_bytes": 4540,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=3"
+    },
+    {
+      "figure_id": "klip-eq-3",
+      "kind": "equation",
+      "caption": "原式3：无条件离散更新。",
+      "page": 3,
+      "rect": [
+        56,
+        652,
+        298,
+        674
+      ],
+      "width": 751,
+      "height": 69,
+      "sha256": "35babd44a5eaa1dd6417eb842b5d23c89d76ef3d09e128eaadc68d8bb9344ad9",
+      "bytes": 3948,
+      "site_repo_file": "papers/klip-2605.31596v1/35babd44a5eaa1dd6417eb842b5d23c89d76ef3d09e128eaadc68d8bb9344ad9.webp",
+      "site_sha256": "35babd44a5eaa1dd6417eb842b5d23c89d76ef3d09e128eaadc68d8bb9344ad9",
+      "site_bytes": 3948,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=3"
+    },
+    {
+      "figure_id": "klip-eq-4",
+      "kind": "equation",
+      "caption": "原式4：逆问题的观测模型。",
+      "page": 3,
+      "rect": [
+        315,
+        309,
+        556,
+        328
+      ],
+      "width": 748,
+      "height": 60,
+      "sha256": "74ca9fb7accf4346097c2a2cef6a9cd447e0a7e374a1b6a54c0a9b0b192c5cfc",
+      "bytes": 1474,
+      "site_repo_file": "papers/klip-2605.31596v1/74ca9fb7accf4346097c2a2cef6a9cd447e0a7e374a1b6a54c0a9b0b192c5cfc.webp",
+      "site_sha256": "74ca9fb7accf4346097c2a2cef6a9cd447e0a7e374a1b6a54c0a9b0b192c5cfc",
+      "site_bytes": 1474,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=3"
+    },
+    {
+      "figure_id": "klip-eq-5",
+      "kind": "equation",
+      "caption": "原式5：先验score加似然score。",
+      "page": 3,
+      "rect": [
+        315,
+        472,
+        556,
+        492
+      ],
+      "width": 748,
+      "height": 63,
+      "sha256": "0b2c48953506722c438f9617cda49a2bc67aabcf678bfcc3a873c125ccaa62ee",
+      "bytes": 3630,
+      "site_repo_file": "papers/klip-2605.31596v1/0b2c48953506722c438f9617cda49a2bc67aabcf678bfcc3a873c125ccaa62ee.webp",
+      "site_sha256": "0b2c48953506722c438f9617cda49a2bc67aabcf678bfcc3a873c125ccaa62ee",
+      "site_bytes": 3630,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=3"
+    },
+    {
+      "figure_id": "klip-eq-6",
+      "kind": "equation",
+      "caption": "原式6：后验离散更新。",
+      "page": 3,
+      "rect": [
+        315,
+        644,
+        556,
+        677
+      ],
+      "width": 748,
+      "height": 103,
+      "sha256": "cf049438441f2888f78198debff520793ba8028073a7f1dc7cb56725b63c7b30",
+      "bytes": 4996,
+      "site_repo_file": "papers/klip-2605.31596v1/cf049438441f2888f78198debff520793ba8028073a7f1dc7cb56725b63c7b30.webp",
+      "site_sha256": "cf049438441f2888f78198debff520793ba8028073a7f1dc7cb56725b63c7b30",
+      "site_bytes": 4996,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=3"
+    },
+    {
+      "figure_id": "klip-eq-7",
+      "kind": "equation",
+      "caption": "原式7：高斯玩具后验。",
+      "page": 4,
+      "rect": [
+        56,
+        565,
+        298,
+        600
+      ],
+      "width": 751,
+      "height": 109,
+      "sha256": "07d344ab4ddad9dd578af04773cfa5688755fa1f7229b34de094439c5eedd482",
+      "bytes": 3620,
+      "site_repo_file": "papers/klip-2605.31596v1/07d344ab4ddad9dd578af04773cfa5688755fa1f7229b34de094439c5eedd482.webp",
+      "site_sha256": "07d344ab4ddad9dd578af04773cfa5688755fa1f7229b34de094439c5eedd482",
+      "site_bytes": 3620,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=4"
+    },
+    {
+      "figure_id": "klip-eq-8",
+      "kind": "equation",
+      "caption": "原式8：高斯先验到后验的KL表达。",
+      "page": 4,
+      "rect": [
+        56,
+        617,
+        298,
+        653
+      ],
+      "width": 751,
+      "height": 113,
+      "sha256": "ae3670cb02b553284e34d1004e640ec27d7076824597c275a11341fc674d3df6",
+      "bytes": 4782,
+      "site_repo_file": "papers/klip-2605.31596v1/ae3670cb02b553284e34d1004e640ec27d7076824597c275a11341fc674d3df6.webp",
+      "site_sha256": "ae3670cb02b553284e34d1004e640ec27d7076824597c275a11341fc674d3df6",
+      "site_bytes": 4782,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=4"
+    },
+    {
+      "figure_id": "klip-eq-9",
+      "kind": "equation",
+      "caption": "原式9：KL与沿扩散轨迹的相对score能量。",
+      "page": 4,
+      "rect": [
+        315,
+        378,
+        556,
+        416
+      ],
+      "width": 748,
+      "height": 119,
+      "sha256": "56f65b1e0c550cefc76bffa267ec978440ec698ee6aa19d5fb30c030bbb031df",
+      "bytes": 4854,
+      "site_repo_file": "papers/klip-2605.31596v1/56f65b1e0c550cefc76bffa267ec978440ec698ee6aa19d5fb30c030bbb031df.webp",
+      "site_sha256": "56f65b1e0c550cefc76bffa267ec978440ec698ee6aa19d5fb30c030bbb031df",
+      "site_bytes": 4854,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=4"
+    },
+    {
+      "figure_id": "klip-eq-10",
+      "kind": "equation",
+      "caption": "原式10：两个分布的score差。",
+      "page": 4,
+      "rect": [
+        315,
+        438,
+        556,
+        458
+      ],
+      "width": 748,
+      "height": 63,
+      "sha256": "670fea0d1163313e0be6dc06f01afa0eb0650c3ef203395595cd05a2fff08a36",
+      "bytes": 3834,
+      "site_repo_file": "papers/klip-2605.31596v1/670fea0d1163313e0be6dc06f01afa0eb0650c3ef203395595cd05a2fff08a36.webp",
+      "site_sha256": "670fea0d1163313e0be6dc06f01afa0eb0650c3ef203395595cd05a2fff08a36",
+      "site_bytes": 3834,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=4"
+    },
+    {
+      "figure_id": "klip-eq-11",
+      "kind": "equation",
+      "caption": "原式11：先验—后验KL的似然梯度近似。",
+      "page": 4,
+      "rect": [
+        315,
+        591,
+        556,
+        640
+      ],
+      "width": 748,
+      "height": 152,
+      "sha256": "b85fae4dbaa237ba2891a40d1767a6d538bc83505d0e2050791104bc9ceb5a41",
+      "bytes": 6858,
+      "site_repo_file": "papers/klip-2605.31596v1/b85fae4dbaa237ba2891a40d1767a6d538bc83505d0e2050791104bc9ceb5a41.webp",
+      "site_sha256": "b85fae4dbaa237ba2891a40d1767a6d538bc83505d0e2050791104bc9ceb5a41",
+      "site_bytes": 6858,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=4"
+    },
+    {
+      "figure_id": "klip-eq-12",
+      "kind": "equation",
+      "caption": "原式12：空间块和时间窗口受限的KLIP。",
+      "page": 5,
+      "rect": [
+        56,
+        418,
+        298,
+        468
+      ],
+      "width": 751,
+      "height": 156,
+      "sha256": "1a5aed46a342b081a7ae2d19e5f48d015238d71067d9b155e6553c9ff6a2f501",
+      "bytes": 6380,
+      "site_repo_file": "papers/klip-2605.31596v1/1a5aed46a342b081a7ae2d19e5f48d015238d71067d9b155e6553c9ff6a2f501.webp",
+      "site_sha256": "1a5aed46a342b081a7ae2d19e5f48d015238d71067d9b155e6553c9ff6a2f501",
+      "site_bytes": 6380,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=5"
+    },
+    {
+      "figure_id": "klip-eq-13",
+      "kind": "equation",
+      "caption": "原式13：Song投影近端优化。",
+      "page": 11,
+      "rect": [
+        56,
+        239,
+        298,
+        291
+      ],
+      "width": 751,
+      "height": 163,
+      "sha256": "fbc3815a2b864c3ffe7a866b5eda152388d96c8ff6d6829469c5dd267c381027",
+      "bytes": 5418,
+      "site_repo_file": "papers/klip-2605.31596v1/fbc3815a2b864c3ffe7a866b5eda152388d96c8ff6d6829469c5dd267c381027.webp",
+      "site_sha256": "fbc3815a2b864c3ffe7a866b5eda152388d96c8ff6d6829469c5dd267c381027",
+      "site_bytes": 5418,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=11"
+    },
+    {
+      "figure_id": "klip-eq-14",
+      "kind": "equation",
+      "caption": "原式14：测量更新作为似然修正。",
+      "page": 11,
+      "rect": [
+        56,
+        423,
+        298,
+        444
+      ],
+      "width": 751,
+      "height": 66,
+      "sha256": "01665388325adc6be724a57a0b393e7969d98f53954c3ca50c915bda146b8853",
+      "bytes": 2774,
+      "site_repo_file": "papers/klip-2605.31596v1/01665388325adc6be724a57a0b393e7969d98f53954c3ca50c915bda146b8853.webp",
+      "site_sha256": "01665388325adc6be724a57a0b393e7969d98f53954c3ca50c915bda146b8853",
+      "site_bytes": 2774,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=11"
+    },
+    {
+      "figure_id": "klip-eq-15",
+      "kind": "equation",
+      "caption": "原式15：通过扩散系数缩放测量修正。",
+      "page": 11,
+      "rect": [
+        56,
+        465,
+        298,
+        496
+      ],
+      "width": 751,
+      "height": 97,
+      "sha256": "555a64a7899063b20bcd046c702a7bbe859c2642f75acabf2c06e4f6337d7257",
+      "bytes": 2860,
+      "site_repo_file": "papers/klip-2605.31596v1/555a64a7899063b20bcd046c702a7bbe859c2642f75acabf2c06e4f6337d7257.webp",
+      "site_sha256": "555a64a7899063b20bcd046c702a7bbe859c2642f75acabf2c06e4f6337d7257",
+      "site_bytes": 2860,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=11"
+    },
+    {
+      "figure_id": "klip-eq-16",
+      "kind": "equation",
+      "caption": "原式16：DPS近似似然score。",
+      "page": 11,
+      "rect": [
+        56,
+        541,
+        298,
+        572
+      ],
+      "width": 751,
+      "height": 97,
+      "sha256": "c8d96ace30c4ac0bdce936ad91c468431b8c98bdde66383a5dd1dee514c3732b",
+      "bytes": 4152,
+      "site_repo_file": "papers/klip-2605.31596v1/c8d96ace30c4ac0bdce936ad91c468431b8c98bdde66383a5dd1dee514c3732b.webp",
+      "site_sha256": "c8d96ace30c4ac0bdce936ad91c468431b8c98bdde66383a5dd1dee514c3732b",
+      "site_bytes": 4152,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=11"
+    },
+    {
+      "figure_id": "klip-eq-17",
+      "kind": "equation",
+      "caption": "原式17：DiffPath的噪声参数化。",
+      "page": 11,
+      "rect": [
+        315,
+        243,
+        556,
+        261
+      ],
+      "width": 748,
+      "height": 57,
+      "sha256": "532b22815e893475165fe589945315ccb493a157c728b16a6caa46b87b45dca0",
+      "bytes": 2160,
+      "site_repo_file": "papers/klip-2605.31596v1/532b22815e893475165fe589945315ccb493a157c728b16a6caa46b87b45dca0.webp",
+      "site_sha256": "532b22815e893475165fe589945315ccb493a157c728b16a6caa46b87b45dca0",
+      "site_bytes": 2160,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=11"
+    },
+    {
+      "figure_id": "klip-eq-18",
+      "kind": "equation",
+      "caption": "原式18：VE SDE扩散系数。",
+      "page": 11,
+      "rect": [
+        315,
+        332,
+        556,
+        360
+      ],
+      "width": 748,
+      "height": 87,
+      "sha256": "c8378e75d91754258e6ffa6cd48904cb42e50dfc4a737eef7f12ca150204e95f",
+      "bytes": 2950,
+      "site_repo_file": "papers/klip-2605.31596v1/c8378e75d91754258e6ffa6cd48904cb42e50dfc4a737eef7f12ca150204e95f.webp",
+      "site_sha256": "c8378e75d91754258e6ffa6cd48904cb42e50dfc4a737eef7f12ca150204e95f",
+      "site_bytes": 2950,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=11"
+    },
+    {
+      "figure_id": "klip-teach-gauss",
+      "kind": "teaching",
+      "caption": "教学图：固定标准正态先验，观测噪声方差为1或4；观测越不确定，后验与先验的KL越小。",
+      "page": null,
+      "rect": null,
+      "width": 1224,
+      "height": 576,
+      "sha256": "a25a4f6f148764b42e897a87b537f31165808cb2f4c80f746ce76f2a2f50d9a7",
+      "bytes": 23698,
+      "site_repo_file": "papers/klip-2605.31596v1/a25a4f6f148764b42e897a87b537f31165808cb2f4c80f746ce76f2a2f50d9a7.webp",
+      "site_sha256": "a25a4f6f148764b42e897a87b537f31165808cb2f4c80f746ce76f2a2f50d9a7",
+      "site_bytes": 23698,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=4"
+    },
+    {
+      "figure_id": "klip-teach-aggregation",
+      "kind": "teaching",
+      "caption": "教学图：两次归一化修正+2、−2，先平方后平均为4，先平均后平方为0；右侧是作者表6的样本量实测AUC。",
+      "page": null,
+      "rect": null,
+      "width": 1565,
+      "height": 576,
+      "sha256": "55427c9eab5d7ed96e6f1521889433fc24b0d7d5ed8d57dde1280346d07a386e",
+      "bytes": 16976,
+      "site_repo_file": "papers/klip-2605.31596v1/55427c9eab5d7ed96e6f1521889433fc24b0d7d5ed8d57dde1280346d07a386e.webp",
+      "site_sha256": "55427c9eab5d7ed96e6f1521889433fc24b0d7d5ed8d57dde1280346d07a386e",
+      "site_bytes": 16976,
+      "source_url": "https://arxiv.org/pdf/2605.31596v1#page=4"
+    }
+  ]
+}
