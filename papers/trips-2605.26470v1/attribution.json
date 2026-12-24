@@ -1,0 +1,1026 @@
+{
+  "title": "Triadic Dynamics Aware Diffusion Posterior Sampling for Inverse Problems: Optimizing Guidance and Stochasticity Schedules",
+  "authors": [
+    "Junseo Bang",
+    "Dong Ju Mun",
+    "Hoigi Seo",
+    "Seongmin Hong",
+    "Se Young Chun"
+  ],
+  "version": "arxiv:2605.26470v1",
+  "source_url": "https://arxiv.org/pdf/2605.26470v1",
+  "pdf_sha256": "f9d472e6d65d9d6ec7bc762cd7111d0b7c725576efdab1292df8e453e1b96a5c",
+  "formal_landing": "https://proceedings.mlr.press/v306/bang26a.html",
+  "assets": [
+    {
+      "figure_id": "trips-fig1",
+      "kind": "paper",
+      "caption": "原图1：早期CFG和观测引导的夹角、残差下降，以及虎纹错补。",
+      "page": 3,
+      "rect": [
+        305,
+        66,
+        545,
+        359
+      ],
+      "width": 624,
+      "height": 763,
+      "sha256": "f48aacf99fefee9eef1d5601fabd9d224b7e37f5cc8b17bfd18990a775cd888d",
+      "bytes": 246320,
+      "site_repo_file": "papers/trips-2605.26470v1/f48aacf99fefee9eef1d5601fabd9d224b7e37f5cc8b17bfd18990a775cd888d.webp",
+      "site_sha256": "f48aacf99fefee9eef1d5601fabd9d224b7e37f5cc8b17bfd18990a775cd888d",
+      "site_bytes": 246320,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=3"
+    },
+    {
+      "figure_id": "trips-fig2",
+      "kind": "paper",
+      "caption": "原图2：随机重加噪对漂移与score对齐的影响。",
+      "page": 4,
+      "rect": [
+        53,
+        66,
+        293,
+        347
+      ],
+      "width": 625,
+      "height": 732,
+      "sha256": "a7859bcd009d7602af3f726c4d6be6a5ec211527bf14d884e3c6df53121eac55",
+      "bytes": 230280,
+      "site_repo_file": "papers/trips-2605.26470v1/a7859bcd009d7602af3f726c4d6be6a5ec211527bf14d884e3c6df53121eac55.webp",
+      "site_sha256": "a7859bcd009d7602af3f726c4d6be6a5ec211527bf14d884e3c6df53121eac55",
+      "site_bytes": 230280,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=4"
+    },
+    {
+      "figure_id": "trips-fig3",
+      "kind": "paper",
+      "caption": "原图3：模板筛选与Beta–Bernstein GRPO优化的整体流程。",
+      "page": 5,
+      "rect": [
+        53,
+        65,
+        545,
+        369
+      ],
+      "width": 1280,
+      "height": 791,
+      "sha256": "9761a6793d9c59b4d76d14d66257babf4f00731b58c59be57a855b4c14749d15",
+      "bytes": 188802,
+      "site_repo_file": "papers/trips-2605.26470v1/9761a6793d9c59b4d76d14d66257babf4f00731b58c59be57a855b4c14749d15.webp",
+      "site_sha256": "9761a6793d9c59b4d76d14d66257babf4f00731b58c59be57a855b4c14749d15",
+      "site_bytes": 188802,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=5"
+    },
+    {
+      "figure_id": "trips-fig4",
+      "kind": "paper",
+      "caption": "原图4：SD3.5-M四种逆问题定性结果。",
+      "page": 7,
+      "rect": [
+        53,
+        66,
+        545,
+        457
+      ],
+      "width": 1280,
+      "height": 1018,
+      "sha256": "ea48b6a14034004ff3ce887a5ccebfb69bae9c97f8396a604f1d9d073250346c",
+      "bytes": 1229540,
+      "site_repo_file": "papers/trips-2605.26470v1/ea48b6a14034004ff3ce887a5ccebfb69bae9c97f8396a604f1d9d073250346c.webp",
+      "site_sha256": "ea48b6a14034004ff3ce887a5ccebfb69bae9c97f8396a604f1d9d073250346c",
+      "site_bytes": 1229540,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=7"
+    },
+    {
+      "figure_id": "trips-fig5",
+      "kind": "paper",
+      "caption": "原图5：偏保真／偏感知奖励改变采样曲线。",
+      "page": 8,
+      "rect": [
+        305,
+        65,
+        545,
+        395
+      ],
+      "width": 624,
+      "height": 858,
+      "sha256": "1f553bd97bf6ffa037957bf50521a3074386a8ab4c1e03af273ed87d6e1206ad",
+      "bytes": 201694,
+      "site_repo_file": "papers/trips-2605.26470v1/1f553bd97bf6ffa037957bf50521a3074386a8ab4c1e03af273ed87d6e1206ad.webp",
+      "site_sha256": "1f553bd97bf6ffa037957bf50521a3074386a8ab4c1e03af273ed87d6e1206ad",
+      "site_bytes": 201694,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=8"
+    },
+    {
+      "figure_id": "trips-fig6",
+      "kind": "paper",
+      "caption": "原图6：负残差梯度与单位DC方向近似对齐。",
+      "page": 13,
+      "rect": [
+        101,
+        505,
+        499,
+        686
+      ],
+      "width": 1036,
+      "height": 471,
+      "sha256": "257b10292659d68c12991a925051e9447a2f8bab89df74ecd5baa69d0b005551",
+      "bytes": 28416,
+      "site_repo_file": "papers/trips-2605.26470v1/257b10292659d68c12991a925051e9447a2f8bab89df74ecd5baa69d0b005551.webp",
+      "site_sha256": "257b10292659d68c12991a925051e9447a2f8bab89df74ecd5baa69d0b005551",
+      "site_bytes": 28416,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=13"
+    },
+    {
+      "figure_id": "trips-fig7",
+      "kind": "paper",
+      "caption": "原图7：CFG=2与7的28步虎纹轨迹。",
+      "page": 14,
+      "rect": [
+        53,
+        178,
+        545,
+        568
+      ],
+      "width": 1280,
+      "height": 1015,
+      "sha256": "b0bdae9f04865d88fea9b8f889b3a3f5884a6768973011c8b18317262503ea94",
+      "bytes": 813812,
+      "site_repo_file": "papers/trips-2605.26470v1/b0bdae9f04865d88fea9b8f889b3a3f5884a6768973011c8b18317262503ea94.webp",
+      "site_sha256": "b0bdae9f04865d88fea9b8f889b3a3f5884a6768973011c8b18317262503ea94",
+      "site_bytes": 813812,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=14"
+    },
+    {
+      "figure_id": "trips-fig8",
+      "kind": "paper",
+      "caption": "原图8：不同随机性下的28步脸部轨迹。",
+      "page": 15,
+      "rect": [
+        53,
+        258,
+        545,
+        644
+      ],
+      "width": 1280,
+      "height": 1005,
+      "sha256": "3d6e76940b7f2e71700f4786c5aa9600eacbe6ce0fcd27ec5eb87793569ee617",
+      "bytes": 612890,
+      "site_repo_file": "papers/trips-2605.26470v1/3d6e76940b7f2e71700f4786c5aa9600eacbe6ce0fcd27ec5eb87793569ee617.webp",
+      "site_sha256": "3d6e76940b7f2e71700f4786c5aa9600eacbe6ce0fcd27ec5eb87793569ee617",
+      "site_bytes": 612890,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=15"
+    },
+    {
+      "figure_id": "trips-fig9",
+      "kind": "paper",
+      "caption": "原图9：100样本KID与三种引导尺度。",
+      "page": 16,
+      "rect": [
+        53,
+        245,
+        545,
+        562
+      ],
+      "width": 1280,
+      "height": 825,
+      "sha256": "2bf43bb4e658743b80cd49e79598d1afb73ce7a810d5d3da928d20beeb9f7584",
+      "bytes": 283132,
+      "site_repo_file": "papers/trips-2605.26470v1/2bf43bb4e658743b80cd49e79598d1afb73ce7a810d5d3da928d20beeb9f7584.webp",
+      "site_sha256": "2bf43bb4e658743b80cd49e79598d1afb73ce7a810d5d3da928d20beeb9f7584",
+      "site_bytes": 283132,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=16"
+    },
+    {
+      "figure_id": "trips-fig10",
+      "kind": "paper",
+      "caption": "原图10：五种CFG时间曲线的鸟类超分对比。",
+      "page": 17,
+      "rect": [
+        53,
+        67,
+        545,
+        376
+      ],
+      "width": 1280,
+      "height": 804,
+      "sha256": "04d3d12ab8279048f354fbc0b8b9c1ff3ecde10aefba28621f03bb45a0f9447b",
+      "bytes": 388630,
+      "site_repo_file": "papers/trips-2605.26470v1/04d3d12ab8279048f354fbc0b8b9c1ff3ecde10aefba28621f03bb45a0f9447b.webp",
+      "site_sha256": "04d3d12ab8279048f354fbc0b8b9c1ff3ecde10aefba28621f03bb45a0f9447b",
+      "site_bytes": 388630,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=17"
+    },
+    {
+      "figure_id": "trips-fig11",
+      "kind": "paper",
+      "caption": "原图11：SD1.5两类逆问题对比。",
+      "page": 19,
+      "rect": [
+        53,
+        66,
+        545,
+        443
+      ],
+      "width": 1280,
+      "height": 981,
+      "sha256": "a17d5e753a81fad2ac79063e4c848d89012ffc58de2f81694caaf2a41c1482ac",
+      "bytes": 939886,
+      "site_repo_file": "papers/trips-2605.26470v1/a17d5e753a81fad2ac79063e4c848d89012ffc58de2f81694caaf2a41c1482ac.webp",
+      "site_sha256": "a17d5e753a81fad2ac79063e4c848d89012ffc58de2f81694caaf2a41c1482ac",
+      "site_bytes": 939886,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=19"
+    },
+    {
+      "figure_id": "trips-fig12",
+      "kind": "paper",
+      "caption": "原图12：框内补全及边界细节。",
+      "page": 23,
+      "rect": [
+        53,
+        215,
+        545,
+        670
+      ],
+      "width": 1280,
+      "height": 1183,
+      "sha256": "17e167201ad09273f2c59360da6932e048d033ae700f4870fe83309e853a81ce",
+      "bytes": 1086896,
+      "site_repo_file": "papers/trips-2605.26470v1/17e167201ad09273f2c59360da6932e048d033ae700f4870fe83309e853a81ce.webp",
+      "site_sha256": "17e167201ad09273f2c59360da6932e048d033ae700f4870fe83309e853a81ce",
+      "site_bytes": 1086896,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=23"
+    },
+    {
+      "figure_id": "trips-fig13",
+      "kind": "paper",
+      "caption": "原图13：在FLAIR和FlowDPS中引入三路调度。",
+      "page": 24,
+      "rect": [
+        53,
+        65,
+        545,
+        381
+      ],
+      "width": 1280,
+      "height": 822,
+      "sha256": "c164c97c54ed5890f835360087adbbff5f7d0fb21cb714adcf93314139824b4f",
+      "bytes": 518556,
+      "site_repo_file": "papers/trips-2605.26470v1/c164c97c54ed5890f835360087adbbff5f7d0fb21cb714adcf93314139824b4f.webp",
+      "site_sha256": "c164c97c54ed5890f835360087adbbff5f7d0fb21cb714adcf93314139824b4f",
+      "site_bytes": 518556,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=24"
+    },
+    {
+      "figure_id": "trips-fig14",
+      "kind": "paper",
+      "caption": "原图14：模板、GRPO和零阶优化得到的三条曲线。",
+      "page": 25,
+      "rect": [
+        53,
+        65,
+        545,
+        260
+      ],
+      "width": 1280,
+      "height": 507,
+      "sha256": "a6c3226404f7b0b74e2e85c32c99f982eb3efd1c24e8f325e070e1def013ba71",
+      "bytes": 77134,
+      "site_repo_file": "papers/trips-2605.26470v1/a6c3226404f7b0b74e2e85c32c99f982eb3efd1c24e8f325e070e1def013ba71.webp",
+      "site_sha256": "a6c3226404f7b0b74e2e85c32c99f982eb3efd1c24e8f325e070e1def013ba71",
+      "site_bytes": 77134,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=25"
+    },
+    {
+      "figure_id": "trips-fig15",
+      "kind": "paper",
+      "caption": "原图15：FFHQ运动去模糊的额外原图。",
+      "page": 27,
+      "rect": [
+        95,
+        67,
+        503,
+        712
+      ],
+      "width": 816,
+      "height": 1290,
+      "sha256": "e11bf489213d2ad40f894330f1bffc5836f4e489563c15c5df681cb7b15cefe1",
+      "bytes": 978866,
+      "site_repo_file": "papers/trips-2605.26470v1/e11bf489213d2ad40f894330f1bffc5836f4e489563c15c5df681cb7b15cefe1.webp",
+      "site_sha256": "e11bf489213d2ad40f894330f1bffc5836f4e489563c15c5df681cb7b15cefe1",
+      "site_bytes": 978866,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=27"
+    },
+    {
+      "figure_id": "trips-fig16",
+      "kind": "paper",
+      "caption": "原图16：FFHQ十二倍超分的额外原图。",
+      "page": 28,
+      "rect": [
+        95,
+        67,
+        503,
+        712
+      ],
+      "width": 816,
+      "height": 1290,
+      "sha256": "5c20ceef1d9387fc70fa603e61bd7338b1c993a5ef6e36dac6a59ae889d289b6",
+      "bytes": 1014342,
+      "site_repo_file": "papers/trips-2605.26470v1/5c20ceef1d9387fc70fa603e61bd7338b1c993a5ef6e36dac6a59ae889d289b6.webp",
+      "site_sha256": "5c20ceef1d9387fc70fa603e61bd7338b1c993a5ef6e36dac6a59ae889d289b6",
+      "site_bytes": 1014342,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=28"
+    },
+    {
+      "figure_id": "trips-fig17",
+      "kind": "paper",
+      "caption": "原图17：FFHQ高斯去模糊的额外原图。",
+      "page": 29,
+      "rect": [
+        95,
+        67,
+        503,
+        712
+      ],
+      "width": 816,
+      "height": 1290,
+      "sha256": "03dec2f61a94fdbf6408a113593ee77f26b6ad9f1edfe5214cb93ad083a15a83",
+      "bytes": 923772,
+      "site_repo_file": "papers/trips-2605.26470v1/03dec2f61a94fdbf6408a113593ee77f26b6ad9f1edfe5214cb93ad083a15a83.webp",
+      "site_sha256": "03dec2f61a94fdbf6408a113593ee77f26b6ad9f1edfe5214cb93ad083a15a83",
+      "site_bytes": 923772,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=29"
+    },
+    {
+      "figure_id": "trips-fig18",
+      "kind": "paper",
+      "caption": "原图18：DIV2K运动去模糊的额外原图。",
+      "page": 30,
+      "rect": [
+        95,
+        67,
+        503,
+        712
+      ],
+      "width": 816,
+      "height": 1290,
+      "sha256": "4f3851a6dd170dd6d3e0d3f820f03d593abcd7cead92a277300ce6f3e73c4785",
+      "bytes": 1179062,
+      "site_repo_file": "papers/trips-2605.26470v1/4f3851a6dd170dd6d3e0d3f820f03d593abcd7cead92a277300ce6f3e73c4785.webp",
+      "site_sha256": "4f3851a6dd170dd6d3e0d3f820f03d593abcd7cead92a277300ce6f3e73c4785",
+      "site_bytes": 1179062,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=30"
+    },
+    {
+      "figure_id": "trips-fig19",
+      "kind": "paper",
+      "caption": "原图19：DIV2K十二倍超分的额外原图。",
+      "page": 31,
+      "rect": [
+        95,
+        67,
+        503,
+        712
+      ],
+      "width": 816,
+      "height": 1290,
+      "sha256": "0b562c6887087f16dee3b849ffe88381cda094b97d4ac824a9e33f2dcc835d59",
+      "bytes": 1265778,
+      "site_repo_file": "papers/trips-2605.26470v1/0b562c6887087f16dee3b849ffe88381cda094b97d4ac824a9e33f2dcc835d59.webp",
+      "site_sha256": "0b562c6887087f16dee3b849ffe88381cda094b97d4ac824a9e33f2dcc835d59",
+      "site_bytes": 1265778,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=31"
+    },
+    {
+      "figure_id": "trips-fig20",
+      "kind": "paper",
+      "caption": "原图20：DIV2K高斯去模糊的额外原图。",
+      "page": 32,
+      "rect": [
+        95,
+        67,
+        503,
+        712
+      ],
+      "width": 816,
+      "height": 1290,
+      "sha256": "143d2e94c6998023969f3d5d99f9eeacf241ce384c0f34bd3f5467655431403b",
+      "bytes": 1255278,
+      "site_repo_file": "papers/trips-2605.26470v1/143d2e94c6998023969f3d5d99f9eeacf241ce384c0f34bd3f5467655431403b.webp",
+      "site_sha256": "143d2e94c6998023969f3d5d99f9eeacf241ce384c0f34bd3f5467655431403b",
+      "site_bytes": 1255278,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=32"
+    },
+    {
+      "figure_id": "trips-tab1",
+      "kind": "paper",
+      "caption": "原表1：SD3.5-M 768²，四任务×两个数据集的五指标。",
+      "page": 6,
+      "rect": [
+        53,
+        65,
+        545,
+        239
+      ],
+      "width": 1280,
+      "height": 453,
+      "sha256": "1a83ae308d4ac98942134e1ecd1e42a49bdbce1ebe8e38d4417ed6dea84f5455",
+      "bytes": 65278,
+      "site_repo_file": "papers/trips-2605.26470v1/1a83ae308d4ac98942134e1ecd1e42a49bdbce1ebe8e38d4417ed6dea84f5455.webp",
+      "site_sha256": "1a83ae308d4ac98942134e1ecd1e42a49bdbce1ebe8e38d4417ed6dea84f5455",
+      "site_bytes": 65278,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=6"
+    },
+    {
+      "figure_id": "trips-tab2",
+      "kind": "paper",
+      "caption": "原表2：SR×8训练曲线直接用于高斯去模糊与SR×12。",
+      "page": 7,
+      "rect": [
+        305,
+        472,
+        545,
+        631
+      ],
+      "width": 624,
+      "height": 414,
+      "sha256": "30658463960400de36fb5d78b0a0f5e5931f377dc9ec9e0e90832c8884b9ed83",
+      "bytes": 25912,
+      "site_repo_file": "papers/trips-2605.26470v1/30658463960400de36fb5d78b0a0f5e5931f377dc9ec9e0e90832c8884b9ed83.webp",
+      "site_sha256": "30658463960400de36fb5d78b0a0f5e5931f377dc9ec9e0e90832c8884b9ed83",
+      "site_bytes": 25912,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=7"
+    },
+    {
+      "figure_id": "trips-tab3",
+      "kind": "paper",
+      "caption": "原表3：SD1.5 50 NFE结果。",
+      "page": 8,
+      "rect": [
+        53,
+        65,
+        293,
+        196
+      ],
+      "width": 625,
+      "height": 341,
+      "sha256": "2608e97a77ebf5fef5244b55c97e3d31a7886916e2e23e4944ca9569a7ba6d54",
+      "bytes": 33860,
+      "site_repo_file": "papers/trips-2605.26470v1/2608e97a77ebf5fef5244b55c97e3d31a7886916e2e23e4944ca9569a7ba6d54.webp",
+      "site_sha256": "2608e97a77ebf5fef5244b55c97e3d31a7886916e2e23e4944ca9569a7ba6d54",
+      "site_bytes": 33860,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=8"
+    },
+    {
+      "figure_id": "trips-tab4",
+      "kind": "paper",
+      "caption": "原表4：保真/感知奖励与单路调度消融。",
+      "page": 8,
+      "rect": [
+        53,
+        204,
+        293,
+        351
+      ],
+      "width": 625,
+      "height": 383,
+      "sha256": "eb02f4326c84bea6b631ecd0b1c03b29e340274821ade3b8552b53feec989b98",
+      "bytes": 21860,
+      "site_repo_file": "papers/trips-2605.26470v1/eb02f4326c84bea6b631ecd0b1c03b29e340274821ade3b8552b53feec989b98.webp",
+      "site_sha256": "eb02f4326c84bea6b631ecd0b1c03b29e340274821ade3b8552b53feec989b98",
+      "site_bytes": 21860,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=8"
+    },
+    {
+      "figure_id": "trips-tab5",
+      "kind": "paper",
+      "caption": "原表5：SD3.5-M选定模板与DC范围。",
+      "page": 20,
+      "rect": [
+        53,
+        214,
+        545,
+        337
+      ],
+      "width": 1280,
+      "height": 321,
+      "sha256": "19265e1f9fa2a9f31644a349ca6b23fc6e8e8556246f45090d14f508bc06a97c",
+      "bytes": 24120,
+      "site_repo_file": "papers/trips-2605.26470v1/19265e1f9fa2a9f31644a349ca6b23fc6e8e8556246f45090d14f508bc06a97c.webp",
+      "site_sha256": "19265e1f9fa2a9f31644a349ca6b23fc6e8e8556246f45090d14f508bc06a97c",
+      "site_bytes": 24120,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=20"
+    },
+    {
+      "figure_id": "trips-tab6",
+      "kind": "paper",
+      "caption": "原表6：SD1.5选定模板。",
+      "page": 20,
+      "rect": [
+        53,
+        357,
+        545,
+        443
+      ],
+      "width": 1280,
+      "height": 224,
+      "sha256": "3a2585e43c0f8b44a54a10e74ad37865b1f62c33f0087af6e49f812789bd4697",
+      "bytes": 16312,
+      "site_repo_file": "papers/trips-2605.26470v1/3a2585e43c0f8b44a54a10e74ad37865b1f62c33f0087af6e49f812789bd4697.webp",
+      "site_sha256": "3a2585e43c0f8b44a54a10e74ad37865b1f62c33f0087af6e49f812789bd4697",
+      "site_bytes": 16312,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=20"
+    },
+    {
+      "figure_id": "trips-tab7",
+      "kind": "paper",
+      "caption": "原表7：不同数据集和任务的奖励权重。",
+      "page": 21,
+      "rect": [
+        53,
+        65,
+        545,
+        183
+      ],
+      "width": 1280,
+      "height": 307,
+      "sha256": "d878544648bee7cb7479f09365815debd00d7fa5d3baf374dae015763e73d33f",
+      "bytes": 18004,
+      "site_repo_file": "papers/trips-2605.26470v1/d878544648bee7cb7479f09365815debd00d7fa5d3baf374dae015763e73d33f.webp",
+      "site_sha256": "d878544648bee7cb7479f09365815debd00d7fa5d3baf374dae015763e73d33f",
+      "site_bytes": 18004,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=21"
+    },
+    {
+      "figure_id": "trips-tab8",
+      "kind": "paper",
+      "caption": "原表8：SD1.5的奖励权重。",
+      "page": 21,
+      "rect": [
+        53,
+        192,
+        545,
+        277
+      ],
+      "width": 1280,
+      "height": 222,
+      "sha256": "1ae5f3efdb817bb4384979909e68d148c1896cccb9494107fb4a02af2c68a989",
+      "bytes": 12054,
+      "site_repo_file": "papers/trips-2605.26470v1/1ae5f3efdb817bb4384979909e68d148c1896cccb9494107fb4a02af2c68a989.webp",
+      "site_sha256": "1ae5f3efdb817bb4384979909e68d148c1896cccb9494107fb4a02af2c68a989",
+      "site_bytes": 12054,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=21"
+    },
+    {
+      "figure_id": "trips-tab9",
+      "kind": "paper",
+      "caption": "原表9：补全任务DC时间窗消融。",
+      "page": 22,
+      "rect": [
+        130,
+        438,
+        471,
+        538
+      ],
+      "width": 887,
+      "height": 261,
+      "sha256": "8062425ebdd16f31787b495bb863a841719ac535aef8526cab3cd96cd95fc9ff",
+      "bytes": 16952,
+      "site_repo_file": "papers/trips-2605.26470v1/8062425ebdd16f31787b495bb863a841719ac535aef8526cab3cd96cd95fc9ff.webp",
+      "site_sha256": "8062425ebdd16f31787b495bb863a841719ac535aef8526cab3cd96cd95fc9ff",
+      "site_bytes": 16952,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=22"
+    },
+    {
+      "figure_id": "trips-tab10",
+      "kind": "paper",
+      "caption": "原表10：框内补全主表。",
+      "page": 23,
+      "rect": [
+        53,
+        65,
+        545,
+        203
+      ],
+      "width": 1280,
+      "height": 359,
+      "sha256": "657551ef15d2e0d00db6df1e907a42d2a55d3dd71e89f50552ffc50a6081c243",
+      "bytes": 39902,
+      "site_repo_file": "papers/trips-2605.26470v1/657551ef15d2e0d00db6df1e907a42d2a55d3dd71e89f50552ffc50a6081c243.webp",
+      "site_sha256": "657551ef15d2e0d00db6df1e907a42d2a55d3dd71e89f50552ffc50a6081c243",
+      "site_bytes": 39902,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=23"
+    },
+    {
+      "figure_id": "trips-tab11",
+      "kind": "paper",
+      "caption": "原表11：调度迁移到FlowDPS与FLAIR。",
+      "page": 24,
+      "rect": [
+        53,
+        407,
+        545,
+        527
+      ],
+      "width": 1280,
+      "height": 313,
+      "sha256": "23e85c5d96736047235bb361577149e2be1edf06e40f59f70b573f2037a1db70",
+      "bytes": 32646,
+      "site_repo_file": "papers/trips-2605.26470v1/23e85c5d96736047235bb361577149e2be1edf06e40f59f70b573f2037a1db70.webp",
+      "site_sha256": "23e85c5d96736047235bb361577149e2be1edf06e40f59f70b573f2037a1db70",
+      "site_bytes": 32646,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=24"
+    },
+    {
+      "figure_id": "trips-tab12",
+      "kind": "paper",
+      "caption": "原表12：两项与三项联合调度消融。",
+      "page": 25,
+      "rect": [
+        53,
+        403,
+        545,
+        500
+      ],
+      "width": 1280,
+      "height": 253,
+      "sha256": "2a213350be3f22b5f37e1101c80dcd98335bfa167ace45f8dab2022b7bcb7b10",
+      "bytes": 18878,
+      "site_repo_file": "papers/trips-2605.26470v1/2a213350be3f22b5f37e1101c80dcd98335bfa167ace45f8dab2022b7bcb7b10.webp",
+      "site_sha256": "2a213350be3f22b5f37e1101c80dcd98335bfa167ace45f8dab2022b7bcb7b10",
+      "site_bytes": 18878,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=25"
+    },
+    {
+      "figure_id": "trips-tab13",
+      "kind": "paper",
+      "caption": "原表13：每张图采样耗时，10样本均值。",
+      "page": 26,
+      "rect": [
+        53,
+        65,
+        545,
+        278
+      ],
+      "width": 1280,
+      "height": 554,
+      "sha256": "a9450d03e9bfb0a2b25b1e40a7ae5b79d68f6a3a65b845ac5c24e2028e296b40",
+      "bytes": 30742,
+      "site_repo_file": "papers/trips-2605.26470v1/a9450d03e9bfb0a2b25b1e40a7ae5b79d68f6a3a65b845ac5c24e2028e296b40.webp",
+      "site_sha256": "a9450d03e9bfb0a2b25b1e40a7ae5b79d68f6a3a65b845ac5c24e2028e296b40",
+      "site_bytes": 30742,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=26"
+    },
+    {
+      "figure_id": "trips-alg1",
+      "kind": "paper",
+      "caption": "原算法1：Flow Matching采样流程。",
+      "page": 18,
+      "rect": [
+        53,
+        65,
+        545,
+        234
+      ],
+      "width": 1280,
+      "height": 440,
+      "sha256": "e59cc6b148c8919ab0c7c3a0fbfc0cf32f5a66e4ffc6b520bfd9aaa824965943",
+      "bytes": 37236,
+      "site_repo_file": "papers/trips-2605.26470v1/e59cc6b148c8919ab0c7c3a0fbfc0cf32f5a66e4ffc6b520bfd9aaa824965943.webp",
+      "site_sha256": "e59cc6b148c8919ab0c7c3a0fbfc0cf32f5a66e4ffc6b520bfd9aaa824965943",
+      "site_bytes": 37236,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=18"
+    },
+    {
+      "figure_id": "trips-alg2",
+      "kind": "paper",
+      "caption": "原算法2：扩散模型采样流程。",
+      "page": 18,
+      "rect": [
+        53,
+        273,
+        545,
+        446
+      ],
+      "width": 1280,
+      "height": 451,
+      "sha256": "30caa0918d7f1bdcdbb8791c944548ea66507caa1030fb89f5ca07c49ff04a6f",
+      "bytes": 37972,
+      "site_repo_file": "papers/trips-2605.26470v1/30caa0918d7f1bdcdbb8791c944548ea66507caa1030fb89f5ca07c49ff04a6f.webp",
+      "site_sha256": "30caa0918d7f1bdcdbb8791c944548ea66507caa1030fb89f5ca07c49ff04a6f",
+      "site_bytes": 37972,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=18"
+    },
+    {
+      "figure_id": "trips-eq-2",
+      "kind": "equation",
+      "caption": "原式2：条件与无条件速度组合。",
+      "page": 2,
+      "rect": [
+        306,
+        386,
+        544,
+        406
+      ],
+      "width": 810,
+      "height": 69,
+      "sha256": "5e79106c783e06208e6ac688532e689181c49e771a419c0197c3444d5541f021",
+      "bytes": 4466,
+      "site_repo_file": "papers/trips-2605.26470v1/5e79106c783e06208e6ac688532e689181c49e771a419c0197c3444d5541f021.webp",
+      "site_sha256": "5e79106c783e06208e6ac688532e689181c49e771a419c0197c3444d5541f021",
+      "site_bytes": 4466,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=2"
+    },
+    {
+      "figure_id": "trips-eq-3",
+      "kind": "equation",
+      "caption": "原式3：从当前状态和速度得到清晰端与噪声端估计。",
+      "page": 2,
+      "rect": [
+        306,
+        450,
+        544,
+        472
+      ],
+      "width": 810,
+      "height": 75,
+      "sha256": "46c2f8243fefcc044c59c082e27ce229dc0a9b1d2a38af72d3e2ff6538dec1e6",
+      "bytes": 3294,
+      "site_repo_file": "papers/trips-2605.26470v1/46c2f8243fefcc044c59c082e27ce229dc0a9b1d2a38af72d3e2ff6538dec1e6.webp",
+      "site_sha256": "46c2f8243fefcc044c59c082e27ce229dc0a9b1d2a38af72d3e2ff6538dec1e6",
+      "site_bytes": 3294,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=2"
+    },
+    {
+      "figure_id": "trips-eq-4",
+      "kind": "equation",
+      "caption": "原式4：观测一致性校正清晰估计。",
+      "page": 2,
+      "rect": [
+        306,
+        516,
+        544,
+        536
+      ],
+      "width": 810,
+      "height": 69,
+      "sha256": "85a3a52e880909251f8defd51b592e8002bc6534a9ea4af3f93bc43578d79032",
+      "bytes": 4454,
+      "site_repo_file": "papers/trips-2605.26470v1/85a3a52e880909251f8defd51b592e8002bc6534a9ea4af3f93bc43578d79032.webp",
+      "site_sha256": "85a3a52e880909251f8defd51b592e8002bc6534a9ea4af3f93bc43578d79032",
+      "site_bytes": 4454,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=2"
+    },
+    {
+      "figure_id": "trips-eq-5",
+      "kind": "equation",
+      "caption": "原式5：重加噪保持端点权重平方和为1。",
+      "page": 2,
+      "rect": [
+        306,
+        602,
+        544,
+        626
+      ],
+      "width": 810,
+      "height": 83,
+      "sha256": "db05cb004f8733e30cacd5c17086c31a9b80eebb34792a6bea8106659c8993af",
+      "bytes": 2882,
+      "site_repo_file": "papers/trips-2605.26470v1/db05cb004f8733e30cacd5c17086c31a9b80eebb34792a6bea8106659c8993af.webp",
+      "site_sha256": "db05cb004f8733e30cacd5c17086c31a9b80eebb34792a6bea8106659c8993af",
+      "site_bytes": 2882,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=2"
+    },
+    {
+      "figure_id": "trips-eq-6",
+      "kind": "equation",
+      "caption": "原式6：下一噪声层的插值。",
+      "page": 2,
+      "rect": [
+        306,
+        669,
+        544,
+        691
+      ],
+      "width": 810,
+      "height": 76,
+      "sha256": "83a6b44b7c1c8a8713469e90b76a2ed779e388942906f1401f7915f079e2ed58",
+      "bytes": 3574,
+      "site_repo_file": "papers/trips-2605.26470v1/83a6b44b7c1c8a8713469e90b76a2ed779e388942906f1401f7915f079e2ed58.webp",
+      "site_sha256": "83a6b44b7c1c8a8713469e90b76a2ed779e388942906f1401f7915f079e2ed58",
+      "site_bytes": 3574,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=2"
+    },
+    {
+      "figure_id": "trips-eq-9",
+      "kind": "equation",
+      "caption": "原式9：CFG强度对下一步残差的一阶关系。",
+      "page": 3,
+      "rect": [
+        306,
+        465,
+        544,
+        514
+      ],
+      "width": 810,
+      "height": 167,
+      "sha256": "ea2c24fdf95fa109b95bde8f92cbfcc34eb2c8f3cfe01dac1a31be09f3f9ac48",
+      "bytes": 7266,
+      "site_repo_file": "papers/trips-2605.26470v1/ea2c24fdf95fa109b95bde8f92cbfcc34eb2c8f3cfe01dac1a31be09f3f9ac48.webp",
+      "site_sha256": "ea2c24fdf95fa109b95bde8f92cbfcc34eb2c8f3cfe01dac1a31be09f3f9ac48",
+      "site_bytes": 7266,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=3"
+    },
+    {
+      "figure_id": "trips-eq-10",
+      "kind": "equation",
+      "caption": "原式10：单位DC和CFG方向余弦。",
+      "page": 3,
+      "rect": [
+        306,
+        649,
+        544,
+        692
+      ],
+      "width": 810,
+      "height": 147,
+      "sha256": "beb1d0183367df2d4d5ed3759298c0f944383b80e55c96e763d5ee097fc6c54f",
+      "bytes": 7550,
+      "site_repo_file": "papers/trips-2605.26470v1/beb1d0183367df2d4d5ed3759298c0f944383b80e55c96e763d5ee097fc6c54f.webp",
+      "site_sha256": "beb1d0183367df2d4d5ed3759298c0f944383b80e55c96e763d5ee097fc6c54f",
+      "site_bytes": 7550,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=3"
+    },
+    {
+      "figure_id": "trips-eq-11",
+      "kind": "equation",
+      "caption": "原式11：确定性漂移与score余弦。",
+      "page": 4,
+      "rect": [
+        53,
+        596,
+        293,
+        642
+      ],
+      "width": 817,
+      "height": 157,
+      "sha256": "9ad40c9ac020a1ba9f0c698bfc581f0e311c618af4184c9ff2c53072700e4bf8",
+      "bytes": 8038,
+      "site_repo_file": "papers/trips-2605.26470v1/9ad40c9ac020a1ba9f0c698bfc581f0e311c618af4184c9ff2c53072700e4bf8.webp",
+      "site_sha256": "9ad40c9ac020a1ba9f0c698bfc581f0e311c618af4184c9ff2c53072700e4bf8",
+      "site_bytes": 8038,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=4"
+    },
+    {
+      "figure_id": "trips-eq-12",
+      "kind": "equation",
+      "caption": "原式12：模板效用最大化。",
+      "page": 5,
+      "rect": [
+        306,
+        592,
+        544,
+        620
+      ],
+      "width": 810,
+      "height": 96,
+      "sha256": "ed63a7593651817dee48f979b3ffaf79bef2d4dc7fe4787c9015220aca4b468c",
+      "bytes": 3402,
+      "site_repo_file": "papers/trips-2605.26470v1/ed63a7593651817dee48f979b3ffaf79bef2d4dc7fe4787c9015220aca4b468c.webp",
+      "site_sha256": "ed63a7593651817dee48f979b3ffaf79bef2d4dc7fe4787c9015220aca4b468c",
+      "site_bytes": 3402,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=5"
+    },
+    {
+      "figure_id": "trips-eq-13",
+      "kind": "equation",
+      "caption": "原式13：Bernstein基函数构造曲线。",
+      "page": 6,
+      "rect": [
+        53,
+        335,
+        293,
+        371
+      ],
+      "width": 817,
+      "height": 123,
+      "sha256": "14deb167bb85a0e0934d8aba31aa91677770aa821a49fd3a147555d9cb603cac",
+      "bytes": 3858,
+      "site_repo_file": "papers/trips-2605.26470v1/14deb167bb85a0e0934d8aba31aa91677770aa821a49fd3a147555d9cb603cac.webp",
+      "site_sha256": "14deb167bb85a0e0934d8aba31aa91677770aa821a49fd3a147555d9cb603cac",
+      "site_bytes": 3858,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=6"
+    },
+    {
+      "figure_id": "trips-eq-14",
+      "kind": "equation",
+      "caption": "原式14：每个系数从Beta分布采样。",
+      "page": 6,
+      "rect": [
+        53,
+        495,
+        293,
+        520
+      ],
+      "width": 817,
+      "height": 85,
+      "sha256": "e9cad02fcfbc1414a029a2df137e1e0b609176f0cd04c73270d8188a4be97c78",
+      "bytes": 4712,
+      "site_repo_file": "papers/trips-2605.26470v1/e9cad02fcfbc1414a029a2df137e1e0b609176f0cd04c73270d8188a4be97c78.webp",
+      "site_sha256": "e9cad02fcfbc1414a029a2df137e1e0b609176f0cd04c73270d8188a4be97c78",
+      "site_bytes": 4712,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=6"
+    },
+    {
+      "figure_id": "trips-eq-15",
+      "kind": "equation",
+      "caption": "原式15：GRPO的比值裁剪和KL锚定。",
+      "page": 6,
+      "rect": [
+        306,
+        335,
+        544,
+        374
+      ],
+      "width": 810,
+      "height": 133,
+      "sha256": "c2db86e28598f10a00c007cbbbcd39f12cf2637255c4e08a22ec9c78c581c4a5",
+      "bytes": 6654,
+      "site_repo_file": "papers/trips-2605.26470v1/c2db86e28598f10a00c007cbbbcd39f12cf2637255c4e08a22ec9c78c581c4a5.webp",
+      "site_sha256": "c2db86e28598f10a00c007cbbbcd39f12cf2637255c4e08a22ec9c78c581c4a5",
+      "site_bytes": 6654,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=6"
+    },
+    {
+      "figure_id": "trips-eq-25",
+      "kind": "equation",
+      "caption": "原式25：从线性flow的速度换算无条件score。",
+      "page": 12,
+      "rect": [
+        53,
+        629,
+        545,
+        654
+      ],
+      "width": 1673,
+      "height": 86,
+      "sha256": "958d9d2bca93daaff168faa5578a1800b01b2c410d8ebff99289aa92324a89c5",
+      "bytes": 5360,
+      "site_repo_file": "papers/trips-2605.26470v1/958d9d2bca93daaff168faa5578a1800b01b2c410d8ebff99289aa92324a89c5.webp",
+      "site_sha256": "958d9d2bca93daaff168faa5578a1800b01b2c410d8ebff99289aa92324a89c5",
+      "site_bytes": 5360,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=12"
+    },
+    {
+      "figure_id": "trips-eq-32",
+      "kind": "equation",
+      "caption": "原式32：潜空间校正的BP与LS混合损失。",
+      "page": 17,
+      "rect": [
+        53,
+        475,
+        545,
+        503
+      ],
+      "width": 1673,
+      "height": 96,
+      "sha256": "458567885473a08b96ece804d8e7124a64abfa8605839ad5b527dc05c1f709c2",
+      "bytes": 6770,
+      "site_repo_file": "papers/trips-2605.26470v1/458567885473a08b96ece804d8e7124a64abfa8605839ad5b527dc05c1f709c2.webp",
+      "site_sha256": "458567885473a08b96ece804d8e7124a64abfa8605839ad5b527dc05c1f709c2",
+      "site_bytes": 6770,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=17"
+    },
+    {
+      "figure_id": "trips-teach-conflict",
+      "kind": "teaching",
+      "caption": "教学图：观测只测第一个分量。DC向右0.6，CFG单位方向(-0.4,0.7)；CFG尺度0.5和2使残差平方从0.36升至1.44。",
+      "page": null,
+      "rect": null,
+      "width": 1485,
+      "height": 684,
+      "sha256": "0b95d1967cc75c7bc1475e2ce6643be4cdd185fc1d29a389c3d156e36abb9399",
+      "bytes": 27754,
+      "site_repo_file": "papers/trips-2605.26470v1/0b95d1967cc75c7bc1475e2ce6643be4cdd185fc1d29a389c3d156e36abb9399.webp",
+      "site_sha256": "0b95d1967cc75c7bc1475e2ce6643be4cdd185fc1d29a389c3d156e36abb9399",
+      "site_bytes": 27754,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=2"
+    },
+    {
+      "figure_id": "trips-teach-curves",
+      "kind": "teaching",
+      "caption": "教学图：左为归一化先结构后纹理的典型曲线，右为w=(.2,.9,.1)的二次Bernstein曲线，始终有界但不单调；非作者训练结果。",
+      "page": null,
+      "rect": null,
+      "width": 1485,
+      "height": 627,
+      "sha256": "f26ffae8029e7ad8249c020e167193280ef17fba453bcbfed51520fe6ad69935",
+      "bytes": 33360,
+      "site_repo_file": "papers/trips-2605.26470v1/f26ffae8029e7ad8249c020e167193280ef17fba453bcbfed51520fe6ad69935.webp",
+      "site_sha256": "f26ffae8029e7ad8249c020e167193280ef17fba453bcbfed51520fe6ad69935",
+      "site_bytes": 33360,
+      "source_url": "https://arxiv.org/pdf/2605.26470v1#page=2"
+    }
+  ]
+}
