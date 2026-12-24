@@ -1,0 +1,313 @@
+{
+  "title": "Inference-Time Scaling of Diffusion Models via Progressive Seed Pruning",
+  "authors": [
+    "Rogério Guimarães",
+    "Pietro Perona"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2607.21591v1",
+  "source_version": "arxiv:2607.21591v1",
+  "policy": "所有作者原图采用固定arXiv公开直链，自绘教学公式与来源索引使用GitHub固定链接。",
+  "assets": [
+    {
+      "figure_id": "ps-fig1-1",
+      "kind": "paper",
+      "caption": "原图1：生成得更符合提示的定性比较。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S1.F1",
+      "source_sha256": "553a44420ce9c748b64ba6b21b47635d7de0b3d59a1f419f5937eed5e47f8907",
+      "site_url": "https://arxiv.org/html/2607.21591v1/teaser_methods_grid.png",
+      "site_sha256": "553a44420ce9c748b64ba6b21b47635d7de0b3d59a1f419f5937eed5e47f8907"
+    },
+    {
+      "figure_id": "ps-fig2-1",
+      "kind": "paper",
+      "caption": "原图2：BoN、重采样和PSP三种预算分配。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S3.F2",
+      "source_sha256": "9cada835b629bc6196f4dd94ed17a9b2ad25c525747170b852a18482d0407655",
+      "site_url": "https://arxiv.org/html/2607.21591v1/methods_trajectories.png",
+      "site_sha256": "9cada835b629bc6196f4dd94ed17a9b2ad25c525747170b852a18482d0407655"
+    },
+    {
+      "figure_id": "ps-fig3-1",
+      "kind": "paper",
+      "caption": "原图3：固定平均生成预算下的扩展曲线、同种子池regret及生成FLOPs。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S4.F3",
+      "source_sha256": "16e9f99907e13ed90efb59c5352b429ce07ae553537c486c3c0b4fecdec516e3",
+      "site_url": "https://arxiv.org/html/2607.21591v1/scaling_strategy.svg",
+      "site_sha256": "16e9f99907e13ed90efb59c5352b429ce07ae553537c486c3c0b4fecdec516e3"
+    },
+    {
+      "figure_id": "ps-fig4-1",
+      "kind": "paper",
+      "caption": "原图4：剪枝日程调参的影响。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S4.F4",
+      "source_sha256": "3e3ceccd3653cb674fca042864c34ad3e9129b33a03cb615fb07a0d2c63b61a9",
+      "site_url": "https://arxiv.org/html/2607.21591v1/tuning_comparison.png",
+      "site_sha256": "3e3ceccd3653cb674fca042864c34ad3e9129b33a03cb615fb07a0d2c63b61a9"
+    },
+    {
+      "figure_id": "ps-fig5-1",
+      "kind": "paper",
+      "caption": "原图S1：中间奖励与最终奖励相关性、最优种子存活和regret。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.F1",
+      "source_sha256": "b094b715d1540625dae5fcdf6c249781c844758dddc6ad0aa54499c760c48045",
+      "site_url": "https://arxiv.org/html/2607.21591v1/intermediate_reward_correlation.svg",
+      "site_sha256": "b094b715d1540625dae5fcdf6c249781c844758dddc6ad0aa54499c760c48045"
+    },
+    {
+      "figure_id": "ps-fig6-1",
+      "kind": "paper",
+      "caption": "原图S2：调参迁移与奖励饱和。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.F2",
+      "source_sha256": "4c8f38418fb6728f451a0637c24d093f5f3d5b572882473623163eafe46eab92",
+      "site_url": "https://arxiv.org/html/2607.21591v1/reward_distributions_and_binned_geneval.png",
+      "site_sha256": "4c8f38418fb6728f451a0637c24d093f5f3d5b572882473623163eafe46eab92"
+    },
+    {
+      "figure_id": "ps-fig7-1",
+      "kind": "paper",
+      "caption": "原图S3：SD3.5随机性校准。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.F3",
+      "source_sha256": "3040d7b892aa2f62669353ef8c59cff7831e8bce28a2a4ab2e352ed14ead92d8",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/gamma_search.png",
+      "site_sha256": "3040d7b892aa2f62669353ef8c59cff7831e8bce28a2a4ab2e352ed14ead92d8"
+    },
+    {
+      "figure_id": "ps-fig8-1",
+      "kind": "paper",
+      "caption": "原图S4：SD1.5每个时刻的干净估计。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.F4",
+      "source_sha256": "1b2e1d10ffd0c9ab4b49d7c91d9976f34ac3c4c23885f34cad91209e383f0942",
+      "site_url": "https://arxiv.org/html/2607.21591v1/denoising_trajectory_sd15.png",
+      "site_sha256": "1b2e1d10ffd0c9ab4b49d7c91d9976f34ac3c4c23885f34cad91209e383f0942"
+    },
+    {
+      "figure_id": "ps-fig9-1",
+      "kind": "paper",
+      "caption": "原图S5：SDXL每个时刻的干净估计。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.F5",
+      "source_sha256": "88431015980bfa634a69ab7aca9b47b978c8882f270c6fe4c5579438141f4137",
+      "site_url": "https://arxiv.org/html/2607.21591v1/denoising_trajectory_sdxl.png",
+      "site_sha256": "88431015980bfa634a69ab7aca9b47b978c8882f270c6fe4c5579438141f4137"
+    },
+    {
+      "figure_id": "ps-fig10-1",
+      "kind": "paper",
+      "caption": "原图S6：SD3.5每个时刻的干净估计。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.F6",
+      "source_sha256": "4bd900cc9fbe331e27cf8ade7bbca427372d323ecdd0df1aa365754cac931f45",
+      "site_url": "https://arxiv.org/html/2607.21591v1/denoising_trajectory_sd35.png",
+      "site_sha256": "4bd900cc9fbe331e27cf8ade7bbca427372d323ecdd0df1aa365754cac931f45"
+    },
+    {
+      "figure_id": "ps-fig11-1",
+      "kind": "paper",
+      "caption": "原图S7：SD1.5更多选例。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.F7",
+      "source_sha256": "79619274ebd234f837913c160984edefe6666c9a5a12004a9cbbc0b94b68df40",
+      "site_url": "https://arxiv.org/html/2607.21591v1/supp_examples_sd15.png",
+      "site_sha256": "79619274ebd234f837913c160984edefe6666c9a5a12004a9cbbc0b94b68df40"
+    },
+    {
+      "figure_id": "ps-fig12-1",
+      "kind": "paper",
+      "caption": "原图S8：SDXL更多选例。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.F8",
+      "source_sha256": "985f72d933cdfd1efab0c552e91c5d7ec0560f4a0d93736cc7dcb2aa201b2c5f",
+      "site_url": "https://arxiv.org/html/2607.21591v1/supp_examples_sdxl.png",
+      "site_sha256": "985f72d933cdfd1efab0c552e91c5d7ec0560f4a0d93736cc7dcb2aa201b2c5f"
+    },
+    {
+      "figure_id": "ps-fig13-1",
+      "kind": "paper",
+      "caption": "原图S9：SD3.5更多选例。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.F9",
+      "source_sha256": "de71d284b264ad048c72a72cc9f48cf29625526d35efd775b42f3c455c1efe6c",
+      "site_url": "https://arxiv.org/html/2607.21591v1/supp_examples_sd35.png",
+      "site_sha256": "de71d284b264ad048c72a72cc9f48cf29625526d35efd775b42f3c455c1efe6c"
+    },
+    {
+      "figure_id": "ps-fig14-1",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第1张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "a2201acf920b449214fce6d3ed64185e2297d3de73964b9b0b6581f360c73171",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_001.png",
+      "site_sha256": "a2201acf920b449214fce6d3ed64185e2297d3de73964b9b0b6581f360c73171"
+    },
+    {
+      "figure_id": "ps-fig14-2",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第2张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "b565799e6daf995234deb5622d472f19cbe428aa6c19d7cc47dc84a0b214397a",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_002.png",
+      "site_sha256": "b565799e6daf995234deb5622d472f19cbe428aa6c19d7cc47dc84a0b214397a"
+    },
+    {
+      "figure_id": "ps-fig14-3",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第3张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "5d6b98700c9558b02191c9c58acbaa34a5e6e4834ab78db3470cc683993a3b77",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_003.png",
+      "site_sha256": "5d6b98700c9558b02191c9c58acbaa34a5e6e4834ab78db3470cc683993a3b77"
+    },
+    {
+      "figure_id": "ps-fig14-4",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第4张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "94ea1d71b5d9ce5b40f6e78752fbc983f6149a1e7a5774656394a348d0af8f00",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_004.png",
+      "site_sha256": "94ea1d71b5d9ce5b40f6e78752fbc983f6149a1e7a5774656394a348d0af8f00"
+    },
+    {
+      "figure_id": "ps-fig14-5",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第5张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "fa6be13311fc19297c6e3ee08977154e44961a56745f6cd896aa313c65f287da",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_005.png",
+      "site_sha256": "fa6be13311fc19297c6e3ee08977154e44961a56745f6cd896aa313c65f287da"
+    },
+    {
+      "figure_id": "ps-fig14-6",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第6张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "93a66bdc0d43029409ba05e378172e49daecdd3b497b6a1fed16c28e84debe41",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_006.png",
+      "site_sha256": "93a66bdc0d43029409ba05e378172e49daecdd3b497b6a1fed16c28e84debe41"
+    },
+    {
+      "figure_id": "ps-fig14-7",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第7张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "65ff8437d66eafeecb07789cf11eb273d5eb41c781b87471f36f6116c4b38dc4",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_007.png",
+      "site_sha256": "65ff8437d66eafeecb07789cf11eb273d5eb41c781b87471f36f6116c4b38dc4"
+    },
+    {
+      "figure_id": "ps-fig14-8",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第8张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "c9ba7caf47fdeec847184c9b2754bbdaf7be30b180460e21e6111fa255ec787e",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_008.png",
+      "site_sha256": "c9ba7caf47fdeec847184c9b2754bbdaf7be30b180460e21e6111fa255ec787e"
+    },
+    {
+      "figure_id": "ps-fig14-9",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第9张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "0746d1cf97b852917219e470f7cce532d8dfc0b2302e0db642767f7bd1e37a6d",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_009.png",
+      "site_sha256": "0746d1cf97b852917219e470f7cce532d8dfc0b2302e0db642767f7bd1e37a6d"
+    },
+    {
+      "figure_id": "ps-fig14-10",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第10张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "60dbec165cbde46cf11e27fe98627d384c679c519a51bba82307a17f8771b729",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_010.png",
+      "site_sha256": "60dbec165cbde46cf11e27fe98627d384c679c519a51bba82307a17f8771b729"
+    },
+    {
+      "figure_id": "ps-fig14-11",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第11张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "a0a649070e4636c94de193fd7e340149bbec50b2165409b51d1e883aa2eb7395",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_011.png",
+      "site_sha256": "a0a649070e4636c94de193fd7e340149bbec50b2165409b51d1e883aa2eb7395"
+    },
+    {
+      "figure_id": "ps-fig14-12",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第12张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "c5c2bcd3a12eb412901fb1426a55384ad33cc3cb97196f2557160c8645ce4726",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_012.png",
+      "site_sha256": "c5c2bcd3a12eb412901fb1426a55384ad33cc3cb97196f2557160c8645ce4726"
+    },
+    {
+      "figure_id": "ps-fig14-13",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第13张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "cbd64c844e173e27abc0ef5b99c8849a2a82ac79dbf44dd333f2a5328857d93d",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_013.png",
+      "site_sha256": "cbd64c844e173e27abc0ef5b99c8849a2a82ac79dbf44dd333f2a5328857d93d"
+    },
+    {
+      "figure_id": "ps-fig14-14",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第14张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "a84eaed9248d810fc5c220200dd9897b58d5b4c08571e5dddad6f92bc2db13a2",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_014.png",
+      "site_sha256": "a84eaed9248d810fc5c220200dd9897b58d5b4c08571e5dddad6f92bc2db13a2"
+    },
+    {
+      "figure_id": "ps-fig14-15",
+      "kind": "paper",
+      "caption": "原图S10：人工评价说明页面第15张。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.SS10.SSS0.Px7",
+      "source_sha256": "7f72af89b2daf1835c8875cce57b195a00fadc7eeaf766b3965b31bac07d0f47",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_015.png",
+      "site_sha256": "7f72af89b2daf1835c8875cce57b195a00fadc7eeaf766b3965b31bac07d0f47"
+    },
+    {
+      "figure_id": "ps-fig15-1",
+      "kind": "paper",
+      "caption": "原图S11：真实人工评价Q1/Q2界面示例。",
+      "source_url": "https://arxiv.org/html/2607.21591v1#S0.F11",
+      "source_sha256": "1b152293776bb68aabb1ee8986880cb9820f1e8c1960973be7f3ee1119bd9484",
+      "site_url": "https://arxiv.org/html/2607.21591v1/figs/human_exp/human_exp_016.png",
+      "site_sha256": "1b152293776bb68aabb1ee8986880cb9820f1e8c1960973be7f3ee1119bd9484"
+    },
+    {
+      "figure_id": "ps-eq-score",
+      "kind": "equation",
+      "caption": "流参数化的干净估计；送进奖励模型的是VAE解码后的图。",
+      "source_url": "https://arxiv.org/pdf/2607.21591v1",
+      "source_sha256": "eb5625190b5b622752ad1293cccb233faf405dfa6ffa40c328fbe1831b0017fd",
+      "site_sha256": "eb5625190b5b622752ad1293cccb233faf405dfa6ffa40c328fbe1831b0017fd"
+    },
+    {
+      "figure_id": "ps-eq-budget",
+      "kind": "equation",
+      "caption": "64步例：PSP与BoN4匹配256粒子步；其中早期8个候选，末段2个。",
+      "source_url": "https://arxiv.org/pdf/2607.21591v1",
+      "source_sha256": "116bdc1916e9e9583520f4c595fe168e77e0d1aa14bec76817aae4dbac1e300d",
+      "site_sha256": "116bdc1916e9e9583520f4c595fe168e77e0d1aa14bec76817aae4dbac1e300d"
+    },
+    {
+      "figure_id": "ps-eq-topk",
+      "kind": "equation",
+      "caption": "仅在剪枝点按当前干净估计得分保留候选，不复制、不修改存活轨迹。",
+      "source_url": "https://arxiv.org/pdf/2607.21591v1",
+      "source_sha256": "80b0d990990846de4c1aeea826100041a5a2b2776a70d86b35a2ec2ef361fc48",
+      "site_sha256": "80b0d990990846de4c1aeea826100041a5a2b2776a70d86b35a2ec2ef361fc48"
+    },
+    {
+      "figure_id": "ps-eq-regret",
+      "kind": "equation",
+      "caption": "同初始seed池的最终奖励regret：全生成上界与剪枝获胜者的差。",
+      "source_url": "https://arxiv.org/pdf/2607.21591v1",
+      "source_sha256": "08f3ac58da4c20491971ed1b5d2885f4013caa9145e5871623a067e8fc26e4fe",
+      "site_sha256": "08f3ac58da4c20491971ed1b5d2885f4013caa9145e5871623a067e8fc26e4fe"
+    },
+    {
+      "figure_id": "ps-teaching",
+      "kind": "teaching",
+      "caption": "教学预算图：PSP先8个候选，剪到4再到2；与BoN4的面积同为256粒子步。",
+      "source_url": "https://arxiv.org/pdf/2607.21591v1",
+      "source_sha256": "61105374d41bba802c77208a9264b78112377470de0036b9545145dde3a7d392",
+      "site_sha256": "61105374d41bba802c77208a9264b78112377470de0036b9545145dde3a7d392"
+    }
+  ]
+}

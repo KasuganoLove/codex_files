@@ -1,0 +1,228 @@
+{
+  "title": "Everything at Every Scale: Scale-Invariant Diffusion with Continuous Super-Resolution",
+  "authors": [
+    "Zixin Jessie Chen",
+    "Zhuo Chen",
+    "Archer Wang",
+    "Jeff Gore",
+    "William T. Freeman",
+    "Congyue Deng",
+    "Marin Soljačić"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2605.26032v1",
+  "source_version": "arxiv:2605.26032v1",
+  "policy": "所有作者原图采用固定arXiv公开直链，自绘教学公式与来源索引使用GitHub固定链接。",
+  "assets": [
+    {
+      "figure_id": "sk-fig1-1",
+      "kind": "paper",
+      "caption": "原图1：频率相关扩散的概念示意：信号分辨率与噪声相关尺度。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#S0.F1",
+      "source_sha256": "fca59a2a11175fa1cde626daebba2fa9f3116297f8857b3e5a0422e99d5d773a",
+      "site_url": "https://arxiv.org/html/2605.26032v1/concept.png",
+      "site_sha256": "fca59a2a11175fa1cde626daebba2fa9f3116297f8857b3e5a0422e99d5d773a"
+    },
+    {
+      "figure_id": "sk-fig2-1",
+      "kind": "paper",
+      "caption": "原图2a：自然图像的频谱与拟合。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#S3.F2",
+      "source_sha256": "eb83ce083130f923150024f54b6ea3eae0b40f19f7177ffefbb0ac9ca8bc9cda",
+      "site_url": "https://arxiv.org/html/2605.26032v1/natural_variance.svg",
+      "site_sha256": "eb83ce083130f923150024f54b6ea3eae0b40f19f7177ffefbb0ac9ca8bc9cda"
+    },
+    {
+      "figure_id": "sk-fig2-2",
+      "kind": "paper",
+      "caption": "原图2b：自然图像的频谱与拟合。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#S3.F2",
+      "source_sha256": "2253be674be17bc9d5b40c66e9edee3e51f8b87fdce66bc09241255321c53466",
+      "site_url": "https://arxiv.org/html/2605.26032v1/figures/ImageNet256_variance.png",
+      "site_sha256": "2253be674be17bc9d5b40c66e9edee3e51f8b87fdce66bc09241255321c53466"
+    },
+    {
+      "figure_id": "sk-fig3-1",
+      "kind": "paper",
+      "caption": "原图3：CIFAR-10未精选生成样本。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#S5.F3",
+      "source_sha256": "89fbc9ac19dce463305bb538acbc9ea91115f34ceb285b0488fb07158551b8dd",
+      "site_url": "https://arxiv.org/html/2605.26032v1/figures/cifar_64.png",
+      "site_sha256": "89fbc9ac19dce463305bb538acbc9ea91115f34ceb285b0488fb07158551b8dd"
+    },
+    {
+      "figure_id": "sk-fig4-1",
+      "kind": "paper",
+      "caption": "原图4：按频率的日程与CIFAR训练迭代曲线。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#S5.F4.fig1",
+      "source_sha256": "89a91d35e35955105b0ee3b394440db41faab9bf4860e7d53bbcad725c6abe01",
+      "site_url": "https://arxiv.org/html/2605.26032v1/sched_ablation.png",
+      "site_sha256": "89a91d35e35955105b0ee3b394440db41faab9bf4860e7d53bbcad725c6abe01"
+    },
+    {
+      "figure_id": "sk-fig5-1",
+      "kind": "paper",
+      "caption": "原图5：ImageNet256四倍SR，LR/Bicubic/本文/GT。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#S5.F5",
+      "source_sha256": "0018cdb6893a9c8c238c6d835df9a7f8ebcdc3b8a48402a07a5b782d7ceb0cfe",
+      "site_url": "https://arxiv.org/html/2605.26032v1/256_64_2.png",
+      "site_sha256": "0018cdb6893a9c8c238c6d835df9a7f8ebcdc3b8a48402a07a5b782d7ceb0cfe"
+    },
+    {
+      "figure_id": "sk-fig6-1",
+      "kind": "paper",
+      "caption": "原图6：同一ImageNet128模型从不同有效分辨率输入连续恢复。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#S5.F6",
+      "source_sha256": "25eeb6b2783f66b021d6d47e9197c1cab0419c6a082f67b73f4f99b3be99f72d",
+      "site_url": "https://arxiv.org/html/2605.26032v1/8x_cont.png",
+      "site_sha256": "25eeb6b2783f66b021d6d47e9197c1cab0419c6a082f67b73f4f99b3be99f72d"
+    },
+    {
+      "figure_id": "sk-fig7-1",
+      "kind": "paper",
+      "caption": "原图7：Ising四点相关统计与样例（非自然图像）。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#S5.F7",
+      "source_sha256": "a443d4b1558b66dfdeba5ead8249544e21292020d90843eebed520deaccc697e",
+      "site_url": "https://arxiv.org/html/2605.26032v1/ising.png",
+      "site_sha256": "a443d4b1558b66dfdeba5ead8249544e21292020d90843eebed520deaccc697e"
+    },
+    {
+      "figure_id": "sk-fig8-1",
+      "kind": "paper",
+      "caption": "原图A.8：自然图像前向扩散与频谱演化。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#A1.F8",
+      "source_sha256": "4ba5899e380581ff87fb54b954ada79a3610af40710ac11ecfda2a1879fac193",
+      "site_url": "https://arxiv.org/html/2605.26032v1/figures/dog_forward.png",
+      "site_sha256": "4ba5899e380581ff87fb54b954ada79a3610af40710ac11ecfda2a1879fac193"
+    },
+    {
+      "figure_id": "sk-fig9-1",
+      "kind": "paper",
+      "caption": "原图C.9a：CIFAR与ImageNet128的独立频谱拟合。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#A3.F9",
+      "source_sha256": "2d84ee181b8af61a663776d6de3c52bc4e28f9e0aaf75fa0062cc76f591b3baa",
+      "site_url": "https://arxiv.org/html/2605.26032v1/figures/CIFAR-10_variance.png",
+      "site_sha256": "2d84ee181b8af61a663776d6de3c52bc4e28f9e0aaf75fa0062cc76f591b3baa"
+    },
+    {
+      "figure_id": "sk-fig9-2",
+      "kind": "paper",
+      "caption": "原图C.9b：CIFAR与ImageNet128的独立频谱拟合。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#A3.F9",
+      "source_sha256": "1411a21e560247395d55566f03362065c42efb5418adc2c2e9b93a0df8123f77",
+      "site_url": "https://arxiv.org/html/2605.26032v1/figures/ImageNet128_variance.png",
+      "site_sha256": "1411a21e560247395d55566f03362065c42efb5418adc2c2e9b93a0df8123f77"
+    },
+    {
+      "figure_id": "sk-fig10-1",
+      "kind": "paper",
+      "caption": "原图D.10：两种日程与普通DDPM对比。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#A4.F10.fig1",
+      "source_sha256": "cab9d83c40d96e95e60a5b17023776255c33f2ff7088a056373d477bf0b4279f",
+      "site_url": "https://arxiv.org/html/2605.26032v1/sched.png",
+      "site_sha256": "cab9d83c40d96e95e60a5b17023776255c33f2ff7088a056373d477bf0b4279f"
+    },
+    {
+      "figure_id": "sk-fig11-1",
+      "kind": "paper",
+      "caption": "原图D.11：不同日程的FID/IS训练曲线。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#A4.F11.fig1",
+      "source_sha256": "d9753d2cf2cc382e3001d82f7fd05a0fb50a9b4db16c104ffa0f5e731c6c5152",
+      "site_url": "https://arxiv.org/html/2605.26032v1/fid_is.svg",
+      "site_sha256": "d9753d2cf2cc382e3001d82f7fd05a0fb50a9b4db16c104ffa0f5e731c6c5152"
+    },
+    {
+      "figure_id": "sk-fig12-1",
+      "kind": "paper",
+      "caption": "原图E.12：ImageNet128恢复的有效分辨率与时间。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#A5.F12.fig1",
+      "source_sha256": "4c08e152719abee71c12b602049795a20db95e3d80637042daeed95e2ed0ac1d",
+      "site_url": "https://arxiv.org/html/2605.26032v1/res_sched.svg",
+      "site_sha256": "4c08e152719abee71c12b602049795a20db95e3d80637042daeed95e2ed0ac1d"
+    },
+    {
+      "figure_id": "sk-fig13-1",
+      "kind": "paper",
+      "caption": "原图G.13：附录ImageNet256四倍SR更多完整对照。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#A7.F13",
+      "source_sha256": "f3fad4fca1ffeafcf42b8a9ce99dc3b7d3735c3ad88e31f3a2b737f61143ac08",
+      "site_url": "https://arxiv.org/html/2605.26032v1/figures/256_64_6.png",
+      "site_sha256": "f3fad4fca1ffeafcf42b8a9ce99dc3b7d3735c3ad88e31f3a2b737f61143ac08"
+    },
+    {
+      "figure_id": "sk-fig14-1",
+      "kind": "paper",
+      "caption": "原图G.14：附录ImageNet256四倍SR更多选例。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#A7.F14",
+      "source_sha256": "f3e0257d85907c4bfb42801ac573012eeea9c75d48c87969cc1c6685d394f061",
+      "site_url": "https://arxiv.org/html/2605.26032v1/figures/256_64_samples.png",
+      "site_sha256": "f3e0257d85907c4bfb42801ac573012eeea9c75d48c87969cc1c6685d394f061"
+    },
+    {
+      "figure_id": "sk-fig15-1",
+      "kind": "paper",
+      "caption": "原图G.15：附录ImageNet128四倍SR更多选例。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#A7.F15",
+      "source_sha256": "2d7d5e7923f4a0bc3c0e3733bb438519aa69f42b9bce1539f08a731f4bffff8c",
+      "site_url": "https://arxiv.org/html/2605.26032v1/figures/128_32_samples.png",
+      "site_sha256": "2d7d5e7923f4a0bc3c0e3733bb438519aa69f42b9bce1539f08a731f4bffff8c"
+    },
+    {
+      "figure_id": "sk-fig16-1",
+      "kind": "paper",
+      "caption": "原图G.16：附录ImageNet128八倍SR更多选例。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#A7.F16",
+      "source_sha256": "3d24f90fa8a3184205571db897a5e2ad9812f4e79aec01e23eb4dd2e221f48ac",
+      "site_url": "https://arxiv.org/html/2605.26032v1/figures/128_16_samples.png",
+      "site_sha256": "3d24f90fa8a3184205571db897a5e2ad9812f4e79aec01e23eb4dd2e221f48ac"
+    },
+    {
+      "figure_id": "sk-fig17-1",
+      "kind": "paper",
+      "caption": "原图G.17：CIFAR-10大批未精选样例。",
+      "source_url": "https://arxiv.org/html/2605.26032v1#A7.F17",
+      "source_sha256": "e7b616176c33f52afd38c2674595098818d79df114274e4943b606968aabe264",
+      "site_url": "https://arxiv.org/html/2605.26032v1/figures/cifar_600.png",
+      "site_sha256": "e7b616176c33f52afd38c2674595098818d79df114274e4943b606968aabe264"
+    },
+    {
+      "figure_id": "sk-eq-forward",
+      "kind": "equation",
+      "caption": "按频率的衰减和谱匹配噪声，逐模态运算。",
+      "source_url": "https://arxiv.org/pdf/2605.26032v1",
+      "source_sha256": "323f10645f4cdd6bf723ffb8b6adc07036cd043e0d7635d9766aec2d8a9934ed",
+      "site_sha256": "323f10645f4cdd6bf723ffb8b6adc07036cd043e0d7635d9766aec2d8a9934ed"
+    },
+    {
+      "figure_id": "sk-eq-var",
+      "kind": "equation",
+      "caption": "独立噪声时二阶方差守恒，非完整联合分布恒定。",
+      "source_url": "https://arxiv.org/pdf/2605.26032v1",
+      "source_sha256": "c72df976edba6633be6779d1c8ee334537667a4d9b7b9f6fef23dd2cb6303564",
+      "site_sha256": "c72df976edba6633be6779d1c8ee334537667a4d9b7b9f6fef23dd2cb6303564"
+    },
+    {
+      "figure_id": "sk-eq-snr",
+      "kind": "equation",
+      "caption": "按SNR阈值解释有效频率范围。",
+      "source_url": "https://arxiv.org/pdf/2605.26032v1",
+      "source_sha256": "739d92ddb5955fc576552380f44662766020d66e4ae8822e8edbca46e973f6dd",
+      "site_sha256": "739d92ddb5955fc576552380f44662766020d66e4ae8822e8edbca46e973f6dd"
+    },
+    {
+      "figure_id": "sk-eq-loss",
+      "kind": "equation",
+      "caption": "训练噪声预测；逆推时用网络估计反解干净模态再代入DDPM后验。",
+      "source_url": "https://arxiv.org/pdf/2605.26032v1",
+      "source_sha256": "759b346f3996bfad132822f6671cf3c98f1e91a79158648cf010d78065d2373a",
+      "site_sha256": "759b346f3996bfad132822f6671cf3c98f1e91a79158648cf010d78065d2373a"
+    },
+    {
+      "figure_id": "sk-teaching",
+      "kind": "teaching",
+      "caption": "教学算例：S0=4，低频信号3噪声1，高频信号1噪声3，同方差预算内更快破坏高频。",
+      "source_url": "https://arxiv.org/pdf/2605.26032v1",
+      "source_sha256": "cb881fb7b6a87cf5758b9f2225361fe1a6d14db4f02315e3e108f745f41285c7",
+      "site_sha256": "cb881fb7b6a87cf5758b9f2225361fe1a6d14db4f02315e3e108f745f41285c7"
+    }
+  ]
+}
