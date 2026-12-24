@@ -1,0 +1,200 @@
+{
+  "work": "OSOR: One-Step Diffusion Inpainting for Effect-Aware Object Removal",
+  "authors": [
+    "Qinming Zhou",
+    "Chenxi Sun",
+    "Deyang Kong",
+    "Junhao He",
+    "Xiangheng Tang",
+    "Peike Yu",
+    "Haotian Wu",
+    "Leilei Cao",
+    "Linfeng Zhang"
+  ],
+  "fixed_version": "2606.28094v1",
+  "source_pdf": "https://arxiv.org/pdf/2606.28094v1",
+  "source_license": "CC BY 4.0 per fixed version official HTML",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "assets": [
+    {
+      "index": 0,
+      "kind": "paper",
+      "caption": "原图3：第一阶段硬latent混合，第二阶段预测alpha并扩展编辑范围；完整目标掩码始终提供监督。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "f82142ffae56544612450bf790e013c03bf90afc7a311ba2f7fde9c1b97f482e",
+      "bytes": 729461,
+      "repo_file": "papers/2606.28094v1/historical-reading/f82142ffae56544612450bf790e013c03bf90afc7a311ba2f7fde9c1b97f482e.svg"
+    },
+    {
+      "index": 1,
+      "kind": "equation",
+      "caption": "x是输入照片，E/D为冻结VAE；a、s是噪声调度系数，不是编辑alpha。SDXL网络预测ε，通过调度器得到干净latent。一次骨干调用之外仍有VAE编码、解码和条件处理。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "64605ac9b6cb8a80aa5bbb295f3c26fa9e57f815c976e63e9c2e65a0f821b681",
+      "bytes": 13072,
+      "repo_file": "papers/2606.28094v1/historical-reading/64605ac9b6cb8a80aa5bbb295f3c26fa9e57f815c976e63e9c2e65a0f821b681.svg"
+    },
+    {
+      "index": 2,
+      "kind": "equation",
+      "caption": "FLUX代码直接用流速度预测，第二行是手算例。把native速度v生搬到正文式5并除以1−t会得.333…；若输出为ε才是另一套映射。这里按真实源码分别解释两种参数化。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "594d8684646f66c563badaf0e5c7e9db06ef15083c6063b722165c06e49de38d",
+      "bytes": 14002,
+      "repo_file": "papers/2606.28094v1/historical-reading/594d8684646f66c563badaf0e5c7e9db06ef15083c6063b722165c06e49de38d.svg"
+    },
+    {
+      "index": 3,
+      "kind": "equation",
+      "caption": "第一行为PhaseI原式6；mz=0处latent保持不变，第二行指出一般VAE不是逐像素恒等映射。解码器还会把邻近latent信息传播到图像像素。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "f84f4ea14b1044452b53d63f903bbe3ff268b1f4d523ab0703eda464cfef563c",
+      "bytes": 15754,
+      "repo_file": "papers/2606.28094v1/historical-reading/f84f4ea14b1044452b53d63f903bbe3ff268b1f4d523ab0703eda464cfef563c.svg"
+    },
+    {
+      "index": 4,
+      "kind": "teaching",
+      "caption": "自绘线性解码反例，不是OSOR实验：latent坐标保护与RGB像素保护不是同一保证。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "81cbb9be1e804b282cab9992509b13e6914afe577b683b2f9e4186166635a446",
+      "bytes": 25225,
+      "repo_file": "papers/2606.28094v1/historical-reading/81cbb9be1e804b282cab9992509b13e6914afe577b683b2f9e4186166635a446.png"
+    },
+    {
+      "index": 5,
+      "kind": "paper",
+      "caption": "原图4：硬标签、平滑标签和面积占据比例；粗尺度边界处差异更明显。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "8e9be8e7a1bf7b977b847ebf420c8682e74ce8634b64bf7553a2e2598b3d1b24",
+      "bytes": 573415,
+      "repo_file": "papers/2606.28094v1/historical-reading/8e9be8e7a1bf7b977b847ebf420c8682e74ce8634b64bf7553a2e2598b3d1b24.svg"
+    },
+    {
+      "index": 6,
+      "kind": "paper",
+      "caption": "原图10/11：冻结ConvNeXt特征干路与四尺度可训练头；R1施加在特征输入而非原图。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "07fc3474abe93ea20b22563614e5039ed346e211b60ec7fff0276966d81ce01e",
+      "bytes": 484787,
+      "repo_file": "papers/2606.28094v1/historical-reading/07fc3474abe93ea20b22563614e5039ed346e211b60ec7fff0276966d81ce01e.svg"
+    },
+    {
+      "index": 7,
+      "kind": "equation",
+      "caption": "4×4池化格子内4个掩码像素，生成样本的判别器目标为.75；真实背景目标为1。第三行展开BCE对logit的梯度，解释软目标如何改变边界监督；不是现实世界真假概率的校准证明。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "2c1eae694c2c6beb444ed7a6d08c5eb87fd07812fbe05e72ce66e419ca16c778",
+      "bytes": 20416,
+      "repo_file": "papers/2606.28094v1/historical-reading/2c1eae694c2c6beb444ed7a6d08c5eb87fd07812fbe05e72ce66e419ca16c778.svg"
+    },
+    {
+      "index": 8,
+      "kind": "teaching",
+      "caption": "自绘4×4格子：棕色为需要生成的面积，蓝色为保留上下文。论文用同一思路构造多尺度监督。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "6b3b3a5013b7ffa5dcbc82364c47ab6219c7fc40f914aaacc8357ed587c2c902",
+      "bytes": 18236,
+      "repo_file": "papers/2606.28094v1/historical-reading/6b3b3a5013b7ffa5dcbc82364c47ab6219c7fc40f914aaacc8357ed587c2c902.png"
+    },
+    {
+      "index": 9,
+      "kind": "equation",
+      "caption": "生成器希望编辑区域也被判为真，按每张图的掩码面积归一化。L1同样按mgt归一化，LPIPS却在全图上计算；不能说所有损失只评价掩码内部。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "0719653f511e86df7a8fc7834a22010167e4c571473e82cd4ec086c63951334b",
+      "bytes": 24470,
+      "repo_file": "papers/2606.28094v1/historical-reading/0719653f511e86df7a8fc7834a22010167e4c571473e82cd4ec086c63951334b.svg"
+    },
+    {
+      "index": 10,
+      "kind": "equation",
+      "caption": "alpha与生成内容在一次骨干前向中产生；mgt仍负责GAN/L1的有效区域，不能用预测alpha给损失加权而让模型通过缩小编辑范围逃避监督。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "f0b8c3074afd0ff4eacd3d0f8c4c869401dedf9afefafa808b95b34308e72dcd",
+      "bytes": 21012,
+      "repo_file": "papers/2606.28094v1/historical-reading/f0b8c3074afd0ff4eacd3d0f8c4c869401dedf9afefafa808b95b34308e72dcd.svg"
+    },
+    {
+      "index": 11,
+      "kind": "paper",
+      "caption": "原表4/5与图8：真实域的相反指标、1.06秒例外和第二阶段收益均保留。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "8d173d09efc45c3bdbedae381eaa9ae5c97859f96d0a791753701817bd7da52b",
+      "bytes": 922131,
+      "repo_file": "papers/2606.28094v1/historical-reading/8d173d09efc45c3bdbedae381eaa9ae5c97859f96d0a791753701817bd7da52b.svg"
+    },
+    {
+      "index": 12,
+      "kind": "paper",
+      "caption": "原图12：涂鸦引导例示；alpha会主动扩大改动范围，不能拿它作用户硬保护区域的证明。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "284f50b8a4e5a3a3c076fa2219da2e4fafa2e6f65985a9c3419e1b2020803a5e",
+      "bytes": 1302615,
+      "repo_file": "papers/2606.28094v1/historical-reading/284f50b8a4e5a3a3c076fa2219da2e4fafa2e6f65985a9c3419e1b2020803a5e.svg"
+    },
+    {
+      "index": 13,
+      "kind": "paper",
+      "caption": "原图2：图像差异、语义框与SAM2相交核验后产生训练掩码。右上效果比例的分母为object，正文算法则写fuse，须分别记录。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "1dcf2d9b396190a8ae678986b0059444dee7bbacc4f9efd542dee1ccff5c77df",
+      "bytes": 1120238,
+      "repo_file": "papers/2606.28094v1/historical-reading/1dcf2d9b396190a8ae678986b0059444dee7bbacc4f9efd542dee1ccff5c77df.svg"
+    },
+    {
+      "index": 14,
+      "kind": "paper",
+      "caption": "原图9：训练对的shot、背景、物体掩码与物体加效果掩码，说明监督范围的区别。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "ff10fa70afd04d23992c6e9c7e1ee82879b93283f2ff48811e1b0fa6a62cf3a3",
+      "bytes": 1115634,
+      "repo_file": "papers/2606.28094v1/historical-reading/ff10fa70afd04d23992c6e9c7e1ee82879b93283f2ff48811e1b0fa6a62cf3a3.svg"
+    },
+    {
+      "index": 15,
+      "kind": "paper",
+      "caption": "原算法2与表6/7：effect/fuse定义、.25阈值与287012/67726样本数的直接来源。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "081da67182065e43ebb390eb1bfd4574c4cf77e019d263a96cb92e9b0f870bdc",
+      "bytes": 388166,
+      "repo_file": "papers/2606.28094v1/historical-reading/081da67182065e43ebb390eb1bfd4574c4cf77e019d263a96cb92e9b0f870bdc.svg"
+    },
+    {
+      "index": 16,
+      "kind": "paper",
+      "caption": "原表1–3：双掩码主结果、噪声级别与判别器监督消融，表1的SDXL/FLUX版本不可混写。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "5c9d38a728b6daadb7d446af3f9b54484089cbffc56c68c4dd552157f20792f0",
+      "bytes": 556538,
+      "repo_file": "papers/2606.28094v1/historical-reading/5c9d38a728b6daadb7d446af3f9b54484089cbffc56c68c4dd552157f20792f0.svg"
+    },
+    {
+      "index": 17,
+      "kind": "paper",
+      "caption": "原图5：CORNE与动漫例子，保留完整方法列及最右GT；清除阴影和保持附近结构需一起看。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "d0295675c2585d51e6ef2480e97a833602229d331d0ba9721a295e4f34c53e64",
+      "bytes": 4543621,
+      "repo_file": "papers/2606.28094v1/historical-reading/d0295675c2585d51e6ef2480e97a833602229d331d0ba9721a295e4f34c53e64.svg"
+    },
+    {
+      "index": 18,
+      "kind": "equation",
+      "caption": "这是建议增加的最终像素投影，不是OSOR原方法；m_allow必须来自明确允许区域，包含需要保留的主角/接触点的排除。只有同色彩、同几何和无后续有损处理等条件下，这个代数锁才转化为文件级验证。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "3bf87741fd91fc184208b66144c1e8b766a511f4913383ee9674cc637fa662d5",
+      "bytes": 20166,
+      "repo_file": "papers/2606.28094v1/historical-reading/3bf87741fd91fc184208b66144c1e8b766a511f4913383ee9674cc637fa662d5.svg"
+    },
+    {
+      "index": 19,
+      "kind": "teaching",
+      "caption": "最后一个框是建议增加的工程约束；原论文没有宣称或验证这样的文件级像素锁。",
+      "source_url": "https://arxiv.org/pdf/2606.28094v1",
+      "sha256": "7f8d3bc34153b1b84b9003fe9d6ca4b9b40de90810781d2fb1cfc57cd2168e76",
+      "bytes": 59122,
+      "repo_file": "papers/2606.28094v1/historical-reading/7f8d3bc34153b1b84b9003fe9d6ca4b9b40de90810781d2fb1cfc57cd2168e76.png"
+    }
+  ]
+}
