@@ -1,0 +1,318 @@
+{
+  "title": "Learning Images Across Scales Using Adversarial Training",
+  "authors": [
+    "Krzysztof Wolski",
+    "Adarsh Djeacoumar",
+    "Alireza Javanmardi",
+    "Hans-Peter Seidel",
+    "Christian Theobalt",
+    "Guillaume Cordonnier",
+    "Karol Myszkowski",
+    "George Drettakis",
+    "Xingang Pan",
+    "Thomas Leimkühler"
+  ],
+  "official_sources": [
+    "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf",
+    "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_supplemental.pdf",
+    "https://github.com/Chuudy/scalespacegan/tree/67e8e1c8d870905960e53a270922d48a771e4cb6",
+    "https://scalespacegan.mpi-inf.mpg.de/"
+  ],
+  "assets": [
+    {
+      "id": "ssg-teaser",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=1",
+      "original_sha256": "74a27dd605c89fb445954fcfeb1278b001144c6564ed78a8e54bcd7947e090d4",
+      "original_bytes": 242190,
+      "site_repo_file": "papers/scalespacegan-2024/74a27dd605c89fb445954fcfeb1278b001144c6564ed78a8e54bcd7947e090d4.webp",
+      "site_sha256": "74a27dd605c89fb445954fcfeb1278b001144c6564ed78a8e54bcd7947e090d4"
+    },
+    {
+      "id": "ssg-paradigms",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=2",
+      "original_sha256": "4c48090b0a4fd0106310428cef3f1a731a605a58ce87dedc217f1c9e656815b2",
+      "original_bytes": 38046,
+      "site_repo_file": "papers/scalespacegan-2024/4c48090b0a4fd0106310428cef3f1a731a605a58ce87dedc217f1c9e656815b2.webp",
+      "site_sha256": "4c48090b0a4fd0106310428cef3f1a731a605a58ce87dedc217f1c9e656815b2"
+    },
+    {
+      "id": "ssg-unregistered",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=2",
+      "original_sha256": "2a7280111451f60aca851bcf3a03b3b326fe3f4334797567f47fd3de098a8399",
+      "original_bytes": 102136,
+      "site_repo_file": "papers/scalespacegan-2024/2a7280111451f60aca851bcf3a03b3b326fe3f4334797567f47fd3de098a8399.webp",
+      "site_sha256": "2a7280111451f60aca851bcf3a03b3b326fe3f4334797567f47fd3de098a8399"
+    },
+    {
+      "id": "ssg-scalespace",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=4",
+      "original_sha256": "4b00317c6fdb1a5831c5de65efc182696d5d9ec25a14021d184a758cbab546e4",
+      "original_bytes": 170914,
+      "site_repo_file": "papers/scalespacegan-2024/4b00317c6fdb1a5831c5de65efc182696d5d9ec25a14021d184a758cbab546e4.webp",
+      "site_sha256": "4b00317c6fdb1a5831c5de65efc182696d5d9ec25a14021d184a758cbab546e4"
+    },
+    {
+      "id": "ssg-domain",
+      "kind": "equation",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf",
+      "original_sha256": "7ad32617ba2f7298db697bfe171cc0bba7fa6651f101f47a07768e2625a20272",
+      "original_bytes": 11580,
+      "site_repo_file": "papers/scalespacegan-2024/4250f130aa834ead84877c7a121b461824d0aebf8f5be4d5bf81371d42dd9d5a.png",
+      "site_sha256": "4250f130aa834ead84877c7a121b461824d0aebf8f5be4d5bf81371d42dd9d5a",
+      "vector_repo_file": "papers/scalespacegan-2024/7ad32617ba2f7298db697bfe171cc0bba7fa6651f101f47a07768e2625a20272.svg",
+      "vector_sha256": "7ad32617ba2f7298db697bfe171cc0bba7fa6651f101f47a07768e2625a20272"
+    },
+    {
+      "id": "ssg-query",
+      "kind": "equation",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf",
+      "original_sha256": "e5cb3ac13ff873ef989c926982a7768a6d74f365f6b41433169c96f86edc8afa",
+      "original_bytes": 9883,
+      "site_repo_file": "papers/scalespacegan-2024/bcdbfa804179278d79dc7a6780f2a5c9e83bc8e6337a8f0a06fc3243b9c1cdff.png",
+      "site_sha256": "bcdbfa804179278d79dc7a6780f2a5c9e83bc8e6337a8f0a06fc3243b9c1cdff",
+      "vector_repo_file": "papers/scalespacegan-2024/e5cb3ac13ff873ef989c926982a7768a6d74f365f6b41433169c96f86edc8afa.svg",
+      "vector_sha256": "e5cb3ac13ff873ef989c926982a7768a6d74f365f6b41433169c96f86edc8afa"
+    },
+    {
+      "id": "ssg-overview",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=5",
+      "original_sha256": "0ccc94772f69011f5a29087cc4f398dd6009ca5c90604259d2a7e15927f36e13",
+      "original_bytes": 60472,
+      "site_repo_file": "papers/scalespacegan-2024/0ccc94772f69011f5a29087cc4f398dd6009ca5c90604259d2a7e15927f36e13.webp",
+      "site_sha256": "0ccc94772f69011f5a29087cc4f398dd6009ca5c90604259d2a7e15927f36e13"
+    },
+    {
+      "id": "ssg-fourier",
+      "kind": "equation",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf",
+      "original_sha256": "947d2c314f7cfc73324564c8f22e2d95b49e01e1c9c017c72695285c153f423a",
+      "original_bytes": 12237,
+      "site_repo_file": "papers/scalespacegan-2024/2f3633976ec09bd6ba1a7da4830726b9d898e550125e877b8907d7f0a3f9e9e4.png",
+      "site_sha256": "2f3633976ec09bd6ba1a7da4830726b9d898e550125e877b8907d7f0a3f9e9e4",
+      "vector_repo_file": "papers/scalespacegan-2024/947d2c314f7cfc73324564c8f22e2d95b49e01e1c9c017c72695285c153f423a.svg",
+      "vector_sha256": "947d2c314f7cfc73324564c8f22e2d95b49e01e1c9c017c72695285c153f423a"
+    },
+    {
+      "id": "ssg-feature-teaching",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf",
+      "original_sha256": "e9e73ebf0f9efc4134363836818d52fc2479d1dab5214dcafe7c41222c7ec3ca",
+      "original_bytes": 37048,
+      "site_repo_file": "papers/scalespacegan-2024/e9e73ebf0f9efc4134363836818d52fc2479d1dab5214dcafe7c41222c7ec3ca.webp",
+      "site_sha256": "e9e73ebf0f9efc4134363836818d52fc2479d1dab5214dcafe7c41222c7ec3ca"
+    },
+    {
+      "id": "ssg-options",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=6",
+      "original_sha256": "beca17207178bf2a73c24ff69a0286415bafc594c045c0cf714db67c71b0369c",
+      "original_bytes": 120864,
+      "site_repo_file": "papers/scalespacegan-2024/beca17207178bf2a73c24ff69a0286415bafc594c045c0cf714db67c71b0369c.webp",
+      "site_sha256": "beca17207178bf2a73c24ff69a0286415bafc594c045c0cf714db67c71b0369c"
+    },
+    {
+      "id": "ssg-bin-eq",
+      "kind": "equation",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf",
+      "original_sha256": "5325e0ca1259d90ee8e8f310093db166703f928a7f6abeb78b96c61347e54137",
+      "original_bytes": 11297,
+      "site_repo_file": "papers/scalespacegan-2024/72b44e137da05bbd92043761ff349b7ee17d873794a4817b418613925bb684e2.png",
+      "site_sha256": "72b44e137da05bbd92043761ff349b7ee17d873794a4817b418613925bb684e2",
+      "vector_repo_file": "papers/scalespacegan-2024/5325e0ca1259d90ee8e8f310093db166703f928a7f6abeb78b96c61347e54137.svg",
+      "vector_sha256": "5325e0ca1259d90ee8e8f310093db166703f928a7f6abeb78b96c61347e54137"
+    },
+    {
+      "id": "ssg-bins-teaching",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf",
+      "original_sha256": "9ef2e7fc237b4769790a29fdc9b42e402c003c94501b73b80ca713cb751c273d",
+      "original_bytes": 14484,
+      "site_repo_file": "papers/scalespacegan-2024/9ef2e7fc237b4769790a29fdc9b42e402c003c94501b73b80ca713cb751c273d.webp",
+      "site_sha256": "9ef2e7fc237b4769790a29fdc9b42e402c003c94501b73b80ca713cb751c273d"
+    },
+    {
+      "id": "ssg-frequencies",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=6",
+      "original_sha256": "51d30ba75f21bab9f0ba108a76139eae5ad70639011b64d9b3c6d34fe92868eb",
+      "original_bytes": 59088,
+      "site_repo_file": "papers/scalespacegan-2024/51d30ba75f21bab9f0ba108a76139eae5ad70639011b64d9b3c6d34fe92868eb.webp",
+      "site_sha256": "51d30ba75f21bab9f0ba108a76139eae5ad70639011b64d9b3c6d34fe92868eb"
+    },
+    {
+      "id": "ssg-consistency-teaching",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf",
+      "original_sha256": "59408b55c4f1cafb371fbe9a8f033546a67b34014daeca96f000a48f65acd51c",
+      "original_bytes": 25816,
+      "site_repo_file": "papers/scalespacegan-2024/59408b55c4f1cafb371fbe9a8f033546a67b34014daeca96f000a48f65acd51c.webp",
+      "site_sha256": "59408b55c4f1cafb371fbe9a8f033546a67b34014daeca96f000a48f65acd51c"
+    },
+    {
+      "id": "ssg-pair-eq",
+      "kind": "equation",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf",
+      "original_sha256": "97c85db091850263ce05a71dad4422c14c69f00b52a703e87ddb32778c17d460",
+      "original_bytes": 14391,
+      "site_repo_file": "papers/scalespacegan-2024/4060b10e0fff558db807795fd9433d29e1efe46e67eff93f55cc7fe9960d111c.png",
+      "site_sha256": "4060b10e0fff558db807795fd9433d29e1efe46e67eff93f55cc7fe9960d111c",
+      "vector_repo_file": "papers/scalespacegan-2024/97c85db091850263ce05a71dad4422c14c69f00b52a703e87ddb32778c17d460.svg",
+      "vector_sha256": "97c85db091850263ce05a71dad4422c14c69f00b52a703e87ddb32778c17d460"
+    },
+    {
+      "id": "ssg-translation-eq",
+      "kind": "equation",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf",
+      "original_sha256": "fe5f3ddb71eab3c5a2d2c9052b6629cdedd9401038171467f1f191a1f8beb269",
+      "original_bytes": 9376,
+      "site_repo_file": "papers/scalespacegan-2024/3180c41e19eea8c5d4823dafdd06bc22ba05dc13e70ab014ebe96942e679fe24.png",
+      "site_sha256": "3180c41e19eea8c5d4823dafdd06bc22ba05dc13e70ab014ebe96942e679fe24",
+      "vector_repo_file": "papers/scalespacegan-2024/fe5f3ddb71eab3c5a2d2c9052b6629cdedd9401038171467f1f191a1f8beb269.svg",
+      "vector_sha256": "fe5f3ddb71eab3c5a2d2c9052b6629cdedd9401038171467f1f191a1f8beb269"
+    },
+    {
+      "id": "ssg-sampling",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=7",
+      "original_sha256": "dea077487a9fbd5c8b292eaffc4cc2d1a4f7ecc69a211f92a5c429904a56602a",
+      "original_bytes": 31864,
+      "site_repo_file": "papers/scalespacegan-2024/dea077487a9fbd5c8b292eaffc4cc2d1a4f7ecc69a211f92a5c429904a56602a.webp",
+      "site_sha256": "dea077487a9fbd5c8b292eaffc4cc2d1a4f7ecc69a211f92a5c429904a56602a"
+    },
+    {
+      "id": "ssg-beta-eq",
+      "kind": "equation",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf",
+      "original_sha256": "0138e76681fd568bb6ab2072b5906ccb7225a6dc38c071778e4648b8e677ecfc",
+      "original_bytes": 14476,
+      "site_repo_file": "papers/scalespacegan-2024/db493feaa101e38e1619cb9949e26c791f70678554616b585fe9bcce657a6ed7.png",
+      "site_sha256": "db493feaa101e38e1619cb9949e26c791f70678554616b585fe9bcce657a6ed7",
+      "vector_repo_file": "papers/scalespacegan-2024/0138e76681fd568bb6ab2072b5906ccb7225a6dc38c071778e4648b8e677ecfc.svg",
+      "vector_sha256": "0138e76681fd568bb6ab2072b5906ccb7225a6dc38c071778e4648b8e677ecfc"
+    },
+    {
+      "id": "ssg-beta-teaching",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf",
+      "original_sha256": "f551a33fe05c83dcf9b9c146b2442b2049b77d5a81f22bb26a438b4c2f10b6b6",
+      "original_bytes": 18196,
+      "site_repo_file": "papers/scalespacegan-2024/f551a33fe05c83dcf9b9c146b2442b2049b77d5a81f22bb26a438b4c2f10b6b6.webp",
+      "site_sha256": "f551a33fe05c83dcf9b9c146b2442b2049b77d5a81f22bb26a438b4c2f10b6b6"
+    },
+    {
+      "id": "ssg-results-tables",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=8",
+      "original_sha256": "d3250bacfc184a4f04246e126f7f865c22f5e6c6f3e261b6f66e6b1445162ff7",
+      "original_bytes": 27718,
+      "site_repo_file": "papers/scalespacegan-2024/d3250bacfc184a4f04246e126f7f865c22f5e6c6f3e261b6f66e6b1445162ff7.webp",
+      "site_sha256": "d3250bacfc184a4f04246e126f7f865c22f5e6c6f3e261b6f66e6b1445162ff7"
+    },
+    {
+      "id": "ssg-trajectories",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=10",
+      "original_sha256": "a41960c8de14d1e014a28d40ebef9df6bbd6891e9c77fbacd1b8a07d259c70f3",
+      "original_bytes": 127514,
+      "site_repo_file": "papers/scalespacegan-2024/a41960c8de14d1e014a28d40ebef9df6bbd6891e9c77fbacd1b8a07d259c70f3.webp",
+      "site_sha256": "a41960c8de14d1e014a28d40ebef9df6bbd6891e9c77fbacd1b8a07d259c70f3"
+    },
+    {
+      "id": "ssg-baselines",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=10",
+      "original_sha256": "1dd19fa415e2f3c373dceeb3cd7568a9dffd9d8dc2a7a25b054ecf5c810967da",
+      "original_bytes": 335444,
+      "site_repo_file": "papers/scalespacegan-2024/1dd19fa415e2f3c373dceeb3cd7568a9dffd9d8dc2a7a25b054ecf5c810967da.webp",
+      "site_sha256": "1dd19fa415e2f3c373dceeb3cd7568a9dffd9d8dc2a7a25b054ecf5c810967da"
+    },
+    {
+      "id": "ssg-per-scale",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=8",
+      "original_sha256": "d5afa3decb48e7efe77a10757aa375803962322e480079d13645ba15ad5507c5",
+      "original_bytes": 21042,
+      "site_repo_file": "papers/scalespacegan-2024/d5afa3decb48e7efe77a10757aa375803962322e480079d13645ba15ad5507c5.webp",
+      "site_sha256": "d5afa3decb48e7efe77a10757aa375803962322e480079d13645ba15ad5507c5"
+    },
+    {
+      "id": "ssg-zoom-gallery",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=9",
+      "original_sha256": "8cf784bdab5532dab6af7431b77d985d6276856cd724d9dc01da444060121031",
+      "original_bytes": 1697676,
+      "site_repo_file": "papers/scalespacegan-2024/8cf784bdab5532dab6af7431b77d985d6276856cd724d9dc01da444060121031.webp",
+      "site_sha256": "8cf784bdab5532dab6af7431b77d985d6276856cd724d9dc01da444060121031"
+    },
+    {
+      "id": "ssg-heldout",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=11",
+      "original_sha256": "57535b78e77572709fef03baf9d5a96a24a1cc2ba28f98a33f4829c77a710410",
+      "original_bytes": 242680,
+      "site_repo_file": "papers/scalespacegan-2024/57535b78e77572709fef03baf9d5a96a24a1cc2ba28f98a33f4829c77a710410.webp",
+      "site_sha256": "57535b78e77572709fef03baf9d5a96a24a1cc2ba28f98a33f4829c77a710410"
+    },
+    {
+      "id": "ssg-data",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_supplemental.pdf#page=3",
+      "original_sha256": "72b4e3033e2903e63011a3e4b88509b7829ef4ce4e689a36aa49eb0529e7809b",
+      "original_bytes": 26522,
+      "site_repo_file": "papers/scalespacegan-2024/72b4e3033e2903e63011a3e4b88509b7829ef4ce4e689a36aa49eb0529e7809b.webp",
+      "site_sha256": "72b4e3033e2903e63011a3e4b88509b7829ef4ce4e689a36aa49eb0529e7809b"
+    },
+    {
+      "id": "ssg-ablation",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=11",
+      "original_sha256": "a29d97219d388e772557448213a538c062efd01f043ff52afd16716456426603",
+      "original_bytes": 14616,
+      "site_repo_file": "papers/scalespacegan-2024/a29d97219d388e772557448213a538c062efd01f043ff52afd16716456426603.webp",
+      "site_sha256": "a29d97219d388e772557448213a538c062efd01f043ff52afd16716456426603"
+    },
+    {
+      "id": "ssg-sparse",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=11",
+      "original_sha256": "a153ff798bbac9a2a10d3abaa6a7248cd9cf54dad1f78153ede8a051eafca00b",
+      "original_bytes": 59604,
+      "site_repo_file": "papers/scalespacegan-2024/a153ff798bbac9a2a10d3abaa6a7248cd9cf54dad1f78153ede8a051eafca00b.webp",
+      "site_sha256": "a153ff798bbac9a2a10d3abaa6a7248cd9cf54dad1f78153ede8a051eafca00b"
+    },
+    {
+      "id": "ssg-artifacts",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf#page=11",
+      "original_sha256": "9503c34aad4ef160ad9398150a789c5d51d604943df6be7c4a5cb459653217c5",
+      "original_bytes": 73856,
+      "site_repo_file": "papers/scalespacegan-2024/9503c34aad4ef160ad9398150a789c5d51d604943df6be7c4a5cb459653217c5.webp",
+      "site_sha256": "9503c34aad4ef160ad9398150a789c5d51d604943df6be7c4a5cb459653217c5"
+    },
+    {
+      "id": "ssg-stitch",
+      "kind": "figure",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_supplemental.pdf#page=2",
+      "original_sha256": "787cd6fdacbf1cb5e387861cbb7c0aceaf6041fbd6ccd3ee3fe6e549d6d0bf4a",
+      "original_bytes": 482670,
+      "site_repo_file": "papers/scalespacegan-2024/787cd6fdacbf1cb5e387861cbb7c0aceaf6041fbd6ccd3ee3fe6e549d6d0bf4a.webp",
+      "site_sha256": "787cd6fdacbf1cb5e387861cbb7c0aceaf6041fbd6ccd3ee3fe6e549d6d0bf4a"
+    },
+    {
+      "id": "ssg-cost-eq",
+      "kind": "equation",
+      "source_url": "https://scalespacegan.mpi-inf.mpg.de/files/scalespacegan_paper.pdf",
+      "original_sha256": "f948070b8a95e45bbd32deda7bb51fcd6a76f09eb37b15d263bd04dee49b83aa",
+      "original_bytes": 14252,
+      "site_repo_file": "papers/scalespacegan-2024/b2b619ced2d2ee0d8768acd7dc93c4b7381be0c915700e86e454bab653d419e3.png",
+      "site_sha256": "b2b619ced2d2ee0d8768acd7dc93c4b7381be0c915700e86e454bab653d419e3",
+      "vector_repo_file": "papers/scalespacegan-2024/f948070b8a95e45bbd32deda7bb51fcd6a76f09eb37b15d263bd04dee49b83aa.svg",
+      "vector_sha256": "f948070b8a95e45bbd32deda7bb51fcd6a76f09eb37b15d263bd04dee49b83aa"
+    }
+  ]
+}

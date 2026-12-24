@@ -1,0 +1,193 @@
+{
+  "title": "FIRM: Flow-based Imaging via Regularized Minimization",
+  "authors": [
+    "Shirin Shoushtari",
+    "Edward P. Chandler",
+    "Xiao Shi",
+    "Ulugbek S. Kamilov"
+  ],
+  "official_sources": [
+    "https://arxiv.org/pdf/2609.12953v2",
+    "https://github.com/wustl-cig/FIRM_code/tree/4e19a7b67fd3b929ef67925e31d3debf2cece458",
+    "https://wustl-cig.github.io/firmwww/",
+    "https://huggingface.co/ShirinShouhstari/FIRM-weights/tree/5edc00d9e0dc2a1de6915da00db1db77a4b5ad6c"
+  ],
+  "assets": [
+    {
+      "id": "firm-nested-flow",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "3687eab8052be9311e938d20e848891268b754d503069d9da265a19fb18ba85d",
+      "original_bytes": 2668,
+      "site_repo_file": "papers/firm-2609.12953v2/dbb9da7134d3346e63f9b9055bb442e430838ae72c0ad7f444d1486749c3bd55.webp",
+      "site_sha256": "dbb9da7134d3346e63f9b9055bb442e430838ae72c0ad7f444d1486749c3bd55",
+      "vector_repo_file": "papers/firm-2609.12953v2/3687eab8052be9311e938d20e848891268b754d503069d9da265a19fb18ba85d.svg",
+      "vector_sha256": "3687eab8052be9311e938d20e848891268b754d503069d9da265a19fb18ba85d"
+    },
+    {
+      "id": "firm-path",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "d40f91875bcdbc3054a35070614d8daeb728cd8a201f45ca7ae98b5875af5284",
+      "original_bytes": 7513,
+      "site_repo_file": "papers/firm-2609.12953v2/78154b6e09a2d83229291d2b739722de79d71038adc32f59de923e6798f01d08.png",
+      "site_sha256": "78154b6e09a2d83229291d2b739722de79d71038adc32f59de923e6798f01d08",
+      "vector_repo_file": "papers/firm-2609.12953v2/d40f91875bcdbc3054a35070614d8daeb728cd8a201f45ca7ae98b5875af5284.svg",
+      "vector_sha256": "d40f91875bcdbc3054a35070614d8daeb728cd8a201f45ca7ae98b5875af5284"
+    },
+    {
+      "id": "firm-toy-analytic",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "843a4748e5ad7652df07baa2ba3ba391b0364382a66120dc602831a54b10eb11",
+      "original_bytes": 7068,
+      "site_repo_file": "papers/firm-2609.12953v2/f357f2cfc4791ffbda0a2fa08ce2bd9a88324d654e69462c2fbb52b65c4bd0dc.webp",
+      "site_sha256": "f357f2cfc4791ffbda0a2fa08ce2bd9a88324d654e69462c2fbb52b65c4bd0dc",
+      "vector_repo_file": "papers/firm-2609.12953v2/843a4748e5ad7652df07baa2ba3ba391b0364382a66120dc602831a54b10eb11.svg",
+      "vector_sha256": "843a4748e5ad7652df07baa2ba3ba391b0364382a66120dc602831a54b10eb11"
+    },
+    {
+      "id": "firm-velocity-derive",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "3c27c2a20f0cca50984766f1db7e026c5c4fc3c1c0694e19af4f114139a4b451",
+      "original_bytes": 5874,
+      "site_repo_file": "papers/firm-2609.12953v2/8388917218a7b88846e85b9c8c822919d5cbd5c5440571bf1bc7421963f8f7b0.png",
+      "site_sha256": "8388917218a7b88846e85b9c8c822919d5cbd5c5440571bf1bc7421963f8f7b0",
+      "vector_repo_file": "papers/firm-2609.12953v2/3c27c2a20f0cca50984766f1db7e026c5c4fc3c1c0694e19af4f114139a4b451.svg",
+      "vector_sha256": "3c27c2a20f0cca50984766f1db7e026c5c4fc3c1c0694e19af4f114139a4b451"
+    },
+    {
+      "id": "firm-optimal-velocity",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "d0c4154b944af9b1516ae5c3ee1a69d6e98a196bf55def58524a1f170ce7e07e",
+      "original_bytes": 9658,
+      "site_repo_file": "papers/firm-2609.12953v2/e4330350d4ab36684a4fca1a39baa356f4643da7a8be71ecabc593ce8c454770.png",
+      "site_sha256": "e4330350d4ab36684a4fca1a39baa356f4643da7a8be71ecabc593ce8c454770",
+      "vector_repo_file": "papers/firm-2609.12953v2/d0c4154b944af9b1516ae5c3ee1a69d6e98a196bf55def58524a1f170ce7e07e.svg",
+      "vector_sha256": "d0c4154b944af9b1516ae5c3ee1a69d6e98a196bf55def58524a1f170ce7e07e"
+    },
+    {
+      "id": "firm-objective",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "8337170be9f3049df7ff6de478611761d602fe79696c01aaf4f44e1e6daa238e",
+      "original_bytes": 14067,
+      "site_repo_file": "papers/firm-2609.12953v2/2bb3ff86f7554fbf7bf3f867bc3c7da688f4c13435afec7399f1f3923633c7e0.png",
+      "site_sha256": "2bb3ff86f7554fbf7bf3f867bc3c7da688f4c13435afec7399f1f3923633c7e0",
+      "vector_repo_file": "papers/firm-2609.12953v2/8337170be9f3049df7ff6de478611761d602fe79696c01aaf4f44e1e6daa238e.svg",
+      "vector_sha256": "8337170be9f3049df7ff6de478611761d602fe79696c01aaf4f44e1e6daa238e"
+    },
+    {
+      "id": "firm-precision",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "29a2ea52872046a6d62219cdfed9467c25a4828f12fac78f2b31ca56e7623b78",
+      "original_bytes": 11365,
+      "site_repo_file": "papers/firm-2609.12953v2/1f7a6236d5c9bb3cc4f428a34fd54d119b1154f29c6865a673fd24657d5bdd83.png",
+      "site_sha256": "1f7a6236d5c9bb3cc4f428a34fd54d119b1154f29c6865a673fd24657d5bdd83",
+      "vector_repo_file": "papers/firm-2609.12953v2/29a2ea52872046a6d62219cdfed9467c25a4828f12fac78f2b31ca56e7623b78.svg",
+      "vector_sha256": "29a2ea52872046a6d62219cdfed9467c25a4828f12fac78f2b31ca56e7623b78"
+    },
+    {
+      "id": "firm-data-step",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "0dc5ba90ac3c9367cedc62cf509ede2d5b109506d50dd15097d367bd3225b0bc",
+      "original_bytes": 8555,
+      "site_repo_file": "papers/firm-2609.12953v2/72b9132fa8b91f51ba9c18e28b64282bc2daab11e6e16e2f23d2d848afc129d4.png",
+      "site_sha256": "72b9132fa8b91f51ba9c18e28b64282bc2daab11e6e16e2f23d2d848afc129d4",
+      "vector_repo_file": "papers/firm-2609.12953v2/0dc5ba90ac3c9367cedc62cf509ede2d5b109506d50dd15097d367bd3225b0bc.svg",
+      "vector_sha256": "0dc5ba90ac3c9367cedc62cf509ede2d5b109506d50dd15097d367bd3225b0bc"
+    },
+    {
+      "id": "firm-learned-step",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "35e7851512106c1d37ebd3905efdd05ed5d23f319f47735c7424bdb380974848",
+      "original_bytes": 9239,
+      "site_repo_file": "papers/firm-2609.12953v2/37d83a139dbb8ad2e24f163b32974f32ad41271339aec02a40ba8d7328e4a193.png",
+      "site_sha256": "37d83a139dbb8ad2e24f163b32974f32ad41271339aec02a40ba8d7328e4a193",
+      "vector_repo_file": "papers/firm-2609.12953v2/35e7851512106c1d37ebd3905efdd05ed5d23f319f47735c7424bdb380974848.svg",
+      "vector_sha256": "35e7851512106c1d37ebd3905efdd05ed5d23f319f47735c7424bdb380974848"
+    },
+    {
+      "id": "firm-subproblem-stat",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "e296d355c91125d585d58691441bd3b51131c89d703e916218bb1d899ddd477f",
+      "original_bytes": 11071,
+      "site_repo_file": "papers/firm-2609.12953v2/69b9f1b5f5a9be2db3821dc28eb921afbb1901996630674a9ed07d55746d6c4e.png",
+      "site_sha256": "69b9f1b5f5a9be2db3821dc28eb921afbb1901996630674a9ed07d55746d6c4e",
+      "vector_repo_file": "papers/firm-2609.12953v2/e296d355c91125d585d58691441bd3b51131c89d703e916218bb1d899ddd477f.svg",
+      "vector_sha256": "e296d355c91125d585d58691441bd3b51131c89d703e916218bb1d899ddd477f"
+    },
+    {
+      "id": "firm-training-grad",
+      "kind": "figure",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "40ab5e42cea9317b31a9b05f07dc87a25f539284e5b5398ba68b1d987bfaedcc",
+      "original_bytes": 1671,
+      "site_repo_file": "papers/firm-2609.12953v2/f09739b007e85f43d284a12d7b5eb64414f29e919f2fd5fc9f4ae3cc34a8c8d3.webp",
+      "site_sha256": "f09739b007e85f43d284a12d7b5eb64414f29e919f2fd5fc9f4ae3cc34a8c8d3",
+      "vector_repo_file": "papers/firm-2609.12953v2/40ab5e42cea9317b31a9b05f07dc87a25f539284e5b5398ba68b1d987bfaedcc.svg",
+      "vector_sha256": "40ab5e42cea9317b31a9b05f07dc87a25f539284e5b5398ba68b1d987bfaedcc"
+    },
+    {
+      "id": "firm-loss",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "0bbabd573c245e8f99c6d6e5f0e54703a19cb45edd56749c2d9ac17a54c77fce",
+      "original_bytes": 12481,
+      "site_repo_file": "papers/firm-2609.12953v2/440bbff8fcdeed245dd42be04d902bf3cae16e2b054e79deec90f684d134e003.png",
+      "site_sha256": "440bbff8fcdeed245dd42be04d902bf3cae16e2b054e79deec90f684d134e003",
+      "vector_repo_file": "papers/firm-2609.12953v2/0bbabd573c245e8f99c6d6e5f0e54703a19cb45edd56749c2d9ac17a54c77fce.svg",
+      "vector_sha256": "0bbabd573c245e8f99c6d6e5f0e54703a19cb45edd56749c2d9ac17a54c77fce"
+    },
+    {
+      "id": "firm-euler",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "3fb3c9056b7c929eeea9a5cd6e7d542c7f2e894d8f14519b62fa21bee65239ab",
+      "original_bytes": 9554,
+      "site_repo_file": "papers/firm-2609.12953v2/c7afe7b7150f6fdf7575b778de912404ca5db3ba99152b17e7bcd9477d7907e7.png",
+      "site_sha256": "c7afe7b7150f6fdf7575b778de912404ca5db3ba99152b17e7bcd9477d7907e7",
+      "vector_repo_file": "papers/firm-2609.12953v2/3fb3c9056b7c929eeea9a5cd6e7d542c7f2e894d8f14519b62fa21bee65239ab.svg",
+      "vector_sha256": "3fb3c9056b7c929eeea9a5cd6e7d542c7f2e894d8f14519b62fa21bee65239ab"
+    },
+    {
+      "id": "firm-continuity",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "a09825e23f92f4fa9b0da1e168da31e4ff335d2174b350fc84dce5b7f5699da1",
+      "original_bytes": 9314,
+      "site_repo_file": "papers/firm-2609.12953v2/496f422b45fac3d1538f45d0fb0f7c49a687b7b68bd2b77fe5d0f3ca49a07d7f.png",
+      "site_sha256": "496f422b45fac3d1538f45d0fb0f7c49a687b7b68bd2b77fe5d0f3ca49a07d7f",
+      "vector_repo_file": "papers/firm-2609.12953v2/a09825e23f92f4fa9b0da1e168da31e4ff335d2174b350fc84dce5b7f5699da1.svg",
+      "vector_sha256": "a09825e23f92f4fa9b0da1e168da31e4ff335d2174b350fc84dce5b7f5699da1"
+    },
+    {
+      "id": "firm-jacobian",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "1c394412131674f58959ee35dda66215179e2c48780c51bc6ff91dc7d6e020dc",
+      "original_bytes": 8725,
+      "site_repo_file": "papers/firm-2609.12953v2/ed7ec6f3762e5e43a9d2d554df908de7afe9b8f999e022b218bed7cb8b9bf22d.png",
+      "site_sha256": "ed7ec6f3762e5e43a9d2d554df908de7afe9b8f999e022b218bed7cb8b9bf22d",
+      "vector_repo_file": "papers/firm-2609.12953v2/1c394412131674f58959ee35dda66215179e2c48780c51bc6ff91dc7d6e020dc.svg",
+      "vector_sha256": "1c394412131674f58959ee35dda66215179e2c48780c51bc6ff91dc7d6e020dc"
+    },
+    {
+      "id": "firm-lipschitz",
+      "kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.12953v2",
+      "original_sha256": "ae5fc028f61bae28384f34752447021d2d9cf89e7286ef63fbcb69adea515d2b",
+      "original_bytes": 8349,
+      "site_repo_file": "papers/firm-2609.12953v2/66b85f1cec89fbdfe4a452134c06583ecf89f1d2b9f8d2f40dd0cbdbc9e4742f.png",
+      "site_sha256": "66b85f1cec89fbdfe4a452134c06583ecf89f1d2b9f8d2f40dd0cbdbc9e4742f",
+      "vector_repo_file": "papers/firm-2609.12953v2/ae5fc028f61bae28384f34752447021d2d9cf89e7286ef63fbcb69adea515d2b.svg",
+      "vector_sha256": "ae5fc028f61bae28384f34752447021d2d9cf89e7286ef63fbcb69adea515d2b"
+    }
+  ]
+}

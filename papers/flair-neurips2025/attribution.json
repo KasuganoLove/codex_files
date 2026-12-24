@@ -1,0 +1,315 @@
+{
+  "title": "Solving Inverse Problems with FLAIR",
+  "authors": [
+    "Julius Erbach",
+    "Dominik Narnhofer",
+    "Andreas Dombos",
+    "Bernt Schiele",
+    "Jan Eric Lenssen",
+    "Konrad Schindler"
+  ],
+  "official_sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+    "https://github.com/prs-eth/FLAIR/tree/c208e54a84263cfc4ec1620cd1f8e77b5bca7d14"
+  ],
+  "assets": [
+    {
+      "id": "flair-overview",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=2",
+      "original_sha256": "470ef64e180ac53f66dacdfaaedbb4b87fd2e2c08125e863117e3497f69c4f1f",
+      "original_bytes": 259188,
+      "site_repo_file": "papers/flair-neurips2025/470ef64e180ac53f66dacdfaaedbb4b87fd2e2c08125e863117e3497f69c4f1f.webp",
+      "site_sha256": "470ef64e180ac53f66dacdfaaedbb4b87fd2e2c08125e863117e3497f69c4f1f"
+    },
+    {
+      "id": "flair-qualitative",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=8",
+      "original_sha256": "880091a051e8d0948833623484ec332275d3651a6462bb5bcf71573e5fd48c9b",
+      "original_bytes": 1479968,
+      "site_repo_file": "papers/flair-neurips2025/880091a051e8d0948833623484ec332275d3651a6462bb5bcf71573e5fd48c9b.webp",
+      "site_sha256": "880091a051e8d0948833623484ec332275d3651a6462bb5bcf71573e5fd48c9b"
+    },
+    {
+      "id": "flair-objects",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+      "original_sha256": "5fb79dfcf034cc43eecb2b69a6ccaca42e1edbc32a61ee03930b963dd194980a",
+      "original_bytes": 2711,
+      "site_repo_file": "papers/flair-neurips2025/9f8282841ac834d5abfc98a7fa312c081c36827df15dc6f09e2684754a5a73df.webp",
+      "site_sha256": "9f8282841ac834d5abfc98a7fa312c081c36827df15dc6f09e2684754a5a73df",
+      "vector_repo_file": "papers/flair-neurips2025/5fb79dfcf034cc43eecb2b69a6ccaca42e1edbc32a61ee03930b963dd194980a.svg",
+      "vector_sha256": "5fb79dfcf034cc43eecb2b69a6ccaca42e1edbc32a61ee03930b963dd194980a"
+    },
+    {
+      "id": "flair-kl",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+      "original_sha256": "2e868f7d1a57abde89b6a28ebd17fa9de76b0932df773b763dc1a49a5b34fcf2",
+      "original_bytes": 9942,
+      "site_repo_file": "papers/flair-neurips2025/13f080ed73f198539a623d47f4cc9e6922d6c6284c8a83f753c05480ff4a56f3.png",
+      "site_sha256": "13f080ed73f198539a623d47f4cc9e6922d6c6284c8a83f753c05480ff4a56f3",
+      "vector_repo_file": "papers/flair-neurips2025/2e868f7d1a57abde89b6a28ebd17fa9de76b0932df773b763dc1a49a5b34fcf2.svg",
+      "vector_sha256": "2e868f7d1a57abde89b6a28ebd17fa9de76b0932df773b763dc1a49a5b34fcf2"
+    },
+    {
+      "id": "flair-path",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+      "original_sha256": "dd53755c4947c92f32f65262a6daadb9731b8143b5815296dc62334562637d22",
+      "original_bytes": 11393,
+      "site_repo_file": "papers/flair-neurips2025/111d44854e84c27f87b8a73ac487f43a46dcba1f5c909ec3154a83f9bc970caa.png",
+      "site_sha256": "111d44854e84c27f87b8a73ac487f43a46dcba1f5c909ec3154a83f9bc970caa",
+      "vector_repo_file": "papers/flair-neurips2025/dd53755c4947c92f32f65262a6daadb9731b8143b5815296dc62334562637d22.svg",
+      "vector_sha256": "dd53755c4947c92f32f65262a6daadb9731b8143b5815296dc62334562637d22"
+    },
+    {
+      "id": "flair-reference",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+      "original_sha256": "3cc8d80da142d52dd639a002156134dfc0cbe188ce091c9c71cfcd19c7b9d18e",
+      "original_bytes": 11144,
+      "site_repo_file": "papers/flair-neurips2025/63d5f7ebcb15bf48e980094a8408a32510779e554d41ee255b57ff1bc6cbe087.png",
+      "site_sha256": "63d5f7ebcb15bf48e980094a8408a32510779e554d41ee255b57ff1bc6cbe087",
+      "vector_repo_file": "papers/flair-neurips2025/3cc8d80da142d52dd639a002156134dfc0cbe188ce091c9c71cfcd19c7b9d18e.svg",
+      "vector_sha256": "3cc8d80da142d52dd639a002156134dfc0cbe188ce091c9c71cfcd19c7b9d18e"
+    },
+    {
+      "id": "flair-score",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+      "original_sha256": "35199d570c0a44e14d364f674781f8d27566960ed06f52fff840f44ebaa4f1c1",
+      "original_bytes": 11084,
+      "site_repo_file": "papers/flair-neurips2025/d9847f77fbee3771f17cd7c4e68855764bdaaa3e8696219f36a4fcfd6a87529b.png",
+      "site_sha256": "d9847f77fbee3771f17cd7c4e68855764bdaaa3e8696219f36a4fcfd6a87529b",
+      "vector_repo_file": "papers/flair-neurips2025/35199d570c0a44e14d364f674781f8d27566960ed06f52fff840f44ebaa4f1c1.svg",
+      "vector_sha256": "35199d570c0a44e14d364f674781f8d27566960ed06f52fff840f44ebaa4f1c1"
+    },
+    {
+      "id": "flair-two-pixels",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+      "original_sha256": "ced2be3490ce55e3156b327c015cd22aafce3a527d91e88b9e3f26e261e81d69",
+      "original_bytes": 62406,
+      "site_repo_file": "papers/flair-neurips2025/54cf556752305489b97c2747afb35483addc850a23afc132f48d8539ed17b7c0.webp",
+      "site_sha256": "54cf556752305489b97c2747afb35483addc850a23afc132f48d8539ed17b7c0",
+      "vector_repo_file": "papers/flair-neurips2025/ced2be3490ce55e3156b327c015cd22aafce3a527d91e88b9e3f26e261e81d69.svg",
+      "vector_sha256": "ced2be3490ce55e3156b327c015cd22aafce3a527d91e88b9e3f26e261e81d69"
+    },
+    {
+      "id": "flair-projection-toy",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+      "original_sha256": "964040812d0eb7664fd72e3c81740ed475f47f3fee09ee089e98b46bf11d51b9",
+      "original_bytes": 9770,
+      "site_repo_file": "papers/flair-neurips2025/bfbe8515ead34659d8e1a46669f83bb011e13a71ed3b7ba79906a8115adc6754.png",
+      "site_sha256": "bfbe8515ead34659d8e1a46669f83bb011e13a71ed3b7ba79906a8115adc6754",
+      "vector_repo_file": "papers/flair-neurips2025/964040812d0eb7664fd72e3c81740ed475f47f3fee09ee089e98b46bf11d51b9.svg",
+      "vector_sha256": "964040812d0eb7664fd72e3c81740ed475f47f3fee09ee089e98b46bf11d51b9"
+    },
+    {
+      "id": "flair-algorithm",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=6",
+      "original_sha256": "cf642fc47453b0ead13d141be44bf1bb7983e3f4d3cb7f61934aae6e38c364ad",
+      "original_bytes": 24516,
+      "site_repo_file": "papers/flair-neurips2025/cf642fc47453b0ead13d141be44bf1bb7983e3f4d3cb7f61934aae6e38c364ad.webp",
+      "site_sha256": "cf642fc47453b0ead13d141be44bf1bb7983e3f4d3cb7f61934aae6e38c364ad"
+    },
+    {
+      "id": "flair-data",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+      "original_sha256": "7bd70c07020b525ddf5dfb33c79a1b5e56a2bbcb1b063f6a7659e4fc2553186b",
+      "original_bytes": 9677,
+      "site_repo_file": "papers/flair-neurips2025/cf1db75f16a1c1ab7c2e45ff9df2539a1b3f36e70561fffb6e153cb45e00cccd.png",
+      "site_sha256": "cf1db75f16a1c1ab7c2e45ff9df2539a1b3f36e70561fffb6e153cb45e00cccd",
+      "vector_repo_file": "papers/flair-neurips2025/7bd70c07020b525ddf5dfb33c79a1b5e56a2bbcb1b063f6a7659e4fc2553186b.svg",
+      "vector_sha256": "7bd70c07020b525ddf5dfb33c79a1b5e56a2bbcb1b063f6a7659e4fc2553186b"
+    },
+    {
+      "id": "flair-dta",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+      "original_sha256": "780a8c6dc4ad6e5ff9ca9d10e1d6b32031f4d221634963451b61ab5997d99f22",
+      "original_bytes": 2744,
+      "site_repo_file": "papers/flair-neurips2025/98cc6e8b02ee2492a6bf8572711a512ca2feb40cf2eecc8054eb14d643a61121.webp",
+      "site_sha256": "98cc6e8b02ee2492a6bf8572711a512ca2feb40cf2eecc8054eb14d643a61121",
+      "vector_repo_file": "papers/flair-neurips2025/780a8c6dc4ad6e5ff9ca9d10e1d6b32031f4d221634963451b61ab5997d99f22.svg",
+      "vector_sha256": "780a8c6dc4ad6e5ff9ca9d10e1d6b32031f4d221634963451b61ab5997d99f22"
+    },
+    {
+      "id": "flair-dta-eq",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+      "original_sha256": "e7041b1739fc50128de536e129ffaccb7ec5899040b41b0270308581705e4f95",
+      "original_bytes": 12170,
+      "site_repo_file": "papers/flair-neurips2025/2ea75c79ec93cfb9cb62b1e9ac9a9e28faa4c3cb38114f226f16234dc0a92ce1.png",
+      "site_sha256": "2ea75c79ec93cfb9cb62b1e9ac9a9e28faa4c3cb38114f226f16234dc0a92ce1",
+      "vector_repo_file": "papers/flair-neurips2025/e7041b1739fc50128de536e129ffaccb7ec5899040b41b0270308581705e4f95.svg",
+      "vector_sha256": "e7041b1739fc50128de536e129ffaccb7ec5899040b41b0270308581705e4f95"
+    },
+    {
+      "id": "flair-q-adjusted",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+      "original_sha256": "b92123bea1334df42f12a5ab2b2b4ea7f860232cea9bc4eac66bdfef33a86d35",
+      "original_bytes": 10282,
+      "site_repo_file": "papers/flair-neurips2025/c028c65f25ee9ec3847c205191b437d1e36915a5a2220561f9bf1084fb9902f7.png",
+      "site_sha256": "c028c65f25ee9ec3847c205191b437d1e36915a5a2220561f9bf1084fb9902f7",
+      "vector_repo_file": "papers/flair-neurips2025/b92123bea1334df42f12a5ab2b2b4ea7f860232cea9bc4eac66bdfef33a86d35.svg",
+      "vector_sha256": "b92123bea1334df42f12a5ab2b2b4ea7f860232cea9bc4eac66bdfef33a86d35"
+    },
+    {
+      "id": "flair-reliability",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=25",
+      "original_sha256": "aec8910098985bb59cb6767807ff3177d6494cb854021c9dfa2105f414e9b174",
+      "original_bytes": 18076,
+      "site_repo_file": "papers/flair-neurips2025/aec8910098985bb59cb6767807ff3177d6494cb854021c9dfa2105f414e9b174.webp",
+      "site_sha256": "aec8910098985bb59cb6767807ff3177d6494cb854021c9dfa2105f414e9b174"
+    },
+    {
+      "id": "flair-weight",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+      "original_sha256": "3cae1106f88abdf87e956ba2e77225f38cd7cd5473f80bee060d217fd5780ce2",
+      "original_bytes": 12645,
+      "site_repo_file": "papers/flair-neurips2025/4f1ffb43cf7f23da90d99304f064b48baf1879813b5801c5155afe193e3dd8ed.png",
+      "site_sha256": "4f1ffb43cf7f23da90d99304f064b48baf1879813b5801c5155afe193e3dd8ed",
+      "vector_repo_file": "papers/flair-neurips2025/3cae1106f88abdf87e956ba2e77225f38cd7cd5473f80bee060d217fd5780ce2.svg",
+      "vector_sha256": "3cae1106f88abdf87e956ba2e77225f38cd7cd5473f80bee060d217fd5780ce2"
+    },
+    {
+      "id": "flair-ablation-table",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=9",
+      "original_sha256": "5f856e6326b0c8aadf5a8ad74337dbbbc7184d1cbd826af42abd4aa94adacc7d",
+      "original_bytes": 28822,
+      "site_repo_file": "papers/flair-neurips2025/5f856e6326b0c8aadf5a8ad74337dbbbc7184d1cbd826af42abd4aa94adacc7d.webp",
+      "site_sha256": "5f856e6326b0c8aadf5a8ad74337dbbbc7184d1cbd826af42abd4aa94adacc7d"
+    },
+    {
+      "id": "flair-ablation-images",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=10",
+      "original_sha256": "71892bcd6ad81de372027365979de471aed98d7e18a87e4216baea66f980f0ad",
+      "original_bytes": 249068,
+      "site_repo_file": "papers/flair-neurips2025/71892bcd6ad81de372027365979de471aed98d7e18a87e4216baea66f980f0ad.webp",
+      "site_sha256": "71892bcd6ad81de372027365979de471aed98d7e18a87e4216baea66f980f0ad"
+    },
+    {
+      "id": "flair-main-table",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=7",
+      "original_sha256": "5f7888fb9ed78a2b301c2ef4059a964fab958f8c89ebf5d1107d78bf7eb8e936",
+      "original_bytes": 44412,
+      "site_repo_file": "papers/flair-neurips2025/5f7888fb9ed78a2b301c2ef4059a964fab958f8c89ebf5d1107d78bf7eb8e936.webp",
+      "site_sha256": "5f7888fb9ed78a2b301c2ef4059a964fab958f8c89ebf5d1107d78bf7eb8e936"
+    },
+    {
+      "id": "flair-captions",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=25",
+      "original_sha256": "934817686f9a05a0bdafdeb2f315c202c3f1651d1785aeb86be5a247b44115f4",
+      "original_bytes": 21516,
+      "site_repo_file": "papers/flair-neurips2025/934817686f9a05a0bdafdeb2f315c202c3f1651d1785aeb86be5a247b44115f4.webp",
+      "site_sha256": "934817686f9a05a0bdafdeb2f315c202c3f1651d1785aeb86be5a247b44115f4"
+    },
+    {
+      "id": "flair-pixel-table",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=8",
+      "original_sha256": "67a24b54d3c4ab230be61e698be7aa9652b28b918b6efa6a0437ccdcbc6278f4",
+      "original_bytes": 25690,
+      "site_repo_file": "papers/flair-neurips2025/67a24b54d3c4ab230be61e698be7aa9652b28b918b6efa6a0437ccdcbc6278f4.webp",
+      "site_sha256": "67a24b54d3c4ab230be61e698be7aa9652b28b918b6efa6a0437ccdcbc6278f4"
+    },
+    {
+      "id": "flair-variance",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=9",
+      "original_sha256": "41debd90dd8d2afb336fdfee7c26d03375ff728a3936b28185a006002c9a8e9f",
+      "original_bytes": 594570,
+      "site_repo_file": "papers/flair-neurips2025/41debd90dd8d2afb336fdfee7c26d03375ff728a3936b28185a006002c9a8e9f.webp",
+      "site_sha256": "41debd90dd8d2afb336fdfee7c26d03375ff728a3936b28185a006002c9a8e9f"
+    },
+    {
+      "id": "flair-ensemble",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=28",
+      "original_sha256": "d4d45dc8af67016d13ee20a7e07dbb438cc5d3394214e74fc1e95c2238342d49",
+      "original_bytes": 49692,
+      "site_repo_file": "papers/flair-neurips2025/d4d45dc8af67016d13ee20a7e07dbb438cc5d3394214e74fc1e95c2238342d49.webp",
+      "site_sha256": "d4d45dc8af67016d13ee20a7e07dbb438cc5d3394214e74fc1e95c2238342d49"
+    },
+    {
+      "id": "flair-probability-caveats",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+      "original_sha256": "a1d0bccc071516e0323e7bd1f734cdf920f8c4335f38a8de5c19f76a467722e9",
+      "original_bytes": 87625,
+      "site_repo_file": "papers/flair-neurips2025/03e4ea076300e30c711fa98e91eb3762df79aaa26a11c5e2334fb4bd91921803.webp",
+      "site_sha256": "03e4ea076300e30c711fa98e91eb3762df79aaa26a11c5e2334fb4bd91921803",
+      "vector_repo_file": "papers/flair-neurips2025/a1d0bccc071516e0323e7bd1f734cdf920f8c4335f38a8de5c19f76a467722e9.svg",
+      "vector_sha256": "a1d0bccc071516e0323e7bd1f734cdf920f8c4335f38a8de5c19f76a467722e9"
+    },
+    {
+      "id": "flair-runtime",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=27",
+      "original_sha256": "840f4516384e32f9620eb0885db6f6bf28153ec11d3d6b227bfa8e6d67d87c9a",
+      "original_bytes": 32628,
+      "site_repo_file": "papers/flair-neurips2025/840f4516384e32f9620eb0885db6f6bf28153ec11d3d6b227bfa8e6d67d87c9a.webp",
+      "site_sha256": "840f4516384e32f9620eb0885db6f6bf28153ec11d3d6b227bfa8e6d67d87c9a"
+    },
+    {
+      "id": "flair-flow-objective",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=4",
+      "original_sha256": "378ac102a6d5607afdb4ec23c1758c84f3a812ceda9c9d19d94a06c71c439b91",
+      "original_bytes": 45806,
+      "site_repo_file": "papers/flair-neurips2025/378ac102a6d5607afdb4ec23c1758c84f3a812ceda9c9d19d94a06c71c439b91.webp",
+      "site_sha256": "378ac102a6d5607afdb4ec23c1758c84f3a812ceda9c9d19d94a06c71c439b91"
+    },
+    {
+      "id": "flair-proof-weight",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=22",
+      "original_sha256": "64a7a8ac01192081da54b04827ad60a0bd3b2fb25c24ac7c12645fe401864516",
+      "original_bytes": 36514,
+      "site_repo_file": "papers/flair-neurips2025/64a7a8ac01192081da54b04827ad60a0bd3b2fb25c24ac7c12645fe401864516.webp",
+      "site_sha256": "64a7a8ac01192081da54b04827ad60a0bd3b2fb25c24ac7c12645fe401864516"
+    },
+    {
+      "id": "flair-adjusted-score",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=23",
+      "original_sha256": "a6296b52bc17c199ceb4f797fa5e880abf2df1b3d5dcebda7da14b283c270609",
+      "original_bytes": 23596,
+      "site_repo_file": "papers/flair-neurips2025/a6296b52bc17c199ceb4f797fa5e880abf2df1b3d5dcebda7da14b283c270609.webp",
+      "site_sha256": "a6296b52bc17c199ceb4f797fa5e880abf2df1b3d5dcebda7da14b283c270609"
+    },
+    {
+      "id": "flair-dta-score",
+      "kind": "equation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf",
+      "original_sha256": "fbd78fe3e1417be188a40fce118b45fd08bdabf96c0f52c22668f8d12aec5612",
+      "original_bytes": 11826,
+      "site_repo_file": "papers/flair-neurips2025/a05685f57517121a2b5c7d4e66d479a06c564b64261750ff015e98177cdb1f21.png",
+      "site_sha256": "a05685f57517121a2b5c7d4e66d479a06c564b64261750ff015e98177cdb1f21",
+      "vector_repo_file": "papers/flair-neurips2025/fbd78fe3e1417be188a40fce118b45fd08bdabf96c0f52c22668f8d12aec5612.svg",
+      "vector_sha256": "fbd78fe3e1417be188a40fce118b45fd08bdabf96c0f52c22668f8d12aec5612"
+    },
+    {
+      "id": "flair-failures",
+      "kind": "figure",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c7ae6e9659f0c99582c2e8214ba0b413-Paper-Conference.pdf#page=38",
+      "original_sha256": "b2d63813b54b898ff197c8d64952950be493a0a226c8f9bfe0c775712ea5af41",
+      "original_bytes": 1161474,
+      "site_repo_file": "papers/flair-neurips2025/b2d63813b54b898ff197c8d64952950be493a0a226c8f9bfe0c775712ea5af41.webp",
+      "site_sha256": "b2d63813b54b898ff197c8d64952950be493a0a226c8f9bfe0c775712ea5af41"
+    }
+  ]
+}
