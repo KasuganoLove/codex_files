@@ -1,0 +1,1164 @@
+{
+  "title": "Geometry-Correct Diffusion Posterior Sampling with Denoiser-Pullback Curvature Guidance and Manifold-Aligned Damping",
+  "authors": [
+    "Seunghyeok Shin",
+    "Minwoo Kim",
+    "Dabin Kim",
+    "Hongki Lim"
+  ],
+  "version": "arxiv:2605.27990v1",
+  "source_url": "https://arxiv.org/pdf/2605.27990v1",
+  "pdf_sha256": "99ca201f5011c882140b794c3eae50a752c6fa08341650d38d496bf10b47dd8a",
+  "assets": [
+    {
+      "figure_id": "clamp-fig1",
+      "kind": "paper",
+      "caption": "原图1：不同复原任务的代表性结果，包含MRI。",
+      "page": 2,
+      "rect": [
+        53,
+        64,
+        545,
+        249
+      ],
+      "width": 1280,
+      "height": 482,
+      "sha256": "d9483ffa7d6efec87b213dc92a925cb52a9f16691b03f72da448af5675e5fcc7",
+      "bytes": 436344,
+      "site_repo_file": "papers/clamp-2605.27990v1/d9483ffa7d6efec87b213dc92a925cb52a9f16691b03f72da448af5675e5fcc7.webp",
+      "site_sha256": "d9483ffa7d6efec87b213dc92a925cb52a9f16691b03f72da448af5675e5fcc7",
+      "site_bytes": 436344,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=2"
+    },
+    {
+      "figure_id": "clamp-fig2",
+      "kind": "paper",
+      "caption": "原图2：一次噪声层的先验预测、观测残差、曲率修正和传播。",
+      "page": 4,
+      "rect": [
+        53,
+        65,
+        545,
+        333
+      ],
+      "width": 1280,
+      "height": 697,
+      "sha256": "17661e3faab2f2c2838dc915bd7a75188d845842a4b6c552417967b59dd99d0d",
+      "bytes": 179508,
+      "site_repo_file": "papers/clamp-2605.27990v1/17661e3faab2f2c2838dc915bd7a75188d845842a4b6c552417967b59dd99d0d.webp",
+      "site_sha256": "17661e3faab2f2c2838dc915bd7a75188d845842a4b6c552417967b59dd99d0d",
+      "site_bytes": 179508,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=4"
+    },
+    {
+      "figure_id": "clamp-fig3",
+      "kind": "paper",
+      "caption": "原图3：运动模糊与非线性模糊的质量-实际时间Pareto。",
+      "page": 23,
+      "rect": [
+        53,
+        65,
+        545,
+        318
+      ],
+      "width": 1280,
+      "height": 658,
+      "sha256": "bbfaccb73ef73356643d7a61c1605fb8c4184037743b1879080aa4b8c7c09d94",
+      "bytes": 74872,
+      "site_repo_file": "papers/clamp-2605.27990v1/bbfaccb73ef73356643d7a61c1605fb8c4184037743b1879080aa4b8c7c09d94.webp",
+      "site_sha256": "bbfaccb73ef73356643d7a61c1605fb8c4184037743b1879080aa4b8c7c09d94",
+      "site_bytes": 74872,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=23"
+    },
+    {
+      "figure_id": "clamp-fig4",
+      "kind": "paper",
+      "caption": "原图4：ImageNet 512²随机补全与HDR。",
+      "page": 24,
+      "rect": [
+        145,
+        65,
+        437,
+        282
+      ],
+      "width": 760,
+      "height": 565,
+      "sha256": "092853419a56c6d5f23bb0d2b5ae86486a31d00c360ef789b4f3befd9b02aa93",
+      "bytes": 441948,
+      "site_repo_file": "papers/clamp-2605.27990v1/092853419a56c6d5f23bb0d2b5ae86486a31d00c360ef789b4f3befd9b02aa93.webp",
+      "site_sha256": "092853419a56c6d5f23bb0d2b5ae86486a31d00c360ef789b4f3befd9b02aa93",
+      "site_bytes": 441948,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=24"
+    },
+    {
+      "figure_id": "clamp-fig5",
+      "kind": "paper",
+      "caption": "原图5：16倍超分、192²框内补全的三个随机候选。",
+      "page": 25,
+      "rect": [
+        145,
+        204,
+        449,
+        455
+      ],
+      "width": 791,
+      "height": 653,
+      "sha256": "57008099cb3c539aa1f874f6a8cdba33ae7649a11e77b208fee823d3ad1b76f3",
+      "bytes": 452862,
+      "site_repo_file": "papers/clamp-2605.27990v1/57008099cb3c539aa1f874f6a8cdba33ae7649a11e77b208fee823d3ad1b76f3.webp",
+      "site_sha256": "57008099cb3c539aa1f874f6a8cdba33ae7649a11e77b208fee823d3ad1b76f3",
+      "site_bytes": 452862,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=25"
+    },
+    {
+      "figure_id": "clamp-fig6",
+      "kind": "paper",
+      "caption": "原图6：框内补全的归一化测量残差直方图。",
+      "page": 26,
+      "rect": [
+        53,
+        179,
+        545,
+        398
+      ],
+      "width": 1280,
+      "height": 570,
+      "sha256": "94cb4774f1d160e3cd3688be907060014b0b77883837bf1e8aece426f6e842be",
+      "bytes": 19740,
+      "site_repo_file": "papers/clamp-2605.27990v1/94cb4774f1d160e3cd3688be907060014b0b77883837bf1e8aece426f6e842be.webp",
+      "site_sha256": "94cb4774f1d160e3cd3688be907060014b0b77883837bf1e8aece426f6e842be",
+      "site_bytes": 19740,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=26"
+    },
+    {
+      "figure_id": "clamp-fig7",
+      "kind": "paper",
+      "caption": "原图7：加速MRI中8倍欠采样的重建与局部放大。",
+      "page": 30,
+      "rect": [
+        53,
+        65,
+        545,
+        217
+      ],
+      "width": 1280,
+      "height": 396,
+      "sha256": "6fb6209165ac374cc17e3061a28dfe3aed212b422c33a0ca50929e067eff0ee9",
+      "bytes": 246520,
+      "site_repo_file": "papers/clamp-2605.27990v1/6fb6209165ac374cc17e3061a28dfe3aed212b422c33a0ca50929e067eff0ee9.webp",
+      "site_sha256": "6fb6209165ac374cc17e3061a28dfe3aed212b422c33a0ca50929e067eff0ee9",
+      "site_bytes": 246520,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=30"
+    },
+    {
+      "figure_id": "clamp-fig8",
+      "kind": "paper",
+      "caption": "原图8：相位恢复四次随机候选，像素及latent先验。",
+      "page": 31,
+      "rect": [
+        53,
+        65,
+        545,
+        471
+      ],
+      "width": 1280,
+      "height": 1056,
+      "sha256": "9321607123acefee38f307f1133d99689801a50af1961b554e6fca619c41caff",
+      "bytes": 525266,
+      "site_repo_file": "papers/clamp-2605.27990v1/9321607123acefee38f307f1133d99689801a50af1961b554e6fca619c41caff.webp",
+      "site_sha256": "9321607123acefee38f307f1133d99689801a50af1961b554e6fca619c41caff",
+      "site_bytes": 525266,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=31"
+    },
+    {
+      "figure_id": "clamp-fig9",
+      "kind": "paper",
+      "caption": "原图9：4倍超分的像素及latent结果。",
+      "page": 31,
+      "rect": [
+        53,
+        494,
+        545,
+        692
+      ],
+      "width": 1280,
+      "height": 516,
+      "sha256": "3805b83b737ef0f0464a4b854cd6c7538d5c7831f8a37182f4db8fff6b7d831a",
+      "bytes": 454382,
+      "site_repo_file": "papers/clamp-2605.27990v1/3805b83b737ef0f0464a4b854cd6c7538d5c7831f8a37182f4db8fff6b7d831a.webp",
+      "site_sha256": "3805b83b737ef0f0464a4b854cd6c7538d5c7831f8a37182f4db8fff6b7d831a",
+      "site_bytes": 454382,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=31"
+    },
+    {
+      "figure_id": "clamp-fig10",
+      "kind": "paper",
+      "caption": "原图10：框内补全。",
+      "page": 32,
+      "rect": [
+        53,
+        65,
+        545,
+        256
+      ],
+      "width": 1280,
+      "height": 497,
+      "sha256": "ab2e7d78d2752856102dda536d2e0bef840d43341a7508a66d9d1c86893b77bb",
+      "bytes": 489088,
+      "site_repo_file": "papers/clamp-2605.27990v1/ab2e7d78d2752856102dda536d2e0bef840d43341a7508a66d9d1c86893b77bb.webp",
+      "site_sha256": "ab2e7d78d2752856102dda536d2e0bef840d43341a7508a66d9d1c86893b77bb",
+      "site_bytes": 489088,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=32"
+    },
+    {
+      "figure_id": "clamp-fig11",
+      "kind": "paper",
+      "caption": "原图11：随机补全。",
+      "page": 32,
+      "rect": [
+        53,
+        279,
+        545,
+        475
+      ],
+      "width": 1280,
+      "height": 510,
+      "sha256": "d00c062115687dc09d62efd7b6e513718e1497020856d8be575ec2740bc862d2",
+      "bytes": 548212,
+      "site_repo_file": "papers/clamp-2605.27990v1/d00c062115687dc09d62efd7b6e513718e1497020856d8be575ec2740bc862d2.webp",
+      "site_sha256": "d00c062115687dc09d62efd7b6e513718e1497020856d8be575ec2740bc862d2",
+      "site_bytes": 548212,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=32"
+    },
+    {
+      "figure_id": "clamp-fig12",
+      "kind": "paper",
+      "caption": "原图12：高斯去模糊。",
+      "page": 32,
+      "rect": [
+        53,
+        499,
+        545,
+        694
+      ],
+      "width": 1280,
+      "height": 508,
+      "sha256": "bfab996d876973c54efc40063267c87c3071ac4a7d635335eda0e5c1f4dec4ab",
+      "bytes": 499772,
+      "site_repo_file": "papers/clamp-2605.27990v1/bfab996d876973c54efc40063267c87c3071ac4a7d635335eda0e5c1f4dec4ab.webp",
+      "site_sha256": "bfab996d876973c54efc40063267c87c3071ac4a7d635335eda0e5c1f4dec4ab",
+      "site_bytes": 499772,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=32"
+    },
+    {
+      "figure_id": "clamp-fig13",
+      "kind": "paper",
+      "caption": "原图13：运动去模糊。",
+      "page": 33,
+      "rect": [
+        53,
+        65,
+        545,
+        256
+      ],
+      "width": 1280,
+      "height": 497,
+      "sha256": "d301a47b3e3790636e335d60efb571b1965b74b9f07bb1dd0cb8ae0ba066ff8b",
+      "bytes": 426210,
+      "site_repo_file": "papers/clamp-2605.27990v1/d301a47b3e3790636e335d60efb571b1965b74b9f07bb1dd0cb8ae0ba066ff8b.webp",
+      "site_sha256": "d301a47b3e3790636e335d60efb571b1965b74b9f07bb1dd0cb8ae0ba066ff8b",
+      "site_bytes": 426210,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=33"
+    },
+    {
+      "figure_id": "clamp-fig14",
+      "kind": "paper",
+      "caption": "原图14：非线性去模糊。",
+      "page": 33,
+      "rect": [
+        53,
+        279,
+        545,
+        475
+      ],
+      "width": 1280,
+      "height": 510,
+      "sha256": "c2868dce10f57b4656db095d43c088caab0de6e979226d45823823c07c2704f2",
+      "bytes": 484614,
+      "site_repo_file": "papers/clamp-2605.27990v1/c2868dce10f57b4656db095d43c088caab0de6e979226d45823823c07c2704f2.webp",
+      "site_sha256": "c2868dce10f57b4656db095d43c088caab0de6e979226d45823823c07c2704f2",
+      "site_bytes": 484614,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=33"
+    },
+    {
+      "figure_id": "clamp-fig15",
+      "kind": "paper",
+      "caption": "原图15：高动态范围重建。",
+      "page": 33,
+      "rect": [
+        53,
+        499,
+        545,
+        694
+      ],
+      "width": 1280,
+      "height": 508,
+      "sha256": "9f49c3dfd5e029148203cd53ee8ca145a8eb55d49107946694b0474795338431",
+      "bytes": 524820,
+      "site_repo_file": "papers/clamp-2605.27990v1/9f49c3dfd5e029148203cd53ee8ca145a8eb55d49107946694b0474795338431.webp",
+      "site_sha256": "9f49c3dfd5e029148203cd53ee8ca145a8eb55d49107946694b0474795338431",
+      "site_bytes": 524820,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=33"
+    },
+    {
+      "figure_id": "clamp-tab1",
+      "kind": "paper",
+      "caption": "原表1：像素先验八任务对照。",
+      "page": 8,
+      "rect": [
+        53,
+        65,
+        545,
+        606
+      ],
+      "width": 1280,
+      "height": 1407,
+      "sha256": "47a9ba4549d66001408d9edb801b6f937a5c8487ede24abcd7d7d1688a77f050",
+      "bytes": 89278,
+      "site_repo_file": "papers/clamp-2605.27990v1/47a9ba4549d66001408d9edb801b6f937a5c8487ede24abcd7d7d1688a77f050.webp",
+      "site_sha256": "47a9ba4549d66001408d9edb801b6f937a5c8487ede24abcd7d7d1688a77f050",
+      "site_bytes": 89278,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=8"
+    },
+    {
+      "figure_id": "clamp-tab2",
+      "kind": "paper",
+      "caption": "原表2：MRI四倍/八倍欠采样。",
+      "page": 9,
+      "rect": [
+        53,
+        65,
+        293,
+        216
+      ],
+      "width": 625,
+      "height": 393,
+      "sha256": "b2c021ceccd06610d68d94dfa142de02acdf78f3c1f7a87fcfce7c017c6bc914",
+      "bytes": 21634,
+      "site_repo_file": "papers/clamp-2605.27990v1/b2c021ceccd06610d68d94dfa142de02acdf78f3c1f7a87fcfce7c017c6bc914.webp",
+      "site_sha256": "b2c021ceccd06610d68d94dfa142de02acdf78f3c1f7a87fcfce7c017c6bc914",
+      "site_bytes": 21634,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=9"
+    },
+    {
+      "figure_id": "clamp-tab3",
+      "kind": "paper",
+      "caption": "原表3：潜空间八任务对照。",
+      "page": 20,
+      "rect": [
+        53,
+        65,
+        545,
+        488
+      ],
+      "width": 1280,
+      "height": 1100,
+      "sha256": "1273134af3624b179a671e3be59086677b839b7e094b88ae9ebae697ca6d0635",
+      "bytes": 78646,
+      "site_repo_file": "papers/clamp-2605.27990v1/1273134af3624b179a671e3be59086677b839b7e094b88ae9ebae697ca6d0635.webp",
+      "site_sha256": "1273134af3624b179a671e3be59086677b839b7e094b88ae9ebae697ca6d0635",
+      "site_bytes": 78646,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=20"
+    },
+    {
+      "figure_id": "clamp-tab4",
+      "kind": "paper",
+      "caption": "原表4：不同任务扩散步数T、GMRES预算K。",
+      "page": 21,
+      "rect": [
+        98,
+        65,
+        500,
+        162
+      ],
+      "width": 1046,
+      "height": 253,
+      "sha256": "2c7ee3a2df280bd4dee7ff2a1aa55d209f5138e16383fff19b023c77b11667f4",
+      "bytes": 12274,
+      "site_repo_file": "papers/clamp-2605.27990v1/2c7ee3a2df280bd4dee7ff2a1aa55d209f5138e16383fff19b023c77b11667f4.webp",
+      "site_sha256": "2c7ee3a2df280bd4dee7ff2a1aa55d209f5138e16383fff19b023c77b11667f4",
+      "site_bytes": 12274,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=21"
+    },
+    {
+      "figure_id": "clamp-tab5",
+      "kind": "paper",
+      "caption": "原表5：DCDP基线参数。",
+      "page": 21,
+      "rect": [
+        53,
+        477,
+        545,
+        554
+      ],
+      "width": 1280,
+      "height": 201,
+      "sha256": "e43c892d37a1813fd22615f75112eacb73a40707e8b069d2b8e4bda019c0a22e",
+      "bytes": 14194,
+      "site_repo_file": "papers/clamp-2605.27990v1/e43c892d37a1813fd22615f75112eacb73a40707e8b069d2b8e4bda019c0a22e.webp",
+      "site_sha256": "e43c892d37a1813fd22615f75112eacb73a40707e8b069d2b8e4bda019c0a22e",
+      "site_bytes": 14194,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=21"
+    },
+    {
+      "figure_id": "clamp-tab6",
+      "kind": "paper",
+      "caption": "原表6：PSLD基线参数。",
+      "page": 21,
+      "rect": [
+        53,
+        638,
+        545,
+        717
+      ],
+      "width": 1280,
+      "height": 207,
+      "sha256": "bf57e468b3e230eb39ac86e7a55a85a787dc605e7821c1dd183724ae37203848",
+      "bytes": 15220,
+      "site_repo_file": "papers/clamp-2605.27990v1/bf57e468b3e230eb39ac86e7a55a85a787dc605e7821c1dd183724ae37203848.webp",
+      "site_sha256": "bf57e468b3e230eb39ac86e7a55a85a787dc605e7821c1dd183724ae37203848",
+      "site_bytes": 15220,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=21"
+    },
+    {
+      "figure_id": "clamp-tab7",
+      "kind": "paper",
+      "caption": "原表7：四种机制的固定T/K消融。",
+      "page": 22,
+      "rect": [
+        53,
+        65,
+        545,
+        263
+      ],
+      "width": 1280,
+      "height": 515,
+      "sha256": "9b665ebc677f6cfc9e90577a8f40e12e73eed548f7b2938dabec226f958c1521",
+      "bytes": 40430,
+      "site_repo_file": "papers/clamp-2605.27990v1/9b665ebc677f6cfc9e90577a8f40e12e73eed548f7b2938dabec226f958c1521.webp",
+      "site_sha256": "9b665ebc677f6cfc9e90577a8f40e12e73eed548f7b2938dabec226f958c1521",
+      "site_bytes": 40430,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=22"
+    },
+    {
+      "figure_id": "clamp-tab8",
+      "kind": "paper",
+      "caption": "原表8：Pareto曲线不同T/K组合。",
+      "page": 23,
+      "rect": [
+        53,
+        362,
+        545,
+        472
+      ],
+      "width": 1280,
+      "height": 287,
+      "sha256": "d7e0a5138b19134b6454df3b3f61bc1670bf69cfc7fb3b476e53ae0ea817eee5",
+      "bytes": 18736,
+      "site_repo_file": "papers/clamp-2605.27990v1/d7e0a5138b19134b6454df3b3f61bc1670bf69cfc7fb3b476e53ae0ea817eee5.webp",
+      "site_sha256": "d7e0a5138b19134b6454df3b3f61bc1670bf69cfc7fb3b476e53ae0ea817eee5",
+      "site_bytes": 18736,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=23"
+    },
+    {
+      "figure_id": "clamp-tab9",
+      "kind": "paper",
+      "caption": "原表9：512² ImageNet 10样本对比。",
+      "page": 24,
+      "rect": [
+        53,
+        306,
+        545,
+        432
+      ],
+      "width": 1280,
+      "height": 329,
+      "sha256": "fca93edcff08c07b08ee56077b8718c657d8139d48ae63ca8068436f57dfb088",
+      "bytes": 29870,
+      "site_repo_file": "papers/clamp-2605.27990v1/fca93edcff08c07b08ee56077b8718c657d8139d48ae63ca8068436f57dfb088.webp",
+      "site_sha256": "fca93edcff08c07b08ee56077b8718c657d8139d48ae63ca8068436f57dfb088",
+      "site_bytes": 29870,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=24"
+    },
+    {
+      "figure_id": "clamp-tab10",
+      "kind": "paper",
+      "caption": "原表10：各向同性阻尼权重扫描。",
+      "page": 25,
+      "rect": [
+        53,
+        65,
+        545,
+        198
+      ],
+      "width": 1280,
+      "height": 346,
+      "sha256": "26b16c40895dfdcce35259da7c3a26ef09325cbbbb62eb545e09b978970ad057",
+      "bytes": 18812,
+      "site_repo_file": "papers/clamp-2605.27990v1/26b16c40895dfdcce35259da7c3a26ef09325cbbbb62eb545e09b978970ad057.webp",
+      "site_sha256": "26b16c40895dfdcce35259da7c3a26ef09325cbbbb62eb545e09b978970ad057",
+      "site_bytes": 18812,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=25"
+    },
+    {
+      "figure_id": "clamp-tab11",
+      "kind": "paper",
+      "caption": "原表11：多种观测噪声扰动。",
+      "page": 26,
+      "rect": [
+        53,
+        65,
+        545,
+        169
+      ],
+      "width": 1280,
+      "height": 271,
+      "sha256": "5bb2f87691d1faea6fba11f749a2d87b8ff3ab119edc3764fd1d6597fcbf0810",
+      "bytes": 34756,
+      "site_repo_file": "papers/clamp-2605.27990v1/5bb2f87691d1faea6fba11f749a2d87b8ff3ab119edc3764fd1d6597fcbf0810.webp",
+      "site_sha256": "5bb2f87691d1faea6fba11f749a2d87b8ff3ab119edc3764fd1d6597fcbf0810",
+      "site_bytes": 34756,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=26"
+    },
+    {
+      "figure_id": "clamp-tab12",
+      "kind": "paper",
+      "caption": "原表12：各任务归一化残差。",
+      "page": 26,
+      "rect": [
+        53,
+        583,
+        545,
+        708
+      ],
+      "width": 1280,
+      "height": 326,
+      "sha256": "f6ee6bf34070a95fabe39ecf85a7d45cb7fc945edac8abfa9ae90f4a59766774",
+      "bytes": 34472,
+      "site_repo_file": "papers/clamp-2605.27990v1/f6ee6bf34070a95fabe39ecf85a7d45cb7fc945edac8abfa9ae90f4a59766774.webp",
+      "site_sha256": "f6ee6bf34070a95fabe39ecf85a7d45cb7fc945edac8abfa9ae90f4a59766774",
+      "site_bytes": 34472,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=26"
+    },
+    {
+      "figure_id": "clamp-tab13",
+      "kind": "paper",
+      "caption": "原表13：FFHQ线性专用方法对比。",
+      "page": 27,
+      "rect": [
+        53,
+        65,
+        368,
+        320
+      ],
+      "width": 820,
+      "height": 663,
+      "sha256": "624e09653de5bdb0c1de271338e186cb1d15bad1abe301b31c8d3f84eb6a51e3",
+      "bytes": 39740,
+      "site_repo_file": "papers/clamp-2605.27990v1/624e09653de5bdb0c1de271338e186cb1d15bad1abe301b31c8d3f84eb6a51e3.webp",
+      "site_sha256": "624e09653de5bdb0c1de271338e186cb1d15bad1abe301b31c8d3f84eb6a51e3",
+      "site_bytes": 39740,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=27"
+    },
+    {
+      "figure_id": "clamp-tab14",
+      "kind": "paper",
+      "caption": "原表14：对应表13 CLAMP配置。",
+      "page": 27,
+      "rect": [
+        374,
+        115,
+        545,
+        248
+      ],
+      "width": 445,
+      "height": 346,
+      "sha256": "cc5be5fcd59e142cde11af52baacedf74f764a5975529939d34cf5df69247ce1",
+      "bytes": 17664,
+      "site_repo_file": "papers/clamp-2605.27990v1/cc5be5fcd59e142cde11af52baacedf74f764a5975529939d34cf5df69247ce1.webp",
+      "site_sha256": "cc5be5fcd59e142cde11af52baacedf74f764a5975529939d34cf5df69247ce1",
+      "site_bytes": 17664,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=27"
+    },
+    {
+      "figure_id": "clamp-tab15",
+      "kind": "paper",
+      "caption": "原表15：大更新冻结子问题差距。",
+      "page": 28,
+      "rect": [
+        53,
+        65,
+        545,
+        137
+      ],
+      "width": 1280,
+      "height": 188,
+      "sha256": "757598493866544c28857d10899ebce0c516dbf3cbc65cb0267b4f6b60f4d532",
+      "bytes": 19632,
+      "site_repo_file": "papers/clamp-2605.27990v1/757598493866544c28857d10899ebce0c516dbf3cbc65cb0267b4f6b60f4d532.webp",
+      "site_sha256": "757598493866544c28857d10899ebce0c516dbf3cbc65cb0267b4f6b60f4d532",
+      "site_bytes": 19632,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=28"
+    },
+    {
+      "figure_id": "clamp-tab16",
+      "kind": "paper",
+      "caption": "原表16：对齐、正交、随机秩一阻尼。",
+      "page": 28,
+      "rect": [
+        53,
+        146,
+        545,
+        277
+      ],
+      "width": 1280,
+      "height": 342,
+      "sha256": "55efd5f3c2af1bc6287fc01bfd6705408c6f8568b06887d39f2e706a10485c27",
+      "bytes": 18254,
+      "site_repo_file": "papers/clamp-2605.27990v1/55efd5f3c2af1bc6287fc01bfd6705408c6f8568b06887d39f2e706a10485c27.webp",
+      "site_sha256": "55efd5f3c2af1bc6287fc01bfd6705408c6f8568b06887d39f2e706a10485c27",
+      "site_bytes": 18254,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=28"
+    },
+    {
+      "figure_id": "clamp-tab17",
+      "kind": "paper",
+      "caption": "原表17：四个曲率形式的对照。",
+      "page": 29,
+      "rect": [
+        53,
+        65,
+        545,
+        178
+      ],
+      "width": 1280,
+      "height": 294,
+      "sha256": "9c915500fa369eb89d952243ff56369b3f1ad30865d8e777ff416a1349a9a037",
+      "bytes": 20868,
+      "site_repo_file": "papers/clamp-2605.27990v1/9c915500fa369eb89d952243ff56369b3f1ad30865d8e777ff416a1349a9a037.webp",
+      "site_sha256": "9c915500fa369eb89d952243ff56369b3f1ad30865d8e777ff416a1349a9a037",
+      "site_bytes": 20868,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=29"
+    },
+    {
+      "figure_id": "clamp-tab18",
+      "kind": "paper",
+      "caption": "原表18：JVP和VJP基本运算耗时。",
+      "page": 29,
+      "rect": [
+        53,
+        183,
+        545,
+        280
+      ],
+      "width": 1280,
+      "height": 253,
+      "sha256": "e766a7cfc3e381a030b025cc52e0132363b2f6a26b935e8b52b968ca661795b3",
+      "bytes": 12758,
+      "site_repo_file": "papers/clamp-2605.27990v1/e766a7cfc3e381a030b025cc52e0132363b2f6a26b935e8b52b968ca661795b3.webp",
+      "site_sha256": "e766a7cfc3e381a030b025cc52e0132363b2f6a26b935e8b52b968ca661795b3",
+      "site_bytes": 12758,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=29"
+    },
+    {
+      "figure_id": "clamp-alg1",
+      "kind": "paper",
+      "caption": "原算法1：完整像素空间CLAMP算法。",
+      "page": 12,
+      "rect": [
+        53,
+        91,
+        545,
+        443
+      ],
+      "width": 1280,
+      "height": 916,
+      "sha256": "2bde16d4e25b8c34aae1a42d43bfee6b86ecff1cb3bc732fb2e4126c8e937b73",
+      "bytes": 38330,
+      "site_repo_file": "papers/clamp-2605.27990v1/2bde16d4e25b8c34aae1a42d43bfee6b86ecff1cb3bc732fb2e4126c8e937b73.webp",
+      "site_sha256": "2bde16d4e25b8c34aae1a42d43bfee6b86ecff1cb3bc732fb2e4126c8e937b73",
+      "site_bytes": 38330,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=12"
+    },
+    {
+      "figure_id": "clamp-alg2",
+      "kind": "paper",
+      "caption": "原算法2：GMRES的Arnoldi与最小二乘。",
+      "page": 13,
+      "rect": [
+        53,
+        64,
+        545,
+        425
+      ],
+      "width": 1280,
+      "height": 939,
+      "sha256": "ae4b3031d21d0c7dd5db7bea7ecd74be342ec25e5fd5668364cc3d22d892b8d1",
+      "bytes": 34354,
+      "site_repo_file": "papers/clamp-2605.27990v1/ae4b3031d21d0c7dd5db7bea7ecd74be342ec25e5fd5668364cc3d22d892b8d1.webp",
+      "site_sha256": "ae4b3031d21d0c7dd5db7bea7ecd74be342ec25e5fd5668364cc3d22d892b8d1",
+      "site_bytes": 34354,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=13"
+    },
+    {
+      "figure_id": "clamp-alg3",
+      "kind": "paper",
+      "caption": "原算法3：潜空间CLAMP算法。",
+      "page": 14,
+      "rect": [
+        53,
+        65,
+        545,
+        422
+      ],
+      "width": 1280,
+      "height": 929,
+      "sha256": "57a03f37c7e16916f7f9c4d6ba445f6e7f261de537135b0434f9d8296d9554ea",
+      "bytes": 41400,
+      "site_repo_file": "papers/clamp-2605.27990v1/57a03f37c7e16916f7f9c4d6ba445f6e7f261de537135b0434f9d8296d9554ea.webp",
+      "site_sha256": "57a03f37c7e16916f7f9c4d6ba445f6e7f261de537135b0434f9d8296d9554ea",
+      "site_bytes": 41400,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=14"
+    },
+    {
+      "figure_id": "clamp-eq-2",
+      "kind": "equation",
+      "caption": "原式2：EDM去噪预测与残差噪声。",
+      "page": 3,
+      "rect": [
+        53,
+        378,
+        293,
+        408
+      ],
+      "width": 625,
+      "height": 79,
+      "sha256": "300061c4a78e96050983c1fd48325b11f4ee0d4a4672644d33e50ebfc9090d04",
+      "bytes": 2436,
+      "site_repo_file": "papers/clamp-2605.27990v1/300061c4a78e96050983c1fd48325b11f4ee0d4a4672644d33e50ebfc9090d04.webp",
+      "site_sha256": "300061c4a78e96050983c1fd48325b11f4ee0d4a4672644d33e50ebfc9090d04",
+      "site_bytes": 2436,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=3"
+    },
+    {
+      "figure_id": "clamp-eq-9",
+      "kind": "equation",
+      "caption": "原式9：标量梯度稳定上界。",
+      "page": 5,
+      "rect": [
+        53,
+        145,
+        293,
+        173
+      ],
+      "width": 625,
+      "height": 73,
+      "sha256": "bd629b169f4502df123db6a33c6c367576a264fe3ecc553790d3545a251020ce",
+      "bytes": 1612,
+      "site_repo_file": "papers/clamp-2605.27990v1/bd629b169f4502df123db6a33c6c367576a264fe3ecc553790d3545a251020ce.webp",
+      "site_sha256": "bd629b169f4502df123db6a33c6c367576a264fe3ecc553790d3545a251020ce",
+      "site_bytes": 1612,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=5"
+    },
+    {
+      "figure_id": "clamp-eq-10",
+      "kind": "equation",
+      "caption": "原式10：不同特征方向的相对步长。",
+      "page": 5,
+      "rect": [
+        53,
+        215,
+        293,
+        247
+      ],
+      "width": 625,
+      "height": 84,
+      "sha256": "70aa4a2e5448be02613f805af719ebc080cb1bb21f3b8ea1f7468b6e6af69c99",
+      "bytes": 3506,
+      "site_repo_file": "papers/clamp-2605.27990v1/70aa4a2e5448be02613f805af719ebc080cb1bb21f3b8ea1f7468b6e6af69c99.webp",
+      "site_sha256": "70aa4a2e5448be02613f805af719ebc080cb1bb21f3b8ea1f7468b6e6af69c99",
+      "site_bytes": 3506,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=5"
+    },
+    {
+      "figure_id": "clamp-eq-13",
+      "kind": "equation",
+      "caption": "原式13：带先验阻尼的局部目标。",
+      "page": 5,
+      "rect": [
+        53,
+        619,
+        293,
+        649
+      ],
+      "width": 625,
+      "height": 79,
+      "sha256": "52adb3f1e0e3a531c92c5fe54b078cfd0f93f6f0434b40a942df9aca27622001",
+      "bytes": 2370,
+      "site_repo_file": "papers/clamp-2605.27990v1/52adb3f1e0e3a531c92c5fe54b078cfd0f93f6f0434b40a942df9aca27622001.webp",
+      "site_sha256": "52adb3f1e0e3a531c92c5fe54b078cfd0f93f6f0434b40a942df9aca27622001",
+      "site_bytes": 2370,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=5"
+    },
+    {
+      "figure_id": "clamp-eq-14",
+      "kind": "equation",
+      "caption": "原式14：退化复合残差及负对数似然。",
+      "page": 5,
+      "rect": [
+        305,
+        161,
+        545,
+        202
+      ],
+      "width": 624,
+      "height": 108,
+      "sha256": "05a77d8bd0e937332cf77f38926f07e606076905cf50d5da7129dcee44966e6a",
+      "bytes": 3260,
+      "site_repo_file": "papers/clamp-2605.27990v1/05a77d8bd0e937332cf77f38926f07e606076905cf50d5da7129dcee44966e6a.webp",
+      "site_sha256": "05a77d8bd0e937332cf77f38926f07e606076905cf50d5da7129dcee44966e6a",
+      "site_bytes": 3260,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=5"
+    },
+    {
+      "figure_id": "clamp-eq-16",
+      "kind": "equation",
+      "caption": "原式16：复合雅可比。",
+      "page": 5,
+      "rect": [
+        305,
+        252,
+        545,
+        270
+      ],
+      "width": 624,
+      "height": 47,
+      "sha256": "461d887ebca6d64c78a3e95b8f6d208b7cfa8326e1e5da8e125627551915d647",
+      "bytes": 1966,
+      "site_repo_file": "papers/clamp-2605.27990v1/461d887ebca6d64c78a3e95b8f6d208b7cfa8326e1e5da8e125627551915d647.webp",
+      "site_sha256": "461d887ebca6d64c78a3e95b8f6d208b7cfa8326e1e5da8e125627551915d647",
+      "site_bytes": 1966,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=5"
+    },
+    {
+      "figure_id": "clamp-eq-17",
+      "kind": "equation",
+      "caption": "原式17：似然梯度回拉。",
+      "page": 5,
+      "rect": [
+        305,
+        329,
+        545,
+        360
+      ],
+      "width": 624,
+      "height": 81,
+      "sha256": "9c47d3a3d790da5b98c020ebf53599b864fa8e5a4907e2d3983c48780599b4f8",
+      "bytes": 3918,
+      "site_repo_file": "papers/clamp-2605.27990v1/9c47d3a3d790da5b98c020ebf53599b864fa8e5a4907e2d3983c48780599b4f8.webp",
+      "site_sha256": "9c47d3a3d790da5b98c020ebf53599b864fa8e5a4907e2d3983c48780599b4f8",
+      "site_bytes": 3918,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=5"
+    },
+    {
+      "figure_id": "clamp-eq-20",
+      "kind": "equation",
+      "caption": "原式20：完整Gauss–Newton方程。",
+      "page": 5,
+      "rect": [
+        305,
+        689,
+        545,
+        725
+      ],
+      "width": 624,
+      "height": 94,
+      "sha256": "a4970e089b4d48f965f84c167c3f45405e56376ad8a5c94de568654e1b19daca",
+      "bytes": 2746,
+      "site_repo_file": "papers/clamp-2605.27990v1/a4970e089b4d48f965f84c167c3f45405e56376ad8a5c94de568654e1b19daca.webp",
+      "site_sha256": "a4970e089b4d48f965f84c167c3f45405e56376ad8a5c94de568654e1b19daca",
+      "site_bytes": 2746,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=5"
+    },
+    {
+      "figure_id": "clamp-eq-21",
+      "kind": "equation",
+      "caption": "原式21：单边曲率的两种雅可比动作。",
+      "page": 6,
+      "rect": [
+        53,
+        466,
+        293,
+        487
+      ],
+      "width": 625,
+      "height": 56,
+      "sha256": "8f4c9ce322ba313490c06f748be25bebd830c1d514e9670e5fc14dc127fb169f",
+      "bytes": 2200,
+      "site_repo_file": "papers/clamp-2605.27990v1/8f4c9ce322ba313490c06f748be25bebd830c1d514e9670e5fc14dc127fb169f.webp",
+      "site_sha256": "8f4c9ce322ba313490c06f748be25bebd830c1d514e9670e5fc14dc127fb169f",
+      "site_bytes": 2200,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=6"
+    },
+    {
+      "figure_id": "clamp-eq-22",
+      "kind": "equation",
+      "caption": "原式22：单边曲率。",
+      "page": 6,
+      "rect": [
+        53,
+        508,
+        293,
+        538
+      ],
+      "width": 625,
+      "height": 79,
+      "sha256": "548aaee489088e34a7f1e93b248a681cf31b6dc648e381c88ea3b8412cd12d00",
+      "bytes": 3476,
+      "site_repo_file": "papers/clamp-2605.27990v1/548aaee489088e34a7f1e93b248a681cf31b6dc648e381c88ea3b8412cd12d00.webp",
+      "site_sha256": "548aaee489088e34a7f1e93b248a681cf31b6dc648e381c88ea3b8412cd12d00",
+      "site_bytes": 3476,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=6"
+    },
+    {
+      "figure_id": "clamp-eq-23",
+      "kind": "equation",
+      "caption": "原式23：准确回拉的一阶梯度。",
+      "page": 6,
+      "rect": [
+        53,
+        537,
+        293,
+        566
+      ],
+      "width": 625,
+      "height": 76,
+      "sha256": "75ac9195546b50a91fba7b601b8c8a4e43e5a82e17d96cc41ada2b4fa7e942d3",
+      "bytes": 2418,
+      "site_repo_file": "papers/clamp-2605.27990v1/75ac9195546b50a91fba7b601b8c8a4e43e5a82e17d96cc41ada2b4fa7e942d3.webp",
+      "site_sha256": "75ac9195546b50a91fba7b601b8c8a4e43e5a82e17d96cc41ada2b4fa7e942d3",
+      "site_bytes": 2418,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=6"
+    },
+    {
+      "figure_id": "clamp-eq-24",
+      "kind": "equation",
+      "caption": "原式24：稳定线性修正系统。",
+      "page": 6,
+      "rect": [
+        53,
+        665,
+        293,
+        690
+      ],
+      "width": 625,
+      "height": 65,
+      "sha256": "0c5949f8e8a8f9e9b51a0731492054ef43e9c173c9f58977a47cd373f5d81274",
+      "bytes": 2842,
+      "site_repo_file": "papers/clamp-2605.27990v1/0c5949f8e8a8f9e9b51a0731492054ef43e9c173c9f58977a47cd373f5d81274.webp",
+      "site_sha256": "0c5949f8e8a8f9e9b51a0731492054ef43e9c173c9f58977a47cd373f5d81274",
+      "site_bytes": 2842,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=6"
+    },
+    {
+      "figure_id": "clamp-eq-25",
+      "kind": "equation",
+      "caption": "原式25：去噪残差的单位方向。",
+      "page": 6,
+      "rect": [
+        305,
+        125,
+        545,
+        155
+      ],
+      "width": 624,
+      "height": 78,
+      "sha256": "1c60901dd89f0c0903c8d14c17b8bc817439819e2fe456298a72c2fd04bdaf0e",
+      "bytes": 1996,
+      "site_repo_file": "papers/clamp-2605.27990v1/1c60901dd89f0c0903c8d14c17b8bc817439819e2fe456298a72c2fd04bdaf0e.webp",
+      "site_sha256": "1c60901dd89f0c0903c8d14c17b8bc817439819e2fe456298a72c2fd04bdaf0e",
+      "site_bytes": 1996,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=6"
+    },
+    {
+      "figure_id": "clamp-eq-26",
+      "kind": "equation",
+      "caption": "原式26：各向同性和秩一阻尼。",
+      "page": 6,
+      "rect": [
+        305,
+        174,
+        545,
+        195
+      ],
+      "width": 624,
+      "height": 55,
+      "sha256": "6949c3aa56071b241917748bc77746a8ffce21e702aede71cee421c226aac6e1",
+      "bytes": 2576,
+      "site_repo_file": "papers/clamp-2605.27990v1/6949c3aa56071b241917748bc77746a8ffce21e702aede71cee421c226aac6e1.webp",
+      "site_sha256": "6949c3aa56071b241917748bc77746a8ffce21e702aede71cee421c226aac6e1",
+      "site_bytes": 2576,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=6"
+    },
+    {
+      "figure_id": "clamp-eq-28",
+      "kind": "equation",
+      "caption": "原式28：随噪声层调节阻尼。",
+      "page": 6,
+      "rect": [
+        305,
+        330,
+        545,
+        359
+      ],
+      "width": 624,
+      "height": 76,
+      "sha256": "8c1884fadf9bba65c731be4efaa6a02d628db7c7cb32816646f9e95eab85714e",
+      "bytes": 2092,
+      "site_repo_file": "papers/clamp-2605.27990v1/8c1884fadf9bba65c731be4efaa6a02d628db7c7cb32816646f9e95eab85714e.webp",
+      "site_sha256": "8c1884fadf9bba65c731be4efaa6a02d628db7c7cb32816646f9e95eab85714e",
+      "site_bytes": 2092,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=6"
+    },
+    {
+      "figure_id": "clamp-eq-32",
+      "kind": "equation",
+      "caption": "原式32：带随机新噪声的传播。",
+      "page": 7,
+      "rect": [
+        53,
+        385,
+        293,
+        412
+      ],
+      "width": 625,
+      "height": 71,
+      "sha256": "711ccae9c9be290ba25295f83d269337d056861c52418b0822b33dcc1cb0e7b0",
+      "bytes": 2716,
+      "site_repo_file": "papers/clamp-2605.27990v1/711ccae9c9be290ba25295f83d269337d056861c52418b0822b33dcc1cb0e7b0.webp",
+      "site_sha256": "711ccae9c9be290ba25295f83d269337d056861c52418b0822b33dcc1cb0e7b0",
+      "site_bytes": 2716,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=7"
+    },
+    {
+      "figure_id": "clamp-eq-33",
+      "kind": "equation",
+      "caption": "原式33：方差匹配。",
+      "page": 7,
+      "rect": [
+        53,
+        440,
+        293,
+        458
+      ],
+      "width": 625,
+      "height": 47,
+      "sha256": "392cdede0022fd85f7aa12040284c59a2b61462ea6ea0df909b64f53220819b5",
+      "bytes": 1484,
+      "site_repo_file": "papers/clamp-2605.27990v1/392cdede0022fd85f7aa12040284c59a2b61462ea6ea0df909b64f53220819b5.webp",
+      "site_sha256": "392cdede0022fd85f7aa12040284c59a2b61462ea6ea0df909b64f53220819b5",
+      "site_bytes": 1484,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=7"
+    },
+    {
+      "figure_id": "clamp-eq-36",
+      "kind": "equation",
+      "caption": "原式36：保留噪声与新噪声的封闭形式。",
+      "page": 7,
+      "rect": [
+        305,
+        95,
+        545,
+        137
+      ],
+      "width": 624,
+      "height": 110,
+      "sha256": "d6dd47c4e1fbd745ccff6ef3226314cf0ec4c3456fedd97fd07468742d9304f5",
+      "bytes": 2758,
+      "site_repo_file": "papers/clamp-2605.27990v1/d6dd47c4e1fbd745ccff6ef3226314cf0ec4c3456fedd97fd07468742d9304f5.webp",
+      "site_sha256": "d6dd47c4e1fbd745ccff6ef3226314cf0ec4c3456fedd97fd07468742d9304f5",
+      "site_bytes": 2758,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=7"
+    },
+    {
+      "figure_id": "clamp-eq-37",
+      "kind": "equation",
+      "caption": "原式37：latent空间复合退化。",
+      "page": 7,
+      "rect": [
+        305,
+        223,
+        545,
+        250
+      ],
+      "width": 624,
+      "height": 71,
+      "sha256": "29477b0a22381d0132c9713ef6a17b330fccab248c3c0923e4892545f1b0573c",
+      "bytes": 3124,
+      "site_repo_file": "papers/clamp-2605.27990v1/29477b0a22381d0132c9713ef6a17b330fccab248c3c0923e4892545f1b0573c.webp",
+      "site_sha256": "29477b0a22381d0132c9713ef6a17b330fccab248c3c0923e4892545f1b0573c",
+      "site_bytes": 3124,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=7"
+    },
+    {
+      "figure_id": "clamp-eq-53",
+      "kind": "equation",
+      "caption": "原式53：归一化测量残差。",
+      "page": 25,
+      "rect": [
+        200,
+        627,
+        546,
+        660
+      ],
+      "width": 900,
+      "height": 86,
+      "sha256": "a4814fdd8f532f08cd47c00f286620b9b7da3676864ee9ba179d6286945bf443",
+      "bytes": 2286,
+      "site_repo_file": "papers/clamp-2605.27990v1/a4814fdd8f532f08cd47c00f286620b9b7da3676864ee9ba179d6286945bf443.webp",
+      "site_sha256": "a4814fdd8f532f08cd47c00f286620b9b7da3676864ee9ba179d6286945bf443",
+      "site_bytes": 2286,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=25"
+    },
+    {
+      "figure_id": "clamp-teach-stiff",
+      "kind": "teaching",
+      "caption": "教学图：二次目标曲率100和1；标量步长0.019只能在低曲率方向前进1.9%，而完整矩阵校正一步到达局部最优。",
+      "page": null,
+      "rect": null,
+      "width": 1188,
+      "height": 720,
+      "sha256": "3c40a2c8d6363f38fe58ad156d81ef0542edc6872b04613588b8680872d78dbb",
+      "bytes": 35910,
+      "site_repo_file": "papers/clamp-2605.27990v1/3c40a2c8d6363f38fe58ad156d81ef0542edc6872b04613588b8680872d78dbb.webp",
+      "site_sha256": "3c40a2c8d6363f38fe58ad156d81ef0542edc6872b04613588b8680872d78dbb",
+      "site_bytes": 35910,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=5"
+    },
+    {
+      "figure_id": "clamp-teach-damping",
+      "kind": "teaching",
+      "caption": "教学图：秩一阻尼对残差方向额外加1；当前公开源码在测量高度64时将回拉范数乘16，同范数下阻尼强度变为原式的1/16。",
+      "page": null,
+      "rect": null,
+      "width": 1565,
+      "height": 612,
+      "sha256": "1089bce2b34d789ae3ad77b4c8deeea75ead6995afa1a7d310b4135f9db3b71c",
+      "bytes": 14458,
+      "site_repo_file": "papers/clamp-2605.27990v1/1089bce2b34d789ae3ad77b4c8deeea75ead6995afa1a7d310b4135f9db3b71c.webp",
+      "site_sha256": "1089bce2b34d789ae3ad77b4c8deeea75ead6995afa1a7d310b4135f9db3b71c",
+      "site_bytes": 14458,
+      "source_url": "https://arxiv.org/pdf/2605.27990v1#page=5"
+    }
+  ]
+}
