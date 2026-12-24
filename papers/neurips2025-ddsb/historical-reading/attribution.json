@@ -1,0 +1,325 @@
+{
+  "work": "Degradation-aware Dynamic Schrödinger Bridge for Unpaired Image Restoration",
+  "authors": [
+    "Jingjun Yi",
+    "Qi Bi",
+    "Hao Zheng",
+    "Huimin Huang",
+    "Yixian Shen",
+    "Haolan Zhan",
+    "Wei Ji",
+    "Yawen Huang",
+    "Yuexiang Li",
+    "Xian Wu",
+    "Yefeng Zheng"
+  ],
+  "fixed_version": "neurips2025-ddsb",
+  "source_pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+  "original_pdf_sha256": "e9a36187b591b99fd0ae738b1b81d989ed787c42ee4f4840f72a36907865ba7e",
+  "assets": [
+    {
+      "index": 0,
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf#page=2",
+      "sha256": "ccdac19305c9b1dedb40de7521d8d5e3d396e9edfda0851fe6085f8af3f2e7d2",
+      "bytes": 497608,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/ccdac19305c9b1dedb40de7521d8d5e3d396e9edfda0851fe6085f8af3f2e7d2.webp",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 1,
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "sha256": "53398241dafc697e2065247210faa93ecb5827fa46ed763821a16abfea132dd1",
+      "bytes": 24631,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/53398241dafc697e2065247210faa93ecb5827fa46ed763821a16abfea132dd1.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 2,
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf#page=4",
+      "sha256": "9e566d7a143b7fdc23f55b3ffe2e8b158b7ae94905f08984cdb88f125065fc56",
+      "bytes": 533082,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/9e566d7a143b7fdc23f55b3ffe2e8b158b7ae94905f08984cdb88f125065fc56.webp",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 3,
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "sha256": "0359a502beb7d290880bb189ab2ea01a9b13591e65a0ae7c133ab14f1cb4c8c9",
+      "bytes": 22387,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/0359a502beb7d290880bb189ab2ea01a9b13591e65a0ae7c133ab14f1cb4c8c9.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 4,
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "sha256": "2e9476651296be0144985817f76bac077d2eac01149cac03134aeb75687a7058",
+      "bytes": 23360,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/2e9476651296be0144985817f76bac077d2eac01149cac03134aeb75687a7058.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 5,
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "sha256": "2f2c42822c6ee507224eeb7da1d62f7bed7c5aa96aad82ee41b1ad43322b166c",
+      "bytes": 16960,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/2f2c42822c6ee507224eeb7da1d62f7bed7c5aa96aad82ee41b1ad43322b166c.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 6,
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "sha256": "85017fe940bc8714993979dd18e99809d4436a7fe474e1d54b9d453c84679b58",
+      "bytes": 10400,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/85017fe940bc8714993979dd18e99809d4436a7fe474e1d54b9d453c84679b58.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 7,
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "sha256": "593e5dbb16fc6d7a9ddc71821dee307a78865fc51f7d25776cf4460cb8b21bdb",
+      "bytes": 21935,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/593e5dbb16fc6d7a9ddc71821dee307a78865fc51f7d25776cf4460cb8b21bdb.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 8,
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "sha256": "456a643158d190de3f9cacb33430d3ff4f454d71ea8323cbad86c6d563adc539",
+      "bytes": 20569,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/456a643158d190de3f9cacb33430d3ff4f454d71ea8323cbad86c6d563adc539.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 9,
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "sha256": "5a39ffe6f3d5ebd404d860050c2ce3409a8a070a10bd36f13f17b3e636f8470a",
+      "bytes": 91815,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/5a39ffe6f3d5ebd404d860050c2ce3409a8a070a10bd36f13f17b3e636f8470a.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 10,
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "sha256": "6a70d029d46c4342c7a5afa0924d7efdefb63ff8ae6e08e6803e9f7c6b1ab399",
+      "bytes": 18765,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/6a70d029d46c4342c7a5afa0924d7efdefb63ff8ae6e08e6803e9f7c6b1ab399.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 11,
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf#page=9",
+      "sha256": "f2b020d493b1b65776e5db8e1682351a15ef5508e92b761d5fed06af9216893f",
+      "bytes": 579456,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/f2b020d493b1b65776e5db8e1682351a15ef5508e92b761d5fed06af9216893f.webp",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 12,
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf#page=17",
+      "sha256": "40ccc5d8505881048ca610743168e7ca6179ffa7a15d56085ae0ce4e72a7b357",
+      "bytes": 1043714,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/40ccc5d8505881048ca610743168e7ca6179ffa7a15d56085ae0ce4e72a7b357.webp",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 13,
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf#page=17",
+      "sha256": "4ce04f41bc214e79d818b281abd6dc27c0f7d2bd6d1b59c8d9873fe2536dec45",
+      "bytes": 1031134,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/4ce04f41bc214e79d818b281abd6dc27c0f7d2bd6d1b59c8d9873fe2536dec45.webp",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 14,
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf#page=10",
+      "sha256": "1b08e02f1a21c962fae4bdf3c82650e7c9672eadb5c6148ead4f832deffc396b",
+      "bytes": 479306,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/1b08e02f1a21c962fae4bdf3c82650e7c9672eadb5c6148ead4f832deffc396b.webp",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 15,
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf#page=18",
+      "sha256": "5e0182551e2c9483a6d139d77e954087138ffd73a71c3467b23acfe853d7a858",
+      "bytes": 1302786,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/5e0182551e2c9483a6d139d77e954087138ffd73a71c3467b23acfe853d7a858.webp",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 16,
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf#page=18",
+      "sha256": "dc4c5b1e8d2254b7bccec7e91c573317b404c02b50f28f1ba64bbe833bd43de6",
+      "bytes": 1286154,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/dc4c5b1e8d2254b7bccec7e91c573317b404c02b50f28f1ba64bbe833bd43de6.webp",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 17,
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "sha256": "d27026e05004ac9aab265171a6f2598f5277d68e4ab75bccdd14f5cf06faef90",
+      "bytes": 18583,
+      "repo_file": "papers/neurips2025-ddsb/historical-reading/d27026e05004ac9aab265171a6f2598f5277d68e4ab75bccdd14f5cf06faef90.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    }
+  ],
+  "display_transforms": [
+    {
+      "alias": "ddsb",
+      "index": 1,
+      "raw_sha256": "53398241dafc697e2065247210faa93ecb5827fa46ed763821a16abfea132dd1",
+      "raw_repo_file": "papers/neurips2025-ddsb/historical-reading/53398241dafc697e2065247210faa93ecb5827fa46ed763821a16abfea132dd1.svg",
+      "display_repo_file": "papers/neurips2025-ddsb/historical-reading/2e609352964d8286b96a27756f13a721018777f742c82ac00aba43e8312961c2.webp",
+      "display_sha256": "2e609352964d8286b96a27756f13a721018777f742c82ac00aba43e8312961c2",
+      "display_bytes": 28504,
+      "width": 1800,
+      "height": 526,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "ddsb",
+      "index": 3,
+      "raw_sha256": "0359a502beb7d290880bb189ab2ea01a9b13591e65a0ae7c133ab14f1cb4c8c9",
+      "raw_repo_file": "papers/neurips2025-ddsb/historical-reading/0359a502beb7d290880bb189ab2ea01a9b13591e65a0ae7c133ab14f1cb4c8c9.svg",
+      "display_repo_file": "papers/neurips2025-ddsb/historical-reading/97b15a0afccab0243a6b9432019d547e8804e6e815320dc500c236b9cc8dba26.webp",
+      "display_sha256": "97b15a0afccab0243a6b9432019d547e8804e6e815320dc500c236b9cc8dba26",
+      "display_bytes": 23736,
+      "width": 1800,
+      "height": 584,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "ddsb",
+      "index": 4,
+      "raw_sha256": "2e9476651296be0144985817f76bac077d2eac01149cac03134aeb75687a7058",
+      "raw_repo_file": "papers/neurips2025-ddsb/historical-reading/2e9476651296be0144985817f76bac077d2eac01149cac03134aeb75687a7058.svg",
+      "display_repo_file": "papers/neurips2025-ddsb/historical-reading/e4fb9d15fcd7534112d6b12f862d3108ef1cf0ce69da7ddbb0e57da0e6e4222e.webp",
+      "display_sha256": "e4fb9d15fcd7534112d6b12f862d3108ef1cf0ce69da7ddbb0e57da0e6e4222e",
+      "display_bytes": 33326,
+      "width": 1800,
+      "height": 489,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "ddsb",
+      "index": 5,
+      "raw_sha256": "2f2c42822c6ee507224eeb7da1d62f7bed7c5aa96aad82ee41b1ad43322b166c",
+      "raw_repo_file": "papers/neurips2025-ddsb/historical-reading/2f2c42822c6ee507224eeb7da1d62f7bed7c5aa96aad82ee41b1ad43322b166c.svg",
+      "display_repo_file": "papers/neurips2025-ddsb/historical-reading/a15bf6fb70358389b402d1374566d0e1c16e92b84363917d7a80a1c9cc0b4bd6.webp",
+      "display_sha256": "a15bf6fb70358389b402d1374566d0e1c16e92b84363917d7a80a1c9cc0b4bd6",
+      "display_bytes": 21976,
+      "width": 1800,
+      "height": 468,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "ddsb",
+      "index": 6,
+      "raw_sha256": "85017fe940bc8714993979dd18e99809d4436a7fe474e1d54b9d453c84679b58",
+      "raw_repo_file": "papers/neurips2025-ddsb/historical-reading/85017fe940bc8714993979dd18e99809d4436a7fe474e1d54b9d453c84679b58.svg",
+      "display_repo_file": "papers/neurips2025-ddsb/historical-reading/0d8cc00860a9cdb871814b0be2db947c010b21547bd20a80ced3082d3a5d919b.webp",
+      "display_sha256": "0d8cc00860a9cdb871814b0be2db947c010b21547bd20a80ced3082d3a5d919b",
+      "display_bytes": 15420,
+      "width": 1800,
+      "height": 251,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "ddsb",
+      "index": 7,
+      "raw_sha256": "593e5dbb16fc6d7a9ddc71821dee307a78865fc51f7d25776cf4460cb8b21bdb",
+      "raw_repo_file": "papers/neurips2025-ddsb/historical-reading/593e5dbb16fc6d7a9ddc71821dee307a78865fc51f7d25776cf4460cb8b21bdb.svg",
+      "display_repo_file": "papers/neurips2025-ddsb/historical-reading/020d7ff5526fdc52b3c53e6d8302c11ae7acffb11d89443f1a6fb94924983851.webp",
+      "display_sha256": "020d7ff5526fdc52b3c53e6d8302c11ae7acffb11d89443f1a6fb94924983851",
+      "display_bytes": 23090,
+      "width": 1800,
+      "height": 342,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "ddsb",
+      "index": 8,
+      "raw_sha256": "456a643158d190de3f9cacb33430d3ff4f454d71ea8323cbad86c6d563adc539",
+      "raw_repo_file": "papers/neurips2025-ddsb/historical-reading/456a643158d190de3f9cacb33430d3ff4f454d71ea8323cbad86c6d563adc539.svg",
+      "display_repo_file": "papers/neurips2025-ddsb/historical-reading/dac61302d4ed6c2858ddda43dcbf738254f68a06c2b83b86293ad360f0c503cb.webp",
+      "display_sha256": "dac61302d4ed6c2858ddda43dcbf738254f68a06c2b83b86293ad360f0c503cb",
+      "display_bytes": 23212,
+      "width": 1800,
+      "height": 596,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "ddsb",
+      "index": 9,
+      "raw_sha256": "5a39ffe6f3d5ebd404d860050c2ce3409a8a070a10bd36f13f17b3e636f8470a",
+      "raw_repo_file": "papers/neurips2025-ddsb/historical-reading/5a39ffe6f3d5ebd404d860050c2ce3409a8a070a10bd36f13f17b3e636f8470a.svg",
+      "display_repo_file": "papers/neurips2025-ddsb/historical-reading/7164271c31d2c3352e66da8eb397b060db1f0a73ce216a2ab2849e848bf7503b.webp",
+      "display_sha256": "7164271c31d2c3352e66da8eb397b060db1f0a73ce216a2ab2849e848bf7503b",
+      "display_bytes": 38058,
+      "width": 1800,
+      "height": 831,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "ddsb",
+      "index": 10,
+      "raw_sha256": "6a70d029d46c4342c7a5afa0924d7efdefb63ff8ae6e08e6803e9f7c6b1ab399",
+      "raw_repo_file": "papers/neurips2025-ddsb/historical-reading/6a70d029d46c4342c7a5afa0924d7efdefb63ff8ae6e08e6803e9f7c6b1ab399.svg",
+      "display_repo_file": "papers/neurips2025-ddsb/historical-reading/bb4231e25eb494ff8d4e6f011323f0cf2dd292beac069736db34b40f54f25e43.webp",
+      "display_sha256": "bb4231e25eb494ff8d4e6f011323f0cf2dd292beac069736db34b40f54f25e43",
+      "display_bytes": 40446,
+      "width": 1800,
+      "height": 1118,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "ddsb",
+      "index": 17,
+      "raw_sha256": "d27026e05004ac9aab265171a6f2598f5277d68e4ab75bccdd14f5cf06faef90",
+      "raw_repo_file": "papers/neurips2025-ddsb/historical-reading/d27026e05004ac9aab265171a6f2598f5277d68e4ab75bccdd14f5cf06faef90.svg",
+      "display_repo_file": "papers/neurips2025-ddsb/historical-reading/2258e3511493dfe88ad9ac8fc981f23102b1d89c116415e01dc79517966cfd7c.webp",
+      "display_sha256": "2258e3511493dfe88ad9ac8fc981f23102b1d89c116415e01dc79517966cfd7c",
+      "display_bytes": 24850,
+      "width": 1800,
+      "height": 401,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/039c30e9af8039fbd1b58da9d04f38e9-Paper-Conference.pdf",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    }
+  ]
+}

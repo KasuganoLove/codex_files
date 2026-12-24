@@ -1,0 +1,95 @@
+{
+  "work": "An Efficient Training Paradigm for Image Restoration via Improved Fréchet Loss",
+  "authors": [
+    "Shanyuan Jie",
+    "Wu Shi",
+    "Xinqi Lin",
+    "Kainan Yan",
+    "Zian Wang",
+    "Yingxue Pang",
+    "Yan Wang",
+    "Shijie Zhao",
+    "Chao Dong"
+  ],
+  "fixed_version": "2611.20805v1",
+  "source_pdf": "https://arxiv.org/pdf/2611.20805v1",
+  "original_pdf_sha256": "ca9fffa97f9e44d85a29901a275f7dd14572c927b90023affa7f243bb47d1c09",
+  "assets": [
+    {
+      "index": 0,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2611.20805v1#page=4",
+      "sha256": "b197913ab08eab9a3c344beffcf57d53213b15a7fb2cdaf70d03d703e3003b1a",
+      "bytes": 435382,
+      "repo_file": "papers/2611.20805v1/historical-reading/b197913ab08eab9a3c344beffcf57d53213b15a7fb2cdaf70d03d703e3003b1a.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 1,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2611.20805v1#page=5",
+      "sha256": "d3e5bac8114cf7fe7eb9a50f7d751c62d97cb3d03e3f1b5e7a87bea7b0ea5ecc",
+      "bytes": 1923112,
+      "repo_file": "papers/2611.20805v1/historical-reading/d3e5bac8114cf7fe7eb9a50f7d751c62d97cb3d03e3f1b5e7a87bea7b0ea5ecc.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 2,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2611.20805v1#page=7",
+      "sha256": "bfb4da74e532a1e7585c82900ad9e15d94e321203bb9a072f6b6fbde50b50675",
+      "bytes": 117270,
+      "repo_file": "papers/2611.20805v1/historical-reading/bfb4da74e532a1e7585c82900ad9e15d94e321203bb9a072f6b6fbde50b50675.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 3,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2611.20805v1#page=11",
+      "sha256": "ab297dd24bd33d837ce36d7537ccb44476390dd876f7ae8cef21caba595d66dc",
+      "bytes": 57756,
+      "repo_file": "papers/2611.20805v1/historical-reading/ab297dd24bd33d837ce36d7537ccb44476390dd876f7ae8cef21caba595d66dc.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 4,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2611.20805v1#page=13",
+      "sha256": "02deede37c19d37cd090ae8e658a983e518c9d0239f6bc24f03be934d1e0d83e",
+      "bytes": 1611774,
+      "repo_file": "papers/2611.20805v1/historical-reading/02deede37c19d37cd090ae8e658a983e518c9d0239f6bc24f03be934d1e0d83e.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 5,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2611.20805v1#page=15",
+      "sha256": "a0db75a16a26e36a5ac2fe4bb361f1dced2236efab0d5cfc0c3640a42de2e89d",
+      "bytes": 3436044,
+      "repo_file": null,
+      "raw_recovery_mode": "pinned_old_library_html"
+    }
+  ],
+  "display_transforms": [
+    {
+      "alias": "fdir",
+      "index": 5,
+      "raw_sha256": "a0db75a16a26e36a5ac2fe4bb361f1dced2236efab0d5cfc0c3640a42de2e89d",
+      "raw_repo_file": null,
+      "display_repo_file": "papers/2611.20805v1/historical-reading/37cd88b50a25c28a3c2d922a772de1ddf47b41893493f924858ebf0b0b691d2a.webp",
+      "display_sha256": "37cd88b50a25c28a3c2d922a772de1ddf47b41893493f924858ebf0b0b691d2a",
+      "display_bytes": 1862734,
+      "width": 2043,
+      "height": 1556,
+      "source_url": "https://arxiv.org/pdf/2611.20805v1#page=15",
+      "raw_truncated_png_preserved_in_library": true,
+      "corrected_display_from_exact_original": true,
+      "crop": [
+        147,
+        260,
+        466,
+        503
+      ]
+    }
+  ]
+}
