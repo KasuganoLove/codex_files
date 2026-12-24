@@ -1,0 +1,318 @@
+{
+  "title": "HalluGen: Synthesizing Realistic and Controllable Hallucinations for Evaluating Image Restoration",
+  "authors": [
+    "Seunghoi Kim",
+    "Henry F. J. Tregidgo",
+    "Chen Jin",
+    "Matteo Figini",
+    "Daniel C. Alexander"
+  ],
+  "official_sources": [
+    "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf",
+    "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Kim_HalluGen_Synthesizing_Realistic_CVPR_2026_supplemental.pdf",
+    "https://github.com/edshkim98/HalluGen/tree/924c40b0b2718cef9d7e079aaf56a7df85679490"
+  ],
+  "assets": [
+    {
+      "id": "hg-overview",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf#page=2",
+      "original_sha256": "7d74ff3c5f421091b53ee35b8fbbe14707b196a6b80f2e87f453d5b496ce11af",
+      "original_bytes": 195118,
+      "site_repo_file": "papers/hallugen-cvpr2026/7d74ff3c5f421091b53ee35b8fbbe14707b196a6b80f2e87f453d5b496ce11af.webp",
+      "site_sha256": "7d74ff3c5f421091b53ee35b8fbbe14707b196a6b80f2e87f453d5b496ce11af"
+    },
+    {
+      "id": "hg-process",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf",
+      "original_sha256": "3565e077f8d612db2d6eb1cdf06277392f5db4d7400aa5dc00ef04f209c76b12",
+      "original_bytes": 2743,
+      "site_repo_file": "papers/hallugen-cvpr2026/9dace8cd0928b37f9d1e8b7c9d9a27debef46087fc08ae637194f3a5a166c9ac.webp",
+      "site_sha256": "9dace8cd0928b37f9d1e8b7c9d9a27debef46087fc08ae637194f3a5a166c9ac",
+      "vector_repo_file": "papers/hallugen-cvpr2026/3565e077f8d612db2d6eb1cdf06277392f5db4d7400aa5dc00ef04f209c76b12.svg",
+      "vector_sha256": "3565e077f8d612db2d6eb1cdf06277392f5db4d7400aa5dc00ef04f209c76b12"
+    },
+    {
+      "id": "hg-examples",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf#page=6",
+      "original_sha256": "8493a1a1f52f98c872c87db21ef9b49c3c0a449270602fbdf4e43bd9052fb6b3",
+      "original_bytes": 446040,
+      "site_repo_file": "papers/hallugen-cvpr2026/8493a1a1f52f98c872c87db21ef9b49c3c0a449270602fbdf4e43bd9052fb6b3.webp",
+      "site_sha256": "8493a1a1f52f98c872c87db21ef9b49c3c0a449270602fbdf4e43bd9052fb6b3"
+    },
+    {
+      "id": "hg-observation",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf",
+      "original_sha256": "5501dff99170ec659abb1f8feab8be4f8ddf547a35d13ade24bb3a4695b6dd2c",
+      "original_bytes": 6042,
+      "site_repo_file": "papers/hallugen-cvpr2026/bb76299d5fe17c5bb901aca16ffd7fbf98b2b2a48268d7302ae3ddc9948e7454.png",
+      "site_sha256": "bb76299d5fe17c5bb901aca16ffd7fbf98b2b2a48268d7302ae3ddc9948e7454",
+      "vector_repo_file": "papers/hallugen-cvpr2026/5501dff99170ec659abb1f8feab8be4f8ddf547a35d13ade24bb3a4695b6dd2c.svg",
+      "vector_sha256": "5501dff99170ec659abb1f8feab8be4f8ddf547a35d13ade24bb3a4695b6dd2c"
+    },
+    {
+      "id": "hg-two-pixels",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf",
+      "original_sha256": "b7751c96ca1da8cff32cf98136228f58adae48124da55aa7efaa295f93102420",
+      "original_bytes": 53647,
+      "site_repo_file": "papers/hallugen-cvpr2026/88d9cab02680286cd80356f0867ba96d3163bf6edf72245b9cbc04f93da932b8.webp",
+      "site_sha256": "88d9cab02680286cd80356f0867ba96d3163bf6edf72245b9cbc04f93da932b8",
+      "vector_repo_file": "papers/hallugen-cvpr2026/b7751c96ca1da8cff32cf98136228f58adae48124da55aa7efaa295f93102420.svg",
+      "vector_sha256": "b7751c96ca1da8cff32cf98136228f58adae48124da55aa7efaa295f93102420"
+    },
+    {
+      "id": "hg-taxonomy-equation",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf#page=3",
+      "original_sha256": "da2b1c6a900932d04e63883737e04a91ee82454fb8c668ac628290e35fba1ebb",
+      "original_bytes": 24548,
+      "site_repo_file": "papers/hallugen-cvpr2026/da2b1c6a900932d04e63883737e04a91ee82454fb8c668ac628290e35fba1ebb.webp",
+      "site_sha256": "da2b1c6a900932d04e63883737e04a91ee82454fb8c668ac628290e35fba1ebb"
+    },
+    {
+      "id": "hg-tweedie",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf",
+      "original_sha256": "a2f0ab1765737e22ec8f9015c7ba5d6cc9d70d1c4ce977d961a0bf7bdafaf198",
+      "original_bytes": 9242,
+      "site_repo_file": "papers/hallugen-cvpr2026/f60406dd31cc202756bc74fd3fd2f78f2133b33e59919c57424467c5e368aed0.png",
+      "site_sha256": "f60406dd31cc202756bc74fd3fd2f78f2133b33e59919c57424467c5e368aed0",
+      "vector_repo_file": "papers/hallugen-cvpr2026/a2f0ab1765737e22ec8f9015c7ba5d6cc9d70d1c4ce977d961a0bf7bdafaf198.svg",
+      "vector_sha256": "a2f0ab1765737e22ec8f9015c7ba5d6cc9d70d1c4ce977d961a0bf7bdafaf198"
+    },
+    {
+      "id": "hg-dps",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf",
+      "original_sha256": "195766bf3a7b37c79568c53a528d35e1f512116caac2a6c870a8fe86367e60d0",
+      "original_bytes": 15619,
+      "site_repo_file": "papers/hallugen-cvpr2026/2a531cc19e4e15f6cbe3bce2ddff059e5b8380c4a53ca12d31f359aa2f8d2564.png",
+      "site_sha256": "2a531cc19e4e15f6cbe3bce2ddff059e5b8380c4a53ca12d31f359aa2f8d2564",
+      "vector_repo_file": "papers/hallugen-cvpr2026/195766bf3a7b37c79568c53a528d35e1f512116caac2a6c870a8fe86367e60d0.svg",
+      "vector_sha256": "195766bf3a7b37c79568c53a528d35e1f512116caac2a6c870a8fe86367e60d0"
+    },
+    {
+      "id": "hg-gradient",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf",
+      "original_sha256": "c91e2092d1bb14464e3b95da7147d8a8dbbc0c20bedee8ed8465f4f19d2bd939",
+      "original_bytes": 11307,
+      "site_repo_file": "papers/hallugen-cvpr2026/21354d13b976051114054ae11ed10ca3ed0424bca27f1a2bbb5c49019fd2de59.png",
+      "site_sha256": "21354d13b976051114054ae11ed10ca3ed0424bca27f1a2bbb5c49019fd2de59",
+      "vector_repo_file": "papers/hallugen-cvpr2026/c91e2092d1bb14464e3b95da7147d8a8dbbc0c20bedee8ed8465f4f19d2bd939.svg",
+      "vector_sha256": "c91e2092d1bb14464e3b95da7147d8a8dbbc0c20bedee8ed8465f4f19d2bd939"
+    },
+    {
+      "id": "hg-intrinsic-algo",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Kim_HalluGen_Synthesizing_Realistic_CVPR_2026_supplemental.pdf#page=2",
+      "original_sha256": "2fcff434fae8af6eb076caa225024fc4210681d732432ceceb995abd5ddd1c67",
+      "original_bytes": 52204,
+      "site_repo_file": "papers/hallugen-cvpr2026/2fcff434fae8af6eb076caa225024fc4210681d732432ceceb995abd5ddd1c67.webp",
+      "site_sha256": "2fcff434fae8af6eb076caa225024fc4210681d732432ceceb995abd5ddd1c67"
+    },
+    {
+      "id": "hg-intrinsic",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf",
+      "original_sha256": "c9a686dd1334ac005e193434374550e1f81cfc30e78f08bf71184d9cd0dbf064",
+      "original_bytes": 10328,
+      "site_repo_file": "papers/hallugen-cvpr2026/7aa509b2e32f94c1141bc1983fb38f0df550be5429cbb9bdc9a6ee47fe0ff59f.png",
+      "site_sha256": "7aa509b2e32f94c1141bc1983fb38f0df550be5429cbb9bdc9a6ee47fe0ff59f",
+      "vector_repo_file": "papers/hallugen-cvpr2026/c9a686dd1334ac005e193434374550e1f81cfc30e78f08bf71184d9cd0dbf064.svg",
+      "vector_sha256": "c9a686dd1334ac005e193434374550e1f81cfc30e78f08bf71184d9cd0dbf064"
+    },
+    {
+      "id": "hg-extrinsic-algo",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Kim_HalluGen_Synthesizing_Realistic_CVPR_2026_supplemental.pdf#page=2",
+      "original_sha256": "4ad1bc9f9e902caff32a29840524b00376f2e140fc55bc44c646a5157204608b",
+      "original_bytes": 56864,
+      "site_repo_file": "papers/hallugen-cvpr2026/4ad1bc9f9e902caff32a29840524b00376f2e140fc55bc44c646a5157204608b.webp",
+      "site_sha256": "4ad1bc9f9e902caff32a29840524b00376f2e140fc55bc44c646a5157204608b"
+    },
+    {
+      "id": "hg-extrinsic",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf",
+      "original_sha256": "0a11eb8fc7959d7e0deeee75ba2c60adb2e06e2c0b19cc31eb09a036cc07f9a4",
+      "original_bytes": 14207,
+      "site_repo_file": "papers/hallugen-cvpr2026/ab6317a3cceafa5ab141ebd42caf37cf6be4eb9207356b775bbb424caa6ed03c.png",
+      "site_sha256": "ab6317a3cceafa5ab141ebd42caf37cf6be4eb9207356b775bbb424caa6ed03c",
+      "vector_repo_file": "papers/hallugen-cvpr2026/0a11eb8fc7959d7e0deeee75ba2c60adb2e06e2c0b19cc31eb09a036cc07f9a4.svg",
+      "vector_sha256": "0a11eb8fc7959d7e0deeee75ba2c60adb2e06e2c0b19cc31eb09a036cc07f9a4"
+    },
+    {
+      "id": "hg-hvm",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf#page=4",
+      "original_sha256": "f169845cd7d3e600e61f0ead1ae5f89e80f5ab1f49ee95768899cf9697b9eca9",
+      "original_bytes": 22770,
+      "site_repo_file": "papers/hallugen-cvpr2026/f169845cd7d3e600e61f0ead1ae5f89e80f5ab1f49ee95768899cf9697b9eca9.webp",
+      "site_sha256": "f169845cd7d3e600e61f0ead1ae5f89e80f5ab1f49ee95768899cf9697b9eca9"
+    },
+    {
+      "id": "hg-hvm-eq",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf",
+      "original_sha256": "9784b0d58c4fa2b921574a9e358c8b7fe1f24c92e7a5feb1fc611dbbdb76d550",
+      "original_bytes": 8691,
+      "site_repo_file": "papers/hallugen-cvpr2026/987fd7fb9a676cd618e4a64deeda61bd4e9991c8a1590d012f320123cb01d7be.png",
+      "site_sha256": "987fd7fb9a676cd618e4a64deeda61bd4e9991c8a1590d012f320123cb01d7be",
+      "vector_repo_file": "papers/hallugen-cvpr2026/9784b0d58c4fa2b921574a9e358c8b7fe1f24c92e7a5feb1fc611dbbdb76d550.svg",
+      "vector_sha256": "9784b0d58c4fa2b921574a9e358c8b7fe1f24c92e7a5feb1fc611dbbdb76d550"
+    },
+    {
+      "id": "hg-realism-table",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf#page=5",
+      "original_sha256": "ebab9fa98d202e921126a71212eb7145e059d760474b5fa27eb7875fd4d57046",
+      "original_bytes": 31446,
+      "site_repo_file": "papers/hallugen-cvpr2026/ebab9fa98d202e921126a71212eb7145e059d760474b5fa27eb7875fd4d57046.webp",
+      "site_sha256": "ebab9fa98d202e921126a71212eb7145e059d760474b5fa27eb7875fd4d57046"
+    },
+    {
+      "id": "hg-measure-table",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf#page=5",
+      "original_sha256": "89922fa2fe68a67f6050509dcdf55e3ed5193de3625fcabedbe4cc21faf93038",
+      "original_bytes": 20504,
+      "site_repo_file": "papers/hallugen-cvpr2026/89922fa2fe68a67f6050509dcdf55e3ed5193de3625fcabedbe4cc21faf93038.webp",
+      "site_sha256": "89922fa2fe68a67f6050509dcdf55e3ed5193de3625fcabedbe4cc21faf93038"
+    },
+    {
+      "id": "hg-control",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf#page=6",
+      "original_sha256": "65ddad91a043d8a81b191bb285f45adb45f5a9b9d9f2a498084525475ea21754",
+      "original_bytes": 43556,
+      "site_repo_file": "papers/hallugen-cvpr2026/65ddad91a043d8a81b191bb285f45adb45f5a9b9d9f2a498084525475ea21754.webp",
+      "site_sha256": "65ddad91a043d8a81b191bb285f45adb45f5a9b9d9f2a498084525475ea21754"
+    },
+    {
+      "id": "hg-gen-ablation",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Kim_HalluGen_Synthesizing_Realistic_CVPR_2026_supplemental.pdf#page=3",
+      "original_sha256": "f41080e9c899ab808513477e3e522ec5c4133677c0c1517e2313444e01a1dea5",
+      "original_bytes": 16562,
+      "site_repo_file": "papers/hallugen-cvpr2026/f41080e9c899ab808513477e3e522ec5c4133677c0c1517e2313444e01a1dea5.webp",
+      "site_sha256": "f41080e9c899ab808513477e3e522ec5c4133677c0c1517e2313444e01a1dea5"
+    },
+    {
+      "id": "hg-cross-domain",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf#page=7",
+      "original_sha256": "00b8a4aa44e6327f4c99de0774d63d0e7feb4719171c60ad2cb146d8998e9b3a",
+      "original_bytes": 35836,
+      "site_repo_file": "papers/hallugen-cvpr2026/00b8a4aa44e6327f4c99de0774d63d0e7feb4719171c60ad2cb146d8998e9b3a.webp",
+      "site_sha256": "00b8a4aa44e6327f4c99de0774d63d0e7feb4719171c60ad2cb146d8998e9b3a"
+    },
+    {
+      "id": "hg-failure",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf#page=8",
+      "original_sha256": "83e1525ac6d624f0844b452cfe78e2bb70c589936473474b61a2ac6cc674a886",
+      "original_bytes": 82824,
+      "site_repo_file": "papers/hallugen-cvpr2026/83e1525ac6d624f0844b452cfe78e2bb70c589936473474b61a2ac6cc674a886.webp",
+      "site_sha256": "83e1525ac6d624f0844b452cfe78e2bb70c589936473474b61a2ac6cc674a886"
+    },
+    {
+      "id": "hg-shafe-algo",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Kim_HalluGen_Synthesizing_Realistic_CVPR_2026_supplemental.pdf#page=4",
+      "original_sha256": "9d74a95f668da4df6d7b1e336942cfd96d324ea71e6b86b970f8e99ebd3fa1ff",
+      "original_bytes": 37598,
+      "site_repo_file": "papers/hallugen-cvpr2026/9d74a95f668da4df6d7b1e336942cfd96d324ea71e6b86b970f8e99ebd3fa1ff.webp",
+      "site_sha256": "9d74a95f668da4df6d7b1e336942cfd96d324ea71e6b86b970f8e99ebd3fa1ff"
+    },
+    {
+      "id": "hg-cosine",
+      "kind": "equation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf",
+      "original_sha256": "6fbc10118c13e22b6fdba5c37364f2e34f82ad0706a29a7ed038af5a7011c9b6",
+      "original_bytes": 11378,
+      "site_repo_file": "papers/hallugen-cvpr2026/da9d7145d0706bccffed2e2b4d60cbb4939732d8c8e4f473760360af6e55105b.png",
+      "site_sha256": "da9d7145d0706bccffed2e2b4d60cbb4939732d8c8e4f473760360af6e55105b",
+      "vector_repo_file": "papers/hallugen-cvpr2026/6fbc10118c13e22b6fdba5c37364f2e34f82ad0706a29a7ed038af5a7011c9b6.svg",
+      "vector_sha256": "6fbc10118c13e22b6fdba5c37364f2e34f82ad0706a29a7ed038af5a7011c9b6"
+    },
+    {
+      "id": "hg-softmax-toy",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf",
+      "original_sha256": "acb97c960c9be95a4da5b4326d6fe3601111748fc13a0e76e63e1ed546026432",
+      "original_bytes": 59286,
+      "site_repo_file": "papers/hallugen-cvpr2026/61ebe05497e5e91c2e6926c40c0dd1e4af5a8802a31ce01f6fb4032f4a9842f2.webp",
+      "site_sha256": "61ebe05497e5e91c2e6926c40c0dd1e4af5a8802a31ce01f6fb4032f4a9842f2",
+      "vector_repo_file": "papers/hallugen-cvpr2026/acb97c960c9be95a4da5b4326d6fe3601111748fc13a0e76e63e1ed546026432.svg",
+      "vector_sha256": "acb97c960c9be95a4da5b4326d6fe3601111748fc13a0e76e63e1ed546026432"
+    },
+    {
+      "id": "hg-metric-table",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf#page=8",
+      "original_sha256": "981ff66fb1189f46679a20abb8f6142388d3894a802700d30648f1bb0c66c20d",
+      "original_bytes": 59218,
+      "site_repo_file": "papers/hallugen-cvpr2026/981ff66fb1189f46679a20abb8f6142388d3894a802700d30648f1bb0c66c20d.webp",
+      "site_sha256": "981ff66fb1189f46679a20abb8f6142388d3894a802700d30648f1bb0c66c20d"
+    },
+    {
+      "id": "hg-ablation",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Kim_HalluGen_Synthesizing_Realistic_CVPR_2026_supplemental.pdf#page=5",
+      "original_sha256": "2dd5f555cbdc424a552251a27c0e9e87d4789d6725ae0528954e9f08cb141f89",
+      "original_bytes": 35594,
+      "site_repo_file": "papers/hallugen-cvpr2026/2dd5f555cbdc424a552251a27c0e9e87d4789d6725ae0528954e9f08cb141f89.webp",
+      "site_sha256": "2dd5f555cbdc424a552251a27c0e9e87d4789d6725ae0528954e9f08cb141f89"
+    },
+    {
+      "id": "hg-temperature",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Kim_HalluGen_Synthesizing_Realistic_CVPR_2026_supplemental.pdf#page=5",
+      "original_sha256": "d66f0e05dac87218e4d4fd87f0662277f893ae92bce15131072150ce1d665b96",
+      "original_bytes": 30360,
+      "site_repo_file": "papers/hallugen-cvpr2026/d66f0e05dac87218e4d4fd87f0662277f893ae92bce15131072150ce1d665b96.webp",
+      "site_sha256": "d66f0e05dac87218e4d4fd87f0662277f893ae92bce15131072150ce1d665b96"
+    },
+    {
+      "id": "hg-shafe-limit",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Kim_HalluGen_Synthesizing_Realistic_CVPR_2026_supplemental.pdf#page=6",
+      "original_sha256": "aa3bffa1244af69bae3cf07834d5ae6dd742fa826962654ba0e24c7441287e53",
+      "original_bytes": 161996,
+      "site_repo_file": "papers/hallugen-cvpr2026/aa3bffa1244af69bae3cf07834d5ae6dd742fa826962654ba0e24c7441287e53.webp",
+      "site_sha256": "aa3bffa1244af69bae3cf07834d5ae6dd742fa826962654ba0e24c7441287e53"
+    },
+    {
+      "id": "hg-detector-net",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Kim_HalluGen_Synthesizing_Realistic_CVPR_2026_supplemental.pdf#page=6",
+      "original_sha256": "b3e42f94c71005e7c2bf37468689e25ffd779da979ac765eef6e1fe77a2524af",
+      "original_bytes": 37050,
+      "site_repo_file": "papers/hallugen-cvpr2026/b3e42f94c71005e7c2bf37468689e25ffd779da979ac765eef6e1fe77a2524af.webp",
+      "site_sha256": "b3e42f94c71005e7c2bf37468689e25ffd779da979ac765eef6e1fe77a2524af"
+    },
+    {
+      "id": "hg-detector-table",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.pdf#page=8",
+      "original_sha256": "6452b1429b1ea29f735acf20217479a8669e9fab5a84de609feeb714bc6c3d88",
+      "original_bytes": 12134,
+      "site_repo_file": "papers/hallugen-cvpr2026/6452b1429b1ea29f735acf20217479a8669e9fab5a84de609feeb714bc6c3d88.webp",
+      "site_sha256": "6452b1429b1ea29f735acf20217479a8669e9fab5a84de609feeb714bc6c3d88"
+    },
+    {
+      "id": "hg-time",
+      "kind": "figure",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Kim_HalluGen_Synthesizing_Realistic_CVPR_2026_supplemental.pdf#page=6",
+      "original_sha256": "d206a2aead13bcf5a29f1de25acc348446b5f36b10d54ebe4b203f53f41ea5ec",
+      "original_bytes": 32908,
+      "site_repo_file": "papers/hallugen-cvpr2026/d206a2aead13bcf5a29f1de25acc348446b5f36b10d54ebe4b203f53f41ea5ec.webp",
+      "site_sha256": "d206a2aead13bcf5a29f1de25acc348446b5f36b10d54ebe4b203f53f41ea5ec"
+    }
+  ]
+}
