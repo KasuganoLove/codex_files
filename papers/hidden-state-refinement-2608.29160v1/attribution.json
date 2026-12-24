@@ -1,0 +1,692 @@
+{
+  "title": "Training-Free Hidden-State Refinement for Flow-Matching Image Generators",
+  "authors": [
+    "Yuanyi Yan",
+    "Xinzhe Rao",
+    "Canyu Shen",
+    "Yang Chen",
+    "Yunlu Chen",
+    "Meng Tang",
+    "Teng Long",
+    "Vincent Tao Hu"
+  ],
+  "version": "arxiv:2608.29160v1",
+  "pdf_sha256": "577e661a3d94850ef0dcd24f8c25d8ec37fc9068ac6005134e18b1c7576351a4",
+  "source_url": "https://arxiv.org/pdf/2608.29160v1",
+  "assets": [
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-fig1",
+      "kind": "paper",
+      "caption": "原图1：同提示同种子对比与质量时间曲线，横轴为生成调用的每图秒数，点标签为外步数/内循环数。",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=1",
+      "pdf_page": 1,
+      "crop_pdf_points": [
+        52,
+        225,
+        560,
+        530
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/266452d19e91cfab0959ffc54b8556330635d3816f280986e15184f20102cde7.webp",
+      "site_sha256": "266452d19e91cfab0959ffc54b8556330635d3816f280986e15184f20102cde7",
+      "site_bytes": 688232,
+      "width": 1524,
+      "height": 915
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-fig2",
+      "kind": "paper",
+      "caption": "原图2：冻结DiT选层循环；稀疏版仅刷新选中token的残差，补集复用残差且提供完整KV。",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=3",
+      "pdf_page": 3,
+      "crop_pdf_points": [
+        52,
+        51,
+        560,
+        307
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/2e0982a127a219c5dca867e87f128761287b80187c078db44c0f6a10792211d8.webp",
+      "site_sha256": "2e0982a127a219c5dca867e87f128761287b80187c078db44c0f6a10792211d8",
+      "site_bytes": 130560,
+      "width": 1524,
+      "height": 768
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-fig3",
+      "kind": "paper",
+      "caption": "原图3：引导强度与循环次数消融；两指标最佳点不同。",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=6",
+      "pdf_page": 6,
+      "crop_pdf_points": [
+        52,
+        60,
+        560,
+        242
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/643fed00ac9aac42da2476ca0e0304672c9b0a6bfc53adbf83c885bd666d1f37.webp",
+      "site_sha256": "643fed00ac9aac42da2476ca0e0304672c9b0a6bfc53adbf83c885bd666d1f37",
+      "site_bytes": 47154,
+      "width": 1524,
+      "height": 546
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-fig4",
+      "kind": "paper",
+      "caption": "原图4：不同层段和采样区间的DPG-Bench分数。",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=7",
+      "pdf_page": 7,
+      "crop_pdf_points": [
+        52,
+        61,
+        560,
+        271
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/6e65d40387b56523d00b72cd7630741f84cf75317dff28c9c406337d46ce2ca8.webp",
+      "site_sha256": "6e65d40387b56523d00b72cd7630741f84cf75317dff28c9c406337d46ce2ca8",
+      "site_bytes": 38660,
+      "width": 1524,
+      "height": 630
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-fig5",
+      "kind": "paper",
+      "caption": "原图5：图4的GenEval对应图。",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=13",
+      "pdf_page": 13,
+      "crop_pdf_points": [
+        52,
+        62,
+        560,
+        272
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/7f000a2072e2f0b6cf8ea76702933baeb16a901bd27dba87aac72c31b1696ffa.webp",
+      "site_sha256": "7f000a2072e2f0b6cf8ea76702933baeb16a901bd27dba87aac72c31b1696ffa",
+      "site_bytes": 35612,
+      "width": 1524,
+      "height": 630
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-fig6",
+      "kind": "paper",
+      "caption": "原图6：主体形成和属性绑定的提示与种子配对比较。",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=14",
+      "pdf_page": 14,
+      "crop_pdf_points": [
+        52,
+        51,
+        560,
+        378
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/3551fcff47f3b88a426d23f3d34547cbccac02adb06666516106f73f6ac1a1e8.webp",
+      "site_sha256": "3551fcff47f3b88a426d23f3d34547cbccac02adb06666516106f73f6ac1a1e8",
+      "site_bytes": 1206982,
+      "width": 1524,
+      "height": 981
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-fig7",
+      "kind": "paper",
+      "caption": "原图7：复杂计数、布局和背景的失败例；左上少主体，右上计数，左下拥挤，右下背景弱化。",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=15",
+      "pdf_page": 15,
+      "crop_pdf_points": [
+        52,
+        51,
+        560,
+        500
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/2f9870688ea0aef0336d0693e4f37f2d71f39b410512461d485b5263422925e3.webp",
+      "site_sha256": "2f9870688ea0aef0336d0693e4f37f2d71f39b410512461d485b5263422925e3",
+      "site_bytes": 1352872,
+      "width": 1524,
+      "height": 1347
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab1",
+      "kind": "paper",
+      "caption": "原表1：三模型直接循环主结果",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        52,
+        52,
+        560,
+        211
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/7bd30b92036ca033ae03a9c43b9c09b26d69382b8f99afe25f458f88b14edcd4.webp",
+      "site_sha256": "7bd30b92036ca033ae03a9c43b9c09b26d69382b8f99afe25f458f88b14edcd4",
+      "site_bytes": 40356,
+      "width": 1524,
+      "height": 477
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab2",
+      "kind": "paper",
+      "caption": "原表2：三模型引导主结果",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=5",
+      "pdf_page": 5,
+      "crop_pdf_points": [
+        52,
+        216,
+        560,
+        365
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/3b1ccf62aeef8922ab5f8d7528d0fb1f84ab080f6771024238bdf5f375dfc12c.webp",
+      "site_sha256": "3b1ccf62aeef8922ab5f8d7528d0fb1f84ab080f6771024238bdf5f375dfc12c",
+      "site_bytes": 37138,
+      "width": 1524,
+      "height": 447
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab3",
+      "kind": "paper",
+      "caption": "原表3：完整区间与前半区间",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=6",
+      "pdf_page": 6,
+      "crop_pdf_points": [
+        318,
+        257,
+        560,
+        366
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/39ce06aa1ceeee9e65d8f36e4ee620ab0405f810526881b8fd4a85113d3b7366.webp",
+      "site_sha256": "39ce06aa1ceeee9e65d8f36e4ee620ab0405f810526881b8fd4a85113d3b7366",
+      "site_bytes": 19236,
+      "width": 726,
+      "height": 327
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab4",
+      "kind": "paper",
+      "caption": "原表4：随机与有针对性的稀疏选择",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=7",
+      "pdf_page": 7,
+      "crop_pdf_points": [
+        52,
+        289,
+        294,
+        441
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/f1cc5380d4b7833e8af70b9c5619d08618ac54386b8d2a778da035aab5b7db2a.webp",
+      "site_sha256": "f1cc5380d4b7833e8af70b9c5619d08618ac54386b8d2a778da035aab5b7db2a",
+      "site_bytes": 18100,
+      "width": 726,
+      "height": 456
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab5",
+      "kind": "paper",
+      "caption": "原表5：VAE模型迁移诊断",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=7",
+      "pdf_page": 7,
+      "crop_pdf_points": [
+        317,
+        289,
+        560,
+        411
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/3198cf54691362ecce5210c9b8680d162a3e1246ee66e62d134f6a2bdd7cd87a.webp",
+      "site_sha256": "3198cf54691362ecce5210c9b8680d162a3e1246ee66e62d134f6a2bdd7cd87a",
+      "site_bytes": 16220,
+      "width": 729,
+      "height": 366
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab6",
+      "kind": "paper",
+      "caption": "原表6：完整模型与配置",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=11",
+      "pdf_page": 11,
+      "crop_pdf_points": [
+        52,
+        50,
+        560,
+        203
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/2e90ae5307458c56f700cb1ddd0d9618f866d0335fd3b128599823fa3d864562.webp",
+      "site_sha256": "2e90ae5307458c56f700cb1ddd0d9618f866d0335fd3b128599823fa3d864562",
+      "site_bytes": 39528,
+      "width": 1524,
+      "height": 459
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab7",
+      "kind": "paper",
+      "caption": "原表7：外层步数消融",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=11",
+      "pdf_page": 11,
+      "crop_pdf_points": [
+        318,
+        378,
+        560,
+        527
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/2df9892c96b5559e4be89e8e61302351bc34f429916dc7e74b95870678342f17.webp",
+      "site_sha256": "2df9892c96b5559e4be89e8e61302351bc34f429916dc7e74b95870678342f17",
+      "site_bytes": 20968,
+      "width": 726,
+      "height": 447
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab8",
+      "kind": "paper",
+      "caption": "原表8：采样进程区间完整实验",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=12",
+      "pdf_page": 12,
+      "crop_pdf_points": [
+        52,
+        76,
+        294,
+        374
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/b40b09a1446337c95517bd205525d9cf216a4a7fcaad1c5a282382fbba2fb651.webp",
+      "site_sha256": "b40b09a1446337c95517bd205525d9cf216a4a7fcaad1c5a282382fbba2fb651",
+      "site_bytes": 34588,
+      "width": 726,
+      "height": 894
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab9",
+      "kind": "paper",
+      "caption": "原表9：循环次数",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=12",
+      "pdf_page": 12,
+      "crop_pdf_points": [
+        52,
+        538,
+        294,
+        709
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/be13b89f632a801f3ad9411e7ef34a19ccc74ee45622d7a744ecf854c6e142ff.webp",
+      "site_sha256": "be13b89f632a801f3ad9411e7ef34a19ccc74ee45622d7a744ecf854c6e142ff",
+      "site_bytes": 21708,
+      "width": 726,
+      "height": 513
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab10",
+      "kind": "paper",
+      "caption": "原表10：层段",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=12",
+      "pdf_page": 12,
+      "crop_pdf_points": [
+        318,
+        76,
+        560,
+        282
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/5ac6dc2f4b00c0c1f6335858b0c3e297d8467d648b77dd95c0a80bd1d11aae25.webp",
+      "site_sha256": "5ac6dc2f4b00c0c1f6335858b0c3e297d8467d648b77dd95c0a80bd1d11aae25",
+      "site_bytes": 21448,
+      "width": 726,
+      "height": 618
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab11",
+      "kind": "paper",
+      "caption": "原表11：引导强度",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=12",
+      "pdf_page": 12,
+      "crop_pdf_points": [
+        318,
+        341,
+        560,
+        614
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/c195f6453576bc2daf2b9d441387e1920d27a0d112e4db15ceafee61341301ec.webp",
+      "site_sha256": "c195f6453576bc2daf2b9d441387e1920d27a0d112e4db15ceafee61341301ec",
+      "site_bytes": 23172,
+      "width": 726,
+      "height": 819
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab12",
+      "kind": "paper",
+      "caption": "原表12：RAE代理层段",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=13",
+      "pdf_page": 13,
+      "crop_pdf_points": [
+        52,
+        416,
+        294,
+        636
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/6fdc04ca7760def88af65bc2be5e631c3806151e4139eb5b822030750b07b70d.webp",
+      "site_sha256": "6fdc04ca7760def88af65bc2be5e631c3806151e4139eb5b822030750b07b70d",
+      "site_bytes": 25720,
+      "width": 726,
+      "height": 660
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab13",
+      "kind": "paper",
+      "caption": "原表13：RAE代理引导",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=13",
+      "pdf_page": 13,
+      "crop_pdf_points": [
+        318,
+        288,
+        560,
+        492
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/14d63e3ce412f5294850623039d94c2b9efa93d4a8391936851e999eebed9128.webp",
+      "site_sha256": "14d63e3ce412f5294850623039d94c2b9efa93d4a8391936851e999eebed9128",
+      "site_bytes": 20636,
+      "width": 726,
+      "height": 612
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab14",
+      "kind": "paper",
+      "caption": "原表14：GenEval2失败结果",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=14",
+      "pdf_page": 14,
+      "crop_pdf_points": [
+        317,
+        389,
+        560,
+        520
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/839c96822821ef8f92582e1cc12c5081546d4102364f734e5f3dad2b3b3af32b.webp",
+      "site_sha256": "839c96822821ef8f92582e1cc12c5081546d4102364f734e5f3dad2b3b3af32b",
+      "site_bytes": 19360,
+      "width": 729,
+      "height": 393
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab15",
+      "kind": "paper",
+      "caption": "原表15：核心可调参数",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=16",
+      "pdf_page": 16,
+      "crop_pdf_points": [
+        52,
+        51,
+        560,
+        295
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/c952f1dde464bb1f1d5e51bf15c71f0a7160c0c0be03e9f3e3bf459d2a9b5b3e.webp",
+      "site_sha256": "c952f1dde464bb1f1d5e51bf15c71f0a7160c0c0be03e9f3e3bf459d2a9b5b3e",
+      "site_bytes": 52096,
+      "width": 1524,
+      "height": 732
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-tab16",
+      "kind": "paper",
+      "caption": "原表16：稀疏路由参数",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=16",
+      "pdf_page": 16,
+      "crop_pdf_points": [
+        52,
+        304,
+        560,
+        453
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/448b797050ebc986f26210e5a0d06b3640c6b771c5e4e2b4dba4f15b464e90c8.webp",
+      "site_sha256": "448b797050ebc986f26210e5a0d06b3640c6b771c5e4e2b4dba4f15b464e90c8",
+      "site_bytes": 29698,
+      "width": 1524,
+      "height": 447
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-alg1",
+      "kind": "paper",
+      "caption": "原算法1：Dense Token Loop",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=9",
+      "pdf_page": 9,
+      "crop_pdf_points": [
+        52,
+        130,
+        295,
+        280
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/b970fb8205445fbe574bee662eacbf95645c9744b35ace8c4c7fbc1ab25599b1.webp",
+      "site_sha256": "b970fb8205445fbe574bee662eacbf95645c9744b35ace8c4c7fbc1ab25599b1",
+      "site_bytes": 19534,
+      "width": 729,
+      "height": 450
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-alg2",
+      "kind": "paper",
+      "caption": "原算法2：Sparse Token Loop",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=9",
+      "pdf_page": 9,
+      "crop_pdf_points": [
+        52,
+        320,
+        295,
+        526
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/7e33682c2705631826f8f12fd447f46e5237ea5c12753af6c5e923ac1139e2cb.webp",
+      "site_sha256": "7e33682c2705631826f8f12fd447f46e5237ea5c12753af6c5e923ac1139e2cb",
+      "site_bytes": 29328,
+      "width": 729,
+      "height": 618
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-alg3",
+      "kind": "paper",
+      "caption": "原算法3：Sampling-Progress Gating",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=9",
+      "pdf_page": 9,
+      "crop_pdf_points": [
+        52,
+        570,
+        295,
+        701
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/7583f063954a69ca9f4e4ec7c6f5775dcfde9376f03324b1f9e831f395070fe2.webp",
+      "site_sha256": "7583f063954a69ca9f4e4ec7c6f5775dcfde9376f03324b1f9e831f395070fe2",
+      "site_bytes": 21736,
+      "width": 729,
+      "height": 393
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-alg4",
+      "kind": "paper",
+      "caption": "原算法4：Loop Guidance",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=9",
+      "pdf_page": 9,
+      "crop_pdf_points": [
+        318,
+        53,
+        560,
+        160
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/4d1bd53b0850576ac48cb337fbf4fbca843e57d27a72d5ec30a374b2b80ce36a.webp",
+      "site_sha256": "4d1bd53b0850576ac48cb337fbf4fbca843e57d27a72d5ec30a374b2b80ce36a",
+      "site_bytes": 19520,
+      "width": 726,
+      "height": 321
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-eq1",
+      "kind": "equation",
+      "caption": "Z⁽ʳ⁾=Lⱼ(Z⁽ʳ⁻¹⁾;t,c)，重复完整层",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=3",
+      "pdf_page": 3,
+      "crop_pdf_points": [
+        63,
+        606,
+        293,
+        658
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/e953d38d0066bed7c0b87b19ae92a56a2d4ec554c0ea1b9ee67256d780daa83d.webp",
+      "site_sha256": "e953d38d0066bed7c0b87b19ae92a56a2d4ec554c0ea1b9ee67256d780daa83d",
+      "site_bytes": 3940,
+      "width": 690,
+      "height": 156
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-eq2",
+      "kind": "equation",
+      "caption": "Rⱼ(Z)=Lⱼ(Z)−Z；普通层一次残差更新",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=3",
+      "pdf_page": 3,
+      "crop_pdf_points": [
+        339,
+        655,
+        560,
+        689
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/40e6bf825b1fc31013c5ee6b1df5b0512d8000d26cbe3641cf2e6e24daf31db2.webp",
+      "site_sha256": "40e6bf825b1fc31013c5ee6b1df5b0512d8000d26cbe3641cf2e6e24daf31db2",
+      "site_bytes": 3910,
+      "width": 663,
+      "height": 102
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-eq3",
+      "kind": "equation",
+      "caption": "Z⁽ʳ⁾=Z⁽ʳ⁻¹⁾+(λ/K)Rⱼ(Z⁽ʳ⁻¹⁾)",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        95,
+        70,
+        294,
+        126
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/c115034c7e542301fe83d4326f2b2b8f4d823f111611083ea23c8750bbbcd98b.webp",
+      "site_sha256": "c115034c7e542301fe83d4326f2b2b8f4d823f111611083ea23c8750bbbcd98b",
+      "site_bytes": 3758,
+      "width": 597,
+      "height": 168
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-eq4",
+      "kind": "equation",
+      "caption": "采样进程门控：区间内用循环层，区间外用普通层",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        89,
+        408,
+        294,
+        439
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/93de2a48238534e919f909efea83446303daea78d359db71e0b606422b8a71d9.webp",
+      "site_sha256": "93de2a48238534e919f909efea83446303daea78d359db71e0b606422b8a71d9",
+      "site_bytes": 4894,
+      "width": 615,
+      "height": 93
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-eq5",
+      "kind": "equation",
+      "caption": "补集残差初始化一次 C=Rⱼ,X̄(Z⁽⁰⁾)",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        120,
+        655,
+        294,
+        678
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/3dcd37db5c476df47b352ac1babfc3ab1dec09dc3cebe0940325bd245291afac.webp",
+      "site_sha256": "3dcd37db5c476df47b352ac1babfc3ab1dec09dc3cebe0940325bd245291afac",
+      "site_bytes": 2444,
+      "width": 522,
+      "height": 69
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-eq6",
+      "kind": "equation",
+      "caption": "选中残差每轮刷新、补集残差缓存；合并完整序列",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        357,
+        70,
+        560,
+        131
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/a16f5b91b684f3d287942ca21b437162fbf6174062ce210a3a5fc72ae2ff034f.webp",
+      "site_sha256": "a16f5b91b684f3d287942ca21b437162fbf6174062ce210a3a5fc72ae2ff034f",
+      "site_bytes": 6110,
+      "width": 609,
+      "height": 183
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-eq7",
+      "kind": "equation",
+      "caption": "vlg=vbase+g(vloop−vbase)",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1#page=4",
+      "pdf_page": 4,
+      "crop_pdf_points": [
+        360,
+        431,
+        560,
+        480
+      ],
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/ad1875a086c66df69cfeb5d6b562508656bde8a45e68f4cb0d2c592c4d01c5ad.webp",
+      "site_sha256": "ad1875a086c66df69cfeb5d6b562508656bde8a45e68f4cb0d2c592c4d01c5ad",
+      "site_bytes": 5290,
+      "width": 600,
+      "height": 147
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-teach-residual",
+      "kind": "teaching",
+      "caption": "教学例：R(z)=1−z，z0=0；四次1/4步取z4=1−(3/4)^4≈0.684，同一层普通更新取1。不是原论文实测。",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1",
+      "pdf_page": null,
+      "crop_pdf_points": null,
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/957e8fcdd07eb8b847ce22a5b1926f893708c388b8fa0db6830a8ffae7c166a3.webp",
+      "site_sha256": "957e8fcdd07eb8b847ce22a5b1926f893708c388b8fa0db6830a8ffae7c166a3",
+      "site_bytes": 21370,
+      "width": 1440,
+      "height": 576
+    },
+    {
+      "alias": "hidden-refinement",
+      "figure_id": "hs-teach-gate",
+      "kind": "teaching",
+      "caption": "教学示意：25次调用按i/(N−1)计算进程；前半与后半均包含中点i=12，各13次，比较时可固定计算量。",
+      "source_url": "https://arxiv.org/pdf/2608.29160v1",
+      "pdf_page": null,
+      "crop_pdf_points": null,
+      "site_repo_file": "papers/hidden-state-refinement-2608.29160v1/bfa67aaa1ce7f9045aba197c06c96de0c06ffcc70b92e49a7ca5cdee3bfe2530.webp",
+      "site_sha256": "bfa67aaa1ce7f9045aba197c06c96de0c06ffcc70b92e49a7ca5cdee3bfe2530",
+      "site_bytes": 8250,
+      "width": 1620,
+      "height": 540
+    }
+  ]
+}
