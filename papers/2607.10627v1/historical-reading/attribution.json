@@ -1,0 +1,135 @@
+{
+  "work": "Spectral Consistent Flow for One-step 3D Medical Image Translation",
+  "authors": [
+    "Haoqing Li",
+    "Jun Shi",
+    "Mingchao Li",
+    "Zehua Zhu",
+    "Qiwei Jia",
+    "Jiong Shi",
+    "Hong An"
+  ],
+  "fixed_version": "2607.10627v1",
+  "source_pdf": "https://arxiv.org/pdf/2607.10627v1",
+  "original_pdf_sha256": "694550df954dac290e280467e8af061a9e448f0ed9870b78c29c8e681edbaa0a",
+  "assets": [
+    {
+      "index": 0,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2607.10627v1#page=3",
+      "sha256": "28a597de8aa5d26f12dcb28be5a716eb39ae0a848813ca90c930e5f20aa1ee69",
+      "bytes": 90162,
+      "repo_file": "papers/2607.10627v1/historical-reading/28a597de8aa5d26f12dcb28be5a716eb39ae0a848813ca90c930e5f20aa1ee69.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 1,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2607.10627v1#page=5",
+      "sha256": "a686046029a0d5f3de23aa2585d1e3369f558532a39f2a4018eda2818fa014c8",
+      "bytes": 223548,
+      "repo_file": "papers/2607.10627v1/historical-reading/a686046029a0d5f3de23aa2585d1e3369f558532a39f2a4018eda2818fa014c8.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 2,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2607.10627v1",
+      "sha256": "e3a79c5b7546197734d67d3d5147b2ae004f688c77c97ce81c035618e0c58d15",
+      "bytes": 116532,
+      "repo_file": "papers/2607.10627v1/historical-reading/e3a79c5b7546197734d67d3d5147b2ae004f688c77c97ce81c035618e0c58d15.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 3,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2607.10627v1",
+      "sha256": "3f95389d71aab897b3a7ac06d3cb3e50876e25f067a5726688e467e450562ff5",
+      "bytes": 139477,
+      "repo_file": "papers/2607.10627v1/historical-reading/3f95389d71aab897b3a7ac06d3cb3e50876e25f067a5726688e467e450562ff5.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 4,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2607.10627v1#page=6",
+      "sha256": "338638eab6e150c63d55ceffcffc7b3b7374ee21e0c983661edf80b800fb3abc",
+      "bytes": 22859,
+      "repo_file": "papers/2607.10627v1/historical-reading/338638eab6e150c63d55ceffcffc7b3b7374ee21e0c983661edf80b800fb3abc.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 5,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2607.10627v1#page=7",
+      "sha256": "3e0fd1db4fe7873cfe6d7584002af1cd9f8fff89dfd0a43271093e36e7bd9d9a",
+      "bytes": 247581,
+      "repo_file": "papers/2607.10627v1/historical-reading/3e0fd1db4fe7873cfe6d7584002af1cd9f8fff89dfd0a43271093e36e7bd9d9a.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 6,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2607.10627v1#page=8",
+      "sha256": "548c6d1632294e157c1230bb0eb27372e8b9ad00dcf754c2f075a6568b249449",
+      "bytes": 26194,
+      "repo_file": "papers/2607.10627v1/historical-reading/548c6d1632294e157c1230bb0eb27372e8b9ad00dcf754c2f075a6568b249449.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 7,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2607.10627v1#page=9",
+      "sha256": "6fa727d4bd0119a13380cf818198142edb118e6e4294991424a1c3ea284bbedb",
+      "bytes": 192506,
+      "repo_file": "papers/2607.10627v1/historical-reading/6fa727d4bd0119a13380cf818198142edb118e6e4294991424a1c3ea284bbedb.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 8,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2607.10627v1#page=10",
+      "sha256": "b8aeb3d14c760e9f39863a222471f689e4db2108a098e4b3a78f081d6f0e40f5",
+      "bytes": 241012,
+      "repo_file": "papers/2607.10627v1/historical-reading/b8aeb3d14c760e9f39863a222471f689e4db2108a098e4b3a78f081d6f0e40f5.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 9,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2607.10627v1#page=11",
+      "sha256": "96a37667ed697cf06cf782599a90b778647a7b658347b2c20ca8d326c6fce6df",
+      "bytes": 838484,
+      "repo_file": "papers/2607.10627v1/historical-reading/96a37667ed697cf06cf782599a90b778647a7b658347b2c20ca8d326c6fce6df.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 10,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2607.10627v1#page=13",
+      "sha256": "d03b0b135d270da6d7250f4aa742c5dd223548559f816aa2a3e27daef4645904",
+      "bytes": 597222,
+      "repo_file": "papers/2607.10627v1/historical-reading/d03b0b135d270da6d7250f4aa742c5dd223548559f816aa2a3e27daef4645904.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 11,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2607.10627v1#page=12",
+      "sha256": "ced8ef460811da43e5e7e5a67f5d449c5a4d62aa0611a75506fb0125e0cf8082",
+      "bytes": 239667,
+      "repo_file": "papers/2607.10627v1/historical-reading/ced8ef460811da43e5e7e5a67f5d449c5a4d62aa0611a75506fb0125e0cf8082.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 12,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2607.10627v1#page=14",
+      "sha256": "28c561c970d89f54b46152d7259e2d53e04ade0d43cf7bc99d5a5a872d7548f0",
+      "bytes": 90637,
+      "repo_file": "papers/2607.10627v1/historical-reading/28c561c970d89f54b46152d7259e2d53e04ade0d43cf7bc99d5a5a872d7548f0.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    }
+  ],
+  "display_transforms": []
+}

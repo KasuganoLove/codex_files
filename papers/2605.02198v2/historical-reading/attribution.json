@@ -1,0 +1,384 @@
+{
+  "work": "SlimDiffSR: Toward Lightweight and Efficient Remote Sensing Image Super-Resolution via Diffusion Model Distillation",
+  "authors": [
+    "Ce Wang",
+    "Zhenyu Hu",
+    "Wanjie Sun"
+  ],
+  "fixed_version": "2605.02198v2",
+  "source_pdf": "https://arxiv.org/pdf/2605.02198v2",
+  "original_pdf_sha256": "4429833b39181a682ba4ca6e1bb5b9bd103962cf4c5001b553e21ee2539b9ced",
+  "assets": [
+    {
+      "index": 0,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=5",
+      "sha256": "78f260cb10b175911b08ff079c6b435b72748d928cd32a6f0e50276ddaca6078",
+      "bytes": 168899,
+      "repo_file": "papers/2605.02198v2/historical-reading/78f260cb10b175911b08ff079c6b435b72748d928cd32a6f0e50276ddaca6078.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 1,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "sha256": "9b29d87f82a73354bd44d4091a8eda58589b4ceb9a861030850e37bcd1f3a5e2",
+      "bytes": 130518,
+      "repo_file": "papers/2605.02198v2/historical-reading/9b29d87f82a73354bd44d4091a8eda58589b4ceb9a861030850e37bcd1f3a5e2.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 2,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=5",
+      "sha256": "de6262cd9c494ec4a11cc436a9ca6ce69664b756e2e721743703a29ef5900dd1",
+      "bytes": 146353,
+      "repo_file": "papers/2605.02198v2/historical-reading/de6262cd9c494ec4a11cc436a9ca6ce69664b756e2e721743703a29ef5900dd1.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 3,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "sha256": "018c75a11f3d77d8ed79c17a2d1965d8c12cefe32b9f23dcfac84be02ad73eb0",
+      "bytes": 20041,
+      "repo_file": "papers/2605.02198v2/historical-reading/018c75a11f3d77d8ed79c17a2d1965d8c12cefe32b9f23dcfac84be02ad73eb0.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 4,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "sha256": "5cd5b0df2e3a99087bf1c27684b0b56b3107d112b7d26ffde1fd769dee68dd73",
+      "bytes": 20108,
+      "repo_file": "papers/2605.02198v2/historical-reading/5cd5b0df2e3a99087bf1c27684b0b56b3107d112b7d26ffde1fd769dee68dd73.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 5,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "sha256": "4aba4181926ed7c8c13a6d8d1d4ea40d89ea06608995ce78244cd084bc4f67d7",
+      "bytes": 14423,
+      "repo_file": "papers/2605.02198v2/historical-reading/4aba4181926ed7c8c13a6d8d1d4ea40d89ea06608995ce78244cd084bc4f67d7.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 6,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "sha256": "68a2e19293364ea80a0a36d75336a9f90e81d92884dbc2075eb746fda9cce165",
+      "bytes": 15081,
+      "repo_file": "papers/2605.02198v2/historical-reading/68a2e19293364ea80a0a36d75336a9f90e81d92884dbc2075eb746fda9cce165.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 7,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=15",
+      "sha256": "8abf2efa42cf358d3e2af7daf070a5446bdd345d49ebc966e4934d5935cdc873",
+      "bytes": 589017,
+      "repo_file": "papers/2605.02198v2/historical-reading/8abf2efa42cf358d3e2af7daf070a5446bdd345d49ebc966e4934d5935cdc873.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 8,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=7",
+      "sha256": "8e9cf83fec29d310d4a4f5c480f759f28d36f4ac24d64795d3e7d6b39323526d",
+      "bytes": 15201,
+      "repo_file": "papers/2605.02198v2/historical-reading/8e9cf83fec29d310d4a4f5c480f759f28d36f4ac24d64795d3e7d6b39323526d.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 9,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=7",
+      "sha256": "4a96c891fe049ef04606390b7973b147b9933f2f88fe369c56975534d8ad2e56",
+      "bytes": 48127,
+      "repo_file": "papers/2605.02198v2/historical-reading/4a96c891fe049ef04606390b7973b147b9933f2f88fe369c56975534d8ad2e56.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 10,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "sha256": "7f69c5221dac70c7e47e27c52fb6dd43f33ea1f06634b650575dac59f5f56564",
+      "bytes": 14361,
+      "repo_file": "papers/2605.02198v2/historical-reading/7f69c5221dac70c7e47e27c52fb6dd43f33ea1f06634b650575dac59f5f56564.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 11,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=8",
+      "sha256": "71d40c901dcd7734cf3a7a99fe52fd0f11ff3ecb268f1eff765cbabad396238c",
+      "bytes": 27895,
+      "repo_file": "papers/2605.02198v2/historical-reading/71d40c901dcd7734cf3a7a99fe52fd0f11ff3ecb268f1eff765cbabad396238c.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 12,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=9",
+      "sha256": "091675e63a644b2d941b16d2c09ce0e8ddc8528de107860ad09d75102d42f8bb",
+      "bytes": 79440,
+      "repo_file": "papers/2605.02198v2/historical-reading/091675e63a644b2d941b16d2c09ce0e8ddc8528de107860ad09d75102d42f8bb.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 13,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=9",
+      "sha256": "79e4d2d34d1361eee3a0c29832a79a286920c3a1962fe1e20679f6ba2558b425",
+      "bytes": 49140,
+      "repo_file": "papers/2605.02198v2/historical-reading/79e4d2d34d1361eee3a0c29832a79a286920c3a1962fe1e20679f6ba2558b425.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 14,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "sha256": "a351b9e2f46f36a65c7ab6d586b418f47c6fead7bdf3b96a93ef25467266f1a1",
+      "bytes": 21634,
+      "repo_file": "papers/2605.02198v2/historical-reading/a351b9e2f46f36a65c7ab6d586b418f47c6fead7bdf3b96a93ef25467266f1a1.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 15,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "sha256": "f21cd1ae5f560c1ad2caa2f0219b3c0491cf0c348d93710fd9ae3be51b5d763a",
+      "bytes": 27224,
+      "repo_file": "papers/2605.02198v2/historical-reading/f21cd1ae5f560c1ad2caa2f0219b3c0491cf0c348d93710fd9ae3be51b5d763a.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 16,
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "sha256": "6e77eede4d61642d2b6b03d10e5b2349ef8f90a53a848db24511f15b836e9e0c",
+      "bytes": 21476,
+      "repo_file": "papers/2605.02198v2/historical-reading/6e77eede4d61642d2b6b03d10e5b2349ef8f90a53a848db24511f15b836e9e0c.svg",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 17,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=12",
+      "sha256": "0cb41061581dcc7722e6f43b18cc4e0c69d77aaad07795307ddc9ce38619fd39",
+      "bytes": 112021,
+      "repo_file": "papers/2605.02198v2/historical-reading/0cb41061581dcc7722e6f43b18cc4e0c69d77aaad07795307ddc9ce38619fd39.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 18,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=13",
+      "sha256": "4b3992966df54ca4b9ce041afa61e6d47497eec2ab7603fd7180d1e221265390",
+      "bytes": 2764909,
+      "repo_file": "papers/2605.02198v2/historical-reading/4b3992966df54ca4b9ce041afa61e6d47497eec2ab7603fd7180d1e221265390.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 19,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=12",
+      "sha256": "4763fa3b0d3bf2728f23cceb6af3ac0dd238dc8b3a995949a80f12699f52a70c",
+      "bytes": 51416,
+      "repo_file": "papers/2605.02198v2/historical-reading/4763fa3b0d3bf2728f23cceb6af3ac0dd238dc8b3a995949a80f12699f52a70c.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 20,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=15",
+      "sha256": "2b06e0b1c163575ac2e5761ae6fc74a481f7013debd2960e99f866e45da204df",
+      "bytes": 1029652,
+      "repo_file": "papers/2605.02198v2/historical-reading/2b06e0b1c163575ac2e5761ae6fc74a481f7013debd2960e99f866e45da204df.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 21,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=14",
+      "sha256": "5d3fb98784696f72f005e9d7b2e66104a5ab21dbbb2ec151106f8993c4d91590",
+      "bytes": 50371,
+      "repo_file": "papers/2605.02198v2/historical-reading/5d3fb98784696f72f005e9d7b2e66104a5ab21dbbb2ec151106f8993c4d91590.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 22,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=2",
+      "sha256": "7fcd7add7c3dae9aac81b8140ee0795d40deba211e312094f7104ee881063c6a",
+      "bytes": 337928,
+      "repo_file": "papers/2605.02198v2/historical-reading/7fcd7add7c3dae9aac81b8140ee0795d40deba211e312094f7104ee881063c6a.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 23,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=15",
+      "sha256": "291f5e77369e5081b46487aba1cedef077b18cb2aefbac1aeb8a0d53a072260b",
+      "bytes": 35501,
+      "repo_file": "papers/2605.02198v2/historical-reading/291f5e77369e5081b46487aba1cedef077b18cb2aefbac1aeb8a0d53a072260b.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 24,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=14",
+      "sha256": "aeec8f2a20cb56f51ed5002cb8dc49ffcd68c305f33102e56b36b231a5b94867",
+      "bytes": 30341,
+      "repo_file": "papers/2605.02198v2/historical-reading/aeec8f2a20cb56f51ed5002cb8dc49ffcd68c305f33102e56b36b231a5b94867.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 25,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=16",
+      "sha256": "22df630e302d75b0b0894d7b4bd854340b7ac43f86aa7de58c674cdb2c9007f6",
+      "bytes": 44543,
+      "repo_file": "papers/2605.02198v2/historical-reading/22df630e302d75b0b0894d7b4bd854340b7ac43f86aa7de58c674cdb2c9007f6.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    },
+    {
+      "index": 26,
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2605.02198v2#page=16",
+      "sha256": "956770ee7720f9b16a344b2e3f908e3da19c817a2dedce298ec280bfa49a5a6d",
+      "bytes": 22292,
+      "repo_file": "papers/2605.02198v2/historical-reading/956770ee7720f9b16a344b2e3f908e3da19c817a2dedce298ec280bfa49a5a6d.png",
+      "raw_recovery_mode": "fixed_github_raw"
+    }
+  ],
+  "display_transforms": [
+    {
+      "alias": "slimdiff",
+      "index": 1,
+      "raw_sha256": "9b29d87f82a73354bd44d4091a8eda58589b4ceb9a861030850e37bcd1f3a5e2",
+      "raw_repo_file": "papers/2605.02198v2/historical-reading/9b29d87f82a73354bd44d4091a8eda58589b4ceb9a861030850e37bcd1f3a5e2.svg",
+      "display_repo_file": "papers/2605.02198v2/historical-reading/7d189133298f794aafd91ff0dc33a09108b1e5338b4f66b83acafa04907a0d28.webp",
+      "display_sha256": "7d189133298f794aafd91ff0dc33a09108b1e5338b4f66b83acafa04907a0d28",
+      "display_bytes": 72168,
+      "width": 1800,
+      "height": 992,
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "slimdiff",
+      "index": 3,
+      "raw_sha256": "018c75a11f3d77d8ed79c17a2d1965d8c12cefe32b9f23dcfac84be02ad73eb0",
+      "raw_repo_file": "papers/2605.02198v2/historical-reading/018c75a11f3d77d8ed79c17a2d1965d8c12cefe32b9f23dcfac84be02ad73eb0.svg",
+      "display_repo_file": "papers/2605.02198v2/historical-reading/4328f284da81c0f2e12e4234240fb0534ca72f384f86b3c2925b42f63659ad4d.webp",
+      "display_sha256": "4328f284da81c0f2e12e4234240fb0534ca72f384f86b3c2925b42f63659ad4d",
+      "display_bytes": 29650,
+      "width": 1800,
+      "height": 1084,
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "slimdiff",
+      "index": 4,
+      "raw_sha256": "5cd5b0df2e3a99087bf1c27684b0b56b3107d112b7d26ffde1fd769dee68dd73",
+      "raw_repo_file": "papers/2605.02198v2/historical-reading/5cd5b0df2e3a99087bf1c27684b0b56b3107d112b7d26ffde1fd769dee68dd73.svg",
+      "display_repo_file": "papers/2605.02198v2/historical-reading/634c1a08908c06fce5ab6b88c5d9a8489651895b3cf145d7f652a69b0602e9c2.webp",
+      "display_sha256": "634c1a08908c06fce5ab6b88c5d9a8489651895b3cf145d7f652a69b0602e9c2",
+      "display_bytes": 20606,
+      "width": 1800,
+      "height": 608,
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "slimdiff",
+      "index": 5,
+      "raw_sha256": "4aba4181926ed7c8c13a6d8d1d4ea40d89ea06608995ce78244cd084bc4f67d7",
+      "raw_repo_file": "papers/2605.02198v2/historical-reading/4aba4181926ed7c8c13a6d8d1d4ea40d89ea06608995ce78244cd084bc4f67d7.svg",
+      "display_repo_file": "papers/2605.02198v2/historical-reading/67d212da1634e7887d326f609d633536e2fa95496f9859bcdc05b1d240a2a2bb.webp",
+      "display_sha256": "67d212da1634e7887d326f609d633536e2fa95496f9859bcdc05b1d240a2a2bb",
+      "display_bytes": 17898,
+      "width": 1800,
+      "height": 702,
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "slimdiff",
+      "index": 6,
+      "raw_sha256": "68a2e19293364ea80a0a36d75336a9f90e81d92884dbc2075eb746fda9cce165",
+      "raw_repo_file": "papers/2605.02198v2/historical-reading/68a2e19293364ea80a0a36d75336a9f90e81d92884dbc2075eb746fda9cce165.svg",
+      "display_repo_file": "papers/2605.02198v2/historical-reading/0d207bfd007304d1e977f872703d3dfe450e8d0d58884f3bae77f6425b4e5269.webp",
+      "display_sha256": "0d207bfd007304d1e977f872703d3dfe450e8d0d58884f3bae77f6425b4e5269",
+      "display_bytes": 19404,
+      "width": 1800,
+      "height": 648,
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "slimdiff",
+      "index": 10,
+      "raw_sha256": "7f69c5221dac70c7e47e27c52fb6dd43f33ea1f06634b650575dac59f5f56564",
+      "raw_repo_file": "papers/2605.02198v2/historical-reading/7f69c5221dac70c7e47e27c52fb6dd43f33ea1f06634b650575dac59f5f56564.svg",
+      "display_repo_file": "papers/2605.02198v2/historical-reading/c707fcc5ef4d6facd5205b0476bedd5d7bcabace4b27e4ff764e405bbf3c9c05.webp",
+      "display_sha256": "c707fcc5ef4d6facd5205b0476bedd5d7bcabace4b27e4ff764e405bbf3c9c05",
+      "display_bytes": 17962,
+      "width": 1800,
+      "height": 336,
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "slimdiff",
+      "index": 14,
+      "raw_sha256": "a351b9e2f46f36a65c7ab6d586b418f47c6fead7bdf3b96a93ef25467266f1a1",
+      "raw_repo_file": "papers/2605.02198v2/historical-reading/a351b9e2f46f36a65c7ab6d586b418f47c6fead7bdf3b96a93ef25467266f1a1.svg",
+      "display_repo_file": "papers/2605.02198v2/historical-reading/c8b46d53a9a097317d9535ceabc9b707399791550d1218af6e4ad6e42c9bf053.webp",
+      "display_sha256": "c8b46d53a9a097317d9535ceabc9b707399791550d1218af6e4ad6e42c9bf053",
+      "display_bytes": 45058,
+      "width": 1800,
+      "height": 948,
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "slimdiff",
+      "index": 15,
+      "raw_sha256": "f21cd1ae5f560c1ad2caa2f0219b3c0491cf0c348d93710fd9ae3be51b5d763a",
+      "raw_repo_file": "papers/2605.02198v2/historical-reading/f21cd1ae5f560c1ad2caa2f0219b3c0491cf0c348d93710fd9ae3be51b5d763a.svg",
+      "display_repo_file": "papers/2605.02198v2/historical-reading/9d7729f76e6cf5d5c3de7f3a0c1af512d1010ee2c790edb527e0a67c4df5934b.webp",
+      "display_sha256": "9d7729f76e6cf5d5c3de7f3a0c1af512d1010ee2c790edb527e0a67c4df5934b",
+      "display_bytes": 26496,
+      "width": 1800,
+      "height": 535,
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    },
+    {
+      "alias": "slimdiff",
+      "index": 16,
+      "raw_sha256": "6e77eede4d61642d2b6b03d10e5b2349ef8f90a53a848db24511f15b836e9e0c",
+      "raw_repo_file": "papers/2605.02198v2/historical-reading/6e77eede4d61642d2b6b03d10e5b2349ef8f90a53a848db24511f15b836e9e0c.svg",
+      "display_repo_file": "papers/2605.02198v2/historical-reading/917561a878a0d59cd1295cd56517ca0ae43f4424e2dbc7976198b0e5a87d71d9.webp",
+      "display_sha256": "917561a878a0d59cd1295cd56517ca0ae43f4424e2dbc7976198b0e5a87d71d9",
+      "display_bytes": 24652,
+      "width": 1800,
+      "height": 774,
+      "source_url": "https://arxiv.org/pdf/2605.02198v2",
+      "raw_svg_preserved_in_library": false,
+      "flattened_for_external_svg_compatibility": true
+    }
+  ]
+}
