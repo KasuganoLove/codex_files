@@ -1,0 +1,547 @@
+{
+  "title": "IG-Diff: Complex Night Scene Restoration with Illumination-Guided Diffusion Model",
+  "authors": [
+    "Yifan Chen",
+    "Fei Yin",
+    "Chunle Guo",
+    "Chongyi Li",
+    "Yujiu Yang"
+  ],
+  "version": "arxiv:2605.14337v1",
+  "source_url": "https://arxiv.org/pdf/2605.14337v1",
+  "pdf_sha256": "f5dbb3a67614119db3551d952a83e9dc7e5a5f5d63e768e15779158da4b6a8e0",
+  "formal_landing": "https://link.springer.com/book/10.1007/978-3-032-22267-1",
+  "assets": [
+    {
+      "figure_id": "ig-diff-fig1",
+      "kind": "paper",
+      "caption": "原图1：顺序级联方法在夜景中残留雨雾或高亮，联合复原与光照引导对照。",
+      "page": 2,
+      "rect": [
+        40,
+        89,
+        537,
+        316
+      ],
+      "width": 1293,
+      "height": 591,
+      "sha256": "7c53c78fb0bca86fd0d3bc4b9011460d43d67345b4e0ba8d037e9ea16a5d4cf0",
+      "bytes": 454328,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/7c53c78fb0bca86fd0d3bc4b9011460d43d67345b4e0ba8d037e9ea16a5d4cf0.webp",
+      "site_sha256": "7c53c78fb0bca86fd0d3bc4b9011460d43d67345b4e0ba8d037e9ea16a5d4cf0",
+      "site_bytes": 454328,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=2"
+    },
+    {
+      "figure_id": "ig-diff-fig2",
+      "kind": "paper",
+      "caption": "原图2：不同曝光e下的EC-Zero-DCE单调曲线。",
+      "page": 4,
+      "rect": [
+        295,
+        89,
+        537,
+        331
+      ],
+      "width": 630,
+      "height": 630,
+      "sha256": "e5d52789c72df036c8e3bd4d7849532085ac5f5eb2f6239f406a8ee9cbccf2c9",
+      "bytes": 34362,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/e5d52789c72df036c8e3bd4d7849532085ac5f5eb2f6239f406a8ee9cbccf2c9.webp",
+      "site_sha256": "e5d52789c72df036c8e3bd4d7849532085ac5f5eb2f6239f406a8ee9cbccf2c9",
+      "site_bytes": 34362,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=4"
+    },
+    {
+      "figure_id": "ig-diff-fig3",
+      "kind": "paper",
+      "caption": "原图3：先天气退化再光照退化的合成流程。",
+      "page": 5,
+      "rect": [
+        40,
+        89,
+        282,
+        184
+      ],
+      "width": 630,
+      "height": 248,
+      "sha256": "7750982e8678f551fa4feb74c83d641e1acd7328acb0e426cec96f8b2dd0cae8",
+      "bytes": 49514,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/7750982e8678f551fa4feb74c83d641e1acd7328acb0e426cec96f8b2dd0cae8.webp",
+      "site_sha256": "7750982e8678f551fa4feb74c83d641e1acd7328acb0e426cec96f8b2dd0cae8",
+      "site_bytes": 49514,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=5"
+    },
+    {
+      "figure_id": "ig-diff-fig4",
+      "kind": "paper",
+      "caption": "原图4：条件扩散U-Net与光照估计、编码和跨注意力注入。",
+      "page": 5,
+      "rect": [
+        295,
+        89,
+        537,
+        283
+      ],
+      "width": 630,
+      "height": 505,
+      "sha256": "c732f909c9d7a70e1e84741551f79dd39c4e0487a7b7127fc20dd0b3a14870ad",
+      "bytes": 34566,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/c732f909c9d7a70e1e84741551f79dd39c4e0487a7b7127fc20dd0b3a14870ad.webp",
+      "site_sha256": "c732f909c9d7a70e1e84741551f79dd39c4e0487a7b7127fc20dd0b3a14870ad",
+      "site_bytes": 34566,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=5"
+    },
+    {
+      "figure_id": "ig-diff-fig5",
+      "kind": "paper",
+      "caption": "原图5：混合天气夜景的定性比较；原caption重复框架描述。",
+      "page": 6,
+      "rect": [
+        40,
+        89,
+        537,
+        512
+      ],
+      "width": 1293,
+      "height": 1101,
+      "sha256": "e93f650698ca5638d4321a407d485d78ae1350674d2b030120487d1b182c21da",
+      "bytes": 1065766,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/e93f650698ca5638d4321a407d485d78ae1350674d2b030120487d1b182c21da.webp",
+      "site_sha256": "e93f650698ca5638d4321a407d485d78ae1350674d2b030120487d1b182c21da",
+      "site_bytes": 1065766,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=6"
+    },
+    {
+      "figure_id": "ig-diff-fig6",
+      "kind": "paper",
+      "caption": "原图6：低光雨线与雨滴对比。",
+      "page": 7,
+      "rect": [
+        40,
+        89,
+        537,
+        438
+      ],
+      "width": 1293,
+      "height": 908,
+      "sha256": "696bb6e3114cbb3bc9ee54a7f223608a75e0dbb44027669cd2824f865fdf6c90",
+      "bytes": 747180,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/696bb6e3114cbb3bc9ee54a7f223608a75e0dbb44027669cd2824f865fdf6c90.webp",
+      "site_sha256": "696bb6e3114cbb3bc9ee54a7f223608a75e0dbb44027669cd2824f865fdf6c90",
+      "site_bytes": 747180,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=7"
+    },
+    {
+      "figure_id": "ig-diff-fig7",
+      "kind": "paper",
+      "caption": "原图7：LOL-Blur-Noise上的模糊文字与细节对比。",
+      "page": 9,
+      "rect": [
+        40,
+        89,
+        537,
+        250
+      ],
+      "width": 1293,
+      "height": 419,
+      "sha256": "a8ed112ff6e96559ca4f87e650e1777c5e46eae72699c8af6f8203e54b6aa68c",
+      "bytes": 355658,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/a8ed112ff6e96559ca4f87e650e1777c5e46eae72699c8af6f8203e54b6aa68c.webp",
+      "site_sha256": "a8ed112ff6e96559ca4f87e650e1777c5e46eae72699c8af6f8203e54b6aa68c",
+      "site_bytes": 355658,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=9"
+    },
+    {
+      "figure_id": "ig-diff-fig8",
+      "kind": "paper",
+      "caption": "原图8：真实雪夜选定结果。",
+      "page": 9,
+      "rect": [
+        40,
+        251,
+        282,
+        443
+      ],
+      "width": 630,
+      "height": 500,
+      "sha256": "10e7840eca7eb8e58fb343b63d097e3ab73e8454b976f7cbe95c53bbe4358a9a",
+      "bytes": 256534,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/10e7840eca7eb8e58fb343b63d097e3ab73e8454b976f7cbe95c53bbe4358a9a.webp",
+      "site_sha256": "10e7840eca7eb8e58fb343b63d097e3ab73e8454b976f7cbe95c53bbe4358a9a",
+      "site_bytes": 256534,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=9"
+    },
+    {
+      "figure_id": "ig-diff-fig9",
+      "kind": "paper",
+      "caption": "原图9：LOL-V1普通低光的对比。",
+      "page": 9,
+      "rect": [
+        295,
+        251,
+        537,
+        420
+      ],
+      "width": 630,
+      "height": 440,
+      "sha256": "0315e7c21bcc1f8f40c26d16f920f5e17098c1154a06eadced2a96e05109bf9a",
+      "bytes": 139688,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/0315e7c21bcc1f8f40c26d16f920f5e17098c1154a06eadced2a96e05109bf9a.webp",
+      "site_sha256": "0315e7c21bcc1f8f40c26d16f920f5e17098c1154a06eadced2a96e05109bf9a",
+      "site_bytes": 139688,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=9"
+    },
+    {
+      "figure_id": "ig-diff-fig10",
+      "kind": "paper",
+      "caption": "原图10：采样网格步长的接缝与边界伪影。",
+      "page": 10,
+      "rect": [
+        40,
+        89,
+        282,
+        227
+      ],
+      "width": 630,
+      "height": 360,
+      "sha256": "311040893b7c0b778fc5151fcfcfd87155eeb9e021eef01103d797856cdba443",
+      "bytes": 225160,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/311040893b7c0b778fc5151fcfcfd87155eeb9e021eef01103d797856cdba443.webp",
+      "site_sha256": "311040893b7c0b778fc5151fcfcfd87155eeb9e021eef01103d797856cdba443",
+      "site_bytes": 225160,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=10"
+    },
+    {
+      "figure_id": "ig-diff-tab1",
+      "kind": "paper",
+      "caption": "原表1：五种合成低光天气数据的训练和测试规模。",
+      "page": 4,
+      "rect": [
+        40,
+        90,
+        283,
+        188
+      ],
+      "width": 632,
+      "height": 255,
+      "sha256": "c3208c7d160882acbb0bcd97aa9380770b128886952c413f87c3e409bffde1bb",
+      "bytes": 15054,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/c3208c7d160882acbb0bcd97aa9380770b128886952c413f87c3e409bffde1bb.webp",
+      "site_sha256": "c3208c7d160882acbb0bcd97aa9380770b128886952c413f87c3e409bffde1bb",
+      "site_bytes": 15054,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=4"
+    },
+    {
+      "figure_id": "ig-diff-tab2",
+      "kind": "paper",
+      "caption": "原表2：低光天气主结果，级联与端到端。",
+      "page": 8,
+      "rect": [
+        40,
+        90,
+        538,
+        272
+      ],
+      "width": 1295,
+      "height": 474,
+      "sha256": "76f40a3ff8ec38210aa1fe74bc1eac432fdbff991d2e72e9ef7f010201549b8d",
+      "bytes": 36778,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/76f40a3ff8ec38210aa1fe74bc1eac432fdbff991d2e72e9ef7f010201549b8d.webp",
+      "site_sha256": "76f40a3ff8ec38210aa1fe74bc1eac432fdbff991d2e72e9ef7f010201549b8d",
+      "site_bytes": 36778,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=8"
+    },
+    {
+      "figure_id": "ig-diff-tab3",
+      "kind": "paper",
+      "caption": "原表3：LOL-V1单一低光对照。",
+      "page": 8,
+      "rect": [
+        40,
+        276,
+        538,
+        347
+      ],
+      "width": 1295,
+      "height": 186,
+      "sha256": "6b62e3f6828fd01cc8765a5accda35cfd8b5fc1d513174b63c562d505a18627c",
+      "bytes": 19916,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/6b62e3f6828fd01cc8765a5accda35cfd8b5fc1d513174b63c562d505a18627c.webp",
+      "site_sha256": "6b62e3f6828fd01cc8765a5accda35cfd8b5fc1d513174b63c562d505a18627c",
+      "site_bytes": 19916,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=8"
+    },
+    {
+      "figure_id": "ig-diff-tab4",
+      "kind": "paper",
+      "caption": "原表4：LOL-Blur-Noise的画质对照。",
+      "page": 8,
+      "rect": [
+        40,
+        365,
+        285,
+        446
+      ],
+      "width": 637,
+      "height": 211,
+      "sha256": "8e14ad5a9ec35d6ed7fc24ad0d7b2e0fe3c0d5dc6ad1f627f9a00e3488c88a6b",
+      "bytes": 12920,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/8e14ad5a9ec35d6ed7fc24ad0d7b2e0fe3c0d5dc6ad1f627f9a00e3488c88a6b.webp",
+      "site_sha256": "8e14ad5a9ec35d6ed7fc24ad0d7b2e0fe3c0d5dc6ad1f627f9a00e3488c88a6b",
+      "site_bytes": 12920,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=8"
+    },
+    {
+      "figure_id": "ig-diff-tab5",
+      "kind": "paper",
+      "caption": "原表5：光照条件注入消融。",
+      "page": 10,
+      "rect": [
+        295,
+        90,
+        537,
+        146
+      ],
+      "width": 630,
+      "height": 146,
+      "sha256": "0dcd91e6b935104b0b4e13cf0a67c2422219398a5c20e93762936e04df93dabb",
+      "bytes": 10374,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/0dcd91e6b935104b0b4e13cf0a67c2422219398a5c20e93762936e04df93dabb.webp",
+      "site_sha256": "0dcd91e6b935104b0b4e13cf0a67c2422219398a5c20e93762936e04df93dabb",
+      "site_bytes": 10374,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=10"
+    },
+    {
+      "figure_id": "ig-diff-tab6",
+      "kind": "paper",
+      "caption": "原表6：预测噪声滑窗步长消融。",
+      "page": 10,
+      "rect": [
+        295,
+        156,
+        537,
+        209
+      ],
+      "width": 630,
+      "height": 139,
+      "sha256": "07e05b272558a188a3708ef4774cba8ddf0cf6a907dd9e6ad2ec653634db8325",
+      "bytes": 8382,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/07e05b272558a188a3708ef4774cba8ddf0cf6a907dd9e6ad2ec653634db8325.webp",
+      "site_sha256": "07e05b272558a188a3708ef4774cba8ddf0cf6a907dd9e6ad2ec653634db8325",
+      "site_bytes": 8382,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=10"
+    },
+    {
+      "figure_id": "ig-diff-eq-1",
+      "kind": "equation",
+      "caption": "原式1：雨滴掩膜和残差模型。",
+      "page": 4,
+      "rect": [
+        40,
+        338,
+        282,
+        357
+      ],
+      "width": 775,
+      "height": 62,
+      "sha256": "93584de64484f6954f62792ac6ef460530900f3a847d8d1f04ac87027779a973",
+      "bytes": 2006,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/93584de64484f6954f62792ac6ef460530900f3a847d8d1f04ac87027779a973.webp",
+      "site_sha256": "93584de64484f6954f62792ac6ef460530900f3a847d8d1f04ac87027779a973",
+      "site_bytes": 2006,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=4"
+    },
+    {
+      "figure_id": "ig-diff-eq-2",
+      "kind": "equation",
+      "caption": "原式2：雨线：透射、雨线叠加和大气光。",
+      "page": 4,
+      "rect": [
+        40,
+        421,
+        282,
+        444
+      ],
+      "width": 775,
+      "height": 74,
+      "sha256": "4d724c8d0b922ab4f98d70e8b5b0fba574c9c93b7247f72d5c53ccbb87eeafa9",
+      "bytes": 3100,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/4d724c8d0b922ab4f98d70e8b5b0fba574c9c93b7247f72d5c53ccbb87eeafa9.webp",
+      "site_sha256": "4d724c8d0b922ab4f98d70e8b5b0fba574c9c93b7247f72d5c53ccbb87eeafa9",
+      "site_bytes": 3100,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=4"
+    },
+    {
+      "figure_id": "ig-diff-eq-3",
+      "kind": "equation",
+      "caption": "原式3：雪花与背景按掩膜混合。",
+      "page": 4,
+      "rect": [
+        40,
+        520,
+        282,
+        539
+      ],
+      "width": 775,
+      "height": 61,
+      "sha256": "d82563c5baba7d12e7912bd757268cd5aa09e331de3b88e665e10ce73670f080",
+      "bytes": 2442,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/d82563c5baba7d12e7912bd757268cd5aa09e331de3b88e665e10ce73670f080.webp",
+      "site_sha256": "d82563c5baba7d12e7912bd757268cd5aa09e331de3b88e665e10ce73670f080",
+      "site_bytes": 2442,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=4"
+    },
+    {
+      "figure_id": "ig-diff-eq-4",
+      "kind": "equation",
+      "caption": "原式4：雾霾透射模型。",
+      "page": 4,
+      "rect": [
+        40,
+        579,
+        282,
+        598
+      ],
+      "width": 775,
+      "height": 62,
+      "sha256": "77706fc436ec52c7db6f001a97bb84da9c7a97f8098fa9a8e567c471bbc16483",
+      "bytes": 2084,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/77706fc436ec52c7db6f001a97bb84da9c7a97f8098fa9a8e567c471bbc16483.webp",
+      "site_sha256": "77706fc436ec52c7db6f001a97bb84da9c7a97f8098fa9a8e567c471bbc16483",
+      "site_bytes": 2084,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=4"
+    },
+    {
+      "figure_id": "ig-diff-eq-5",
+      "kind": "equation",
+      "caption": "原式5：EC-Zero-DCE逐次像素级曲线。",
+      "page": 4,
+      "rect": [
+        295,
+        550,
+        543,
+        600
+      ],
+      "width": 794,
+      "height": 160,
+      "sha256": "2f30ea5e782a6bf375a6404331c2c8e253f876f4b0b9f02bd2b6821565400f36",
+      "bytes": 4762,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/2f30ea5e782a6bf375a6404331c2c8e253f876f4b0b9f02bd2b6821565400f36.webp",
+      "site_sha256": "2f30ea5e782a6bf375a6404331c2c8e253f876f4b0b9f02bd2b6821565400f36",
+      "site_bytes": 4762,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=4"
+    },
+    {
+      "figure_id": "ig-diff-eq-6",
+      "kind": "equation",
+      "caption": "原式6：SCI光照图残差迭代。",
+      "page": 5,
+      "rect": [
+        295,
+        531,
+        537,
+        551
+      ],
+      "width": 775,
+      "height": 65,
+      "sha256": "2d381ca5feb5ab939ff5c9027ca492fc16c436285a248b6eabbdcdcfdf551407",
+      "bytes": 1898,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/2d381ca5feb5ab939ff5c9027ca492fc16c436285a248b6eabbdcdcfdf551407.webp",
+      "site_sha256": "2d381ca5feb5ab939ff5c9027ca492fc16c436285a248b6eabbdcdcfdf551407",
+      "site_bytes": 1898,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=5"
+    },
+    {
+      "figure_id": "ig-diff-eq-7",
+      "kind": "equation",
+      "caption": "原式7：噪声预测训练损失。",
+      "page": 6,
+      "rect": [
+        40,
+        583,
+        282,
+        606
+      ],
+      "width": 775,
+      "height": 75,
+      "sha256": "157392e802e26949dcf0f8b25ba0b702ae51ec3f01ca40b89a23586755966f53",
+      "bytes": 3472,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/157392e802e26949dcf0f8b25ba0b702ae51ec3f01ca40b89a23586755966f53.webp",
+      "site_sha256": "157392e802e26949dcf0f8b25ba0b702ae51ec3f01ca40b89a23586755966f53",
+      "site_bytes": 3472,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=6"
+    },
+    {
+      "figure_id": "ig-diff-eq-8",
+      "kind": "equation",
+      "caption": "原式8：条件反向扩散概率链。",
+      "page": 6,
+      "rect": [
+        40,
+        654,
+        282,
+        691
+      ],
+      "width": 775,
+      "height": 120,
+      "sha256": "77ad5665facf3516150f7adc70d97823a99c355bbe7816ecf9269e8296df72fd",
+      "bytes": 4352,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/77ad5665facf3516150f7adc70d97823a99c355bbe7816ecf9269e8296df72fd.webp",
+      "site_sha256": "77ad5665facf3516150f7adc70d97823a99c355bbe7816ecf9269e8296df72fd",
+      "site_bytes": 4352,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=6",
+      "clip_note": "Whitespace pad on upper left [40,654,144,664] excludes preceding prose, formula untouched."
+    },
+    {
+      "figure_id": "ig-diff-eq-9",
+      "kind": "equation",
+      "caption": "原式9：光照特征作Query，U-Net特征作Key/Value。",
+      "page": 7,
+      "rect": [
+        40,
+        476,
+        282,
+        499
+      ],
+      "width": 775,
+      "height": 74,
+      "sha256": "1a8b12b4770ab250157333ba59b93c891ae53c200880099566fd4c4cb5c35d8c",
+      "bytes": 4544,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/1a8b12b4770ab250157333ba59b93c891ae53c200880099566fd4c4cb5c35d8c.webp",
+      "site_sha256": "1a8b12b4770ab250157333ba59b93c891ae53c200880099566fd4c4cb5c35d8c",
+      "site_bytes": 4544,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=7"
+    },
+    {
+      "figure_id": "ig-diff-teach-order",
+      "kind": "teaching",
+      "caption": "解析教学示意：背景0.3、雪花1.0，暗化倍率0.2；先叠雪再暗化得到0.06、0.2；先暗化再叠满亮雪得到0.06、1.0。非作者的非线性EC-Zero-DCE数值。",
+      "page": null,
+      "rect": null,
+      "width": 1280,
+      "height": 640,
+      "sha256": "97fdc257806af3ad3d6a42bb7ce5ef1df3fc63f3c92d2b6a052771fc8a5bbbc5",
+      "bytes": 11166,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/97fdc257806af3ad3d6a42bb7ce5ef1df3fc63f3c92d2b6a052771fc8a5bbbc5.webp",
+      "site_sha256": "97fdc257806af3ad3d6a42bb7ce5ef1df3fc63f3c92d2b6a052771fc8a5bbbc5",
+      "site_bytes": 11166,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=5"
+    },
+    {
+      "figure_id": "ig-diff-teach-overlap",
+      "kind": "teaching",
+      "caption": "解析教学图：128×128网格、64×64 patch，步长16使内部一像素被4×4=16块覆盖；边缘覆盖较少。每步累计并除覆盖次数，非末帧独立块拼接。",
+      "page": null,
+      "rect": null,
+      "width": 1440,
+      "height": 640,
+      "sha256": "48dd815b3fc3e2de6295576b7ffc3706656101e8a933f26960673f0fd1aa1407",
+      "bytes": 22008,
+      "site_repo_file": "papers/ig-diff-2605.14337v1/48dd815b3fc3e2de6295576b7ffc3706656101e8a933f26960673f0fd1aa1407.webp",
+      "site_sha256": "48dd815b3fc3e2de6295576b7ffc3706656101e8a933f26960673f0fd1aa1407",
+      "site_bytes": 22008,
+      "source_url": "https://arxiv.org/pdf/2605.14337v1#page=5"
+    }
+  ]
+}
