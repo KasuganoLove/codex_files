@@ -1,0 +1,107 @@
+{
+  "title": "Score Distillation Beyond Acceleration: Generative Modeling from Corrupted Data",
+  "authors": [
+    "Yasi Zhang",
+    "Tianyu Chen",
+    "Zhendong Wang",
+    "Ying Nian Wu",
+    "Mingyuan Zhou",
+    "Oscar Leong"
+  ],
+  "venue": "ICLR 2026",
+  "formal_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d5f893137b4e8a8ebc33cc8c2eee9e46-Paper-Conference.pdf",
+  "formal_pdf_sha256": "9d2e6031d9e7f7d492303ff7b28b8129e9eb1a0c0330d3c9a185e359e381dfc3",
+  "assets": [
+    {
+      "id": "rsd-fig1",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d5f893137b4e8a8ebc33cc8c2eee9e46-Paper-Conference.pdf#page=2",
+      "source_locator": "Figure 1",
+      "formal_source_caption": "Figure 1: Overview of Restoration Score Distillation (RSD) and some qualitative results across diverse operators: Gaussian deblurring, random inpainting, and super-resolution. Additional examples appear in Appendix A and K.",
+      "formal_source_pdf_sha256": "9d2e6031d9e7f7d492303ff7b28b8129e9eb1a0c0330d3c9a185e359e381dfc3",
+      "author_direct_url": "https://arxiv.org/html/2505.13377v2/first-updated.png",
+      "author_direct_sha256": "f1e88229b736371c9bacfc68a6f48a5642740ccef9f0ab86d932b83117f7538a",
+      "original_bytes": 1240950,
+      "original_sha256": "06b223beed8c7a2043734dc3c14fc0d5e4fc8b30c124980a27a5d30aca0ca2df",
+      "original_repo_file": "papers/rsd-iclr-2026-d5f893137b4e8a8ebc33cc8c2eee9e46/historical-part1/rsd-fig1.webp",
+      "visual_comparison": "Historical exact WebP crop includes caption and white margins while author arXiv raster omits them. Visually same figure grid; both fixed source variants verified."
+    },
+    {
+      "id": "rsd-fig6",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d5f893137b4e8a8ebc33cc8c2eee9e46-Paper-Conference.pdf#page=17",
+      "source_locator": "Figure 6",
+      "formal_source_caption": "Figure 6: Qualitative results for the Denoising task. Each pair shows the corrupted input and the generation output from our RSD at σ = 0.2. The left two panels are from FFHQ, while the right two are from AFHQ-v2.",
+      "formal_source_pdf_sha256": "9d2e6031d9e7f7d492303ff7b28b8129e9eb1a0c0330d3c9a185e359e381dfc3",
+      "author_direct_url": "https://arxiv.org/html/2505.13377v2/appendix_qual.png",
+      "author_direct_sha256": "55a82b5a3158547929d8848fa95f46ab6951d5731565a44d432640a5a4619284",
+      "original_bytes": 3301150,
+      "original_sha256": "4a85d2b2b592f4bb7d02299585eabc3e0e5b99fa5fef14745b236dd7854767dd",
+      "original_repo_file": "papers/rsd-iclr-2026-d5f893137b4e8a8ebc33cc8c2eee9e46/historical-part1/rsd-fig6.webp",
+      "visual_comparison": "Historical exact WebP crop includes caption and white margins while author arXiv raster omits them. Visually same figure grid; both fixed source variants verified."
+    },
+    {
+      "id": "rsd-fig3",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d5f893137b4e8a8ebc33cc8c2eee9e46-Paper-Conference.pdf#page=8",
+      "source_locator": "Figure 3",
+      "formal_source_caption": "Figure 3: Multi-coil MRI: qualitative reconstructions from RSD across acceleration levels R. See Tab. 6 for corresponding FID trends.",
+      "formal_source_pdf_sha256": "9d2e6031d9e7f7d492303ff7b28b8129e9eb1a0c0330d3c9a185e359e381dfc3",
+      "author_direct_url": "https://arxiv.org/html/2505.13377v2/mri.png",
+      "author_direct_sha256": "9740c9aded961cb9a6d8f6cd14f491f2cf7b15a3eb03b4effbc0185f55a0e2e8",
+      "original_bytes": 1349566,
+      "original_sha256": "460949c122736f0277fcd879817bdb43d6df495c964d0e3ab53eee02ba5b8349",
+      "original_repo_file": "papers/rsd-iclr-2026-d5f893137b4e8a8ebc33cc8c2eee9e46/historical-part1/rsd-fig3.webp",
+      "visual_comparison": "Historical exact WebP crop includes caption and white margins while author arXiv raster omits them. Visually same figure grid; both fixed source variants verified."
+    },
+    {
+      "id": "rsd-fig18",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d5f893137b4e8a8ebc33cc8c2eee9e46-Paper-Conference.pdf#page=47",
+      "source_locator": "Figure 18",
+      "formal_source_caption": "Figure 18: Unconditional CIFAR-10 32x32 random images generated with RSD training with noisy dataset with σ = 0.2 (FID: 4.77).",
+      "formal_source_pdf_sha256": "9d2e6031d9e7f7d492303ff7b28b8129e9eb1a0c0330d3c9a185e359e381dfc3",
+      "author_direct_url": "https://arxiv.org/html/2505.13377v2/fig/dsd_quality/cifar10_sigma_02_fakes_1.200000_088704.jpeg",
+      "author_direct_sha256": "57a71c16be96d4cec0f872d44e89bd3b58f679dc69b23658762bead78801ddf0",
+      "original_bytes": 2093458,
+      "original_sha256": "a2a6b9288865b89bdf1adf5886c04b5ac3f1e98396159ae451f0b7b5e26cb439",
+      "original_repo_file": "papers/rsd-iclr-2026-d5f893137b4e8a8ebc33cc8c2eee9e46/historical-part1/rsd-fig18.webp",
+      "visual_comparison": "Historical exact WebP crop includes caption and white margins while author arXiv raster omits them. Visually same figure grid; both fixed source variants verified."
+    },
+    {
+      "id": "rsd-fig21",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d5f893137b4e8a8ebc33cc8c2eee9e46-Paper-Conference.pdf#page=50",
+      "source_locator": "Figure 21",
+      "formal_source_caption": "Figure 21: Unconditional FFHQ 64x64 random images generated with RSD training on noisy dataset with σ = 0.2 (FID: 6.29).",
+      "formal_source_pdf_sha256": "9d2e6031d9e7f7d492303ff7b28b8129e9eb1a0c0330d3c9a185e359e381dfc3",
+      "author_direct_url": "https://arxiv.org/html/2505.13377v2/fig/dataset/ffhq.jpeg",
+      "author_direct_sha256": "fc38fc35bfcd2e78689266090ab77bd2dd9dfe30c5b9e2f80d92ee11d5f4c863",
+      "original_bytes": 3243078,
+      "original_sha256": "a463ea7506ec8c1a4764f812c6ae199ac79512fb2c82215efbbbcbb62d19485a",
+      "original_repo_file": "papers/rsd-iclr-2026-d5f893137b4e8a8ebc33cc8c2eee9e46/historical-part1/rsd-fig21.webp",
+      "visual_comparison": "Historical exact WebP crop includes caption and white margins while author arXiv raster omits them. Visually same figure grid; both fixed source variants verified."
+    },
+    {
+      "id": "rsd-fig23",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d5f893137b4e8a8ebc33cc8c2eee9e46-Paper-Conference.pdf#page=52",
+      "source_locator": "Figure 23",
+      "formal_source_caption": "Figure 23: Unconditional AFHQ-v2 64x64 random images generated with RSD training on noisy dataset with σ = 0.2 (FID: 5.42).",
+      "formal_source_pdf_sha256": "9d2e6031d9e7f7d492303ff7b28b8129e9eb1a0c0330d3c9a185e359e381dfc3",
+      "author_direct_url": "https://arxiv.org/html/2505.13377v2/fig/dataset/afhq.jpeg",
+      "author_direct_sha256": "7233f025d5f4576460858b798641bba14b78af3e227ed27425607770e1fec121",
+      "original_bytes": 3140342,
+      "original_sha256": "325c59c23e3691a08f019b338b079922fb50c877eea33a04dd5b2d4e81969ce7",
+      "original_repo_file": "papers/rsd-iclr-2026-d5f893137b4e8a8ebc33cc8c2eee9e46/historical-part1/rsd-fig23.webp",
+      "visual_comparison": "Historical exact WebP crop includes caption and white margins while author arXiv raster omits them. Visually same figure grid; both fixed source variants verified."
+    },
+    {
+      "id": "rsd-fig35",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d5f893137b4e8a8ebc33cc8c2eee9e46-Paper-Conference.pdf#page=64",
+      "source_locator": "Figure 35",
+      "formal_source_caption": "Figure 35: RSD generation results for Super Resolution ×2 Task with σ = 0.2",
+      "formal_source_pdf_sha256": "9d2e6031d9e7f7d492303ff7b28b8129e9eb1a0c0330d3c9a185e359e381dfc3",
+      "author_direct_url": "https://arxiv.org/html/2505.13377v2/fig/quality/sid_sr_02_Large.jpeg",
+      "author_direct_sha256": "8eb5bd6b88e839031f4741c9e4be22a1b60c654490a65056dd0aa3047d6a7bf0",
+      "original_bytes": 3055346,
+      "original_sha256": "b7ba61fdb6882ec483434288139e31ead66a1fb9164fc38d5726063abdc0cce2",
+      "original_repo_file": "papers/rsd-iclr-2026-d5f893137b4e8a8ebc33cc8c2eee9e46/historical-part1/rsd-fig35.webp",
+      "visual_comparison": "Historical exact WebP crop includes caption and white margins while author arXiv raster omits them. Visually same figure grid; both fixed source variants verified."
+    }
+  ]
+}
