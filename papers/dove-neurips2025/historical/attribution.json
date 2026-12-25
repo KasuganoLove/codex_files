@@ -1,0 +1,538 @@
+{
+  "title": "DOVE: Efficient One-Step Diffusion Model for Real-World Video Super-Resolution",
+  "authors": [
+    "Zheng Chen",
+    "Zichen Zou",
+    "Kewei Zhang",
+    "Xiongfei Su",
+    "Xin Yuan",
+    "Yong Guo",
+    "Yulun Zhang"
+  ],
+  "source_pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf",
+  "main_pdf_sha256": "0b4757c8848b0d3b96120ff3c83c1fb5444395eaaf71d13e71bc2dd6f591cd0b",
+  "supplement": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Supplemental-Conference.zip",
+  "supplement_pdf_sha256": "4611b57922b1faa6d93c64a9c187d94a9d253ceb1ba3f9457804ed209faf95af",
+  "purpose": "Attributed paper figures and original educational assets. No paper PDF, private notes, or project credentials included.",
+  "assets": [
+    {
+      "id": "dv-f1",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "8ad8c58668fd0aeb1563e343e582a579b9ff39073717b9713f9afd721cb1e050",
+      "original_bytes": 421276,
+      "display_sha256": "8ad8c58668fd0aeb1563e343e582a579b9ff39073717b9713f9afd721cb1e050",
+      "display_bytes": 421276,
+      "dimensions": [
+        1624,
+        632
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf#page=2",
+      "source_locator": "原Figure1：VideoLQ定性、质量与指定A100工作负载速度比较",
+      "source_page": 2,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-f1.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-f1.webp"
+    },
+    {
+      "id": "dv-f2",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "a1f6e0c89ecf23da1753dd24fc948143a683938d5b84283d1c1b3766bc459a5d",
+      "original_bytes": 442422,
+      "display_sha256": "a1f6e0c89ecf23da1753dd24fc948143a683938d5b84283d1c1b3766bc459a5d",
+      "display_bytes": 442422,
+      "dimensions": [
+        1624,
+        888
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf#page=4",
+      "source_locator": "原Figure2：DOVE整体路径与latent→pixel两阶段训练",
+      "source_page": 4,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-f2.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-f2.webp"
+    },
+    {
+      "id": "dv-dove-eq",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "bd106e1ce64478ae3a101ca61504b1aa9cf6800555342cc769aeabf26bcaec55",
+      "original_bytes": 19766,
+      "display_sha256": "bd106e1ce64478ae3a101ca61504b1aa9cf6800555342cc769aeabf26bcaec55",
+      "display_bytes": 19766,
+      "dimensions": null,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-dove-eq.svg",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-dove-eq.svg"
+    },
+    {
+      "id": "dv-rotation-eq",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "d65435336fb90ab5cdce3cb42fceb42dc4a000a3cbf45e8742b14c86f07f729e",
+      "original_bytes": 13499,
+      "display_sha256": "d65435336fb90ab5cdce3cb42fceb42dc4a000a3cbf45e8742b14c86f07f729e",
+      "display_bytes": 13499,
+      "dimensions": null,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-rotation-eq.svg",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-rotation-eq.svg"
+    },
+    {
+      "id": "dv-numeric-eq",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "bad0e2dd8bbe57dedc3c76555a431d25572c69731f7dcf74c1c2f5aa9b34e0c5",
+      "original_bytes": 20252,
+      "display_sha256": "bad0e2dd8bbe57dedc3c76555a431d25572c69731f7dcf74c1c2f5aa9b34e0c5",
+      "display_bytes": 20252,
+      "dimensions": null,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-numeric-eq.svg",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-numeric-eq.svg"
+    },
+    {
+      "id": "dv-st5",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "2d84e0996e7eb7ca0ac4f248318bf46496580789c5ac163de66a2b290d80d496",
+      "original_bytes": 23494,
+      "display_sha256": "2d84e0996e7eb7ca0ac4f248318bf46496580789c5ac163de66a2b290d80d496",
+      "display_bytes": 23494,
+      "dimensions": [
+        980,
+        360
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Supplemental-Conference.zip",
+      "source_locator": "补充Table5：S1不同起始噪声步t的折中",
+      "source_page": 3,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-st5.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-st5.webp"
+    },
+    {
+      "id": "dv-paths",
+      "kind": "teaching",
+      "mime": "image/webp",
+      "original_sha256": "5e2be8e28406fe775ccab77a0677b1a12a27abe7e3860cdccbbef8b30661a524",
+      "original_bytes": 46544,
+      "display_sha256": "5e2be8e28406fe775ccab77a0677b1a12a27abe7e3860cdccbbef8b30661a524",
+      "display_bytes": 46544,
+      "dimensions": [
+        1644,
+        721
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf",
+      "source_locator": "自绘教学或带来源数值重绘",
+      "source_page": null,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-paths.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-paths.webp"
+    },
+    {
+      "id": "dv-loss-eq",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "673bad3021304bfd86daee2d1db1837c61d37d072c84209e7ddd777bbc343b77",
+      "original_bytes": 19521,
+      "display_sha256": "673bad3021304bfd86daee2d1db1837c61d37d072c84209e7ddd777bbc343b77",
+      "display_bytes": 19521,
+      "dimensions": null,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-loss-eq.svg",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-loss-eq.svg"
+    },
+    {
+      "id": "dv-gradient-eq",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "f90381a5d564e36490d05bfe0fb624dcab45208cf2e84e21d7404c087f38dc98",
+      "original_bytes": 12904,
+      "display_sha256": "f90381a5d564e36490d05bfe0fb624dcab45208cf2e84e21d7404c087f38dc98",
+      "display_bytes": 12904,
+      "dimensions": null,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-gradient-eq.svg",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-gradient-eq.svg"
+    },
+    {
+      "id": "dv-t1",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "bc1cd4bc9a32b1079fb37af39b1b250f5d4b091a7cd8b423209be02a60a033bb",
+      "original_bytes": 63530,
+      "display_sha256": "bc1cd4bc9a32b1079fb37af39b1b250f5d4b091a7cd8b423209be02a60a033bb",
+      "display_bytes": 63530,
+      "dimensions": [
+        1624,
+        704
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf#page=7",
+      "source_locator": "原Table1：训练、图像比例、数据与策展消融（UDM10）",
+      "source_page": 7,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-t1.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-t1.webp"
+    },
+    {
+      "id": "dv-frame-eq",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "7e8cbcf2ed0af826140d05ab4723aa46a9c7968db5c5acffc3ad892f97970345",
+      "original_bytes": 18451,
+      "display_sha256": "7e8cbcf2ed0af826140d05ab4723aa46a9c7968db5c5acffc3ad892f97970345",
+      "display_bytes": 18451,
+      "dimensions": null,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-frame-eq.svg",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-frame-eq.svg"
+    },
+    {
+      "id": "dv-frame-example",
+      "kind": "teaching",
+      "mime": "image/webp",
+      "original_sha256": "64898cd9f849ef8f4baf5ff87233ed192c022fcc0cbb06290ea064da4ff1a206",
+      "original_bytes": 37988,
+      "display_sha256": "64898cd9f849ef8f4baf5ff87233ed192c022fcc0cbb06290ea064da4ff1a206",
+      "display_bytes": 37988,
+      "dimensions": [
+        1733,
+        739
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf",
+      "source_locator": "自绘教学或带来源数值重绘",
+      "source_page": null,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-frame-example.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-frame-example.webp"
+    },
+    {
+      "id": "dv-f3",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "40cea91d1fb1b15d46eee8ae257f8980285ed5fa482ac4df2f68244cb1b5a531",
+      "original_bytes": 466042,
+      "display_sha256": "40cea91d1fb1b15d46eee8ae257f8980285ed5fa482ac4df2f68244cb1b5a531",
+      "display_bytes": 466042,
+      "dimensions": [
+        1624,
+        616
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf#page=6",
+      "source_locator": "原Figure3：HQ-VSR四阶段策展流程",
+      "source_page": 6,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-f3.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-f3.webp"
+    },
+    {
+      "id": "dv-motion-eq",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "929be18dc83f3ee15eac16613c2bf925e7f52b4c9942a4e5578994662c209161",
+      "original_bytes": 16692,
+      "display_sha256": "929be18dc83f3ee15eac16613c2bf925e7f52b4c9942a4e5578994662c209161",
+      "display_bytes": 16692,
+      "dimensions": null,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-motion-eq.svg",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-motion-eq.svg"
+    },
+    {
+      "id": "dv-sf1",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "0458d46bc0359e7b4bba472715cdcb47a68a1e8c7b87bb950b8ba88d206bb2f6",
+      "original_bytes": 108116,
+      "display_sha256": "0458d46bc0359e7b4bba472715cdcb47a68a1e8c7b87bb950b8ba88d206bb2f6",
+      "display_bytes": 108116,
+      "dimensions": [
+        1600,
+        796
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Supplemental-Conference.zip",
+      "source_locator": "补充Figure1：HQ-VSR质量分布及11类场景分布",
+      "source_page": 4,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-sf1.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-sf1.webp"
+    },
+    {
+      "id": "dv-t2",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "8e5a3df05fe0c85ce73b01795a4adf1805ab199fec1f1e52c28949c2c9765ac7",
+      "original_bytes": 107940,
+      "display_sha256": "8e5a3df05fe0c85ce73b01795a4adf1805ab199fec1f1e52c28949c2c9765ac7",
+      "display_bytes": 107940,
+      "dimensions": [
+        1624,
+        1580
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf#page=8",
+      "source_locator": "原Table2：六数据集完整主结果，注意不同指标方向",
+      "source_page": 8,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-t2.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-t2.webp"
+    },
+    {
+      "id": "dv-f4",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "8c78b216551807b553d32707d952b4ffe3d0bd5976975f3cbf310ef68b0a6079",
+      "original_bytes": 779738,
+      "display_sha256": "8c78b216551807b553d32707d952b4ffe3d0bd5976975f3cbf310ef68b0a6079",
+      "display_bytes": 779738,
+      "dimensions": [
+        1624,
+        752
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf#page=9",
+      "source_locator": "原Figure4：有HR的砖墙与无HR的真实招牌对比",
+      "source_page": 9,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-f4.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-f4.webp"
+    },
+    {
+      "id": "dv-f5",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "8a1704dedd21152c139af59f7cdc7ecb811bcbb17310538d3152e2e02b4b9e0e",
+      "original_bytes": 206902,
+      "display_sha256": "8a1704dedd21152c139af59f7cdc7ecb811bcbb17310538d3152e2e02b4b9e0e",
+      "display_bytes": 206902,
+      "dimensions": [
+        760,
+        420
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf#page=9",
+      "source_locator": "原Figure5：沿红色扫描线堆叠的时序剖面",
+      "source_page": 9,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-f5.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-f5.webp"
+    },
+    {
+      "id": "dv-sf2",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "232fa6244b39642adde3d7bea39369b4710d486ee6fd935f7fdcdeb666fafe31",
+      "original_bytes": 927494,
+      "display_sha256": "232fa6244b39642adde3d7bea39369b4710d486ee6fd935f7fdcdeb666fafe31",
+      "display_bytes": 927494,
+      "dimensions": [
+        1612,
+        752
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Supplemental-Conference.zip",
+      "source_locator": "补充Figure2：四组时序剖面",
+      "source_page": 5,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-sf2.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-sf2.webp"
+    },
+    {
+      "id": "dv-st2",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "434961f090a4e6e5c08da5b8988f1adf4a094d6da770371dbd4afee60ade06f1",
+      "original_bytes": 39494,
+      "display_sha256": "434961f090a4e6e5c08da5b8988f1adf4a094d6da770371dbd4afee60ade06f1",
+      "display_bytes": 39494,
+      "dimensions": [
+        1608,
+        376
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Supplemental-Conference.zip",
+      "source_locator": "补充Table2：额外无参考图像质量指标",
+      "source_page": 2,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-st2.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-st2.webp"
+    },
+    {
+      "id": "dv-st3",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "7661835cab74140bc87ca9eda35044385cc214e4965d051c8f1f2d20907e73ab",
+      "original_bytes": 42154,
+      "display_sha256": "7661835cab74140bc87ca9eda35044385cc214e4965d051c8f1f2d20907e73ab",
+      "display_bytes": 42154,
+      "dimensions": [
+        1608,
+        392
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Supplemental-Conference.zip",
+      "source_locator": "补充Table3：与现有一步SR方法的指定视频指标比较",
+      "source_page": 2,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-st3.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-st3.webp"
+    },
+    {
+      "id": "dv-sf3",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "b5299ee73aba1822c4db695fa26f55e423f4491c9804d77275c79927394b3513",
+      "original_bytes": 1332184,
+      "display_sha256": "b5299ee73aba1822c4db695fa26f55e423f4491c9804d77275c79927394b3513",
+      "display_bytes": 1332184,
+      "dimensions": [
+        1612,
+        1176
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Supplemental-Conference.zip",
+      "source_locator": "补充Figure3：UDM10人脸多帧对比，有HR参照",
+      "source_page": 5,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-sf3.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-sf3.webp"
+    },
+    {
+      "id": "dv-sf4",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "e9dc79f221d6b1c9e047e1a8c3cff2a9f31646fa977334e81a8edb7a8d972a38",
+      "original_bytes": 1671908,
+      "display_sha256": "e9dc79f221d6b1c9e047e1a8c3cff2a9f31646fa977334e81a8edb7a8d972a38",
+      "display_bytes": 1671908,
+      "dimensions": [
+        1612,
+        1072
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Supplemental-Conference.zip",
+      "source_locator": "补充Figure4：RealVSR文字多帧对比，有HR参照",
+      "source_page": 6,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-sf4.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-sf4.webp"
+    },
+    {
+      "id": "dv-sf5",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "e6c0df8de7674bc3a1ba804ec8b0a7b2b9bd48e61b434a59834d8a8a2ad76797",
+      "original_bytes": 2521656,
+      "display_sha256": "e6c0df8de7674bc3a1ba804ec8b0a7b2b9bd48e61b434a59834d8a8a2ad76797",
+      "display_bytes": 2521656,
+      "dimensions": [
+        1612,
+        2372
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Supplemental-Conference.zip",
+      "source_locator": "补充Figure5：三种合成测试集的更多视觉比较",
+      "source_page": 8,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-sf5.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-sf5.webp"
+    },
+    {
+      "id": "dv-sf6",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "27d610f176223e4d7b84c26f135b5d869df25f541f401232b46ee622ef752774",
+      "original_bytes": 1939648,
+      "display_sha256": "27d610f176223e4d7b84c26f135b5d869df25f541f401232b46ee622ef752774",
+      "display_bytes": 1939648,
+      "dimensions": [
+        1612,
+        2372
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Supplemental-Conference.zip",
+      "source_locator": "补充Figure6：RealVSR/MVSR4x视觉比较",
+      "source_page": 9,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-sf6.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-sf6.webp"
+    },
+    {
+      "id": "dv-sf7",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "ea292d6aa8ff0c156afc163c11bc8f534022b02c7b60eb7a7628370574f5bef2",
+      "original_bytes": 2418844,
+      "display_sha256": "ea292d6aa8ff0c156afc163c11bc8f534022b02c7b60eb7a7628370574f5bef2",
+      "display_bytes": 2418844,
+      "dimensions": [
+        1612,
+        2436
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Supplemental-Conference.zip",
+      "source_locator": "补充Figure7：MVSR4x与无HR VideoLQ比较",
+      "source_page": 10,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-sf7.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-sf7.webp"
+    },
+    {
+      "id": "dv-t3",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "be366973d5c442e23518332a58e0eeb569e5480ecbe14af37d80bdc189efc68b",
+      "original_bytes": 28088,
+      "display_sha256": "be366973d5c442e23518332a58e0eeb569e5480ecbe14af37d80bdc189efc68b",
+      "display_bytes": 28088,
+      "dimensions": [
+        848,
+        416
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf#page=9",
+      "source_locator": "原Table3：一步/多步耗时与VideoLQ DOVER",
+      "source_page": 9,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-t3.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-t3.webp"
+    },
+    {
+      "id": "dv-st4",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "37e6be0b95c08645c301250cebc9c620b4f8ee1b92edc7b84df6fdf3e3080cc4",
+      "original_bytes": 40850,
+      "display_sha256": "37e6be0b95c08645c301250cebc9c620b4f8ee1b92edc7b84df6fdf3e3080cc4",
+      "display_bytes": 40850,
+      "dimensions": [
+        1608,
+        384
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Supplemental-Conference.zip",
+      "source_locator": "补充Table4：参数、MACs和固定工作负载耗时",
+      "source_page": 3,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-st4.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-st4.webp"
+    },
+    {
+      "id": "dv-cost-breakdown",
+      "kind": "teaching",
+      "mime": "image/webp",
+      "original_sha256": "b4ff58befa61ad9231802359d34b9cbc56ee66a868b2c57e104fe810f8931903",
+      "original_bytes": 18968,
+      "display_sha256": "b4ff58befa61ad9231802359d34b9cbc56ee66a868b2c57e104fe810f8931903",
+      "display_bytes": 18968,
+      "dimensions": [
+        1734,
+        583
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Supplemental-Conference.zip",
+      "source_locator": "补充Table4/§D MAC数据重绘",
+      "source_page": null,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-cost-breakdown.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-cost-breakdown.webp"
+    },
+    {
+      "id": "dv-st1",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "f2c27284c1abad8cfa0f855a259f9702435396d7f5aa2b8685db10b3cf97c397",
+      "original_bytes": 55092,
+      "display_sha256": "f2c27284c1abad8cfa0f855a259f9702435396d7f5aa2b8685db10b3cf97c397",
+      "display_bytes": 55092,
+      "dimensions": [
+        1608,
+        488
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Supplemental-Conference.zip",
+      "source_locator": "补充Table1：DOVE-2B与5B的质量比较",
+      "source_page": 1,
+      "original_repo_file": "papers/dove-neurips2025/historical/dv-st1.webp",
+      "display_repo_file": "papers/dove-neurips2025/historical/dv-st1.webp"
+    }
+  ]
+}
