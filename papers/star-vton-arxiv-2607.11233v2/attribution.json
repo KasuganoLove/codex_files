@@ -1,0 +1,299 @@
+{
+  "paper": "Structure-Detail Decoupled Autoregressive Generation for Fast and High-Fidelity Virtual Try-On",
+  "authors": [
+    "Lu Yang",
+    "Xiaonan Hu",
+    "Yanan Li",
+    "Daqi Liu",
+    "Hao Lu",
+    "Xiang Bai"
+  ],
+  "source": "https://arxiv.org/pdf/2607.11233v2",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=1",
+      "sha256": "429926528949379520a73a288d096c34e803ed3391531087d06a68771cbc5a5a",
+      "bytes": 28118,
+      "width": 408,
+      "height": 388,
+      "pdf_page": 1,
+      "clip": [
+        303,
+        548,
+        507,
+        742
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=2",
+      "sha256": "b10774325ecf7cfd1e50e075663d6383132213fee5abdaaa4057c37f1c174a9d",
+      "bytes": 119508,
+      "width": 804,
+      "height": 444,
+      "pdf_page": 2,
+      "clip": [
+        105,
+        80,
+        507,
+        302
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=5",
+      "sha256": "0f9e3cdc0eb46add9ac930b8701bfab4a5ab97409167879dac5d634889f98f43",
+      "bytes": 162628,
+      "width": 804,
+      "height": 700,
+      "pdf_page": 5,
+      "clip": [
+        105,
+        80,
+        507,
+        430
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-table1.png",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=7",
+      "sha256": "e785592635bf90a793d9a49177dc2ad841634cfc417f4752f5c17074bcdb01fa",
+      "bytes": 150035,
+      "width": 1287,
+      "height": 529,
+      "pdf_page": 7,
+      "clip": [
+        105,
+        88,
+        507,
+        253
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=8",
+      "sha256": "aace063440e2ab2f74274abb1b258c0d40dfc845617135668c382d23934ef73a",
+      "bytes": 368268,
+      "width": 804,
+      "height": 698,
+      "pdf_page": 8,
+      "clip": [
+        105,
+        80,
+        507,
+        429
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-table2.png",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=9",
+      "sha256": "c906179e91f7da6a0b823dff175639ad4074f04e7cf24c56b5e0a0036bb54448",
+      "bytes": 42432,
+      "width": 637,
+      "height": 231,
+      "pdf_page": 9,
+      "clip": [
+        105,
+        88,
+        304,
+        160
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-table3.png",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=9",
+      "sha256": "73c6a03827f95164c8f01875569d039665cf746ca57ce3b0b296a30fb2278d5e",
+      "bytes": 39067,
+      "width": 638,
+      "height": 231,
+      "pdf_page": 9,
+      "clip": [
+        308,
+        88,
+        507,
+        160
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-table4.png",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=9",
+      "sha256": "fb51fa44ba10c7cd97c0a37c83762f9efb83cf64cfc69f491f53ed5f7414988d",
+      "bytes": 31734,
+      "width": 583,
+      "height": 192,
+      "pdf_page": 9,
+      "clip": [
+        105,
+        180,
+        287,
+        240
+      ]
+    },
+    {
+      "id": "table5",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-table5.png",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=9",
+      "sha256": "19839b6978f096fa3f6741361e93d4966d315c00be9683024fc9e7271a8bf7ad",
+      "bytes": 34582,
+      "width": 702,
+      "height": 192,
+      "pdf_page": 9,
+      "clip": [
+        288,
+        180,
+        507,
+        240
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=9",
+      "sha256": "74563212bd83cd5bd1c2284fb6f9ac7d14054377fe51ed9c93ce96896432351b",
+      "bytes": 115618,
+      "width": 804,
+      "height": 272,
+      "pdf_page": 9,
+      "clip": [
+        105,
+        251,
+        507,
+        387
+      ]
+    },
+    {
+      "id": "table6",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-table6.png",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=13",
+      "sha256": "2d2868826b9d438b44fcbc68581bf7271a2b16b14685ea4e7160a39ded83a329",
+      "bytes": 103038,
+      "width": 654,
+      "height": 468,
+      "pdf_page": 13,
+      "clip": [
+        303,
+        315,
+        507,
+        461
+      ]
+    },
+    {
+      "id": "table7",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-table7.png",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=14",
+      "sha256": "60ac645ab6b77fd567bcd543fe0bc679c9b8bf04e0dc10b53726dee9aaf12064",
+      "bytes": 127496,
+      "width": 1287,
+      "height": 462,
+      "pdf_page": 14,
+      "clip": [
+        105,
+        88,
+        507,
+        232
+      ]
+    },
+    {
+      "id": "table8",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-table8.png",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=14",
+      "sha256": "fc7fa056f08e3fbdff912be650a76f1eef092614caec127386a3346ae4dc99e6",
+      "bytes": 69887,
+      "width": 1287,
+      "height": 276,
+      "pdf_page": 14,
+      "clip": [
+        105,
+        249,
+        507,
+        335
+      ]
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-fig6.webp",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=14",
+      "sha256": "34d26ead769ff2c990e84b7c0a73048032cb3568ee60a8c442a4f3ea0c3f4ed4",
+      "bytes": 90848,
+      "width": 804,
+      "height": 210,
+      "pdf_page": 14,
+      "clip": [
+        105,
+        343,
+        507,
+        448
+      ]
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-fig7.webp",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=15",
+      "sha256": "a1945c973ab0bd8fe14a50217bd0dafcc6667d45230831dc80ba5dc3f7e34806",
+      "bytes": 244838,
+      "width": 804,
+      "height": 702,
+      "pdf_page": 15,
+      "clip": [
+        105,
+        84,
+        507,
+        435
+      ]
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-fig8.webp",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=15",
+      "sha256": "b6c443690f65250c2a82b63b18c1fa47457b1d84a9da9ac5f0810e30083754fd",
+      "bytes": 268160,
+      "width": 804,
+      "height": 560,
+      "pdf_page": 15,
+      "clip": [
+        105,
+        448,
+        507,
+        728
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/star-vton-arxiv-2607.11233v2/star-teaching.png",
+      "source_url": "https://arxiv.org/pdf/2607.11233v2#page=6",
+      "sha256": "616dbe2878329a4322d8837a27d4df9d4b9ef6015ace2e7149fa7c83d31b7422",
+      "bytes": 53022,
+      "width": 1200,
+      "height": 456,
+      "pdf_page": 6,
+      "clip": null
+    }
+  ]
+}

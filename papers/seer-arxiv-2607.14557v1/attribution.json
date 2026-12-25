@@ -1,0 +1,551 @@
+{
+  "paper": "Seeing the End at Step Zero: Accelerating Diffusion MLLMs via MLP Sparsity-Aware Truncation",
+  "authors": [
+    "Qicheng Zhao",
+    "Qi Sun",
+    "Zheyu Yan"
+  ],
+  "source": "https://arxiv.org/pdf/2607.14557v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=1",
+      "sha256": "c4304b2685144d2dc1bec9256a08b78dd08241c529298559697cb68a951ed2a7",
+      "bytes": 96728,
+      "width": 492,
+      "height": 342,
+      "pdf_page": 1,
+      "clip": [
+        316,
+        183,
+        562,
+        354
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=2",
+      "sha256": "ab287a108e633f5b3ad7b9705f0cdf29bbe5d375ba8d25a8da3894eff2e900ad",
+      "bytes": 92166,
+      "width": 494,
+      "height": 376,
+      "pdf_page": 2,
+      "clip": [
+        51,
+        81,
+        298,
+        269
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=4",
+      "sha256": "4ce2f909da3f43497f7fe16468f1a05cde23b5c00f41b8d97c0415f7654d976b",
+      "bytes": 192072,
+      "width": 1020,
+      "height": 736,
+      "pdf_page": 4,
+      "clip": [
+        51,
+        83,
+        561,
+        451
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=5",
+      "sha256": "c835d70a985f19f9fc9fc4d81ae1a645aacb34affff560b9cf776ae0dda85289",
+      "bytes": 150156,
+      "width": 1022,
+      "height": 480,
+      "pdf_page": 5,
+      "clip": [
+        51,
+        82,
+        562,
+        322
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-table1.png",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=7",
+      "sha256": "1865a06221b14125eaf59c4e13d391f4562960581bc4a885d4f9fd2220f99849",
+      "bytes": 323625,
+      "width": 1633,
+      "height": 942,
+      "pdf_page": 7,
+      "clip": [
+        51,
+        83,
+        561,
+        377
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=8",
+      "sha256": "ba10b7623886f2603915c12d28356d0122b8c5a7efdd6771a9ea46577dbc3735",
+      "bytes": 28896,
+      "width": 494,
+      "height": 408,
+      "pdf_page": 8,
+      "clip": [
+        51,
+        82,
+        298,
+        286
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-table2.png",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=8",
+      "sha256": "d2f8d268b67372ccbdee8877f1f984442ec09b91ea8543e2ebd5cf1660ca3387",
+      "bytes": 89731,
+      "width": 788,
+      "height": 532,
+      "pdf_page": 8,
+      "clip": [
+        51,
+        286,
+        297,
+        452
+      ]
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig6.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=8",
+      "sha256": "6842390570a27cb4c84ebebab073b10fd98daa4dcbd71ae7d0b6e1a00aa4459a",
+      "bytes": 18914,
+      "width": 492,
+      "height": 268,
+      "pdf_page": 8,
+      "clip": [
+        316,
+        81,
+        562,
+        215
+      ]
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig7.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=8",
+      "sha256": "a43e907537a80e4e78390619b8fc7da61aa9aeb288ff6e163334f75a5d4ef6c9",
+      "bytes": 45558,
+      "width": 492,
+      "height": 406,
+      "pdf_page": 8,
+      "clip": [
+        316,
+        222,
+        562,
+        425
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-table3.png",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=8",
+      "sha256": "1ef8fab4a34b05bdad25be841fda410e2a6369e4f7adbdfa35b94996842ef2ec",
+      "bytes": 30057,
+      "width": 772,
+      "height": 225,
+      "pdf_page": 8,
+      "clip": [
+        318,
+        621,
+        559,
+        691
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-table4.png",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=12",
+      "sha256": "31a92fffc97dbcf1f76e0b6605dd1089d8315a443a2e7fc7aa7cfdfa74af3f93",
+      "bytes": 55306,
+      "width": 788,
+      "height": 397,
+      "pdf_page": 12,
+      "clip": [
+        316,
+        251,
+        562,
+        375
+      ]
+    },
+    {
+      "id": "table5",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-table5.png",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=13",
+      "sha256": "499f32fc903d680263ca1426b9730d2ce3756279b3ecc747f1a5864d9109cf3b",
+      "bytes": 302296,
+      "width": 1633,
+      "height": 1236,
+      "pdf_page": 13,
+      "clip": [
+        51,
+        83,
+        561,
+        469
+      ]
+    },
+    {
+      "id": "table6",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-table6.png",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=14",
+      "sha256": "098ff287c9036291c699e0666f1316fc2f3d587c67a293c85a7a7b60974b7ac7",
+      "bytes": 343866,
+      "width": 1633,
+      "height": 1451,
+      "pdf_page": 14,
+      "clip": [
+        51,
+        83,
+        561,
+        536
+      ]
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig8.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=15",
+      "sha256": "6e86018e7a803c7657d3ea33d32f9b3e1accbc67bbe94729669ff35507386738",
+      "bytes": 42086,
+      "width": 1020,
+      "height": 380,
+      "pdf_page": 15,
+      "clip": [
+        51,
+        86,
+        561,
+        276
+      ]
+    },
+    {
+      "id": "fig9",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig9.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=15",
+      "sha256": "1fbcba493d3ed7f0e9eb83daf2a9bf9b75a6a9301fe200dc2477d7e9b54a867e",
+      "bytes": 66754,
+      "width": 1020,
+      "height": 524,
+      "pdf_page": 15,
+      "clip": [
+        51,
+        286,
+        561,
+        548
+      ]
+    },
+    {
+      "id": "table7",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-table7.png",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=16",
+      "sha256": "e02aac6d71042cc794e783762cd16ab0079088af049899c8d19bc2e04409e004",
+      "bytes": 254816,
+      "width": 1633,
+      "height": 1054,
+      "pdf_page": 16,
+      "clip": [
+        51,
+        83,
+        561,
+        412
+      ]
+    },
+    {
+      "id": "table8",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-table8.png",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=17",
+      "sha256": "d710ff9377b100b9be585ee2ed8378a7e3c9ec6e2823e28f468112192b28dfc4",
+      "bytes": 110869,
+      "width": 797,
+      "height": 538,
+      "pdf_page": 17,
+      "clip": [
+        51,
+        81,
+        300,
+        249
+      ]
+    },
+    {
+      "id": "table9",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-table9.png",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=17",
+      "sha256": "33d5f5df464ca03176080e048712130df820a51e3fd5aa5533e1afd344305b2d",
+      "bytes": 109209,
+      "width": 792,
+      "height": 538,
+      "pdf_page": 17,
+      "clip": [
+        314,
+        81,
+        561,
+        249
+      ]
+    },
+    {
+      "id": "fig10",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig10.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=17",
+      "sha256": "0fd0289bfdbfda751a8c2fc67d25e13cb74b74850596c9cc2bf916bde5d95079",
+      "bytes": 47504,
+      "width": 1020,
+      "height": 344,
+      "pdf_page": 17,
+      "clip": [
+        51,
+        251,
+        561,
+        423
+      ]
+    },
+    {
+      "id": "table10",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-table10.png",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=17",
+      "sha256": "682e7fb41266c1c2b701345ea952223e08849b91fef243379b10b30e8131007f",
+      "bytes": 59109,
+      "width": 791,
+      "height": 413,
+      "pdf_page": 17,
+      "clip": [
+        51,
+        491,
+        298,
+        620
+      ]
+    },
+    {
+      "id": "fig11",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig11.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=18",
+      "sha256": "fd989c47701f8f8c3453405260a3a78a0bf796742af01488ce0ec033a47d0f92",
+      "bytes": 85614,
+      "width": 1020,
+      "height": 402,
+      "pdf_page": 18,
+      "clip": [
+        51,
+        81,
+        561,
+        282
+      ]
+    },
+    {
+      "id": "table11",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-table11.png",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=18",
+      "sha256": "19fbd69ede5aadcf9110a736414c2e02e90a300bb0566173ed8ef52977338f4b",
+      "bytes": 78135,
+      "width": 788,
+      "height": 430,
+      "pdf_page": 18,
+      "clip": [
+        316,
+        452,
+        562,
+        586
+      ]
+    },
+    {
+      "id": "table12",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-table12.png",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=19",
+      "sha256": "6fd0a9cf56ce25bdadeda54d53ad6a67a67d8ee636fad456583f96de864c6571",
+      "bytes": 132963,
+      "width": 1633,
+      "height": 580,
+      "pdf_page": 19,
+      "clip": [
+        51,
+        83,
+        561,
+        264
+      ]
+    },
+    {
+      "id": "fig12",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig12.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=20",
+      "sha256": "441426a5eef4014a9da306d777893670ca91e4b331a5534b6c1fb882498dfd59",
+      "bytes": 175852,
+      "width": 1020,
+      "height": 722,
+      "pdf_page": 20,
+      "clip": [
+        51,
+        82,
+        561,
+        443
+      ]
+    },
+    {
+      "id": "fig13",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig13.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=21",
+      "sha256": "c47b062c32fd65256eff4877ba2f0ab1fd3d2e8c1fdb28bdae302b4e0d1e0ceb",
+      "bytes": 174452,
+      "width": 1020,
+      "height": 722,
+      "pdf_page": 21,
+      "clip": [
+        51,
+        82,
+        561,
+        443
+      ]
+    },
+    {
+      "id": "fig14",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig14.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=22",
+      "sha256": "7c68bcff8c8f030963a5ff716f5307a309ae46ed582809830558fe9f0970c3a8",
+      "bytes": 175764,
+      "width": 1020,
+      "height": 722,
+      "pdf_page": 22,
+      "clip": [
+        51,
+        82,
+        561,
+        443
+      ]
+    },
+    {
+      "id": "fig15",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig15.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=23",
+      "sha256": "bff41ac25acde23a340c20e64da06431eedb5ea85b7892bd417a56cef0d83a87",
+      "bytes": 268288,
+      "width": 1020,
+      "height": 722,
+      "pdf_page": 23,
+      "clip": [
+        51,
+        82,
+        561,
+        443
+      ]
+    },
+    {
+      "id": "fig16",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig16.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=24",
+      "sha256": "c37ab6d1cbc3495a608cdadca3bbd3ccc631e970e48c42dd1bd44885c3d02ef4",
+      "bytes": 269920,
+      "width": 1020,
+      "height": 722,
+      "pdf_page": 24,
+      "clip": [
+        51,
+        82,
+        561,
+        443
+      ]
+    },
+    {
+      "id": "fig17",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig17.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=25",
+      "sha256": "076a105a7df728cbf8db4f484b20cfffa1ed4d436a2ff6448e54cefdcae97dbb",
+      "bytes": 535780,
+      "width": 1600,
+      "height": 1063,
+      "pdf_page": 25,
+      "clip": [
+        53.79800033569336,
+        83.68829345703125,
+        558.2005004882812,
+        418.7869873046875
+      ]
+    },
+    {
+      "id": "fig18",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig18.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=25",
+      "sha256": "eac0bf3fb3491ce84f9e2f15951ab920ec6fe834f083f1851a87bf86354003f0",
+      "bytes": 388108,
+      "width": 1600,
+      "height": 597,
+      "pdf_page": 25,
+      "clip": [
+        53.79800033569336,
+        426.2332763671875,
+        558.2006225585938,
+        614.5390014648438
+      ]
+    },
+    {
+      "id": "fig19",
+      "kind": "paper",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-fig19.webp",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=26",
+      "sha256": "f846f137b40ff4f42a2f3c7c856aa4f51df4c6ed9edcf73e4bf90d1898f8e569",
+      "bytes": 178638,
+      "width": 1020,
+      "height": 426,
+      "pdf_page": 26,
+      "clip": [
+        51,
+        82,
+        561,
+        295
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/seer-arxiv-2607.14557v1/seer-teaching.png",
+      "source_url": "https://arxiv.org/pdf/2607.14557v1#page=5",
+      "sha256": "fe0bea0fef8da5f2c8d1ebb247eb2da9c387cc9aa0bd5ecfca99718f80b5941c",
+      "bytes": 53875,
+      "width": 1200,
+      "height": 456,
+      "pdf_page": 5,
+      "clip": null
+    }
+  ]
+}
