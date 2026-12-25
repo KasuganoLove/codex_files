@@ -1,0 +1,89 @@
+{
+  "title": "Where to Refine, When to Stop: Rethinking Redundancy via Latent Discrepancy for Efficient Visual Autoregressive Generation",
+  "authors": [
+    "Mei, Changwang",
+    "Wang, Peisong",
+    "Li, Zekun",
+    "Li, Changsheng",
+    "Qiu, Shuang",
+    "Hu, Qinghao",
+    "Li, Gang",
+    "Zhang, Yifan",
+    "Wei, Zhihui",
+    "Cheng, Jian"
+  ],
+  "source_version": "arxiv:2606.00310v1",
+  "source_pdf": "https://arxiv.org/pdf/2606.00310v1",
+  "source_abstract": "https://arxiv.org/abs/2606.00310v1",
+  "assets": [
+    {
+      "id": "ld-fig9",
+      "source_url": "https://arxiv.org/html/2606.00310v1/visual-2B.png",
+      "source_sha256": "07414a61d123b90ff90303f629aeea2950f320a846ac3d9451e4b503677995fa",
+      "source_bytes": 8132688,
+      "source_dimensions": [
+        1971,
+        2043
+      ],
+      "old_sha256": "d3df1c8df64c519b46f76b0aa48ccaa2f54a353e60809b82a00fbcebc1a458e8",
+      "old_bytes": 7355072,
+      "dimensions": [
+        3088,
+        3200
+      ],
+      "thumbnail_mae": 1.8497461080551147,
+      "thumbnail_corr": 0.9987497975797529,
+      "source_locator": {
+        "id": "ld-fig9",
+        "kind": "paper",
+        "caption": "原Figure9：Infinity-2B补充局部保真示例",
+        "source_url": "https://arxiv.org/pdf/2606.00310v1#page=17",
+        "source_locator": "Figure 9",
+        "pdf_page": 17,
+        "src": "assets/promoted/ld-pruning-2026/ld-fig9-display.webp",
+        "visual_check": "individually inspected with source page; provenance in receipts/crop-provenance.json",
+        "raster_src": "assets/ld-fig9.png",
+        "asset_selection": "PDF display render at max3200px, complete original figure area; original native-resolution extraction and PDF retained separately; not pixel-identical extraction",
+        "original_extraction_src": "assets/ld-fig9.png",
+        "display_source_pdf": "not-packaged:sources/tex/visual-2B.pdf",
+        "display_render_scale": 1.937046004842615,
+        "original_extraction_density_status": "preserves all embedded raster density; high-resolution PNG available"
+      }
+    },
+    {
+      "id": "ld-fig10",
+      "source_url": "https://arxiv.org/html/2606.00310v1/visual-8B.png",
+      "source_sha256": "e498d3a3da6f96095d8cc0b4fee4a4d7c7aeb76f78ebf4fd0119b33446d501c1",
+      "source_bytes": 8570227,
+      "source_dimensions": [
+        1968,
+        2044
+      ],
+      "old_sha256": "0e1b754e82be34deaaa4216bed6bc05a1cfdcb5d044fa03d97eb466e487a9494",
+      "old_bytes": 8565884,
+      "dimensions": [
+        3082,
+        3200
+      ],
+      "thumbnail_mae": 1.8889648914337158,
+      "thumbnail_corr": 0.9985960756191147,
+      "source_locator": {
+        "id": "ld-fig10",
+        "kind": "paper",
+        "caption": "原Figure10：Infinity-8B补充局部保真示例",
+        "source_url": "https://arxiv.org/pdf/2606.00310v1#page=18",
+        "source_locator": "Figure 10",
+        "pdf_page": 18,
+        "src": "assets/promoted/ld-pruning-2026/ld-fig10-display.webp",
+        "visual_check": "individually inspected with source page; provenance in receipts/crop-provenance.json",
+        "raster_src": "assets/ld-fig10.png",
+        "asset_selection": "PDF display render at max3200px, complete original figure area; original native-resolution extraction and PDF retained separately; not pixel-identical extraction",
+        "original_extraction_src": "assets/ld-fig10.png",
+        "display_source_pdf": "not-packaged:sources/tex/visual-8B.pdf",
+        "display_render_scale": 1.9358741681790683,
+        "original_extraction_density_status": "preserves all embedded raster density; high-resolution PNG available"
+      }
+    }
+  ],
+  "provenance": "Historical visible WebP crops are high-resolution renderings from the cited source figures, visually checked against arXiv direct PNGs (same content, different resolution). Figures only; PDF not mirrored."
+}
