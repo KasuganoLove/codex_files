@@ -1,0 +1,455 @@
+{
+  "title": "Out of Sight but Not Out of Mind: Hybrid Memory for Dynamic Video World Models",
+  "authors": [
+    "Kaijin Chen",
+    "Dingkang Liang",
+    "Xin Zhou",
+    "Yikang Ding",
+    "Xiaoqiang Liu",
+    "Pengfei Wan",
+    "Xiang Bai"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2603.25716v2",
+  "pdf_sha256": "cf47e18081426b4edfd391110a511428958f7274c49dc9ac49cfce5e7a824483",
+  "purpose": "Attributed paper figures and original educational assets. No paper PDF, private notes, or project credentials included.",
+  "assets": [
+    {
+      "id": "hydra-teaser",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "f995809eb7644a0f9d194d948bd3526bbaa0cc4ef24b1249f8be52d6d1527a4b",
+      "original_bytes": 556308,
+      "display_sha256": "f995809eb7644a0f9d194d948bd3526bbaa0cc4ef24b1249f8be52d6d1527a4b",
+      "display_bytes": 556308,
+      "dimensions": [
+        1038,
+        621
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=1",
+      "source_locator": "Figure1；PDF第1页",
+      "source_page": 1,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-teaser.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-teaser.webp"
+    },
+    {
+      "id": "hydra-exit-entry",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "583ae6b19d7e6f8b141515158ae29720ee536499edd83e292514504e89525611",
+      "original_bytes": 552190,
+      "display_sha256": "583ae6b19d7e6f8b141515158ae29720ee536499edd83e292514504e89525611",
+      "display_bytes": 552190,
+      "dimensions": [
+        1038,
+        474
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=5",
+      "source_locator": "Figure2；PDF第5页",
+      "source_page": 5,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-exit-entry.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-exit-entry.webp"
+    },
+    {
+      "id": "hydra-dataset",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "50ae0c5fdbbc6636c80644d256c14660edf6c03481174d41e83bb999f3eeb616",
+      "original_bytes": 536776,
+      "display_sha256": "50ae0c5fdbbc6636c80644d256c14660edf6c03481174d41e83bb999f3eeb616",
+      "display_bytes": 536776,
+      "dimensions": [
+        1038,
+        573
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=6",
+      "source_locator": "Figure3；PDF第6页",
+      "source_page": 6,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-dataset.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-dataset.webp"
+    },
+    {
+      "id": "hydra-architecture",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "52d57ec38d2d9c99be6dfec7eec9b61aa5505c2e3ad72ee0f58a832026c08bc0",
+      "original_bytes": 64646,
+      "display_sha256": "52d57ec38d2d9c99be6dfec7eec9b61aa5505c2e3ad72ee0f58a832026c08bc0",
+      "display_bytes": 64646,
+      "dimensions": [
+        534,
+        513
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=8",
+      "source_locator": "Figure4；PDF第8页",
+      "source_page": 8,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-architecture.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-architecture.webp"
+    },
+    {
+      "id": "hydra-camera",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "14e5c88a2b0eb5845db1262f1435a8d5e5be989acc886e0ab704ce7179530323",
+      "original_bytes": 14401,
+      "display_sha256": "14e5c88a2b0eb5845db1262f1435a8d5e5be989acc886e0ab704ce7179530323",
+      "display_bytes": 14401,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2603.25716v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-camera.svg",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-camera.svg"
+    },
+    {
+      "id": "hydra-framework",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "9d84acfafc00674d9e444ebbf455ab2f4cd0680afe13e2a6425ace133618f05b",
+      "original_bytes": 154426,
+      "display_sha256": "9d84acfafc00674d9e444ebbf455ab2f4cd0680afe13e2a6425ace133618f05b",
+      "display_bytes": 154426,
+      "dimensions": [
+        1044,
+        462
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=9",
+      "source_locator": "Figure5；PDF第9页",
+      "source_page": 9,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-framework.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-framework.webp"
+    },
+    {
+      "id": "hydra-memory",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "eeff4e35aa6f4dca336113554d7e6d1e222d0041be768ecdce20ec8fb6f78aab",
+      "original_bytes": 9449,
+      "display_sha256": "eeff4e35aa6f4dca336113554d7e6d1e222d0041be768ecdce20ec8fb6f78aab",
+      "display_bytes": 9449,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2603.25716v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-memory.svg",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-memory.svg"
+    },
+    {
+      "id": "hydra-affinity-paper",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "5a7f52800959cb32d32774b9faf604abb962e18551a2c25e85949fbe1cc40239",
+      "original_bytes": 13214,
+      "display_sha256": "5a7f52800959cb32d32774b9faf604abb962e18551a2c25e85949fbe1cc40239",
+      "display_bytes": 13214,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2603.25716v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-affinity-paper.svg",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-affinity-paper.svg"
+    },
+    {
+      "id": "hydra-affinity-code",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "83f9432c693f2f24c6d402b27a39d7c1c355d854cf870897d0227ac2fe585e57",
+      "original_bytes": 13284,
+      "display_sha256": "83f9432c693f2f24c6d402b27a39d7c1c355d854cf870897d0227ac2fe585e57",
+      "display_bytes": 13284,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2603.25716v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-affinity-code.svg",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-affinity-code.svg"
+    },
+    {
+      "id": "hydra-attention",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "06a150893b65c79261052577ca198844defb26ca537978cf651fb91d673345b6",
+      "original_bytes": 15641,
+      "display_sha256": "06a150893b65c79261052577ca198844defb26ca537978cf651fb91d673345b6",
+      "display_bytes": 15641,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2603.25716v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-attention.svg",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-attention.svg"
+    },
+    {
+      "id": "hydra-rider-example",
+      "kind": "teaching",
+      "mime": "image/svg+xml",
+      "original_sha256": "cf5cdada106d3f17ce671cc22ea21478e22dcc63f2aa2fba6ec141e8504083f6",
+      "original_bytes": 2724,
+      "display_sha256": "cf5cdada106d3f17ce671cc22ea21478e22dcc63f2aa2fba6ec141e8504083f6",
+      "display_bytes": 2724,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2603.25716v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-rider-example.svg",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-rider-example.svg"
+    },
+    {
+      "id": "hydra-flow",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "b7adf6ef71cc6609fa5b9efebe406774742c9ff7af5be56344e6b7753d96aa7d",
+      "original_bytes": 9428,
+      "display_sha256": "b7adf6ef71cc6609fa5b9efebe406774742c9ff7af5be56344e6b7753d96aa7d",
+      "display_bytes": 9428,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2603.25716v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-flow.svg",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-flow.svg"
+    },
+    {
+      "id": "hydra-loss",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "5fd18624553fbf504235115086d1c32443b9f8f21e9c54d7a8a09d1465447cfd",
+      "original_bytes": 14540,
+      "display_sha256": "5fd18624553fbf504235115086d1c32443b9f8f21e9c54d7a8a09d1465447cfd",
+      "display_bytes": 14540,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2603.25716v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-loss.svg",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-loss.svg"
+    },
+    {
+      "id": "hydra-comparison",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "aa9aa4fc8e1ef19cf36c0cb2cb56a2ef983d0aaafaeab157d92f5a0f041ef12f",
+      "original_bytes": 644580,
+      "display_sha256": "aa9aa4fc8e1ef19cf36c0cb2cb56a2ef983d0aaafaeab157d92f5a0f041ef12f",
+      "display_bytes": 644580,
+      "dimensions": [
+        1044,
+        648
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=13",
+      "source_locator": "Figure6；PDF第13页",
+      "source_page": 13,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-comparison.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-comparison.webp"
+    },
+    {
+      "id": "hydra-main-tables",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "b6a6d7ca97d3521c35f47c71cbb754a27377f3af7faec77c6840ef18d47e686c",
+      "original_bytes": 33762,
+      "display_sha256": "b6a6d7ca97d3521c35f47c71cbb754a27377f3af7faec77c6840ef18d47e686c",
+      "display_bytes": 33762,
+      "dimensions": [
+        1044,
+        408
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=12",
+      "source_locator": "Tables2–3；PDF第12页",
+      "source_page": 12,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-main-tables.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-main-tables.webp"
+    },
+    {
+      "id": "hydra-dsc-paper",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "4ef81ee3be2f24f71bc1dd3fa52655582fcf4f1e5b9f9a6448ee526754c448c4",
+      "original_bytes": 13332,
+      "display_sha256": "4ef81ee3be2f24f71bc1dd3fa52655582fcf4f1e5b9f9a6448ee526754c448c4",
+      "display_bytes": 13332,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2603.25716v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-dsc-paper.svg",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-dsc-paper.svg"
+    },
+    {
+      "id": "hydra-dsc-code",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "259cce7f8b96ce6d2c97326a4fbd3dce114b7877ce3241976749804f547de2b1",
+      "original_bytes": 12364,
+      "display_sha256": "259cce7f8b96ce6d2c97326a4fbd3dce114b7877ce3241976749804f547de2b1",
+      "display_bytes": 12364,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2603.25716v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-dsc-code.svg",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-dsc-code.svg"
+    },
+    {
+      "id": "hydra-kernel-table",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "92def74437c4ecedd6a7366f86fcf2edeb5ab76ec5f19b0910cf25dcb04c8f52",
+      "original_bytes": 16286,
+      "display_sha256": "92def74437c4ecedd6a7366f86fcf2edeb5ab76ec5f19b0910cf25dcb04c8f52",
+      "display_bytes": 16286,
+      "dimensions": [
+        1044,
+        222
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=13",
+      "source_locator": "Table4；PDF第13页",
+      "source_page": 13,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-kernel-table.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-kernel-table.webp"
+    },
+    {
+      "id": "hydra-retrieval-tables",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "5c340e45c7ecaa1623c126efe801a841325bd4680c85ed90e0f11cdeea5022b6",
+      "original_bytes": 25778,
+      "display_sha256": "5c340e45c7ecaa1623c126efe801a841325bd4680c85ed90e0f11cdeea5022b6",
+      "display_bytes": 25778,
+      "dimensions": [
+        1044,
+        444
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=14",
+      "source_locator": "Tables5–6；PDF第14页",
+      "source_page": 14,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-retrieval-tables.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-retrieval-tables.webp"
+    },
+    {
+      "id": "hydra-retrieval-qual",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "b6b4f4fe6191177c99c607a40e0e14ae1fac0a7fc57e0568e24764431161a994",
+      "original_bytes": 438200,
+      "display_sha256": "b6b4f4fe6191177c99c607a40e0e14ae1fac0a7fc57e0568e24764431161a994",
+      "display_bytes": 438200,
+      "dimensions": [
+        1044,
+        444
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=19",
+      "source_locator": "SupplementFigure3；PDF第19页",
+      "source_page": 19,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-retrieval-qual.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-retrieval-qual.webp"
+    },
+    {
+      "id": "hydra-distribution",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "1ca43d1395bc483da1e8f058e373892f231919f1e4ddae47e3d5690950bcea51",
+      "original_bytes": 234220,
+      "display_sha256": "1ca43d1395bc483da1e8f058e373892f231919f1e4ddae47e3d5690950bcea51",
+      "display_bytes": 234220,
+      "dimensions": [
+        1044,
+        345
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=20",
+      "source_locator": "SupplementFigure4；PDF第20页",
+      "source_page": 20,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-distribution.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-distribution.webp"
+    },
+    {
+      "id": "hydra-kernel-qual",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "f0ad849435c8609eec841a62fe1963bd1beb16f247507528fe0471fca1221ee2",
+      "original_bytes": 505050,
+      "display_sha256": "f0ad849435c8609eec841a62fe1963bd1beb16f247507528fe0471fca1221ee2",
+      "display_bytes": 505050,
+      "dimensions": [
+        1044,
+        495
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=20",
+      "source_locator": "SupplementFigure5；PDF第20页",
+      "source_page": 20,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-kernel-qual.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-kernel-qual.webp"
+    },
+    {
+      "id": "hydra-topk-qual",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "c47f660070bbaf4ca78986a703b901bdb32e2f3bfbaa240d1291385d2f947cf5",
+      "original_bytes": 423206,
+      "display_sha256": "c47f660070bbaf4ca78986a703b901bdb32e2f3bfbaa240d1291385d2f947cf5",
+      "display_bytes": 423206,
+      "dimensions": [
+        1044,
+        384
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=21",
+      "source_locator": "SupplementFigure6；PDF第21页",
+      "source_page": 21,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-topk-qual.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-topk-qual.webp"
+    },
+    {
+      "id": "hydra-supp-generation",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "8f05720544a84a708e2d22af7b7ab8abe59b43e7cfd300592ef8d706e74fba78",
+      "original_bytes": 606966,
+      "display_sha256": "8f05720544a84a708e2d22af7b7ab8abe59b43e7cfd300592ef8d706e74fba78",
+      "display_bytes": 606966,
+      "dimensions": [
+        1044,
+        495
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=18",
+      "source_locator": "SupplementFigure1；PDF第18页",
+      "source_page": 18,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-supp-generation.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-supp-generation.webp"
+    },
+    {
+      "id": "hydra-open-domain",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "c1b3abb4a95ca42e00da729647fa8e134602841c98ca4b0e5866a072a302f65a",
+      "original_bytes": 529780,
+      "display_sha256": "c1b3abb4a95ca42e00da729647fa8e134602841c98ca4b0e5866a072a302f65a",
+      "display_bytes": 529780,
+      "dimensions": [
+        1044,
+        501
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=19",
+      "source_locator": "SupplementFigure2；PDF第19页",
+      "source_page": 19,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-open-domain.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-open-domain.webp"
+    },
+    {
+      "id": "hydra-dataset-examples",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "b7c29023f41165ecc0119d1c31a50d7bb33c231df664c330329596500e29f37c",
+      "original_bytes": 1338328,
+      "display_sha256": "b7c29023f41165ecc0119d1c31a50d7bb33c231df664c330329596500e29f37c",
+      "display_bytes": 1338328,
+      "dimensions": [
+        1044,
+        969
+      ],
+      "source_url": "https://arxiv.org/pdf/2603.25716v2#page=21",
+      "source_locator": "SupplementFigure7；PDF第21页",
+      "source_page": 21,
+      "original_repo_file": "papers/hydra-hybrid-memory/historical/hydra-dataset-examples.webp",
+      "display_repo_file": "papers/hydra-hybrid-memory/historical/hydra-dataset-examples.webp"
+    }
+  ]
+}

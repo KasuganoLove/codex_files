@@ -1,0 +1,306 @@
+{
+  "title": "Infinite-World: Scaling Interactive World Models to 1000-Frame Horizons via Pose-Free Hierarchical Memory",
+  "authors": [
+    "Ruiqi Wu",
+    "Xuanhua He",
+    "Meng Cheng",
+    "Tianyu Yang",
+    "Yong Zhang",
+    "Zhuoliang Kang",
+    "Xunliang Cai",
+    "Xiaoming Wei",
+    "Chunle Guo",
+    "Chongyi Li",
+    "Ming-Ming Cheng"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2602.02393v2",
+  "pdf_sha256": "8ee84868837bc4eab6b9e905aa8100bef63b576ebf63ca6eeaefbba3dc496274",
+  "purpose": "Attributed paper figures and original educational assets. No paper PDF, private notes, or project credentials included.",
+  "assets": [
+    {
+      "id": "infinite-teaser",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "b518a8083db2f70e70abceedd9dca3764d06ad04e47b9ad5c9e263a48a318ad1",
+      "original_bytes": 728822,
+      "display_sha256": "b518a8083db2f70e70abceedd9dca3764d06ad04e47b9ad5c9e263a48a318ad1",
+      "display_bytes": 728822,
+      "dimensions": [
+        1461,
+        468
+      ],
+      "source_url": "https://arxiv.org/pdf/2602.02393v2#page=1",
+      "source_locator": "Figure1；PDF第1页",
+      "source_page": 1,
+      "original_repo_file": "papers/infinite-world/historical/infinite-teaser.webp",
+      "display_repo_file": "papers/infinite-world/historical/infinite-teaser.webp"
+    },
+    {
+      "id": "infinite-framework",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "8dd2054cc368e28a84b085e051e1fbcff3534cc72ea9ad6ab67be5cae86139f3",
+      "original_bytes": 228412,
+      "display_sha256": "8dd2054cc368e28a84b085e051e1fbcff3534cc72ea9ad6ab67be5cae86139f3",
+      "display_bytes": 228412,
+      "dimensions": [
+        1461,
+        603
+      ],
+      "source_url": "https://arxiv.org/pdf/2602.02393v2#page=4",
+      "source_locator": "Figure2；PDF第4页",
+      "source_page": 4,
+      "original_repo_file": "papers/infinite-world/historical/infinite-framework.webp",
+      "display_repo_file": "papers/infinite-world/historical/infinite-framework.webp"
+    },
+    {
+      "id": "infinite-scales",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "788b33069b6946244494f670280117cf8f2c4211f1cc818d58f9b639f8e4f023",
+      "original_bytes": 9090,
+      "display_sha256": "788b33069b6946244494f670280117cf8f2c4211f1cc818d58f9b639f8e4f023",
+      "display_bytes": 9090,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2602.02393v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/infinite-world/historical/infinite-scales.svg",
+      "display_repo_file": "papers/infinite-world/historical/infinite-scales.svg"
+    },
+    {
+      "id": "infinite-direct",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "017c9a579b71c0338ed31792e9b26ca19e9d5772cf7b8ce7e21bbde74e191893",
+      "original_bytes": 11142,
+      "display_sha256": "017c9a579b71c0338ed31792e9b26ca19e9d5772cf7b8ce7e21bbde74e191893",
+      "display_bytes": 11142,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2602.02393v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/infinite-world/historical/infinite-direct.svg",
+      "display_repo_file": "papers/infinite-world/historical/infinite-direct.svg"
+    },
+    {
+      "id": "infinite-hierarchy",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "8bd56d4e64e357c17a21ee6baa926e384aaf938bbf28bf184fe9341d16df4357",
+      "original_bytes": 16063,
+      "display_sha256": "8bd56d4e64e357c17a21ee6baa926e384aaf938bbf28bf184fe9341d16df4357",
+      "display_bytes": 16063,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2602.02393v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/infinite-world/historical/infinite-hierarchy.svg",
+      "display_repo_file": "papers/infinite-world/historical/infinite-hierarchy.svg"
+    },
+    {
+      "id": "infinite-memory-example",
+      "kind": "teaching",
+      "mime": "image/svg+xml",
+      "original_sha256": "502bdf4e26ebc6d5067c271ffe2e5dbf694990a797e36977176d17522660401a",
+      "original_bytes": 2702,
+      "display_sha256": "502bdf4e26ebc6d5067c271ffe2e5dbf694990a797e36977176d17522660401a",
+      "display_bytes": 2702,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2602.02393v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/infinite-world/historical/infinite-memory-example.svg",
+      "display_repo_file": "papers/infinite-world/historical/infinite-memory-example.svg"
+    },
+    {
+      "id": "infinite-inject",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "dc7e53bfae8043036a20c8457e0b3cc875ed700c9d267498513cbe8ea01d4543",
+      "original_bytes": 9586,
+      "display_sha256": "dc7e53bfae8043036a20c8457e0b3cc875ed700c9d267498513cbe8ea01d4543",
+      "display_bytes": 9586,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2602.02393v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/infinite-world/historical/infinite-inject.svg",
+      "display_repo_file": "papers/infinite-world/historical/infinite-inject.svg"
+    },
+    {
+      "id": "infinite-flow",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "00e70d02e97cef20bc1193efe421c7119129e11e323d3d56261b3d0709aaa758",
+      "original_bytes": 16224,
+      "display_sha256": "00e70d02e97cef20bc1193efe421c7119129e11e323d3d56261b3d0709aaa758",
+      "display_bytes": 16224,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2602.02393v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/infinite-world/historical/infinite-flow.svg",
+      "display_repo_file": "papers/infinite-world/historical/infinite-flow.svg"
+    },
+    {
+      "id": "infinite-thresholds",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_sha256": "31afd448190a62b51afb7ac3ba6dda488bdf5a266b0f4eed30784a003b719cf0",
+      "original_bytes": 12440,
+      "display_sha256": "31afd448190a62b51afb7ac3ba6dda488bdf5a266b0f4eed30784a003b719cf0",
+      "display_bytes": 12440,
+      "dimensions": null,
+      "source_url": "https://arxiv.org/pdf/2602.02393v2",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/infinite-world/historical/infinite-thresholds.svg",
+      "display_repo_file": "papers/infinite-world/historical/infinite-thresholds.svg"
+    },
+    {
+      "id": "infinite-pilot",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "4bf7dd6649e8e1997b7d94cfec7f49bc72b45459b4dd617f596211a2a10dadfd",
+      "original_bytes": 305654,
+      "display_sha256": "4bf7dd6649e8e1997b7d94cfec7f49bc72b45459b4dd617f596211a2a10dadfd",
+      "display_bytes": 305654,
+      "dimensions": [
+        708,
+        429
+      ],
+      "source_url": "https://arxiv.org/pdf/2602.02393v2#page=5",
+      "source_locator": "Figure3；PDF第5页",
+      "source_page": 5,
+      "original_repo_file": "papers/infinite-world/historical/infinite-pilot.webp",
+      "display_repo_file": "papers/infinite-world/historical/infinite-pilot.webp"
+    },
+    {
+      "id": "infinite-comparison",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "ccba42e16e96cabdfb03d1a10021a6805786b807a7181835ff1f72fc8262a4e8",
+      "original_bytes": 1573076,
+      "display_sha256": "ccba42e16e96cabdfb03d1a10021a6805786b807a7181835ff1f72fc8262a4e8",
+      "display_bytes": 1573076,
+      "dimensions": [
+        1461,
+        867
+      ],
+      "source_url": "https://arxiv.org/pdf/2602.02393v2#page=6",
+      "source_locator": "Figure4；PDF第6页",
+      "source_page": 6,
+      "original_repo_file": "papers/infinite-world/historical/infinite-comparison.webp",
+      "display_repo_file": "papers/infinite-world/historical/infinite-comparison.webp"
+    },
+    {
+      "id": "infinite-table1",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "885881d56bf00fd538ad9d96adcc4c4335018f9affa9cf1a5461e30f4022ff14",
+      "original_bytes": 36250,
+      "display_sha256": "885881d56bf00fd538ad9d96adcc4c4335018f9affa9cf1a5461e30f4022ff14",
+      "display_bytes": 36250,
+      "dimensions": [
+        1461,
+        321
+      ],
+      "source_url": "https://arxiv.org/pdf/2602.02393v2#page=7",
+      "source_locator": "Table1；PDF第7页",
+      "source_page": 7,
+      "original_repo_file": "papers/infinite-world/historical/infinite-table1.webp",
+      "display_repo_file": "papers/infinite-world/historical/infinite-table1.webp"
+    },
+    {
+      "id": "infinite-human",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "6a87f31dcb1717232fba38424c07925b39dddb92dee3298fa2669b4d1ff6d7f3",
+      "original_bytes": 433306,
+      "display_sha256": "6a87f31dcb1717232fba38424c07925b39dddb92dee3298fa2669b4d1ff6d7f3",
+      "display_bytes": 433306,
+      "dimensions": [
+        1323,
+        1932
+      ],
+      "source_url": "https://arxiv.org/pdf/2602.02393v2#page=12",
+      "source_locator": "AppendixA Figure6；PDF第12页",
+      "source_page": 12,
+      "original_repo_file": "papers/infinite-world/historical/infinite-human.webp",
+      "display_repo_file": "papers/infinite-world/historical/infinite-human.webp"
+    },
+    {
+      "id": "infinite-ablation",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "98a1fec11fbf7fbd90998a92aae42e5c5421e365abe123d97849536ddc7966c3",
+      "original_bytes": 15092,
+      "display_sha256": "98a1fec11fbf7fbd90998a92aae42e5c5421e365abe123d97849536ddc7966c3",
+      "display_bytes": 15092,
+      "dimensions": [
+        705,
+        267
+      ],
+      "source_url": "https://arxiv.org/pdf/2602.02393v2#page=8",
+      "source_locator": "Table2；PDF第8页",
+      "source_page": 8,
+      "original_repo_file": "papers/infinite-world/historical/infinite-ablation.webp",
+      "display_repo_file": "papers/infinite-world/historical/infinite-ablation.webp"
+    },
+    {
+      "id": "infinite-memory-cost",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "6640ea7d428f94a136af7768ac496283dd09ad2e3f62603324a406f040fb6bee",
+      "original_bytes": 22630,
+      "display_sha256": "6640ea7d428f94a136af7768ac496283dd09ad2e3f62603324a406f040fb6bee",
+      "display_bytes": 22630,
+      "dimensions": [
+        711,
+        393
+      ],
+      "source_url": "https://arxiv.org/pdf/2602.02393v2#page=8",
+      "source_locator": "Figure5；PDF第8页",
+      "source_page": 8,
+      "original_repo_file": "papers/infinite-world/historical/infinite-memory-cost.webp",
+      "display_repo_file": "papers/infinite-world/historical/infinite-memory-cost.webp"
+    },
+    {
+      "id": "infinite-extra7",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "a96586c961f603d94dab63b694524ffa8439da1facf4d966df950cd6df23a648",
+      "original_bytes": 2508718,
+      "display_sha256": "a96586c961f603d94dab63b694524ffa8439da1facf4d966df950cd6df23a648",
+      "display_bytes": 2508718,
+      "dimensions": [
+        1461,
+        1800
+      ],
+      "source_url": "https://arxiv.org/pdf/2602.02393v2#page=13",
+      "source_locator": "AppendixB Figure7；PDF第13页",
+      "source_page": 13,
+      "original_repo_file": "papers/infinite-world/historical/infinite-extra7.webp",
+      "display_repo_file": "papers/infinite-world/historical/infinite-extra7.webp"
+    },
+    {
+      "id": "infinite-extra8",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "0ef9274711eea9c8c6610ccfc9040ce5bd666650e647fde505cbb859f1bed0e7",
+      "original_bytes": 2856736,
+      "display_sha256": "0ef9274711eea9c8c6610ccfc9040ce5bd666650e647fde505cbb859f1bed0e7",
+      "display_bytes": 2856736,
+      "dimensions": [
+        1461,
+        1800
+      ],
+      "source_url": "https://arxiv.org/pdf/2602.02393v2#page=14",
+      "source_locator": "AppendixB Figure8；PDF第14页",
+      "source_page": 14,
+      "original_repo_file": "papers/infinite-world/historical/infinite-extra8.webp",
+      "display_repo_file": "papers/infinite-world/historical/infinite-extra8.webp"
+    }
+  ]
+}
