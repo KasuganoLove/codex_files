@@ -1,0 +1,192 @@
+{
+  "paper": "Physics-Guided Flow Matching for CT Image Reconstruction",
+  "authors": [
+    "Davide Evangelista"
+  ],
+  "source": "https://arxiv.org/pdf/2608.28256v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/physics-guided-flow-ct-arxiv-2608.28256v1/ct-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.28256v1#page=3",
+      "sha256": "25170be8444a01431360ccad7d3ff3f3d305e8bd02983985df86912dec83b6a4",
+      "bytes": 94566,
+      "width": 1208,
+      "height": 565,
+      "pdf_page": 3,
+      "clip": [
+        65,
+        66,
+        548,
+        292
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/physics-guided-flow-ct-arxiv-2608.28256v1/ct-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2608.28256v1#page=6",
+      "sha256": "b37356041d58398246c65a8e2f3dbc912a37b96b0c9c843be9f84fc156001bc4",
+      "bytes": 73790,
+      "width": 1208,
+      "height": 661,
+      "pdf_page": 6,
+      "clip": [
+        65,
+        65,
+        548,
+        329
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/physics-guided-flow-ct-arxiv-2608.28256v1/ct-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2608.28256v1#page=8",
+      "sha256": "7c9ba0eba35543785de171a9fc9e5f6ff798173cb268a6e5b75ce1da55206e7a",
+      "bytes": 81200,
+      "width": 1208,
+      "height": 848,
+      "pdf_page": 8,
+      "clip": [
+        65,
+        68,
+        548,
+        407
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/physics-guided-flow-ct-arxiv-2608.28256v1/ct-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2608.28256v1#page=10",
+      "sha256": "ba209db41a1c81bd2c1277f64e2c8493bd8839030c11bace2f44c3b61a1c77f2",
+      "bytes": 144640,
+      "width": 1206,
+      "height": 703,
+      "pdf_page": 10,
+      "clip": [
+        67,
+        64,
+        549,
+        345
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/physics-guided-flow-ct-arxiv-2608.28256v1/ct-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2608.28256v1#page=15",
+      "sha256": "6e7d055bbfe9d77cfc793ea07c10165a9a05e7b35525a343eee45df07d807347",
+      "bytes": 89586,
+      "width": 1206,
+      "height": 560,
+      "pdf_page": 15,
+      "clip": [
+        67,
+        458,
+        549,
+        682
+      ]
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "repo_file": "papers/physics-guided-flow-ct-arxiv-2608.28256v1/ct-fig6.webp",
+      "source_url": "https://arxiv.org/pdf/2608.28256v1#page=16",
+      "sha256": "cd2d30e33fc7bb024afc1af4933d23121156c1ab5a76c719b5d19829695aabf8",
+      "bytes": 90912,
+      "width": 1206,
+      "height": 556,
+      "pdf_page": 16,
+      "clip": [
+        67,
+        283,
+        549,
+        505
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/physics-guided-flow-ct-arxiv-2608.28256v1/ct-table1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.28256v1#page=9",
+      "sha256": "67430b86a06f34e81f9fa8e5901e3b3ea393b8cb6d9269b87a67ca1477c5df5c",
+      "bytes": 84184,
+      "width": 1213,
+      "height": 676,
+      "pdf_page": 9,
+      "clip": [
+        65,
+        65,
+        550,
+        335
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/physics-guided-flow-ct-arxiv-2608.28256v1/ct-table2.webp",
+      "source_url": "https://arxiv.org/pdf/2608.28256v1#page=14",
+      "sha256": "072af8c14b8356fbb41a78e1cc7f16ed128af8d846075068d99665026df8ca6b",
+      "bytes": 127130,
+      "width": 1213,
+      "height": 738,
+      "pdf_page": 14,
+      "clip": [
+        65,
+        64,
+        550,
+        359
+      ]
+    },
+    {
+      "id": "eq8-9",
+      "kind": "paper",
+      "repo_file": "papers/physics-guided-flow-ct-arxiv-2608.28256v1/ct-eq8-9.webp",
+      "source_url": "https://arxiv.org/pdf/2608.28256v1#page=6",
+      "sha256": "ed2169def68a00777e4207e996b574abc80b3d3f52dff5de0bfcdd63c5208564",
+      "bytes": 107932,
+      "width": 1210,
+      "height": 525,
+      "pdf_page": 6,
+      "clip": [
+        66,
+        430,
+        550,
+        640
+      ]
+    },
+    {
+      "id": "eq14-18",
+      "kind": "paper",
+      "repo_file": "papers/physics-guided-flow-ct-arxiv-2608.28256v1/ct-eq14-18.webp",
+      "source_url": "https://arxiv.org/pdf/2608.28256v1#page=13",
+      "sha256": "b663b5da91677bb5f6983eacdb6b955104c24e15633e4960dcf2745b5e600f97",
+      "bytes": 116246,
+      "width": 1210,
+      "height": 900,
+      "pdf_page": 13,
+      "clip": [
+        66,
+        270,
+        550,
+        630
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/physics-guided-flow-ct-arxiv-2608.28256v1/ct-teaching.webp",
+      "source_url": "https://arxiv.org/abs/2608.28256v1",
+      "sha256": "6dea95c463253d060afccce3d9bb2b4b50ba94d901df086d31810090315015c8",
+      "bytes": 38278,
+      "width": 1691,
+      "height": 611,
+      "pdf_page": null,
+      "clip": null
+    }
+  ]
+}
