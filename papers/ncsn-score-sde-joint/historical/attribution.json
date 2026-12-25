@@ -1,0 +1,419 @@
+{
+  "papers": [
+    {
+      "title": "Generative Modeling by Estimating Gradients of the Data Distribution",
+      "authors": [
+        "Yang Song",
+        "Stefano Ermon"
+      ],
+      "source": "https://arxiv.org/pdf/1907.05600v3"
+    },
+    {
+      "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+      "authors": [
+        "Yang Song",
+        "Jascha Sohl-Dickstein",
+        "Diederik P. Kingma",
+        "Abhishek Kumar",
+        "Stefano Ermon",
+        "Ben Poole"
+      ],
+      "source": "https://arxiv.org/pdf/2011.13456v2"
+    }
+  ],
+  "purpose": "Attributed original figure and table crops and self-authored mathematical teaching diagrams; byte-exact live native asset, faithful PNG for SVG display.",
+  "assets": [
+    {
+      "id": "score-eq-5",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3",
+      "label": "score-eq-5",
+      "native_sha256": "ef66e9f75ff4da3be96ef9c3c9cb17b798fce60325483f612d8fcad93321c9fe",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/ef66e9f75ff4da3be96ef9c3c9cb17b798fce60325483f612d8fcad93321c9fe.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/ef66e9f75ff4da3be96ef9c3c9cb17b798fce60325483f612d8fcad93321c9fe.png",
+      "display_sha256": "6fe0ff2287b90c3a07fb4fa38cd828809e5f926080b7698ce3f445d9e0ef4c77",
+      "width": 1099,
+      "height": 105,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "score-eq-8",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3",
+      "label": "score-eq-8",
+      "native_sha256": "88bfaa4e3caf1afe69767dcbef7440a07f6fcd6547a80688a33cc0fa8796f126",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/88bfaa4e3caf1afe69767dcbef7440a07f6fcd6547a80688a33cc0fa8796f126.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/88bfaa4e3caf1afe69767dcbef7440a07f6fcd6547a80688a33cc0fa8796f126.png",
+      "display_sha256": "7c84de1532683e67eeda1d16005783d578af2e050ba6a14ce2990b3a9f8bff9a",
+      "width": 358,
+      "height": 129,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "score-eq-12",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3",
+      "label": "score-eq-12",
+      "native_sha256": "24ab9d5e02609d1c3bf92eca2219cb9cfb41130096223640f38ed4e962d083ac",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/24ab9d5e02609d1c3bf92eca2219cb9cfb41130096223640f38ed4e962d083ac.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/24ab9d5e02609d1c3bf92eca2219cb9cfb41130096223640f38ed4e962d083ac.png",
+      "display_sha256": "6a01415df81204fef0f7150f5fec700ea8d19fd8ffc2c7b1ec5d018155646338",
+      "width": 1049,
+      "height": 131,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "ncsn_fig2_scores",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3#page=4",
+      "label": "NCSN 原图 2：真实与估计的 score",
+      "native_sha256": "0a8d236c753c73e14687317696d278e62dd3e9540d522a982d3400c1c0d6c526",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/0a8d236c753c73e14687317696d278e62dd3e9540d522a982d3400c1c0d6c526.webp",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/0a8d236c753c73e14687317696d278e62dd3e9540d522a982d3400c1c0d6c526.webp",
+      "display_sha256": "0a8d236c753c73e14687317696d278e62dd3e9540d522a982d3400c1c0d6c526",
+      "width": 1242,
+      "height": 1032
+    },
+    {
+      "id": "ncsn_fig3_mixing",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3#page=5",
+      "label": "NCSN 原图 3：真实 score 也不能保证有限时间混合",
+      "native_sha256": "d7eecb4881c97a4194b3f4a880a81d12d3f1d5ac5d2aebb1489a97b3c7be9c2b",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/d7eecb4881c97a4194b3f4a880a81d12d3f1d5ac5d2aebb1489a97b3c7be9c2b.webp",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/d7eecb4881c97a4194b3f4a880a81d12d3f1d5ac5d2aebb1489a97b3c7be9c2b.webp",
+      "display_sha256": "d7eecb4881c97a4194b3f4a880a81d12d3f1d5ac5d2aebb1489a97b3c7be9c2b",
+      "width": 1604,
+      "height": 776
+    },
+    {
+      "id": "teaching01_noise_ladder",
+      "evidence_kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3",
+      "label": "解析/数值教学示意（按已有规格重建）：同一分布的三个噪声层级；不是模型、GPU或论文实验结果",
+      "native_sha256": "9a31fa36c27f8fe22921a21c64fd6f3c8d1cddd3e3c0365938c8d10b2ffc5162",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/9a31fa36c27f8fe22921a21c64fd6f3c8d1cddd3e3c0365938c8d10b2ffc5162.webp",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/9a31fa36c27f8fe22921a21c64fd6f3c8d1cddd3e3c0365938c8d10b2ffc5162.webp",
+      "display_sha256": "9a31fa36c27f8fe22921a21c64fd6f3c8d1cddd3e3c0365938c8d10b2ffc5162",
+      "width": 2160,
+      "height": 1024,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "ncsn_fig4_progression",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3#page=7",
+      "label": "NCSN 原图 4：同一批样本逐层变清晰",
+      "native_sha256": "f747c8f31c4712cb8f971d2fdf2550e5b679f15cbf1543c931e2ec3345881da4",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/f747c8f31c4712cb8f971d2fdf2550e5b679f15cbf1543c931e2ec3345881da4.webp",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/f747c8f31c4712cb8f971d2fdf2550e5b679f15cbf1543c931e2ec3345881da4.webp",
+      "display_sha256": "f747c8f31c4712cb8f971d2fdf2550e5b679f15cbf1543c931e2ec3345881da4",
+      "width": 1104,
+      "height": 1188
+    },
+    {
+      "id": "score-eq-36",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3",
+      "label": "score-eq-36",
+      "native_sha256": "e407b0e719d00ae05ad56d24702124d15a41aa5f50a23851c0e7e6f970b8b8ca",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/e407b0e719d00ae05ad56d24702124d15a41aa5f50a23851c0e7e6f970b8b8ca.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/e407b0e719d00ae05ad56d24702124d15a41aa5f50a23851c0e7e6f970b8b8ca.png",
+      "display_sha256": "9849c1c95d620e57fe31ec671fd38d326f7e5f6d9fdd4f9cbf4eb214cb6b77b1",
+      "width": 596,
+      "height": 107,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "score-eq-38",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3",
+      "label": "score-eq-38",
+      "native_sha256": "bc03e0faf627cc524f22fe0a9b12e4c4a2a35c1b80af3c079de8a79e3568dfcb",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/bc03e0faf627cc524f22fe0a9b12e4c4a2a35c1b80af3c079de8a79e3568dfcb.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/bc03e0faf627cc524f22fe0a9b12e4c4a2a35c1b80af3c079de8a79e3568dfcb.png",
+      "display_sha256": "8dc76f4bf64c53034ac1e352c7c42c027f33a5a3f68dd8d37525026a201156ac",
+      "width": 715,
+      "height": 124,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "score-eq-41",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3",
+      "label": "score-eq-41",
+      "native_sha256": "05a4a3d5dbefd4a28cbaa8bb409c71804372ecea04fc711800d981e8878d99fe",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/05a4a3d5dbefd4a28cbaa8bb409c71804372ecea04fc711800d981e8878d99fe.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/05a4a3d5dbefd4a28cbaa8bb409c71804372ecea04fc711800d981e8878d99fe.png",
+      "display_sha256": "8799432f35470d5c034c5ee492e1d1d1efe6143192740c18afce0dba2dc1ae04",
+      "width": 552,
+      "height": 126,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "score-eq-43",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3",
+      "label": "score-eq-43",
+      "native_sha256": "fe74acf444a20be35a0124df431a839573c7ec9a738c20c3c18ed64004382bd5",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/fe74acf444a20be35a0124df431a839573c7ec9a738c20c3c18ed64004382bd5.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/fe74acf444a20be35a0124df431a839573c7ec9a738c20c3c18ed64004382bd5.png",
+      "display_sha256": "45dad40b7a82f4be49854183ec10212b9fc11654eaa0f1bc34ccdd1c03becd9b",
+      "width": 559,
+      "height": 450,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "score-eq-46",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3",
+      "label": "score-eq-46",
+      "native_sha256": "79af8bc6de189ae9414ef08af54f6bd4f19fac4c9b7d93fd8230e13b5521b947",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/79af8bc6de189ae9414ef08af54f6bd4f19fac4c9b7d93fd8230e13b5521b947.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/79af8bc6de189ae9414ef08af54f6bd4f19fac4c9b7d93fd8230e13b5521b947.png",
+      "display_sha256": "2f1c3cd7ec665d1b60d73969c79c4b53058e8969fd7aa4d01eafbc9030be671d",
+      "width": 1073,
+      "height": 99,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "score-eq-47",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3",
+      "label": "score-eq-47",
+      "native_sha256": "280555090f231257ac2d59f77579ca737829ceeba5c841103ea3d617f3d1bdbb",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/280555090f231257ac2d59f77579ca737829ceeba5c841103ea3d617f3d1bdbb.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/280555090f231257ac2d59f77579ca737829ceeba5c841103ea3d617f3d1bdbb.png",
+      "display_sha256": "da62f042a3f8a10eb8671e514178cbca984eaeb7964a6318eda5294991c5bf0b",
+      "width": 585,
+      "height": 128,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "teaching02_dsm_regression",
+      "evidence_kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3",
+      "label": "解析/数值教学示意（按已有规格重建）：很多标签如何回归成一个 score；不是模型、GPU或论文实验结果",
+      "native_sha256": "1b2eae08249f6c2b2c380045ff631ecd8e5fc95929c2667c09f44e00dd06835f",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/1b2eae08249f6c2b2c380045ff631ecd8e5fc95929c2667c09f44e00dd06835f.webp",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/1b2eae08249f6c2b2c380045ff631ecd8e5fc95929c2667c09f44e00dd06835f.webp",
+      "display_sha256": "1b2eae08249f6c2b2c380045ff631ecd8e5fc95929c2667c09f44e00dd06835f",
+      "width": 1920,
+      "height": 656,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "score-eq-55",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2011.13456v2",
+      "label": "score-eq-55",
+      "native_sha256": "b443c7fcd266443dee89f247f1dbe0b58a1396c63ca14c3f5f80cd31904b327e",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/b443c7fcd266443dee89f247f1dbe0b58a1396c63ca14c3f5f80cd31904b327e.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/b443c7fcd266443dee89f247f1dbe0b58a1396c63ca14c3f5f80cd31904b327e.png",
+      "display_sha256": "9580bf26be4d7fe18d2956f5186442b4d7d030205c0f7e0e688f41542db11861",
+      "width": 559,
+      "height": 99,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "score-eq-59",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2011.13456v2",
+      "label": "score-eq-59",
+      "native_sha256": "8983bef43c8c673765bcaf338441c19f9de64bd605229bd7ac6fa6ae95a10ea3",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/8983bef43c8c673765bcaf338441c19f9de64bd605229bd7ac6fa6ae95a10ea3.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/8983bef43c8c673765bcaf338441c19f9de64bd605229bd7ac6fa6ae95a10ea3.png",
+      "display_sha256": "547c7ad3fd142b941f95d122c7f00459b3dd2c2a7dd946c6cc2ed27a4e547067",
+      "width": 892,
+      "height": 270,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "score-eq-61",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2011.13456v2",
+      "label": "score-eq-61",
+      "native_sha256": "f9f31f57fee71dea5c6c46368ac658bcd250d97493e8d24eeb03e19d0456b5c3",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/f9f31f57fee71dea5c6c46368ac658bcd250d97493e8d24eeb03e19d0456b5c3.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/f9f31f57fee71dea5c6c46368ac658bcd250d97493e8d24eeb03e19d0456b5c3.png",
+      "display_sha256": "f7d64678dbd7836cb236c10dd46135edc34c4c42d20e9c34a52750f6e400aa81",
+      "width": 664,
+      "height": 122,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "sde_fig2_marginals",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2011.13456v2#page=4",
+      "label": "Score-SDE 原图 2：分布电影与不同轨迹",
+      "native_sha256": "0722d5b6b2ea593c26b2c722e2ad6985877987e117ce6de7f7123ee9b3dd4cbb",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/0722d5b6b2ea593c26b2c722e2ad6985877987e117ce6de7f7123ee9b3dd4cbb.webp",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/0722d5b6b2ea593c26b2c722e2ad6985877987e117ce6de7f7123ee9b3dd4cbb.webp",
+      "display_sha256": "0722d5b6b2ea593c26b2c722e2ad6985877987e117ce6de7f7123ee9b3dd4cbb",
+      "width": 1604,
+      "height": 840
+    },
+    {
+      "id": "sde-table1",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2011.13456v2#page=6",
+      "label": "Score-SDE 原表 1：在相同调用预算下比较采样",
+      "native_sha256": "91a809114e8f45b6867e2fd55f28ca37fc356b03404080474ad583964893426a",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/91a809114e8f45b6867e2fd55f28ca37fc356b03404080474ad583964893426a.webp",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/91a809114e8f45b6867e2fd55f28ca37fc356b03404080474ad583964893426a.webp",
+      "display_sha256": "91a809114e8f45b6867e2fd55f28ca37fc356b03404080474ad583964893426a",
+      "width": 1608,
+      "height": 564
+    },
+    {
+      "id": "score-eq-81",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2011.13456v2",
+      "label": "score-eq-81",
+      "native_sha256": "4792d12dc17f53b77eda29bf8124522a259a34893f36fe64d205a7c43cf8c172",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/4792d12dc17f53b77eda29bf8124522a259a34893f36fe64d205a7c43cf8c172.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/4792d12dc17f53b77eda29bf8124522a259a34893f36fe64d205a7c43cf8c172.png",
+      "display_sha256": "c0112ab4a262e825f1fdd451ce6a022d839f01e4f9067ea8c3b10d33586fa5ed",
+      "width": 591,
+      "height": 121,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "score-eq-83",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2011.13456v2",
+      "label": "score-eq-83",
+      "native_sha256": "835e27ac4ef5d1e2e9619a0525140b6b6b5b3ad2e8ad413e967a50a13b608ddf",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/835e27ac4ef5d1e2e9619a0525140b6b6b5b3ad2e8ad413e967a50a13b608ddf.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/835e27ac4ef5d1e2e9619a0525140b6b6b5b3ad2e8ad413e967a50a13b608ddf.png",
+      "display_sha256": "372bdf1697ee4af1180e4d37a035cb4fb574c19ef5f2e7d8b0b2579b00ee20e2",
+      "width": 617,
+      "height": 121,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "score-eq-85",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2011.13456v2",
+      "label": "score-eq-85",
+      "native_sha256": "4fd52ac6eb5431c47c174d007faf3fc4b363fc2417b58c958f70dc84797f3e70",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/4fd52ac6eb5431c47c174d007faf3fc4b363fc2417b58c958f70dc84797f3e70.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/4fd52ac6eb5431c47c174d007faf3fc4b363fc2417b58c958f70dc84797f3e70.png",
+      "display_sha256": "a111ed97ca7b125d3687876c55dc3080e563dccf124b125f4074a748e22568ee",
+      "width": 592,
+      "height": 122,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "teaching03_sde_ode_paths",
+      "evidence_kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2011.13456v2",
+      "label": "解析/数值教学示意（按已有规格重建）：相同初始样本，不同路径，相近总体分布；不是模型、GPU或论文实验结果",
+      "native_sha256": "8c8deee7ecefc7741dad4369637630409385e1571979781100b47bc75cce3d4c",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/8c8deee7ecefc7741dad4369637630409385e1571979781100b47bc75cce3d4c.webp",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/8c8deee7ecefc7741dad4369637630409385e1571979781100b47bc75cce3d4c.webp",
+      "display_sha256": "8c8deee7ecefc7741dad4369637630409385e1571979781100b47bc75cce3d4c",
+      "width": 1920,
+      "height": 1120,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "score-eq-92",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2011.13456v2",
+      "label": "score-eq-92",
+      "native_sha256": "0e0a0eef11139fceda3ac94efafca187d38366e7fe2a338db471b1713224194f",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/0e0a0eef11139fceda3ac94efafca187d38366e7fe2a338db471b1713224194f.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/0e0a0eef11139fceda3ac94efafca187d38366e7fe2a338db471b1713224194f.png",
+      "display_sha256": "d66db6fdee40f832bc7b648326a7837e339e0bcf5648c2e0cf16b03c2f56592d",
+      "width": 1117,
+      "height": 141,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    },
+    {
+      "id": "sde-tables2-3",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2011.13456v2#page=7",
+      "label": "Score-SDE 原表 2、3：不同模型与评估条件",
+      "native_sha256": "816c05c7fb7c48fd3832c21cde7b2fe39d77e1a367f532f7b6bee555bb5540ca",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/816c05c7fb7c48fd3832c21cde7b2fe39d77e1a367f532f7b6bee555bb5540ca.webp",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/816c05c7fb7c48fd3832c21cde7b2fe39d77e1a367f532f7b6bee555bb5540ca.webp",
+      "display_sha256": "816c05c7fb7c48fd3832c21cde7b2fe39d77e1a367f532f7b6bee555bb5540ca",
+      "width": 1596,
+      "height": 760
+    },
+    {
+      "id": "score-eq-103",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2011.13456v2",
+      "label": "score-eq-103",
+      "native_sha256": "46213456963f1e4f3f15cdf00c2234ef03788d65177942b581563f2fbbebd927",
+      "original_repo_file": "papers/ncsn-score-sde-joint/historical/46213456963f1e4f3f15cdf00c2234ef03788d65177942b581563f2fbbebd927.svg",
+      "display_repo_file": "papers/ncsn-score-sde-joint/historical/46213456963f1e4f3f15cdf00c2234ef03788d65177942b581563f2fbbebd927.png",
+      "display_sha256": "e512e0795bfb1d029529b2dca1cf2b1f0c06810f20d53a5e46df7428a959d7b5",
+      "width": 1044,
+      "height": 99,
+      "source_basis_urls": [
+        "https://arxiv.org/pdf/1907.05600v3",
+        "https://arxiv.org/pdf/2011.13456v2"
+      ]
+    }
+  ]
+}
