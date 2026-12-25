@@ -1,0 +1,558 @@
+{
+  "title": "DP2O-SR: Direct Perceptual Preference Optimization for Real-World Image Super-Resolution",
+  "formal_pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+  "arxiv": "https://arxiv.org/abs/2510.18851v1",
+  "assets": [
+    {
+      "id": "dp2o-reward",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 17071,
+      "original_sha256": "8cc237bd3b7151a6bb28bb57d346bdf0016995b6887f07c9f3593121b8ee636e",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-reward-eq.svg",
+      "display_bytes": 47494,
+      "display_sha256": "dd07576593d36a423228bfe810f39293f5f9f60e0cb52d52fd16b7320fbee888",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-reward-eq.png",
+      "dimensions": [
+        1600,
+        324
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+      "source_locator": null,
+      "pdf_page": null
+    },
+    {
+      "id": "dp2o-reward-teaching",
+      "kind": "teaching",
+      "mime": "image/webp",
+      "original_bytes": 20454,
+      "original_sha256": "19344f4fb352a3dfec6157614d33dc61a8c7a4e9eaa1bd1208e483a8cdf79590",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-reward-teaching.webp",
+      "display_bytes": 20454,
+      "display_sha256": "19344f4fb352a3dfec6157614d33dc61a8c7a4e9eaa1bd1208e483a8cdf79590",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-reward-teaching.webp",
+      "dimensions": [
+        1980,
+        666
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+      "source_locator": "独立解析教学；参见正文定义",
+      "pdf_page": null
+    },
+    {
+      "id": "dp2o-pairs-teaching",
+      "kind": "teaching",
+      "mime": "image/webp",
+      "original_bytes": 26762,
+      "original_sha256": "1ef3b28efc41b05ae487d08be42d1bf8dc92186abfe9f8855b8abf042ad48a5a",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-pairs-teaching.webp",
+      "display_bytes": 26762,
+      "display_sha256": "1ef3b28efc41b05ae487d08be42d1bf8dc92186abfe9f8855b8abf042ad48a5a",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-pairs-teaching.webp",
+      "dimensions": [
+        1800,
+        684
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+      "source_locator": "独立解析教学；参见正文定义",
+      "pdf_page": null
+    },
+    {
+      "id": "dp2o-curation-sd2",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 259090,
+      "original_sha256": "349d5610bdcede1cd4df24573249b7caf1a2e21e199412bbc4203b928266b454",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-curation-sd2.webp",
+      "display_bytes": 259090,
+      "display_sha256": "349d5610bdcede1cd4df24573249b7caf1a2e21e199412bbc4203b928266b454",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-curation-sd2.webp",
+      "dimensions": [
+        5400,
+        5400
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf#page=9",
+      "source_locator": "Figure4(a)：SD2的M与N/M",
+      "pdf_page": 9,
+      "author_direct_url": "https://arxiv.org/html/2510.18851v1/imgs/Fig3a.png",
+      "author_direct_sha256": "d2bfa3c18690d79a95f227fb2c96de90240d81e61930a79d8efcd043d2d62412",
+      "author_direct_bytes": 935872,
+      "author_direct_dimensions": [
+        5400,
+        5400
+      ],
+      "thumbnail_mae": 0.0,
+      "thumbnail_corr": 1.0,
+      "direct_exact": false
+    },
+    {
+      "id": "dp2o-curation-flux",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 260446,
+      "original_sha256": "b3b706c8acca1b6948f6c7944513380382552f72c6d6a59544583f9db3420398",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-curation-flux.webp",
+      "display_bytes": 260446,
+      "display_sha256": "b3b706c8acca1b6948f6c7944513380382552f72c6d6a59544583f9db3420398",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-curation-flux.webp",
+      "dimensions": [
+        5400,
+        5400
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf#page=9",
+      "source_locator": "Figure4(b)：FLUX的M与N/M",
+      "pdf_page": 9,
+      "author_direct_url": "https://arxiv.org/html/2510.18851v1/imgs/Fig3b.png",
+      "author_direct_sha256": "e5fbd6444ed322cae662511619812a07e8106f315a33a18a5af578f6cab9c135",
+      "author_direct_bytes": 912428,
+      "author_direct_dimensions": [
+        5400,
+        5400
+      ],
+      "thumbnail_mae": 0.0,
+      "thumbnail_corr": 1.0,
+      "direct_exact": false
+    },
+    {
+      "id": "dp2o-count",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 8108,
+      "original_sha256": "69f7097e31a71c4469e2257099fe8459829cada095a77becb1fe6963cb54da1d",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-count-eq.svg",
+      "display_bytes": 25190,
+      "display_sha256": "575759098eeebe1d61a5d4f4fd984de083457278374920c9997ec8da2c9e2465",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-count-eq.png",
+      "dimensions": [
+        1600,
+        189
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+      "source_locator": null,
+      "pdf_page": null
+    },
+    {
+      "id": "dp2o-dpo-prob",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 17583,
+      "original_sha256": "052cf93837bd95b472bfbdda0dc72f9b9abb043ddc7ca84efb01af86d3f5ef29",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-dpo-prob-eq.svg",
+      "display_bytes": 53356,
+      "display_sha256": "de9712546fc03fa0ae895a8b85c0f1d63ab63cbd3bd44b128da4d809103e8254",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-dpo-prob-eq.png",
+      "dimensions": [
+        1600,
+        296
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+      "source_locator": null,
+      "pdf_page": null
+    },
+    {
+      "id": "dp2o-noisy",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 17076,
+      "original_sha256": "126afa2815b70d470f25ff7c085fb709748d03373f0c0da8763eb3794bee1383",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-noisy-eq.svg",
+      "display_bytes": 33026,
+      "display_sha256": "616e99560459cc28ae9c6517c9940dbca6600d7beaf7f69e6acf2e7dcaf1cc68",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-noisy-eq.png",
+      "dimensions": [
+        1600,
+        157
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+      "source_locator": null,
+      "pdf_page": null
+    },
+    {
+      "id": "dp2o-source-loss",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 8816,
+      "original_sha256": "cb487dbc522bbc96802e048232b7d4881a6d47e9012ebea05991951681b7c5ae",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-source-loss.webp",
+      "display_bytes": 8816,
+      "display_sha256": "cb487dbc522bbc96802e048232b7d4881a6d47e9012ebea05991951681b7c5ae",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-source-loss.webp",
+      "dimensions": [
+        1203,
+        108
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf#page=3",
+      "source_locator": "Eq1：原文Diff-DPO目标",
+      "pdf_page": 3
+    },
+    {
+      "id": "dp2o-loss",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 16212,
+      "original_sha256": "31f72237e9e024ae6a5ebc94b3e7b16567ef1fe99306c8ec3299c06224fa6aed",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-loss-eq.svg",
+      "display_bytes": 34693,
+      "display_sha256": "06ff37bdcf37652033db344c24668056d129c63d7223444a0fc2e640b2a69304",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-loss-eq.png",
+      "dimensions": [
+        1600,
+        208
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+      "source_locator": null,
+      "pdf_page": null
+    },
+    {
+      "id": "dp2o-gradient",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 12648,
+      "original_sha256": "6b64a3ce88c88c7e9febd93b642554b69488e17df256b8f7d3c9c33501099b5d",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-gradient-eq.svg",
+      "display_bytes": 37183,
+      "display_sha256": "cb6b8e3adc6b94f1e3dcf8f0db26a461d5fc7991451f94a2dabd098074a1dfb5",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-gradient-eq.png",
+      "dimensions": [
+        1600,
+        174
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+      "source_locator": null,
+      "pdf_page": null
+    },
+    {
+      "id": "dp2o-gradient-teaching",
+      "kind": "teaching",
+      "mime": "image/webp",
+      "original_bytes": 55174,
+      "original_sha256": "e81dc474b5a622e0ac85de3a702d2f11a5b69b743ff01818d4295915c0b5c007",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-gradient-teaching.webp",
+      "display_bytes": 55174,
+      "display_sha256": "e81dc474b5a622e0ac85de3a702d2f11a5b69b743ff01818d4295915c0b5c007",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-gradient-teaching.webp",
+      "dimensions": [
+        1710,
+        781
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+      "source_locator": "独立解析教学；参见正文定义",
+      "pdf_page": null
+    },
+    {
+      "id": "dp2o-flow",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 19847,
+      "original_sha256": "8be21cc138a60489571562ce49b4e1da8ca2ff2ff464236a2f7351c80d4d7588",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-flow-eq.svg",
+      "display_bytes": 30078,
+      "display_sha256": "7eb953ca9e99b216bc572f23aaa1fcf5b959af2ba53cbfd1edf826268a607fc6",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-flow-eq.png",
+      "dimensions": [
+        1600,
+        132
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+      "source_locator": null,
+      "pdf_page": null
+    },
+    {
+      "id": "dp2o-hpo",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 14740,
+      "original_sha256": "529145e55fb37cbbcc1c4300bab5ff86b7a5166d575528bf9b73507157a187c4",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-hpo-eq.svg",
+      "display_bytes": 24606,
+      "display_sha256": "247caf70757a3b9a0c28cf353b2e9722771b0e59fadd96f4ef5f066f43b4dbc9",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-hpo-eq.png",
+      "dimensions": [
+        1600,
+        134
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+      "source_locator": null,
+      "pdf_page": null
+    },
+    {
+      "id": "dp2o-hpo-mean",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 16210,
+      "original_sha256": "eeb0a945619446f1ed4cfbd3233b73d683208e7c05b99b7b5cd6cea23172c0dd",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-hpo-mean-eq.svg",
+      "display_bytes": 27167,
+      "display_sha256": "3dee062d22b8cecb3e5658904894edf38e46c5b5afe31670bc423bb5fdd9b723",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-hpo-mean-eq.png",
+      "dimensions": [
+        1600,
+        139
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+      "source_locator": null,
+      "pdf_page": null
+    },
+    {
+      "id": "dp2o-hpo",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 7064,
+      "original_sha256": "421b73134e055f3ebc68c8e4664ecec301852fd88c929eac5bd3c2f0a07a681b",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-hpo.webp",
+      "display_bytes": 7064,
+      "display_sha256": "421b73134e055f3ebc68c8e4664ecec301852fd88c929eac5bd3c2f0a07a681b",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-hpo.webp",
+      "dimensions": [
+        507,
+        165
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf#page=22",
+      "source_locator": "Table3：HPO消融",
+      "pdf_page": 22
+    },
+    {
+      "id": "dp2o-arch-sd2",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 113610,
+      "original_sha256": "e2a93316c714f7444b001a73b25f42223066214df9f15004f14dfdaf48c37a84",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-arch-sd2.webp",
+      "display_bytes": 113610,
+      "display_sha256": "e2a93316c714f7444b001a73b25f42223066214df9f15004f14dfdaf48c37a84",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-arch-sd2.webp",
+      "dimensions": [
+        2506,
+        2533
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf#page=22",
+      "source_locator": "Figure7(a)：UNet与可训练控制分支",
+      "pdf_page": 22,
+      "author_direct_url": "https://arxiv.org/html/2510.18851v1/imgs/controlnet-sd2.png",
+      "author_direct_sha256": "4a61274686ecaf1cf8690660286a39f25efb472815b2c07f43d490a85ca5d702",
+      "author_direct_bytes": 238125,
+      "author_direct_dimensions": [
+        2454,
+        2252
+      ],
+      "thumbnail_mae": 215.23731994628906,
+      "thumbnail_corr": -0.28513775087664295,
+      "direct_exact": false,
+      "comparison_note": "Previously rendered archive excerpt includes the formal PDF subfigure caption and white margin. Author direct RGBA diagram has a different crop and transparency; exact historical excerpt preserved rather than substituted."
+    },
+    {
+      "id": "dp2o-arch-flux",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 113360,
+      "original_sha256": "3274a30c43cf3cf1d6862ec58eebde7871866317f376a2fc9df3c8e596b6503a",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-arch-flux.webp",
+      "display_bytes": 113360,
+      "display_sha256": "3274a30c43cf3cf1d6862ec58eebde7871866317f376a2fc9df3c8e596b6503a",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-arch-flux.webp",
+      "dimensions": [
+        2537,
+        2511
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf#page=22",
+      "source_locator": "Figure7(b)：MMDiT与四层控制分支",
+      "pdf_page": 22,
+      "author_direct_url": "https://arxiv.org/html/2510.18851v1/imgs/controlnet-flux.png",
+      "author_direct_sha256": "71f784704484f8b24daf1399b606e77addcd31fe5dc5e8f54468f75897fd54a1",
+      "author_direct_bytes": 242785,
+      "author_direct_dimensions": [
+        2454,
+        2252
+      ],
+      "thumbnail_mae": 217.9859161376953,
+      "thumbnail_corr": -0.25066978865321715,
+      "direct_exact": false,
+      "comparison_note": "Previously rendered archive excerpt includes the formal PDF subfigure caption and white margin. Author direct RGBA diagram has a different crop and transparency; exact historical excerpt preserved rather than substituted."
+    },
+    {
+      "id": "dp2o-fig1b",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 34164,
+      "original_sha256": "4841021c55b9acfeeddf81b2d39ed8eddb584293ba535c4a9e14fa14a437bae8",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-fig1b.webp",
+      "display_bytes": 34164,
+      "display_sha256": "4841021c55b9acfeeddf81b2d39ed8eddb584293ba535c4a9e14fa14a437bae8",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-fig1b.webp",
+      "dimensions": [
+        1200,
+        1800
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf#page=2",
+      "source_locator": "Figure1(b)：前500步与训练曲线",
+      "pdf_page": 2,
+      "author_direct_url": "https://arxiv.org/html/2510.18851v1/imgs/Fig1b.png",
+      "author_direct_sha256": "b4528b2bab9a83225e26383cb258ca9914fab7c621077d5931ed85afe41de1e0",
+      "author_direct_bytes": 121322,
+      "author_direct_dimensions": [
+        1200,
+        1800
+      ],
+      "thumbnail_mae": 0.0,
+      "thumbnail_corr": 1.0,
+      "direct_exact": false
+    },
+    {
+      "id": "dp2o-main",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 128962,
+      "original_sha256": "0090a5c2f0b2dc92ea3924fa5516eaf45928ca64ffe5e660bc88cc09eee3f672",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-main.webp",
+      "display_bytes": 128962,
+      "display_sha256": "0090a5c2f0b2dc92ea3924fa5516eaf45928ca64ffe5e660bc88cc09eee3f672",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-main.webp",
+      "dimensions": [
+        1212,
+        1284
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf#page=6",
+      "source_locator": "Table1：14指标与两个数据集",
+      "pdf_page": 6
+    },
+    {
+      "id": "dp2o-stats-sd2",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 107400,
+      "original_sha256": "a690f68fe5c326b7cbb530a340922a026ca36a2456778f3596f592259833dd51",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-stats-sd2.webp",
+      "display_bytes": 107400,
+      "display_sha256": "a690f68fe5c326b7cbb530a340922a026ca36a2456778f3596f592259833dd51",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-stats-sd2.webp",
+      "dimensions": [
+        2350,
+        1441
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf#page=9",
+      "source_locator": "Figure5(a)：SD2的Best/Mean/Worst",
+      "pdf_page": 9,
+      "author_direct_url": "https://arxiv.org/html/2510.18851v1/imgs/Fig5a.png",
+      "author_direct_sha256": "58e4d1faf28d5849987aa0a7367df437031ede131b5cc1d3abe3520bf0ab7f49",
+      "author_direct_bytes": 290753,
+      "author_direct_dimensions": [
+        2350,
+        1441
+      ],
+      "thumbnail_mae": 0.0,
+      "thumbnail_corr": 1.0,
+      "direct_exact": false
+    },
+    {
+      "id": "dp2o-stats-flux",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 108494,
+      "original_sha256": "e3b7f22e9a41f1c2864638bfd96fd944244ed556dd78bfc323c480d9d210f91c",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-stats-flux.webp",
+      "display_bytes": 108494,
+      "display_sha256": "e3b7f22e9a41f1c2864638bfd96fd944244ed556dd78bfc323c480d9d210f91c",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-stats-flux.webp",
+      "dimensions": [
+        2350,
+        1441
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf#page=9",
+      "source_locator": "Figure5(b)：FLUX的Best/Mean/Worst",
+      "pdf_page": 9,
+      "author_direct_url": "https://arxiv.org/html/2510.18851v1/imgs/Fig5b.png",
+      "author_direct_sha256": "72bf3e74b7920ded55737ebe9aff09f8258a39252f8d2de9446c0bd04129b1e3",
+      "author_direct_bytes": 300068,
+      "author_direct_dimensions": [
+        2350,
+        1441
+      ],
+      "thumbnail_mae": 0.0,
+      "thumbnail_corr": 0.9999999999999998,
+      "direct_exact": false
+    },
+    {
+      "id": "dp2o-seeds",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 21538,
+      "original_sha256": "b79d332e58f934fba96e34b93ef9b3f6425e02d5a8fe35067b3b53773e3356ae",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-seeds.webp",
+      "display_bytes": 21538,
+      "display_sha256": "b79d332e58f934fba96e34b93ef9b3f6425e02d5a8fe35067b3b53773e3356ae",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-seeds.webp",
+      "dimensions": [
+        1206,
+        228
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf#page=10",
+      "source_locator": "Table2：10个随机输出的均值与标准差",
+      "pdf_page": 10
+    },
+    {
+      "id": "dp2o-study",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 199582,
+      "original_sha256": "1ff46e9a157349bfe61f63435299a6d6fb496629d90eb7dbb0ae639985606a79",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-study.webp",
+      "display_bytes": 199582,
+      "display_sha256": "1ff46e9a157349bfe61f63435299a6d6fb496629d90eb7dbb0ae639985606a79",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-study.webp",
+      "dimensions": [
+        2141,
+        1472
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf#page=27",
+      "source_locator": "Figure10：用户研究与原图标注",
+      "pdf_page": 27
+    },
+    {
+      "id": "dp2o-cost-teaching",
+      "kind": "teaching",
+      "mime": "image/webp",
+      "original_bytes": 21498,
+      "original_sha256": "0034d85580d80d13d5ee0b42c13a95f8d5442a045264c9f69474f6d6adbd0305",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-cost-teaching.webp",
+      "display_bytes": 21498,
+      "display_sha256": "0034d85580d80d13d5ee0b42c13a95f8d5442a045264c9f69474f6d6adbd0305",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-cost-teaching.webp",
+      "dimensions": [
+        1800,
+        684
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+      "source_locator": "独立解析教学；参见正文定义",
+      "pdf_page": null
+    },
+    {
+      "id": "dp2o-cost",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 12211,
+      "original_sha256": "ce674d09f5d105d8b7931892e6676fbb21769696df6a63f33b552639bb72afd1",
+      "original_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-cost-eq.svg",
+      "display_bytes": 29672,
+      "display_sha256": "c07287b8a0eae7391529e056347f48b49dc3f41e1a446e3c8af5a8444763ddeb",
+      "display_repo_file": "papers/dp2osr-2510.18851v1/historical/dp2o-cost-eq.png",
+      "dimensions": [
+        1600,
+        133
+      ],
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
+      "source_locator": null,
+      "pdf_page": null
+    }
+  ],
+  "provenance": "Verified public original-paper excerpts and independent teaching illustration assets. The formal PDF and arXiv source are linked, not mirrored. Archived visible-image bytes are retained when the author direct rendering differs; vector equations have a PNG rendering companion.",
+  "authors": [
+    "Rongyuan Wu",
+    "Lingchen Sun",
+    "Zhengqiang Zhang",
+    "Shihao Wang",
+    "Tianhe Wu",
+    "Qiaosi Yi",
+    "Shuai Li",
+    "Lei Zhang"
+  ]
+}
