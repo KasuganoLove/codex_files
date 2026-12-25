@@ -1,0 +1,432 @@
+{
+  "title": "FlowDrag: 3D-aware Drag-based Image Editing with Mesh-guided Deformation Vector Flow Fields",
+  "authors": [
+    "Gwanhyeong Koo",
+    "Sunjae Yoon",
+    "Younghwan Lee",
+    "Ji Woo Hong",
+    "Chang D. Yoo"
+  ],
+  "venue": "ICML 2025, PMLR 267:31467–31485",
+  "official_page": "https://proceedings.mlr.press/v267/koo25a.html",
+  "original_pdf": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf",
+  "original_pdf_sha256": "ef7d76e8bfb456c87b382ec28fedad01e1fd5afbbebbeadfefa84da391cddc8d",
+  "assets": [
+    {
+      "id": "fig1",
+      "page": 1,
+      "crop": [
+        305,
+        190,
+        546,
+        322
+      ],
+      "file": "media/fig1.webp",
+      "bytes": 47740,
+      "sha256": "f5e0645c7c9da229c43311d970d0935072715c97c7a76151b1a41c2899f77586",
+      "dimensions": [
+        627,
+        344
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=1",
+      "repo_file": "papers/flowdrag-icml2025/fig1.webp"
+    },
+    {
+      "id": "fig2",
+      "page": 2,
+      "crop": [
+        52,
+        60,
+        546,
+        295
+      ],
+      "file": "media/fig2.webp",
+      "bytes": 157640,
+      "sha256": "7cb8c646b951e09dc3fe5478bf000e9051d2e14396aefecf11638ccd5e1ef807",
+      "dimensions": [
+        1285,
+        611
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=2",
+      "repo_file": "papers/flowdrag-icml2025/fig2.webp"
+    },
+    {
+      "id": "fig3",
+      "page": 4,
+      "crop": [
+        52,
+        60,
+        546,
+        260
+      ],
+      "file": "media/fig3.webp",
+      "bytes": 118224,
+      "sha256": "89669b172efba60d2d1adb6f1134cadfa9d36ff8853cd8bea3ca2eebee1ae29e",
+      "dimensions": [
+        1285,
+        520
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=4",
+      "repo_file": "papers/flowdrag-icml2025/fig3.webp"
+    },
+    {
+      "id": "fig4",
+      "page": 5,
+      "crop": [
+        52,
+        60,
+        546,
+        295
+      ],
+      "file": "media/fig4.webp",
+      "bytes": 115874,
+      "sha256": "df6df548469c7d36a43eb3d57273f51b146e531e4be749ef25266dc5088e9953",
+      "dimensions": [
+        1285,
+        611
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=5",
+      "repo_file": "papers/flowdrag-icml2025/fig4.webp"
+    },
+    {
+      "id": "fig5",
+      "page": 6,
+      "crop": [
+        305,
+        60,
+        546,
+        192
+      ],
+      "file": "media/fig5.webp",
+      "bytes": 56268,
+      "sha256": "9a1e75de621888393d966c262d95841128a525e47bf2937026b737393a75e4a4",
+      "dimensions": [
+        627,
+        344
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=6",
+      "repo_file": "papers/flowdrag-icml2025/fig5.webp"
+    },
+    {
+      "id": "fig6",
+      "page": 8,
+      "crop": [
+        52,
+        60,
+        294,
+        345
+      ],
+      "file": "media/fig6.webp",
+      "bytes": 123258,
+      "sha256": "475ec14236cf0a327ab72e75d0d7e47a2e9181880c1fe122821a175981578c6a",
+      "dimensions": [
+        630,
+        741
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=8",
+      "repo_file": "papers/flowdrag-icml2025/fig6.webp"
+    },
+    {
+      "id": "fig7",
+      "page": 8,
+      "crop": [
+        305,
+        60,
+        546,
+        178
+      ],
+      "file": "media/fig7.webp",
+      "bytes": 9210,
+      "sha256": "384da060b8fd24a6ab8f74b5f47590fe68b9d346dc50aab0811c81cac52429d0",
+      "dimensions": [
+        627,
+        307
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=8",
+      "repo_file": "papers/flowdrag-icml2025/fig7.webp"
+    },
+    {
+      "id": "fig8",
+      "page": 8,
+      "crop": [
+        305,
+        190,
+        546,
+        292
+      ],
+      "file": "media/fig8.webp",
+      "bytes": 14092,
+      "sha256": "ac2611e77231c8b6a5ca087f3a2985184ae9d2ef4ff5f6a57b5ef3eb541c7732",
+      "dimensions": [
+        627,
+        266
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=8",
+      "repo_file": "papers/flowdrag-icml2025/fig8.webp"
+    },
+    {
+      "id": "fig9",
+      "page": 9,
+      "crop": [
+        52,
+        60,
+        546,
+        292
+      ],
+      "file": "media/fig9.webp",
+      "bytes": 131046,
+      "sha256": "cbe222f2b98289dc41d68ec28d8261416714560ce91f2694cd968b6c382d7bff",
+      "dimensions": [
+        1285,
+        604
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=9",
+      "repo_file": "papers/flowdrag-icml2025/fig9.webp"
+    },
+    {
+      "id": "fig10",
+      "page": 14,
+      "crop": [
+        305,
+        60,
+        546,
+        330
+      ],
+      "file": "media/fig10.webp",
+      "bytes": 87770,
+      "sha256": "5f69c7c1e3d00b9b96e005685a380f319f1a7b0c135ffa392a9017576a0a14d7",
+      "dimensions": [
+        627,
+        702
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=14",
+      "repo_file": "papers/flowdrag-icml2025/fig10.webp"
+    },
+    {
+      "id": "fig11",
+      "page": 15,
+      "crop": [
+        52,
+        60,
+        294,
+        251
+      ],
+      "file": "media/fig11.webp",
+      "bytes": 63666,
+      "sha256": "a9429fb2ff07af33004d232430c38ff566a425fe5f59c96b10b2d93d3c37806a",
+      "dimensions": [
+        630,
+        497
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=15",
+      "repo_file": "papers/flowdrag-icml2025/fig11.webp"
+    },
+    {
+      "id": "fig12",
+      "page": 15,
+      "crop": [
+        305,
+        60,
+        546,
+        266
+      ],
+      "file": "media/fig12.webp",
+      "bytes": 60546,
+      "sha256": "3e5ae5816bedfbd08c98f9c61493736ab751c9664ff9bafabc6997fed03fd5c2",
+      "dimensions": [
+        627,
+        536
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=15",
+      "repo_file": "papers/flowdrag-icml2025/fig12.webp"
+    },
+    {
+      "id": "fig13",
+      "page": 16,
+      "crop": [
+        75,
+        80,
+        540,
+        683
+      ],
+      "file": "media/fig13.webp",
+      "bytes": 445590,
+      "sha256": "c9a90a8f34f7a6768915ddc56b4b7475159a0b18e32c3e48b9e0e8dc00d11184",
+      "dimensions": [
+        1209,
+        1568
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=16",
+      "repo_file": "papers/flowdrag-icml2025/fig13.webp"
+    },
+    {
+      "id": "fig14",
+      "page": 17,
+      "crop": [
+        70,
+        150,
+        540,
+        610
+      ],
+      "file": "media/fig14.webp",
+      "bytes": 252972,
+      "sha256": "7ee645dff2f43b27e204991c2d95df7532cbb6f05c47db54ba09444414dbd202",
+      "dimensions": [
+        1222,
+        1196
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=17",
+      "repo_file": "papers/flowdrag-icml2025/fig14.webp"
+    },
+    {
+      "id": "fig15",
+      "page": 18,
+      "crop": [
+        52,
+        170,
+        546,
+        507
+      ],
+      "file": "media/fig15.webp",
+      "bytes": 156804,
+      "sha256": "bf88b46716112976f50b771ee7ca02bf63595c1f69ff1eb66e634d61da4dcde9",
+      "dimensions": [
+        1285,
+        877
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=18",
+      "repo_file": "papers/flowdrag-icml2025/fig15.webp"
+    },
+    {
+      "id": "fig16",
+      "page": 19,
+      "crop": [
+        52,
+        210,
+        546,
+        561
+      ],
+      "file": "media/fig16.webp",
+      "bytes": 189430,
+      "sha256": "a97f91291bb7615fbb1a5f6264c2714c2267469299d2a49f787c3d84cb7beb23",
+      "dimensions": [
+        1285,
+        913
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=19",
+      "repo_file": "papers/flowdrag-icml2025/fig16.webp"
+    },
+    {
+      "id": "tab1",
+      "page": 7,
+      "crop": [
+        305,
+        73,
+        546,
+        198
+      ],
+      "file": "media/tab1.webp",
+      "bytes": 36290,
+      "sha256": "346d5418431eb780dc172cfb127fdc6175b8de0a5ef9c4022bc512c70ea335a2",
+      "dimensions": [
+        627,
+        326
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=7",
+      "repo_file": "papers/flowdrag-icml2025/tab1.webp"
+    },
+    {
+      "id": "tab2",
+      "page": 7,
+      "crop": [
+        305,
+        208,
+        546,
+        314
+      ],
+      "file": "media/tab2.webp",
+      "bytes": 31972,
+      "sha256": "58401bdec2352b41ee38abae241428c8ad3ed94683617a04ad6e8a2be2f759d6",
+      "dimensions": [
+        627,
+        277
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=7",
+      "repo_file": "papers/flowdrag-icml2025/tab2.webp"
+    },
+    {
+      "id": "tab3",
+      "page": 9,
+      "crop": [
+        52,
+        365,
+        294,
+        442
+      ],
+      "file": "media/tab3.webp",
+      "bytes": 19182,
+      "sha256": "9054a848e71d72a2716248202592f832f38f28ed9f4bac7afb35415657297e73",
+      "dimensions": [
+        630,
+        201
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=9",
+      "repo_file": "papers/flowdrag-icml2025/tab3.webp"
+    },
+    {
+      "id": "tab4",
+      "page": 13,
+      "crop": [
+        305,
+        73,
+        546,
+        195
+      ],
+      "file": "media/tab4.webp",
+      "bytes": 25050,
+      "sha256": "8f06ddf6eda2f62f89ff8fd719d88d6cc73536d221b6f3b38c6439e42f25db90",
+      "dimensions": [
+        627,
+        318
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=13",
+      "repo_file": "papers/flowdrag-icml2025/tab4.webp"
+    },
+    {
+      "id": "teaching-deformation",
+      "page": null,
+      "crop": null,
+      "file": "media/teaching-deformation.png",
+      "bytes": 112256,
+      "sha256": "f239b8dc5d62e69e6b456eba5136cfac9a8e59181aa9cf40991c9a605feb9a05",
+      "dimensions": [
+        1597,
+        640
+      ],
+      "kind": "teaching",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/a21b8b7783428b00b8d088738c9c5fe591a4d7ac/assets/koo25a/koo25a.pdf#page=6",
+      "repo_file": "papers/flowdrag-icml2025/teaching-deformation.png"
+    }
+  ],
+  "note": "Source paper figure and table excerpts with author attribution. Teaching graphic is independent scalar illustration, not a reproduced experiment. Original paper PDF and private notes are not included."
+}
