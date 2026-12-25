@@ -1,0 +1,368 @@
+{
+  "title": "The Promise of RL for Autoregressive Image Editing",
+  "authors": [
+    "Saba Ahmadi",
+    "Rabiul Awal",
+    "Ankur Sikarwar",
+    "Amirhossein Kazemnejad",
+    "Ge Ya Luo",
+    "Juan A. Rodriguez",
+    "Sai Rajeswar",
+    "Siva Reddy",
+    "Christopher Pal",
+    "Benno Krojer",
+    "Aishwarya Agrawal"
+  ],
+  "venue": "NeurIPS 2025",
+  "source_pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/aa5c083f9d387c49514eb5c4dc2dc16b-Paper-Conference.pdf",
+  "source_sha256": "e94c3ab0c9da168ca33e5fd8e85be59b64ef17f41dd080cd15a504f5c45d8e96",
+  "assets": [
+    {
+      "id": "fig1",
+      "file": "fig1.webp",
+      "page": 3,
+      "box": [
+        105,
+        69,
+        508,
+        352
+      ],
+      "width": 1129,
+      "height": 793,
+      "bytes": 260844,
+      "sha256": "d77a1d8ed90f5982ff3539c4b12df7b32a43d5fad921c5c34512741fcc487181",
+      "kind": "paper"
+    },
+    {
+      "id": "fig2",
+      "file": "fig2.webp",
+      "page": 4,
+      "box": [
+        105,
+        69,
+        508,
+        309
+      ],
+      "width": 1129,
+      "height": 673,
+      "bytes": 114986,
+      "sha256": "54ea341deee41c48d1ac9600dd56dccceed6f48ea7c01deced5b98a4641d5c53",
+      "kind": "paper"
+    },
+    {
+      "id": "tab1",
+      "file": "tab1.webp",
+      "page": 6,
+      "box": [
+        105,
+        69,
+        508,
+        168
+      ],
+      "width": 1129,
+      "height": 278,
+      "bytes": 51914,
+      "sha256": "d7c81db40d71c9a5d72b95ba6dbcb9ba21a7289617aa4743cd577f96aab36c1d",
+      "kind": "paper"
+    },
+    {
+      "id": "fig3",
+      "file": "fig3.webp",
+      "page": 6,
+      "box": [
+        105,
+        177,
+        508,
+        333
+      ],
+      "width": 1129,
+      "height": 438,
+      "bytes": 102458,
+      "sha256": "b7bb9a9332921238f1b6b3c978217a38de2ea931437595e688b69ecbde9633a1",
+      "kind": "paper"
+    },
+    {
+      "id": "tab2",
+      "file": "tab2.webp",
+      "page": 8,
+      "box": [
+        105,
+        69,
+        508,
+        325
+      ],
+      "width": 1129,
+      "height": 717,
+      "bytes": 145992,
+      "sha256": "d4ee91cd1247b97f65b89bf3d6fd779bd8b3dc35cf637e62c9bd41aa82f26fa1",
+      "kind": "paper"
+    },
+    {
+      "id": "fig4",
+      "file": "fig4.webp",
+      "page": 9,
+      "box": [
+        105,
+        69,
+        508,
+        229
+      ],
+      "width": 1129,
+      "height": 449,
+      "bytes": 89672,
+      "sha256": "54fa37933e033e58dcdf865c21196777547f8fb25224aa92823407f1885a83bd",
+      "kind": "paper"
+    },
+    {
+      "id": "fig5",
+      "file": "fig5.webp",
+      "page": 9,
+      "box": [
+        105,
+        239,
+        508,
+        437
+      ],
+      "width": 1129,
+      "height": 555,
+      "bytes": 122566,
+      "sha256": "c42705b92b36ba542efffcbb3271c3a4b7e6154e5f6553617b6a1e47e629f436",
+      "kind": "paper"
+    },
+    {
+      "id": "tab3",
+      "file": "tab3.webp",
+      "page": 10,
+      "box": [
+        105,
+        103,
+        508,
+        214
+      ],
+      "width": 1129,
+      "height": 312,
+      "bytes": 49586,
+      "sha256": "b6cc301b98e22687a07ab64e40cf251ed93520c2a09b6d93d4b6d1a077857573",
+      "kind": "paper"
+    },
+    {
+      "id": "alg1",
+      "file": "alg1.webp",
+      "page": 16,
+      "box": [
+        105,
+        470,
+        508,
+        661
+      ],
+      "width": 1129,
+      "height": 535,
+      "bytes": 68720,
+      "sha256": "1b8fa684a42924c9b9686acdd83ebe7a7eed29c6ace37c766d5eeade5197c957",
+      "kind": "paper"
+    },
+    {
+      "id": "tab4",
+      "file": "tab4.webp",
+      "page": 20,
+      "box": [
+        105,
+        162,
+        508,
+        251
+      ],
+      "width": 1129,
+      "height": 250,
+      "bytes": 56140,
+      "sha256": "9b3afa1e687c3aa5d1d96e629e5cff3bc8835deadaee773a2e063105bae78855",
+      "kind": "paper"
+    },
+    {
+      "id": "fig6",
+      "file": "fig6.webp",
+      "page": 20,
+      "box": [
+        105,
+        318,
+        508,
+        584
+      ],
+      "width": 1129,
+      "height": 746,
+      "bytes": 153130,
+      "sha256": "997f4211693c9c7d163bfb09d1a8fffbf4b408e74185a8405cbfb7464f1430fa",
+      "kind": "paper"
+    },
+    {
+      "id": "tab5",
+      "file": "tab5.webp",
+      "page": 21,
+      "box": [
+        105,
+        406,
+        508,
+        479
+      ],
+      "width": 1129,
+      "height": 206,
+      "bytes": 42824,
+      "sha256": "b3b1abd62a41990fa72daa0269f70fa15ba6cbef7e3a2991dedc31455c1ddac4",
+      "kind": "paper"
+    },
+    {
+      "id": "tab6",
+      "file": "tab6.webp",
+      "page": 21,
+      "box": [
+        105,
+        654,
+        508,
+        713
+      ],
+      "width": 1129,
+      "height": 166,
+      "bytes": 25262,
+      "sha256": "198c1b70a011d3223c80da1aecad92adf459c24e5a1b558a51a380447bcb539a",
+      "kind": "paper"
+    },
+    {
+      "id": "tab7",
+      "file": "tab7.webp",
+      "page": 22,
+      "box": [
+        105,
+        209,
+        508,
+        306
+      ],
+      "width": 1129,
+      "height": 272,
+      "bytes": 63436,
+      "sha256": "72538e9dfb411d2f88ba3fdbe099e86920b13caadbf5e75202a0488c4d9e48a3",
+      "kind": "paper"
+    },
+    {
+      "id": "tab8-9",
+      "file": "tab8-9.webp",
+      "page": 22,
+      "box": [
+        105,
+        453,
+        508,
+        598
+      ],
+      "width": 1129,
+      "height": 407,
+      "bytes": 49866,
+      "sha256": "0a3c528c14a5e4f12ecfcb01defe8d5fd556a6c4513f0253b45915855dd3d323",
+      "kind": "paper"
+    },
+    {
+      "id": "tab10-11",
+      "file": "tab10-11.webp",
+      "page": 23,
+      "box": [
+        105,
+        76,
+        508,
+        241
+      ],
+      "width": 1129,
+      "height": 463,
+      "bytes": 79604,
+      "sha256": "e45887af95fb4360260a684d4afe8d2e60da9b28da298b7ae58708e16e328592",
+      "kind": "paper"
+    },
+    {
+      "id": "fig7",
+      "file": "fig7.webp",
+      "page": 24,
+      "box": [
+        105,
+        69,
+        508,
+        415
+      ],
+      "width": 1129,
+      "height": 969,
+      "bytes": 198884,
+      "sha256": "bfc54f688bad8bfb577ee4336af7379a6872733579b2157fdfd5cf6fa9c373a7",
+      "kind": "paper"
+    },
+    {
+      "id": "tab12-15",
+      "file": "tab12-15.webp",
+      "page": 24,
+      "box": [
+        105,
+        422,
+        508,
+        683
+      ],
+      "width": 1129,
+      "height": 732,
+      "bytes": 110652,
+      "sha256": "e754cf8a2f01f51624bcf46d0715c7affaea0f9d6600fae102554f1a899a4073",
+      "kind": "paper"
+    },
+    {
+      "id": "tab16-17",
+      "file": "tab16-17.webp",
+      "page": 25,
+      "box": [
+        105,
+        69,
+        508,
+        198
+      ],
+      "width": 1129,
+      "height": 362,
+      "bytes": 43310,
+      "sha256": "56dc9e2e2cbe2931ec6b840849ce316168d7f5e39d4ab6b90deadb65dadff933",
+      "kind": "paper"
+    },
+    {
+      "id": "fig8",
+      "file": "fig8.webp",
+      "page": 26,
+      "box": [
+        105,
+        67,
+        508,
+        591
+      ],
+      "width": 1129,
+      "height": 1468,
+      "bytes": 291564,
+      "sha256": "60db6c4c12fe7ee4937fb418398d2be12cea2e297acb1b4b7335e87732c8d7e4",
+      "kind": "paper"
+    },
+    {
+      "id": "tab18",
+      "file": "tab18.webp",
+      "page": 27,
+      "box": [
+        105,
+        176,
+        508,
+        327
+      ],
+      "width": 1129,
+      "height": 424,
+      "bytes": 56474,
+      "sha256": "8d537651acf65c58cf7c5a2f54ed4e2db8acc11177fea8336c92280341830183",
+      "kind": "paper"
+    },
+    {
+      "id": "teaching-advantage",
+      "file": "teaching-advantage.png",
+      "page": null,
+      "width": 1513,
+      "height": 594,
+      "bytes": 56471,
+      "sha256": "7f0b8af71bdc20587f0a32c46100055ac3c07c8a5819c696b76ccdd2dcbeab39",
+      "kind": "teaching"
+    }
+  ],
+  "provenance": "Original paper figure and table crops, author-attributed. Original numerical teaching chart; not an experiment. Full PDF stays on the proceedings site."
+}
