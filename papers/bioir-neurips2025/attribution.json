@@ -1,0 +1,426 @@
+{
+  "title": "Bio-Inspired Image Restoration",
+  "authors": [
+    "Yuning Cui",
+    "Wenqi Ren",
+    "Alois Knoll"
+  ],
+  "edition": "NeurIPS 2025 publisher PDF",
+  "source_pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf",
+  "source_pdf_sha256": "43cda65b6eafb95f526979302c0fc23ed1c3bcf38ec10055ed5ecc13de2ccbe0",
+  "purpose": "Attributed research explanation and figures; original paper linked at publisher. Teaching diagrams are independently drawn examples. No full paper copied.",
+  "assets": [
+    {
+      "name": "bioir-fig1.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=2",
+      "pdf_page": 2,
+      "clip": [
+        102,
+        69,
+        509,
+        182
+      ],
+      "bytes": 166708,
+      "sha256": "a439210b0ca1321fbc6a9e38b1c4b25c9aef42f0ac46a2f4941b4df7e240521b",
+      "width": 1059,
+      "height": 295
+    },
+    {
+      "name": "bioir-fig2.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=2",
+      "pdf_page": 2,
+      "clip": [
+        103,
+        230,
+        510,
+        327
+      ],
+      "bytes": 157661,
+      "sha256": "53fe9bc3cb962efa0b2cb98f7deb7afa7bf50ffe40ee3d4844228fbf3992ce88",
+      "width": 1059,
+      "height": 253
+    },
+    {
+      "name": "bioir-fig3.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=4",
+      "pdf_page": 4,
+      "clip": [
+        103,
+        69,
+        510,
+        339
+      ],
+      "bytes": 231174,
+      "sha256": "955327fc7be6890534240c1f27be410aacbc98eb51dfe4308885bd01f776b595",
+      "width": 1059,
+      "height": 703
+    },
+    {
+      "name": "bioir-table1.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=7",
+      "pdf_page": 7,
+      "clip": [
+        101,
+        66,
+        509,
+        365
+      ],
+      "bytes": 324355,
+      "sha256": "6b6a3e56115110955b6b8a113f7e49b12a3ebfce72e0ec898f586a63f9a7ee4d",
+      "width": 1062,
+      "height": 778,
+      "note": "Original page layout includes table 1 and adjacent table 2."
+    },
+    {
+      "name": "bioir-table2.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=7",
+      "pdf_page": 7,
+      "clip": [
+        311,
+        270,
+        507,
+        365
+      ],
+      "bytes": 52270,
+      "sha256": "ffecf59dd498338ff9bec00e4689efbde6e09e6e897403eaf7439277f346ce6a",
+      "width": 511,
+      "height": 247
+    },
+    {
+      "name": "bioir-table3.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=7",
+      "pdf_page": 7,
+      "clip": [
+        101,
+        365,
+        510,
+        475
+      ],
+      "bytes": 102393,
+      "sha256": "3609ecbd215c7e2f37a94f5c5e7743e10bc1134e696749a71e4f113b10f271dc",
+      "width": 1064,
+      "height": 286
+    },
+    {
+      "name": "bioir-fig4.webp",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=8",
+      "pdf_page": 8,
+      "clip": [
+        101,
+        67,
+        510,
+        167
+      ],
+      "bytes": 261602,
+      "sha256": "da180e8ef89dbcf5ae25fc85f0288332fded8c64e2d98f26e4d73fac3d94356e",
+      "width": 1064,
+      "height": 261
+    },
+    {
+      "name": "bioir-table4.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=8",
+      "pdf_page": 8,
+      "clip": [
+        104,
+        187,
+        510,
+        307
+      ],
+      "bytes": 108510,
+      "sha256": "ad3be6fed0fda7be05565db56d762ccf9dfc264b572031d3b5cf5689c3a908f9",
+      "width": 1056,
+      "height": 313
+    },
+    {
+      "name": "bioir-table5.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=8",
+      "pdf_page": 8,
+      "clip": [
+        102,
+        310,
+        509,
+        432
+      ],
+      "bytes": 86342,
+      "sha256": "26420846220e88b4b9d63fd3399ad19799c242632808b66be50a7f08925916a8",
+      "width": 1059,
+      "height": 318
+    },
+    {
+      "name": "bioir-table6.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=9",
+      "pdf_page": 9,
+      "clip": [
+        105,
+        66,
+        509,
+        143
+      ],
+      "bytes": 51087,
+      "sha256": "1296fa690c06cd159bb3bd23bdee2ad0d58b16cc69945b7e5858918527c8f18c",
+      "width": 1051,
+      "height": 201
+    },
+    {
+      "name": "bioir-table7.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=9",
+      "pdf_page": 9,
+      "clip": [
+        103,
+        148,
+        510,
+        262
+      ],
+      "bytes": 125078,
+      "sha256": "ec3ed125dce61cf001492fc092fd74663e24be96be9e7dabd28c35c2d777cec4",
+      "width": 1059,
+      "height": 298
+    },
+    {
+      "name": "bioir-table8.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=9",
+      "pdf_page": 9,
+      "clip": [
+        103,
+        267,
+        510,
+        368
+      ],
+      "bytes": 68099,
+      "sha256": "8b169e1893bd2396f2f90964f24843ac21bd7bfae54bc361a9885fe787fe3fbd",
+      "width": 1059,
+      "height": 263
+    },
+    {
+      "name": "bioir-table9.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=24",
+      "pdf_page": 24,
+      "clip": [
+        125,
+        267,
+        485,
+        344
+      ],
+      "bytes": 42790,
+      "sha256": "ee38140ef7ccc7ea55d49a192a7ecb60b95e3a000eb04eb62fb1c9abfd3edf8a",
+      "width": 936,
+      "height": 201
+    },
+    {
+      "name": "bioir-table10.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=24",
+      "pdf_page": 24,
+      "clip": [
+        103,
+        475,
+        509,
+        536
+      ],
+      "bytes": 37417,
+      "sha256": "16ebfe9c638cf0a3dcd0ccb3f182ad9f8bdcf4e567e097ee4c2867bbd8b492fa",
+      "width": 1057,
+      "height": 159
+    },
+    {
+      "name": "bioir-table11.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=24",
+      "pdf_page": 24,
+      "clip": [
+        103,
+        571,
+        509,
+        666
+      ],
+      "bytes": 48798,
+      "sha256": "28792ebe8f94d64f408916b999340dc9fcc160f14c31548681b8ab3f0ebc6d68",
+      "width": 1057,
+      "height": 248
+    },
+    {
+      "name": "bioir-table12.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=25",
+      "pdf_page": 25,
+      "clip": [
+        165,
+        161,
+        445,
+        226
+      ],
+      "bytes": 26006,
+      "sha256": "0002b0282aed715759563bedce29eb718e7ba3432fe7f3c5b1e45ecafd323848",
+      "width": 728,
+      "height": 170
+    },
+    {
+      "name": "bioir-table13.png",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=25",
+      "pdf_page": 25,
+      "clip": [
+        103,
+        320,
+        510,
+        457
+      ],
+      "bytes": 93917,
+      "sha256": "ec8e88d1e077e59f1958dc39c900c6b87fd23bf2de9f4d7cd473f7c262c12dc8",
+      "width": 1059,
+      "height": 357
+    },
+    {
+      "name": "bioir-fig5.webp",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=27",
+      "pdf_page": 27,
+      "clip": [
+        103,
+        67,
+        510,
+        158
+      ],
+      "bytes": 189712,
+      "sha256": "dec7ce974a3145ac390ec960ced177f816dcc1e49a1515818a4c04bff0ae5f0b",
+      "width": 1059,
+      "height": 237
+    },
+    {
+      "name": "bioir-fig6.webp",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=27",
+      "pdf_page": 27,
+      "clip": [
+        103,
+        204,
+        510,
+        317
+      ],
+      "bytes": 247884,
+      "sha256": "8a08f254c916d79ed3f3b61545352618dfbb28051493a1439c1c1b5b3a69f2d0",
+      "width": 1059,
+      "height": 295
+    },
+    {
+      "name": "bioir-fig7.webp",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=27",
+      "pdf_page": 27,
+      "clip": [
+        103,
+        351,
+        510,
+        603
+      ],
+      "bytes": 597316,
+      "sha256": "2346cad342c66ee8aa44fd085211034b3fee9cab9d71f6086bdd36db520af25b",
+      "width": 1059,
+      "height": 656
+    },
+    {
+      "name": "bioir-fig8.webp",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=27",
+      "pdf_page": 27,
+      "clip": [
+        103,
+        618,
+        510,
+        697
+      ],
+      "bytes": 147098,
+      "sha256": "13f522f8c13b5210a8633538a456f3c58e8f8caef0a0807022a47da3fd5ef9d7",
+      "width": 1059,
+      "height": 207
+    },
+    {
+      "name": "bioir-fig9.webp",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=28",
+      "pdf_page": 28,
+      "clip": [
+        102,
+        68,
+        510,
+        410
+      ],
+      "bytes": 891930,
+      "sha256": "e53a1f6f49ca38a5ba52c7ad1419f3551ffa8569166b25d89d211af5e08c6584",
+      "width": 1061,
+      "height": 890
+    },
+    {
+      "name": "bioir-fig10.webp",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=28",
+      "pdf_page": 28,
+      "clip": [
+        102,
+        422,
+        510,
+        675
+      ],
+      "bytes": 519034,
+      "sha256": "d34bcb5a705cac766a2364469470b59530b0be00958032f11098b6f76929d5e4",
+      "width": 1061,
+      "height": 658
+    },
+    {
+      "name": "bioir-fig11.webp",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=29",
+      "pdf_page": 29,
+      "clip": [
+        103,
+        85,
+        510,
+        688
+      ],
+      "bytes": 1497468,
+      "sha256": "86d5f9a16b8cc43910edd429b9b3caa377c3492a2988484d96a51de8dd8bcb17",
+      "width": 1059,
+      "height": 1568
+    },
+    {
+      "name": "bioir-fig12.webp",
+      "kind": "paper",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf#page=30",
+      "pdf_page": 30,
+      "clip": [
+        103,
+        86,
+        510,
+        688
+      ],
+      "bytes": 1382382,
+      "sha256": "427ff235ef6fe0e8e552680adb288a4bb4d7b6791b19ed8a4fcb2ec53a902925",
+      "width": 1059,
+      "height": 1566
+    },
+    {
+      "name": "bioir-teaching.png",
+      "kind": "teaching",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf",
+      "pdf_page": null,
+      "clip": null,
+      "bytes": 79277,
+      "sha256": "7276be08c08b4c4927b872a3c5fb40550a242dafaf44735716c6f925176daf5b",
+      "width": 1200,
+      "height": 600
+    }
+  ]
+}

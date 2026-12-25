@@ -1,0 +1,183 @@
+{
+  "title": "SpectralDiT: Timestep-Conditioned Spectral Residual Correction for FlowMatching DiTs",
+  "authors": [
+    "Jiayu Tian"
+  ],
+  "edition": "arXiv:2606.18765v1",
+  "source_pdf": "https://arxiv.org/pdf/2606.18765v1",
+  "source_pdf_sha256": "be3377f42d98de5cb3aef9b8038f4e94abf3958587e992880266d93430e7589a",
+  "purpose": "Attributed research explanation and figures; original paper linked at publisher. Teaching diagrams are independently drawn examples. No full paper copied.",
+  "assets": [
+    {
+      "name": "spectraldit-fig1.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2606.18765v1#page=2",
+      "pdf_page": 2,
+      "clip": [
+        303,
+        50,
+        551,
+        430
+      ],
+      "bytes": 54747,
+      "sha256": "3ce30a5741e0de8f8d030ef45342c081b5be4036a71785d5412d3f1c9a5fe73a",
+      "width": 646,
+      "height": 988
+    },
+    {
+      "name": "spectraldit-fig2.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2606.18765v1#page=3",
+      "pdf_page": 3,
+      "clip": [
+        47,
+        48,
+        294,
+        291
+      ],
+      "bytes": 66717,
+      "sha256": "28198dae00526201d3a4906b99bb29d1c07b6ed4ca8708f4d8d17738488b2ad8",
+      "width": 643,
+      "height": 633
+    },
+    {
+      "name": "spectraldit-table1.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2606.18765v1#page=5",
+      "pdf_page": 5,
+      "clip": [
+        47,
+        145,
+        294,
+        297
+      ],
+      "bytes": 45004,
+      "sha256": "1d2feee934f5ec26af91d3c09b960a712ba95503c307852333abbc4acdd94c1b",
+      "width": 643,
+      "height": 396
+    },
+    {
+      "name": "spectraldit-table2.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2606.18765v1#page=5",
+      "pdf_page": 5,
+      "clip": [
+        303,
+        88,
+        553,
+        274
+      ],
+      "bytes": 100828,
+      "sha256": "55f4d877a86aae72abd8985b7a2faa871b9c8c1d74030bd81ac0235af9c8b942",
+      "width": 651,
+      "height": 485
+    },
+    {
+      "name": "spectraldit-fig3.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2606.18765v1#page=6",
+      "pdf_page": 6,
+      "clip": [
+        49,
+        58,
+        294,
+        213
+      ],
+      "bytes": 46734,
+      "sha256": "b241c430e2d699b0c622e8dbb05ce3409f908e21c73e2417931619150ba312e4",
+      "width": 638,
+      "height": 404
+    },
+    {
+      "name": "spectraldit-table3.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2606.18765v1#page=6",
+      "pdf_page": 6,
+      "clip": [
+        47,
+        291,
+        294,
+        406
+      ],
+      "bytes": 55040,
+      "sha256": "8a8f524a906f418d82f52a1636483721bd714f9f37fec10efd3fb3c900ea1fcf",
+      "width": 643,
+      "height": 300
+    },
+    {
+      "name": "spectraldit-table4.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2606.18765v1#page=6",
+      "pdf_page": 6,
+      "clip": [
+        302,
+        48,
+        551,
+        190
+      ],
+      "bytes": 71697,
+      "sha256": "026765b8036608c0c5bb82ad3fb3ef082f98a3012c39efe8c83bedd9e7751e5a",
+      "width": 648,
+      "height": 370
+    },
+    {
+      "name": "spectraldit-table5.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2606.18765v1#page=6",
+      "pdf_page": 6,
+      "clip": [
+        304,
+        194,
+        552,
+        323
+      ],
+      "bytes": 52649,
+      "sha256": "445d1428dbd06f7dca2e33463c7f3c023b23e3b6d3b3818cad3fb0b5c07fe703",
+      "width": 646,
+      "height": 336
+    },
+    {
+      "name": "spectraldit-fig4.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2606.18765v1#page=7",
+      "pdf_page": 7,
+      "clip": [
+        47,
+        48,
+        294,
+        220
+      ],
+      "bytes": 59050,
+      "sha256": "4f9dee3fd9a11e3b1e57dac940455d622e4cf5c507ed0cc968ab712f9f4b01e1",
+      "width": 643,
+      "height": 448
+    },
+    {
+      "name": "spectraldit-fig5.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2606.18765v1#page=7",
+      "pdf_page": 7,
+      "clip": [
+        302,
+        48,
+        550,
+        242
+      ],
+      "bytes": 58368,
+      "sha256": "0cc18bc7e8e8516a52018426656ca1dfd8c4561b50b2fd98b46ef570532c39ac",
+      "width": 645,
+      "height": 506
+    },
+    {
+      "name": "spectraldit-teaching.png",
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2606.18765v1",
+      "pdf_page": null,
+      "clip": null,
+      "bytes": 72988,
+      "sha256": "8d693b4e6f47d2641bca4bcc91fad7a0af86cade0ad6d1776b6fbee358c285c6",
+      "width": 1200,
+      "height": 600
+    }
+  ]
+}

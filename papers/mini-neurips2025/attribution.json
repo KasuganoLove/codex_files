@@ -1,0 +1,216 @@
+{
+  "title": "A Minimalistic Unified Framework for Incremental Learning across Image Restoration Tasks",
+  "authors": [
+    "Xiaoxuan Gong",
+    "Jie Ma"
+  ],
+  "edition": "NeurIPS 2025 publisher PDF",
+  "source_pdf": "https://papers.nips.cc/paper_files/paper/2025/file/30d0278f200f91407364eba31bee08dd-Paper-Conference.pdf",
+  "source_pdf_sha256": "b8d943ab5c669cba08def3a0b25c540106d72cb11ab87d7b114aa4690d9d5a82",
+  "purpose": "Attributed research explanation and figures; original paper linked at publisher. Teaching diagrams are independently drawn examples. No full paper copied.",
+  "assets": [
+    {
+      "name": "mini-fig1.png",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/30d0278f200f91407364eba31bee08dd-Paper-Conference.pdf#page=2",
+      "pdf_page": 2,
+      "clip": [
+        101,
+        68,
+        508,
+        259
+      ],
+      "bytes": 95414,
+      "sha256": "c738a126bfdc8aaf2dcf94f081f1fea191fa41bbc7401745af111e3ac67b73a6",
+      "width": 1059,
+      "height": 498
+    },
+    {
+      "name": "mini-fig2.png",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/30d0278f200f91407364eba31bee08dd-Paper-Conference.pdf#page=4",
+      "pdf_page": 4,
+      "clip": [
+        123,
+        68,
+        490,
+        269
+      ],
+      "bytes": 110846,
+      "sha256": "33491041d83a7b7c68107d6f52a90934e05c1d69613a5d67658c83ff66712e58",
+      "width": 955,
+      "height": 524
+    },
+    {
+      "name": "mini-fig3.png",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/30d0278f200f91407364eba31bee08dd-Paper-Conference.pdf#page=8",
+      "pdf_page": 8,
+      "clip": [
+        126,
+        65,
+        503,
+        371
+      ],
+      "bytes": 856615,
+      "sha256": "0252f0c16baffba4cf64317b54523233043ffdc4034ecd88ed57151b86435209",
+      "width": 981,
+      "height": 796
+    },
+    {
+      "name": "mini-fig4.png",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/30d0278f200f91407364eba31bee08dd-Paper-Conference.pdf#page=9",
+      "pdf_page": 9,
+      "clip": [
+        105,
+        67,
+        509,
+        164
+      ],
+      "bytes": 51123,
+      "sha256": "5849b2ccb10ef16ff5c5422bf158b71689dc336d938c90c656da53d1660ba3be",
+      "width": 1051,
+      "height": 253
+    },
+    {
+      "name": "mini-fig5.png",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/30d0278f200f91407364eba31bee08dd-Paper-Conference.pdf#page=9",
+      "pdf_page": 9,
+      "clip": [
+        157,
+        193,
+        413,
+        383
+      ],
+      "bytes": 324733,
+      "sha256": "4ba74cd19741a495d374c7e56b1705937f54ea4233363f9234a45461208f72f2",
+      "width": 666,
+      "height": 495
+    },
+    {
+      "name": "mini-table1.png",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/30d0278f200f91407364eba31bee08dd-Paper-Conference.pdf#page=3",
+      "pdf_page": 3,
+      "clip": [
+        101,
+        66,
+        509,
+        141
+      ],
+      "bytes": 38417,
+      "sha256": "efdc1c16d4336171ab104b66daa926c798d60bb22737471253de9bb6990ef0f0",
+      "width": 1062,
+      "height": 196
+    },
+    {
+      "name": "mini-table2.png",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/30d0278f200f91407364eba31bee08dd-Paper-Conference.pdf#page=6",
+      "pdf_page": 6,
+      "clip": [
+        102,
+        438,
+        509,
+        646
+      ],
+      "bytes": 193600,
+      "sha256": "9621032acac3124a7e81ba16e4f135a504a948c81460ebc071f3c51a0f5b8d5e",
+      "width": 1059,
+      "height": 542
+    },
+    {
+      "name": "mini-table3.png",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/30d0278f200f91407364eba31bee08dd-Paper-Conference.pdf#page=7",
+      "pdf_page": 7,
+      "clip": [
+        102,
+        283,
+        509,
+        398
+      ],
+      "bytes": 105451,
+      "sha256": "d4fba7c11dc8361b9a86c2c2cf0d9dc255074e0e020a609684b28bfbb2197c39",
+      "width": 1059,
+      "height": 300
+    },
+    {
+      "name": "mini-table4.png",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/30d0278f200f91407364eba31bee08dd-Paper-Conference.pdf#page=7",
+      "pdf_page": 7,
+      "clip": [
+        103,
+        652,
+        510,
+        724
+      ],
+      "bytes": 41328,
+      "sha256": "6ff4a6380d4c8c91840c9298ebb6852637e3ba19b466070d67ea677d9458ef6c",
+      "width": 1059,
+      "height": 188
+    },
+    {
+      "name": "mini-table5.png",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/30d0278f200f91407364eba31bee08dd-Paper-Conference.pdf#page=9",
+      "pdf_page": 9,
+      "clip": [
+        102,
+        517,
+        509,
+        614
+      ],
+      "bytes": 64187,
+      "sha256": "4c3701df1a91be88e98b050885a37438efacfbeb9b463ae08c4f8c52429896a1",
+      "width": 1059,
+      "height": 253
+    },
+    {
+      "name": "mini-table6.png",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/30d0278f200f91407364eba31bee08dd-Paper-Conference.pdf#page=13",
+      "pdf_page": 13,
+      "clip": [
+        145,
+        286,
+        467,
+        340
+      ],
+      "bytes": 31346,
+      "sha256": "c86e245c2abf7ea4896addf092b15f099cd90c0f6ace444268421f9d39d55832",
+      "width": 838,
+      "height": 141
+    },
+    {
+      "name": "mini-table7.png",
+      "kind": "paper",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/30d0278f200f91407364eba31bee08dd-Paper-Conference.pdf#page=13",
+      "pdf_page": 13,
+      "clip": [
+        102,
+        535,
+        510,
+        625
+      ],
+      "bytes": 64197,
+      "sha256": "1c69375ba4e3bcc811b753fd49964792d578f1f187d95752aaa1fdbbcb1a16c2",
+      "width": 1061,
+      "height": 234
+    },
+    {
+      "name": "mini-teaching.png",
+      "kind": "teaching",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/30d0278f200f91407364eba31bee08dd-Paper-Conference.pdf",
+      "pdf_page": null,
+      "clip": null,
+      "bytes": 74329,
+      "sha256": "466b4f9e5564514a63ae78106b47dc1e3f3cc59cc24583f229e4642d49a4b5fc",
+      "width": 1200,
+      "height": 600
+    }
+  ]
+}
