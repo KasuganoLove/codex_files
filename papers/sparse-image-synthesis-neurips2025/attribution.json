@@ -1,0 +1,184 @@
+{
+  "title": "Sparse Image Synthesis via Joint Latent and RoI Flow",
+  "authors": [
+    "Ziteng Gao",
+    "Jay Zhangjie Wu",
+    "Mike Zheng Shou"
+  ],
+  "venue": "NeurIPS 2025",
+  "source_pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d6f7e8076b5da40e2c55582b3707419e-Paper-Conference.pdf",
+  "source_sha256": "7dbb044e98acf6128dd92f2491d7ed9a23ad32ac2151628c942fbb278fe76477",
+  "assets": [
+    {
+      "id": "fig1",
+      "file": "fig1.webp",
+      "page": 2,
+      "box": [
+        105,
+        65,
+        508,
+        175
+      ],
+      "width": 1209,
+      "height": 330,
+      "bytes": 37502,
+      "sha256": "a5c005656c289c7e0c1c3b510faea475a920d238114e8e70405afca860ae0409",
+      "kind": "paper"
+    },
+    {
+      "id": "fig2",
+      "file": "fig2.webp",
+      "page": 4,
+      "box": [
+        105,
+        65,
+        508,
+        262
+      ],
+      "width": 1209,
+      "height": 591,
+      "bytes": 73464,
+      "sha256": "f3d536a7b6a9335c2e40d43b5a433eec838d604ac44b5b36a3aa86aaf94fdfaa",
+      "kind": "paper"
+    },
+    {
+      "id": "fig3",
+      "file": "fig3.webp",
+      "page": 5,
+      "box": [
+        105,
+        70,
+        271,
+        281
+      ],
+      "width": 498,
+      "height": 633,
+      "bytes": 81580,
+      "sha256": "31618e78383034fdd6e489be62e309741500f86ec4783f506cd89d2046d651c9",
+      "kind": "paper"
+    },
+    {
+      "id": "fig4",
+      "file": "fig4.webp",
+      "page": 5,
+      "box": [
+        283,
+        70,
+        508,
+        283
+      ],
+      "width": 675,
+      "height": 639,
+      "bytes": 47018,
+      "sha256": "644e9c22f412905f4a84c4cce9829fa7b7cf292285e65d2eb2515305bfc71efc",
+      "kind": "paper"
+    },
+    {
+      "id": "tab1",
+      "file": "tab1.webp",
+      "page": 6,
+      "box": [
+        105,
+        605,
+        508,
+        725
+      ],
+      "width": 1209,
+      "height": 360,
+      "bytes": 60114,
+      "sha256": "ec09536cd223d3c7cb3a68eeed68314cc2ed929fd5c1840438da9efcffe1ca99",
+      "kind": "paper"
+    },
+    {
+      "id": "fig5",
+      "file": "fig5.webp",
+      "page": 7,
+      "box": [
+        303,
+        414,
+        508,
+        569
+      ],
+      "width": 615,
+      "height": 465,
+      "bytes": 70154,
+      "sha256": "105a3397499ae97acbc5057db2fd6e8ca5ced2bb33c30ad3765feda8f7aa41ba",
+      "kind": "paper"
+    },
+    {
+      "id": "tab2-4",
+      "file": "tab2-4.webp",
+      "page": 7,
+      "box": [
+        105,
+        613,
+        508,
+        725
+      ],
+      "width": 1209,
+      "height": 336,
+      "bytes": 46546,
+      "sha256": "efa9b410d52a7fcac8f1a640e612edee9089a5f2488bd683faa32d2e3e6b0f0b",
+      "kind": "paper"
+    },
+    {
+      "id": "tab5",
+      "file": "tab5.webp",
+      "page": 8,
+      "box": [
+        105,
+        68,
+        508,
+        218
+      ],
+      "width": 1209,
+      "height": 450,
+      "bytes": 67328,
+      "sha256": "a25cd224b89860f7322d3a0d465fc2603d8c10a998674be7d760a9b6a9517b51",
+      "kind": "paper"
+    },
+    {
+      "id": "fig6",
+      "file": "fig6.webp",
+      "page": 9,
+      "box": [
+        105,
+        65,
+        508,
+        314
+      ],
+      "width": 1209,
+      "height": 747,
+      "bytes": 164916,
+      "sha256": "4105b8f1b3bd35b3634d3bb569ed46dbba609815e62621d473143efd771d5f78",
+      "kind": "paper"
+    },
+    {
+      "id": "tab6",
+      "file": "tab6.webp",
+      "page": 9,
+      "box": [
+        105,
+        576,
+        508,
+        726
+      ],
+      "width": 1209,
+      "height": 450,
+      "bytes": 65914,
+      "sha256": "5f3165519b4026f900cfab3643c9522ea5c8f6c9b7baae56b41e1d0d7163df33",
+      "kind": "paper"
+    },
+    {
+      "id": "teaching-count-schedule",
+      "file": "teaching-count-schedule.png",
+      "page": null,
+      "width": 1513,
+      "height": 593,
+      "bytes": 99393,
+      "sha256": "c6a3e8619e1fe9da81859952953e3e7a53620ba1cfa14dfaaec6a25d0c4e561b",
+      "kind": "teaching"
+    }
+  ],
+  "provenance": "Original official paper figures/tables from visible crops. Numerical scalar-count and schedule chart is original teaching, not paper experiment. Full PDF only linked."
+}
