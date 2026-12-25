@@ -1,0 +1,270 @@
+{
+  "title": "Understand Before You Generate: Self-Guided Training for Autoregressive Image Generation",
+  "authors": [
+    "Xiaoyu Yue",
+    "Zidong Wang",
+    "Yuqing Wang",
+    "Wenlong Zhang",
+    "Xihui Liu",
+    "Wanli Ouyang",
+    "Lei Bai",
+    "Luping Zhou"
+  ],
+  "venue": "NeurIPS 2025",
+  "source_pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d344cc77e474f72e9f86ff965009e7b9-Paper-Conference.pdf",
+  "source_sha256": "9a6c8839fe2c7e0bc53e129806f5b952afffe5a25fed14f63d2445beccb0f792",
+  "supplement_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d344cc77e474f72e9f86ff965009e7b9-Supplemental-Conference.zip",
+  "supplement_pdf_sha256": "15012719c0269db3aca69d3fe8091df6b6f12f0dffce3e4668ba65ed657bb574",
+  "assets": [
+    {
+      "id": "fig1",
+      "file": "fig1.webp",
+      "document": "main",
+      "page": 2,
+      "box": [
+        105,
+        68,
+        508,
+        227
+      ],
+      "width": 1209,
+      "height": 477,
+      "bytes": 104110,
+      "sha256": "aebf8133178fb2891f7c8729474785c3653b61f2b214f053df76064cc6fad67a",
+      "kind": "paper"
+    },
+    {
+      "id": "fig2",
+      "file": "fig2.webp",
+      "document": "main",
+      "page": 4,
+      "box": [
+        105,
+        68,
+        508,
+        262
+      ],
+      "width": 1209,
+      "height": 582,
+      "bytes": 90516,
+      "sha256": "13f76435c5c843226cab27ac5536680f828cdfeebb545fc4fabcf72190ccee15",
+      "kind": "paper"
+    },
+    {
+      "id": "fig3",
+      "file": "fig3.webp",
+      "document": "main",
+      "page": 5,
+      "box": [
+        105,
+        68,
+        508,
+        240
+      ],
+      "width": 1209,
+      "height": 516,
+      "bytes": 100734,
+      "sha256": "795201b235f5dee7d81eb77e1b4c1a9247bf551017aefb402d13bad0b8698a2d",
+      "kind": "paper"
+    },
+    {
+      "id": "eq6-7",
+      "file": "eq6-7.webp",
+      "document": "main",
+      "page": 6,
+      "box": [
+        105,
+        436,
+        508,
+        584
+      ],
+      "width": 1209,
+      "height": 444,
+      "bytes": 69064,
+      "sha256": "b5a8535e577d7ad54c40c90e1c50943a43c5efecbbf925665cd93c43eee19c6f",
+      "kind": "paper"
+    },
+    {
+      "id": "fig4",
+      "file": "fig4.webp",
+      "document": "main",
+      "page": 7,
+      "box": [
+        105,
+        70,
+        229,
+        286
+      ],
+      "width": 372,
+      "height": 648,
+      "bytes": 45170,
+      "sha256": "a9d88016e0c8e77a07d367350856d08e34e604d1abe3e5b4cac940f5db0b4827",
+      "kind": "paper"
+    },
+    {
+      "id": "tab1",
+      "file": "tab1.webp",
+      "document": "main",
+      "page": 7,
+      "box": [
+        229,
+        69,
+        508,
+        289
+      ],
+      "width": 837,
+      "height": 660,
+      "bytes": 99806,
+      "sha256": "689f7307e3f5011e86dbe0c7c0d1ac393e4612ac05578b460d2a43ba4a2650b9",
+      "kind": "paper"
+    },
+    {
+      "id": "fig5",
+      "file": "fig5.webp",
+      "document": "main",
+      "page": 7,
+      "box": [
+        105,
+        291,
+        508,
+        450
+      ],
+      "width": 1209,
+      "height": 477,
+      "bytes": 107762,
+      "sha256": "e7f5d91e69230691a82bf7fcd185aa0b312820d5c050f7684c37d178be72b282",
+      "kind": "paper"
+    },
+    {
+      "id": "tab2",
+      "file": "tab2.webp",
+      "document": "main",
+      "page": 8,
+      "box": [
+        105,
+        69,
+        508,
+        363
+      ],
+      "width": 1209,
+      "height": 882,
+      "bytes": 153472,
+      "sha256": "7314820c57234fc15bc30de9856dd0f389a037598c353176906c0bcca8e26918",
+      "kind": "paper"
+    },
+    {
+      "id": "tab3",
+      "file": "tab3.webp",
+      "document": "main",
+      "page": 8,
+      "box": [
+        105,
+        361,
+        508,
+        453
+      ],
+      "width": 1209,
+      "height": 276,
+      "bytes": 41548,
+      "sha256": "4304a45de2fadde7ae0b945013d4cda20ba3a62a809b26497f02aba3be94c151",
+      "kind": "paper"
+    },
+    {
+      "id": "tab4-6",
+      "file": "tab4-6.webp",
+      "document": "main",
+      "page": 9,
+      "box": [
+        105,
+        76,
+        508,
+        164
+      ],
+      "width": 1209,
+      "height": 264,
+      "bytes": 47304,
+      "sha256": "7c0c1029a6ad0579797d2e575283fa07a1aecadd42ed0b882e184f1fb0e86671",
+      "kind": "paper"
+    },
+    {
+      "id": "fig6",
+      "file": "fig6.webp",
+      "document": "main",
+      "page": 9,
+      "box": [
+        105,
+        253,
+        508,
+        536
+      ],
+      "width": 1209,
+      "height": 849,
+      "bytes": 338080,
+      "sha256": "6cc78eae1a7238bdcce0a3b7087fdbb2fd54e9e39db6bbd0d40fa3bfb9c6dc17",
+      "kind": "paper"
+    },
+    {
+      "id": "fig7",
+      "file": "fig7.webp",
+      "document": "main",
+      "page": 10,
+      "box": [
+        105,
+        68,
+        508,
+        274
+      ],
+      "width": 1209,
+      "height": 618,
+      "bytes": 144112,
+      "sha256": "b2d0aa04494a8bfcb14f26d1359388dc16a71a292bfc2eae0beeb007e269e2ce",
+      "kind": "paper"
+    },
+    {
+      "id": "tabA1",
+      "file": "tabA1.webp",
+      "document": "supplement",
+      "page": 1,
+      "box": [
+        105,
+        361,
+        508,
+        459
+      ],
+      "width": 1209,
+      "height": 294,
+      "bytes": 42756,
+      "sha256": "5ee6e6395fc8e2230fe005690671ee4286d9954111809e5be2ad904433c567c0",
+      "kind": "paper"
+    },
+    {
+      "id": "tabA2",
+      "file": "tabA2.webp",
+      "document": "supplement",
+      "page": 1,
+      "box": [
+        105,
+        567,
+        508,
+        635
+      ],
+      "width": 1209,
+      "height": 204,
+      "bytes": 20584,
+      "sha256": "d74dee656b7299d60dc8339b0cba8e992c69628ee539b63012405fae631421ee",
+      "kind": "paper"
+    },
+    {
+      "id": "teaching-loss",
+      "file": "teaching-loss.png",
+      "document": "teaching",
+      "page": null,
+      "width": 1513,
+      "height": 593,
+      "bytes": 115109,
+      "sha256": "197ead36041d708c5b2ea9370703d574bd6ed62be0d5543fdd9f509a1ea12e2a",
+      "kind": "teaching"
+    }
+  ],
+  "provenance": "Original paper figure and table excerpts, official supplement tables, and original numerical teaching plot; full PDF and supplement remain official links."
+}
