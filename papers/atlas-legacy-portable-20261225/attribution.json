@@ -1,0 +1,260 @@
+{
+  "purpose": "Attributed original paper figures from previously verified public sources, lossless display-size assets. No complete paper, private notes or site data copied.",
+  "assets": [
+    {
+      "name": "b72e0f0d4bf84565163c2ef35d17a4333b8c33c329eea96373777255700c0da7.webp",
+      "author": "Yu et al.",
+      "title": "Scaling Up to Excellence: Practicing Model Scaling for Photo-Realistic Image Restoration In the Wild",
+      "paper_id": "supir-2024",
+      "figure": "supir-negative",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Yu_Scaling_Up_to_CVPR_2024_supplemental.pdf#page=5",
+      "source_locator": "Appendix A.4 / Figure 19；PDF第5页",
+      "sha256": "b72e0f0d4bf84565163c2ef35d17a4333b8c33c329eea96373777255700c0da7",
+      "bytes": 2665178,
+      "dimensions": [
+        1590,
+        1992
+      ]
+    },
+    {
+      "name": "0c1d82becb806a9d34a65c634d246f212690b657845943728aa40d0ebf1ad56a.webp",
+      "author": "Liu et al.",
+      "title": "I²SB: Image-to-Image Schrödinger Bridge",
+      "paper_id": "i2sb-2023",
+      "figure": "Figure 13",
+      "source_url": "https://proceedings.mlr.press/v202/liu23ai/liu23ai.pdf#page=16",
+      "source_locator": null,
+      "sha256": "0c1d82becb806a9d34a65c634d246f212690b657845943728aa40d0ebf1ad56a",
+      "bytes": 2493834,
+      "dimensions": [
+        1179,
+        1496
+      ]
+    },
+    {
+      "name": "9ab257450a4568e74a50527a5cf36189c97e0567bc658b36e87d34ebb9c10288.webp",
+      "author": "Wang et al.",
+      "title": "SinSR: Diffusion-Based Image Super-Resolution in a Single Step",
+      "paper_id": "sinsr-2024",
+      "figure": "sin-supp-i",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Wang_SinSR_Diffusion-Based_Image_CVPR_2024_supplemental.pdf#page=10",
+      "source_locator": "sin-supp-i, PDF p10",
+      "sha256": "9ab257450a4568e74a50527a5cf36189c97e0567bc658b36e87d34ebb9c10288",
+      "bytes": 2215644,
+      "dimensions": [
+        1298,
+        1714
+      ]
+    },
+    {
+      "name": "f3f49c3d36b0e466be5de47cf9fd8209ace3722e085a88d3267fdf2355325bcb.webp",
+      "author": "Luo et al.",
+      "title": "Image Restoration with Mean-Reverting Stochastic Differential Equations",
+      "paper_id": "irsde-2023",
+      "figure": "Figures 6–8",
+      "source_url": "https://proceedings.mlr.press/v202/luo23b/luo23b.pdf#page=7",
+      "source_locator": null,
+      "sha256": "f3f49c3d36b0e466be5de47cf9fd8209ace3722e085a88d3267fdf2355325bcb",
+      "bytes": 1987628,
+      "dimensions": [
+        1647,
+        1384
+      ]
+    },
+    {
+      "name": "f2b7346256e3e4491813d46ff15e541e9fcfab8c9e05464a89040efa8ed5a42e.webp",
+      "author": "Peruzzo et al.",
+      "title": "Multi-Scale Local Speculative Decoding for Image Generation",
+      "paper_id": "mulo-sd",
+      "figure": "mulo-fig13",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Peruzzo_Multi-Scale_Local_Speculative_CVPR_2026_supplemental.pdf#page=9",
+      "source_locator": "Supplement Figure 13",
+      "sha256": "f2b7346256e3e4491813d46ff15e541e9fcfab8c9e05464a89040efa8ed5a42e",
+      "bytes": 1383754,
+      "dimensions": [
+        1014,
+        1286
+      ]
+    },
+    {
+      "name": "f747c8f31c4712cb8f971d2fdf2550e5b679f15cbf1543c931e2ec3345881da4.webp",
+      "author": "Yang Song and Stefano Ermon",
+      "title": "Generative Modeling by Estimating Gradients of the Data Distribution",
+      "paper_id": "ncsn-2019",
+      "figure": "ncsn_fig4_progression",
+      "source_url": "https://arxiv.org/pdf/1907.05600v3#page=7",
+      "source_locator": "NCSN 原图 4：同一批样本逐层变清晰",
+      "sha256": "f747c8f31c4712cb8f971d2fdf2550e5b679f15cbf1543c931e2ec3345881da4",
+      "bytes": 1310866,
+      "dimensions": [
+        1104,
+        1188
+      ]
+    },
+    {
+      "name": "9da90a7779b460f245d4ec561542c0c15f712c82d8b0d06c2c5ca595d8ce5740.webp",
+      "author": "Lipman et al.",
+      "title": "Flow Matching for Generative Modeling",
+      "paper_id": "arxiv:2210.02747",
+      "figure": "fm-budget-samples",
+      "source_url": "https://arxiv.org/pdf/2210.02747v2",
+      "source_locator": null,
+      "sha256": "9da90a7779b460f245d4ec561542c0c15f712c82d8b0d06c2c5ca595d8ce5740",
+      "bytes": 1265928,
+      "dimensions": [
+        840,
+        1358
+      ]
+    },
+    {
+      "name": "ae74a8ce361e32ee8012c99c57ff288fd5ce78c1e0ee52c6c17a94022a484b28.webp",
+      "author": "Saharia et al.",
+      "title": "Image Super-Resolution via Iterative Refinement",
+      "paper_id": "sr3-2023",
+      "figure": "sr3-examples",
+      "source_url": "https://arxiv.org/pdf/2104.07636v2#page=5",
+      "source_locator": "Figure3；PDF第5页",
+      "sha256": "ae74a8ce361e32ee8012c99c57ff288fd5ce78c1e0ee52c6c17a94022a484b28",
+      "bytes": 1216068,
+      "dimensions": [
+        1515,
+        1245
+      ]
+    },
+    {
+      "name": "8f808e1de5962fba1f88ce0322b8637e6b5325a5262b5ffd82e0568c0429f2cf.webp",
+      "author": "Dong et al.",
+      "title": "TSD-SR: One-Step Diffusion with Target Score Distillation for Real-World Image Super-Resolution",
+      "paper_id": "tsdsr-2025",
+      "figure": "tsd-supp-fig13",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Dong_TSD-SR_One-Step_Diffusion_CVPR_2025_supplemental.pdf#page=6",
+      "source_locator": "tsd-supp-fig13, PDF p6",
+      "sha256": "8f808e1de5962fba1f88ce0322b8637e6b5325a5262b5ffd82e0568c0429f2cf",
+      "bytes": 1144150,
+      "dimensions": [
+        1298,
+        1304
+      ]
+    },
+    {
+      "name": "19bc7912b885ba7b6a765d00fa5d7458023f3d2fd8c4a9e8f36eca7f04bedcf4.webp",
+      "author": "Zhu et al.",
+      "title": "UniDB: A Unified Diffusion Bridge Framework via Stochastic Optimal Control",
+      "paper_id": "unidb-2025",
+      "figure": "ud-fig10",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhu25o/zhu25o.pdf#page=28",
+      "source_locator": "Figure10",
+      "sha256": "19bc7912b885ba7b6a765d00fa5d7458023f3d2fd8c4a9e8f36eca7f04bedcf4",
+      "bytes": 1043096,
+      "dimensions": [
+        900,
+        1274
+      ]
+    },
+    {
+      "name": "86fba2e96bd39d19ac4f830b1a56ff05b2e39448c6089856e913f8d477d87a11.webp",
+      "author": "Yu et al.",
+      "title": "Scaling Up to Excellence: Practicing Model Scaling for Photo-Realistic Image Restoration In the Wild",
+      "paper_id": "supir-2024",
+      "figure": "supir-captions",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Yu_Scaling_Up_to_CVPR_2024_supplemental.pdf#page=4",
+      "source_locator": "Appendix A.2 / Figure 18；PDF第4页",
+      "sha256": "86fba2e96bd39d19ac4f830b1a56ff05b2e39448c6089856e913f8d477d87a11",
+      "bytes": 999012,
+      "dimensions": [
+        1599,
+        1968
+      ]
+    },
+    {
+      "name": "153248920cdd44de12abb9adfa7a0ff9e24a3da9aedaa0d2ae53f0ef92e8df05.webp",
+      "author": "So et al.",
+      "title": "Grouped Speculative Decoding for Autoregressive Image Generation",
+      "paper_id": "gsd",
+      "figure": "gsd-supp-qualitative",
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/supplemental/So_Grouped_Speculative_Decoding_ICCV_2025_supplemental.pdf#page=5",
+      "source_locator": "Supplement Figure 3",
+      "sha256": "153248920cdd44de12abb9adfa7a0ff9e24a3da9aedaa0d2ae53f0ef92e8df05",
+      "bytes": 927052,
+      "dimensions": [
+        1020,
+        820
+      ]
+    },
+    {
+      "name": "2541af856fd4221e79cba08ff535dea86b06a3ab42fae4940dbc257ee34d60b9.webp",
+      "author": "Dong et al.",
+      "title": "TSD-SR: One-Step Diffusion with Target Score Distillation for Real-World Image Super-Resolution",
+      "paper_id": "tsdsr-2025",
+      "figure": "tsd-fig7",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Dong_TSD-SR_One-Step_Diffusion_with_Target_Score_Distillation_for_Real-World_Image_CVPR_2025_paper.pdf#page=8",
+      "source_locator": "tsd-fig7, PDF p8",
+      "sha256": "2541af856fd4221e79cba08ff535dea86b06a3ab42fae4940dbc257ee34d60b9",
+      "bytes": 901484,
+      "dimensions": [
+        1298,
+        773
+      ]
+    },
+    {
+      "name": "4e929ac188b085304d122e30b07ab05f186e9fd50644276977ee517ea978fdda.webp",
+      "author": "Peruzzo et al.",
+      "title": "Multi-Scale Local Speculative Decoding for Image Generation",
+      "paper_id": "mulo-sd",
+      "figure": "mulo-fig4",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Peruzzo_Multi-Scale_Local_Speculative_Decoding_for_Image_Generation_CVPR_2026_paper.pdf#page=7",
+      "source_locator": "Figure 4",
+      "sha256": "4e929ac188b085304d122e30b07ab05f186e9fd50644276977ee517ea978fdda",
+      "bytes": 706320,
+      "dimensions": [
+        1014,
+        594
+      ]
+    },
+    {
+      "name": "68b97d9c06a1db3577bdcb8bf8ef7dad7022474338b2038ac6fceb29d9b87495.webp",
+      "author": "Liu et al.",
+      "title": "I²SB: Image-to-Image Schrödinger Bridge",
+      "paper_id": "i2sb-2023",
+      "figure": "Figure 20",
+      "source_url": "https://proceedings.mlr.press/v202/liu23ai/liu23ai.pdf#page=21",
+      "source_locator": null,
+      "sha256": "68b97d9c06a1db3577bdcb8bf8ef7dad7022474338b2038ac6fceb29d9b87495",
+      "bytes": 675300,
+      "dimensions": [
+        1179,
+        848
+      ]
+    },
+    {
+      "name": "7de6d449f754bb7d60896bf8d1ebadc6e6e3d888eada0f5817472f63723e73f0.webp",
+      "author": "So et al.",
+      "title": "Grouped Speculative Decoding for Autoregressive Image Generation",
+      "paper_id": "gsd",
+      "figure": "gsd-fig9",
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/So_Grouped_Speculative_Decoding_for_Autoregressive_Image_Generation_ICCV_2025_paper.pdf#page=7",
+      "source_locator": "Figure 9",
+      "sha256": "7de6d449f754bb7d60896bf8d1ebadc6e6e3d888eada0f5817472f63723e73f0",
+      "bytes": 656412,
+      "dimensions": [
+        1002,
+        656
+      ]
+    },
+    {
+      "name": "24213f5b81f5d1c617b68b7839b9766be69729af363e711bd03d564132177263.webp",
+      "author": "Yin et al.",
+      "title": "From Slow Bidirectional to Fast Autoregressive Video Diffusion Models (CausVid)",
+      "paper_id": "causvid",
+      "figure": "causvid-teaser",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yin_From_Slow_Bidirectional_to_Fast_Autoregressive_Video_Diffusion_Models_CVPR_2025_paper.pdf#page=1",
+      "source_locator": "Figure 1；PDF第1页",
+      "sha256": "24213f5b81f5d1c617b68b7839b9766be69729af363e711bd03d564132177263",
+      "bytes": 646376,
+      "dimensions": [
+        1497,
+        555
+      ]
+    }
+  ]
+}
