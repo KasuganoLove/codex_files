@@ -1,0 +1,251 @@
+{
+  "title": "Context-Aware Mutual Learning for Blind Image Inpainting and Beyond",
+  "authors": [
+    "Haoru Zhao",
+    "Yufeng Wang",
+    "Zhaorui Gu",
+    "Bing Zheng",
+    "Haiyong Zheng"
+  ],
+  "version": "arXiv:2609.14439v1",
+  "source_pdf": "https://arxiv.org/pdf/2609.14439v1",
+  "paper_pdf_sha256": "f8979396821ac1b74710ce485c8c91168e1edbe068a41be6494ee9a68cd552a0",
+  "purpose": "Attributed original figures and independent teaching diagrams, with version-pinned original result links; no full paper, raw private notes, or datasets copied.",
+  "figures": [
+    {
+      "name": "fig01-p04.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=4",
+      "sha256": "5188e609814a48ef55328845c04c6d02c90aad6160fa2acc6fd1d629fdb1da08",
+      "bytes": 703417,
+      "dimensions": [
+        1188,
+        543
+      ]
+    },
+    {
+      "name": "fig02-p08.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=8",
+      "sha256": "6cb38e0877a37f7454adff1aa2d80d5035a6f5c00e27fcfe5b81ef2d0742bc09",
+      "bytes": 215822,
+      "dimensions": [
+        1188,
+        558
+      ]
+    },
+    {
+      "name": "fig03-p10.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=10",
+      "sha256": "cd53ccc049e639b7b9e1b0f78458a4ad50eadbee15f2e6cf9f058ea41c9eb100",
+      "bytes": 174622,
+      "dimensions": [
+        1188,
+        603
+      ]
+    },
+    {
+      "name": "fig04-p13.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=13",
+      "sha256": "083c0aa8604f78ac260bf0bc8fa30de0d1899f263eb92d57bd20283efe941843",
+      "bytes": 145003,
+      "dimensions": [
+        1188,
+        534
+      ]
+    },
+    {
+      "name": "fig05-p21.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=21",
+      "sha256": "34563b9c59fdf7f21da69df5e96110c9a8da286a2d69daf8b7d357a8ba0d1f09",
+      "bytes": 799676,
+      "dimensions": [
+        1188,
+        924
+      ]
+    },
+    {
+      "name": "fig06-p22.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=22",
+      "sha256": "80a913a5bde778e88844a00135f362baaad87c4dc85e1f400e5c9fa81801efd4",
+      "bytes": 2599253,
+      "dimensions": [
+        1188,
+        1200
+      ]
+    },
+    {
+      "name": "fig07-p23.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=23",
+      "sha256": "2d5950bb7934158e2119c7a959b95d02f67b8e2ea2f76122a9b62baf2c8f7483",
+      "bytes": 470922,
+      "dimensions": [
+        1188,
+        432
+      ]
+    },
+    {
+      "name": "fig08-p23.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=23",
+      "sha256": "74a3a5187d7d777cb25fe7c13787ac9e74c2c175110e73d3fe1055e2128879d4",
+      "bytes": 714229,
+      "dimensions": [
+        1188,
+        480
+      ]
+    },
+    {
+      "name": "fig09-p26.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=26",
+      "sha256": "4076aaae3356e39e30cf8b8d0f56a42496fa7b19c4e62b497140c007ff055fe6",
+      "bytes": 1460673,
+      "dimensions": [
+        1188,
+        819
+      ]
+    },
+    {
+      "name": "fig10-p27.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=27",
+      "sha256": "ac6fe21f1459871c7fc202ed36eaef581dc7caa0a2dc8eb07632d23b0d299974",
+      "bytes": 634744,
+      "dimensions": [
+        1188,
+        405
+      ]
+    },
+    {
+      "name": "fig11-p30.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=30",
+      "sha256": "3bdecf3715a8cd157e6465693dd1da31a2ecee463b1ccd714e353b6379309ee1",
+      "bytes": 647898,
+      "dimensions": [
+        1188,
+        510
+      ]
+    },
+    {
+      "name": "fig12-p31.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=31",
+      "sha256": "aecf3c101dfc5ad17c930b63828a1c1354b8e334c8523729dfa09dab0716b010",
+      "bytes": 994920,
+      "dimensions": [
+        1188,
+        561
+      ]
+    },
+    {
+      "name": "fig13-p32.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=32",
+      "sha256": "cff0fb5095ac41cdc46434ba44a8b1a463d8d71fced1140b41a7e4d4874902ee",
+      "bytes": 1086713,
+      "dimensions": [
+        1188,
+        453
+      ]
+    },
+    {
+      "name": "fig14-p33.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=33",
+      "sha256": "f2a95457f5d115e6238742fbfca7b088d3f83cdfefffd67352bb0e65b07e8fcd",
+      "bytes": 715977,
+      "dimensions": [
+        1188,
+        411
+      ]
+    },
+    {
+      "name": "fig15-p35.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1#page=35",
+      "sha256": "290a9f6ba5d3a892fc4e51aeb2394b65fd68dfe511693f0365b843da1f1a462d",
+      "bytes": 571176,
+      "dimensions": [
+        1188,
+        450
+      ]
+    },
+    {
+      "name": "teaching-cmaf-preview.png",
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1",
+      "sha256": "262d97958ad6f913e757fdcd8a45515f5fe72139258ac91ed1117c09552f4f4d",
+      "bytes": 172352,
+      "dimensions": [
+        1320,
+        760
+      ]
+    },
+    {
+      "name": "teaching-cmaf.svg",
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1",
+      "sha256": "fd1cb9d084517f4ecc8b24311309532b2c620c57015e8a35291325080e4d1afc",
+      "bytes": 4190,
+      "dimensions": null
+    },
+    {
+      "name": "teaching-flow-preview.png",
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1",
+      "sha256": "412b34014799c244ea8919bba796add3aad3abf6dfedae85495bf0c3b07048a2",
+      "bytes": 203296,
+      "dimensions": [
+        1320,
+        760
+      ]
+    },
+    {
+      "name": "teaching-flow.svg",
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2609.14439v1",
+      "sha256": "64401044ed5a0797d5f764ce2b74331f0dd0809e7cb828b9fd9895232364f59b",
+      "bytes": 5643,
+      "dimensions": null
+    }
+  ],
+  "original_results": [
+    {
+      "name": "official-ffhq",
+      "url": "https://raw.githubusercontent.com/zhenglab/CAML/6850d7e318dff8e7417e74410935e2e1bd183bef/imgs/ffhq.png",
+      "sha256": "fc537ff145dc36c33f7eab5a02ded0d72bf2423d79c47c92fee41b81c3054b3c",
+      "bytes": 3108088
+    },
+    {
+      "name": "official-celebahq",
+      "url": "https://raw.githubusercontent.com/zhenglab/CAML/6850d7e318dff8e7417e74410935e2e1bd183bef/imgs/celebahq.png",
+      "sha256": "c8e52da6965ac16fb5d718375a03f9efdb5881198403ed81294d1401e39ffbab",
+      "bytes": 2619517
+    },
+    {
+      "name": "official-imagenet",
+      "url": "https://raw.githubusercontent.com/zhenglab/CAML/6850d7e318dff8e7417e74410935e2e1bd183bef/imgs/imagenet.png",
+      "sha256": "ab8b2078be229af179f549f377aa00a20d176a04e05fcedb7965a7cb2105074a",
+      "bytes": 3260782
+    },
+    {
+      "name": "official-paris",
+      "url": "https://raw.githubusercontent.com/zhenglab/CAML/6850d7e318dff8e7417e74410935e2e1bd183bef/imgs/paris.png",
+      "sha256": "06a6d84a41e273f6727cd7a635864e3728db8ee74cb959912e98a535c48be783",
+      "bytes": 2816446
+    },
+    {
+      "name": "official-places2",
+      "url": "https://raw.githubusercontent.com/zhenglab/CAML/6850d7e318dff8e7417e74410935e2e1bd183bef/imgs/places2.png",
+      "sha256": "ff5cf2fe3ecf274ad55dfa187f44477357b3e9e2e3d1ca2a45b87e37983b63f7",
+      "bytes": 3048829
+    }
+  ]
+}
