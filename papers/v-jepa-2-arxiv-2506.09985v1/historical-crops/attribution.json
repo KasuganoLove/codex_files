@@ -1,0 +1,85 @@
+{
+  "paper": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+  "authors": [
+    "Mahmoud Assran",
+    "Adrien Bardes",
+    "David Fan",
+    "Quentin Garrido",
+    "Russell Howes",
+    "Mojtaba Komeili",
+    "Matthew Muckley",
+    "Ammar Rizvi",
+    "Claire Roberts",
+    "Koustuv Sinha",
+    "Artem Zholus",
+    "Sergio Arnaud",
+    "Abha Gejji",
+    "Ada Martin",
+    "Francois Robert Hogan",
+    "Daniel Dugas",
+    "Piotr Bojanowski",
+    "Vasil Khalidov",
+    "Patrick Labatut",
+    "Francisco Massa",
+    "Marc Szafraniec",
+    "Kapil Krishnakumar",
+    "Yong Li",
+    "Xiaodong Ma",
+    "Sarath Chandar",
+    "Franziska Meier",
+    "Yann LeCun",
+    "Michael Rabbat",
+    "Nicolas Ballas"
+  ],
+  "purpose": "Historical paper figure crops for attributed noncommercial teaching. Exact original archived crop bytes; source PDF visually compared.",
+  "figures": [
+    {
+      "repo_file": "papers/v-jepa-2-arxiv-2506.09985v1/historical-crops/vjepa2-decoded.png",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=39",
+      "sha256": "2d6bb1face5ed97858509ffc4ad93423f8a0c6a6a4702ea17deef6e8298cd3bb",
+      "bytes": 1956438,
+      "dimensions": [
+        1425,
+        1740
+      ],
+      "source_pdf_sha256": "44f0a15189a4eaca3445e4f2fcace4ca8366ecec68479c1d8794706176c492a6",
+      "caption": "原图15｜真实观测、编码重建与动作预测重建；再比较夹爪开与关 原图来源"
+    },
+    {
+      "repo_file": "papers/v-jepa-2-arxiv-2506.09985v1/historical-crops/vjepa2-robot-sequence.png",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=14",
+      "sha256": "8460854974d5b14158b4699d5e007d0432ec7509f3caecf1c79ddcc56b155b2c",
+      "bytes": 1442947,
+      "dimensions": [
+        1449,
+        564
+      ],
+      "source_pdf_sha256": "44f0a15189a4eaca3445e4f2fcace4ca8366ecec68479c1d8794706176c492a6",
+      "caption": "原图10｜两间实验室中实际执行的抓取与放置片段 原图来源"
+    },
+    {
+      "repo_file": "papers/v-jepa-2-arxiv-2506.09985v1/historical-crops/vjepa2-anticipation-fail.png",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=18",
+      "sha256": "8f5d79530545a84a494a24b14b36d84fcf0e6e9b23b70c1d10a57aaf3f560c36",
+      "bytes": 742307,
+      "dimensions": [
+        1425,
+        486
+      ],
+      "source_pdf_sha256": "44f0a15189a4eaca3445e4f2fcace4ca8366ecec68479c1d8794706176c492a6",
+      "caption": "原图11｜两次预测成功与一次把茶包认错的失败 原图来源"
+    },
+    {
+      "repo_file": "papers/v-jepa-2-arxiv-2506.09985v1/historical-crops/vjepa2-reach.png",
+      "source_url": "https://arxiv.org/pdf/2506.09985v1#page=12",
+      "sha256": "5a35779115ac6dfc5dfe70d921ee4db5426cefd0071f61a51a326f3aa5ea59bd",
+      "bytes": 610374,
+      "dimensions": [
+        1425,
+        654
+      ],
+      "source_pdf_sha256": "44f0a15189a4eaca3445e4f2fcace4ca8366ecec68479c1d8794706176c492a6",
+      "caption": "原图8｜三个单目标到达例子的误差随闭环步数下降 原图来源"
+    }
+  ]
+}

@@ -1,0 +1,934 @@
+{
+  "paper": "Importance-Aware OBS Pruning for Diffusion Models",
+  "authors": [
+    "Ba-Thinh Lam",
+    "Srijan Das",
+    "Hieu Le"
+  ],
+  "source": "https://arxiv.org/pdf/2607.20048v3",
+  "purpose": "Noncommercial research teaching; original figures and tables as attributed crops, teaching plot authored for explanation.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig1.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=1",
+      "sha256": "a76ac24cf79548757c32504b6a78819b252534ab9cfc6c3decefcc0628367b51",
+      "bytes": 343923,
+      "width": 892,
+      "height": 373,
+      "pdf_page": 1,
+      "clip": [
+        100,
+        320,
+        546,
+        506.3250732421875
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig2.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=6",
+      "sha256": "c6e89aee7aa3dd244871d0be7d0a78bb5770dfa84a4d0b54f87d09640ebf5fe7",
+      "bytes": 304981,
+      "width": 892,
+      "height": 446,
+      "pdf_page": 6,
+      "clip": [
+        100,
+        54,
+        546,
+        276.5361022949219
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig3.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=6",
+      "sha256": "a9541824ebd79ada128e0918988b442b1f16de4898c382bb1b0274b4492ecbc1",
+      "bytes": 327055,
+      "width": 892,
+      "height": 440,
+      "pdf_page": 6,
+      "clip": [
+        100,
+        451,
+        546,
+        671
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig4.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=8",
+      "sha256": "cc19d707b11da441f76dc3dbb648bae6a0b39791ec0c5eaa8b30dd4c58d2aed7",
+      "bytes": 308334,
+      "width": 892,
+      "height": 356,
+      "pdf_page": 8,
+      "clip": [
+        100,
+        68,
+        546,
+        245.83108520507812
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=8",
+      "sha256": "7bb05c4d3206aecd1958235d234556374a6fac4779bf059e3fbd4d19cb145faa",
+      "bytes": 316546,
+      "width": 892,
+      "height": 460,
+      "pdf_page": 8,
+      "clip": [
+        100,
+        342,
+        546,
+        571.60302734375
+      ]
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig6.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=18",
+      "sha256": "7c58f116a7980c63d88cf524a69684b2797b1f5256580b5ce9a4e44f3eea6e18",
+      "bytes": 844341,
+      "width": 892,
+      "height": 1314,
+      "pdf_page": 18,
+      "clip": [
+        100,
+        65,
+        546,
+        721.5780639648438
+      ]
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig7.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=21",
+      "sha256": "d3d02a77a8d11599d5e562666131078af862cfb0c666dde6ed0e9e1ec5780df6",
+      "bytes": 527300,
+      "width": 892,
+      "height": 489,
+      "pdf_page": 21,
+      "clip": [
+        100,
+        245,
+        546,
+        489.2300720214844
+      ]
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig8.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=22",
+      "sha256": "9af33adf4e845a64231acef86e997f0ea2d00a2bd6089ecc8eed4c09d86e1905",
+      "bytes": 446416,
+      "width": 892,
+      "height": 498,
+      "pdf_page": 22,
+      "clip": [
+        100,
+        63.851112365722656,
+        546,
+        312.0011291503906
+      ]
+    },
+    {
+      "id": "fig9",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig9.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=22",
+      "sha256": "e9c3833873db932d4b01b623d477c09732797b19d2aa056ac3523bbdcc3ac99d",
+      "bytes": 405752,
+      "width": 892,
+      "height": 497,
+      "pdf_page": 22,
+      "clip": [
+        100,
+        319.1151428222656,
+        546,
+        567.2650756835938
+      ]
+    },
+    {
+      "id": "fig10",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig10.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=23",
+      "sha256": "ed17c11049b89798e9fd67a2bf093b4d89e5c18ab53b5a5830ace7a17e05da20",
+      "bytes": 422204,
+      "width": 892,
+      "height": 498,
+      "pdf_page": 23,
+      "clip": [
+        100,
+        63.851112365722656,
+        546,
+        312.0011291503906
+      ]
+    },
+    {
+      "id": "fig11",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig11.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=23",
+      "sha256": "85b3cab747ae2ab24e17b89ec83ac6c5641120d8746cb7d32ce1543e04ec6977",
+      "bytes": 319130,
+      "width": 892,
+      "height": 498,
+      "pdf_page": 23,
+      "clip": [
+        100,
+        318.8601379394531,
+        546,
+        567.0100708007812
+      ]
+    },
+    {
+      "id": "fig12",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig12.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=24",
+      "sha256": "2cd66f05e7211454517fb355417aba72a812e8ece710c6328052861a5dfc1903",
+      "bytes": 423756,
+      "width": 892,
+      "height": 498,
+      "pdf_page": 24,
+      "clip": [
+        100,
+        63.851112365722656,
+        546,
+        312.0011291503906
+      ]
+    },
+    {
+      "id": "fig13",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig13.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=24",
+      "sha256": "aad682e0444a96114884f484fa5d13464639bb6d17fd0ace76c793c08443fd7e",
+      "bytes": 348648,
+      "width": 892,
+      "height": 497,
+      "pdf_page": 24,
+      "clip": [
+        100,
+        313.67315673828125,
+        546,
+        561.8231201171875
+      ]
+    },
+    {
+      "id": "fig14",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig14.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=25",
+      "sha256": "656e76627e76a8c018e250e0c2822f242add88e4d6c8b8ebfa196fbc4ba1667d",
+      "bytes": 345818,
+      "width": 892,
+      "height": 498,
+      "pdf_page": 25,
+      "clip": [
+        100,
+        104.92508697509766,
+        546,
+        353.0750732421875
+      ]
+    },
+    {
+      "id": "fig15",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig15.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=25",
+      "sha256": "e3d425a882d26e2015b5ceb0d298dae0778c486a784e50eedda230fdd0272137",
+      "bytes": 325356,
+      "width": 892,
+      "height": 498,
+      "pdf_page": 25,
+      "clip": [
+        100,
+        432.9100646972656,
+        546,
+        681.06005859375
+      ]
+    },
+    {
+      "id": "fig16",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig16.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=26",
+      "sha256": "5cf437a3fa07a696a71d723e6a2bc978df4fcd73c638b077d58c77f50a04e309",
+      "bytes": 312826,
+      "width": 892,
+      "height": 498,
+      "pdf_page": 26,
+      "clip": [
+        100,
+        104.92508697509766,
+        546,
+        353.0750732421875
+      ]
+    },
+    {
+      "id": "fig17",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig17.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=26",
+      "sha256": "d1068d0333b7fc1f007958c72fe4a4c39e77d780c300d12c504b709785153e48",
+      "bytes": 375988,
+      "width": 892,
+      "height": 498,
+      "pdf_page": 26,
+      "clip": [
+        100,
+        432.9100646972656,
+        546,
+        681.06005859375
+      ]
+    },
+    {
+      "id": "fig18",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig18.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=27",
+      "sha256": "6a98119ccf575c737fd35f63f085a227d4bc2ab1decbaebcef5b89df2672a9c6",
+      "bytes": 145912,
+      "width": 892,
+      "height": 498,
+      "pdf_page": 27,
+      "clip": [
+        100,
+        104.92508697509766,
+        546,
+        353.0750732421875
+      ]
+    },
+    {
+      "id": "fig19",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig19.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=27",
+      "sha256": "1085811771fa698d73c08eac4729b321f417a8fff7beb9cf6cec44edfb282cdd",
+      "bytes": 280492,
+      "width": 892,
+      "height": 498,
+      "pdf_page": 27,
+      "clip": [
+        100,
+        432.9100646972656,
+        546,
+        681.06005859375
+      ]
+    },
+    {
+      "id": "fig20",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig20.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=28",
+      "sha256": "ff5daf1b1d40b9896de28352876d5480be35019abc3751c5b8e28a015a4dca4c",
+      "bytes": 324274,
+      "width": 892,
+      "height": 498,
+      "pdf_page": 28,
+      "clip": [
+        100,
+        104.92508697509766,
+        546,
+        353.0750732421875
+      ]
+    },
+    {
+      "id": "fig21",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig21.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=28",
+      "sha256": "51dc878895e79970e97c66ae0f903e83e29363b85844000f6c499d72207acefc",
+      "bytes": 268558,
+      "width": 892,
+      "height": 498,
+      "pdf_page": 28,
+      "clip": [
+        100,
+        432.9100646972656,
+        546,
+        681.06005859375
+      ]
+    },
+    {
+      "id": "fig22",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig22.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=29",
+      "sha256": "0f7c2468db65e65d797cb2f83064a521ac6691fbba6fd1102f4d13685075e529",
+      "bytes": 732568,
+      "width": 892,
+      "height": 843,
+      "pdf_page": 29,
+      "clip": [
+        100,
+        183.1110076904297,
+        546,
+        604.0231323242188
+      ]
+    },
+    {
+      "id": "fig23",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig23.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=30",
+      "sha256": "b9b0c1c92dda95c70946f2099dbe7645490ecdf1b042644e051a388e03fbe1b1",
+      "bytes": 658582,
+      "width": 892,
+      "height": 843,
+      "pdf_page": 30,
+      "clip": [
+        100,
+        183.1110076904297,
+        546,
+        604.0231323242188
+      ]
+    },
+    {
+      "id": "fig24",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig24.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=31",
+      "sha256": "e115e540099336e11cc048e1f817bb6435d1f60ef53f432810fecd7256064701",
+      "bytes": 705054,
+      "width": 892,
+      "height": 843,
+      "pdf_page": 31,
+      "clip": [
+        100,
+        183.1110076904297,
+        546,
+        604.0231323242188
+      ]
+    },
+    {
+      "id": "fig25",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig25.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=32",
+      "sha256": "4d346d1de48723b9e084d9aee5652df0614e9378581107ba4364685f9d7be830",
+      "bytes": 549976,
+      "width": 892,
+      "height": 843,
+      "pdf_page": 32,
+      "clip": [
+        100,
+        183.1110076904297,
+        546,
+        604.0231323242188
+      ]
+    },
+    {
+      "id": "fig26",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig26.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=33",
+      "sha256": "61d25d779ce0467b31abb85828e346a8187dcefbbd88ba702aa382ecbc1a322e",
+      "bytes": 454728,
+      "width": 892,
+      "height": 627,
+      "pdf_page": 33,
+      "clip": [
+        100,
+        73.06184387207031,
+        546,
+        386.0870666503906
+      ]
+    },
+    {
+      "id": "fig27",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig27.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=33",
+      "sha256": "6d200e0e1f859bdb5820d45c74218d22f36f3f4e13e5f2648de174d63aa45a7a",
+      "bytes": 514282,
+      "width": 892,
+      "height": 627,
+      "pdf_page": 33,
+      "clip": [
+        100,
+        401.046875,
+        546,
+        714.0719604492188
+      ]
+    },
+    {
+      "id": "fig28",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig28.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=34",
+      "sha256": "4d18af8ac908f85db406e8a2315cbd75f9a4e40510a02c09e659f93f0270abc7",
+      "bytes": 412890,
+      "width": 892,
+      "height": 627,
+      "pdf_page": 34,
+      "clip": [
+        100,
+        73.06184387207031,
+        546,
+        386.0870666503906
+      ]
+    },
+    {
+      "id": "fig29",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig29.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=34",
+      "sha256": "791da16b91e2611f3ab26be5b317de019ec0c9669ba5db7805f1b4b93208567f",
+      "bytes": 372250,
+      "width": 892,
+      "height": 627,
+      "pdf_page": 34,
+      "clip": [
+        100,
+        401.046875,
+        546,
+        714.0719604492188
+      ]
+    },
+    {
+      "id": "fig30",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig30.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=35",
+      "sha256": "ace6ce186a558c0d04f19876aa3227ed64d54176ead53180ee0565b97a3b6e69",
+      "bytes": 386062,
+      "width": 892,
+      "height": 627,
+      "pdf_page": 35,
+      "clip": [
+        100,
+        73.06184387207031,
+        546,
+        386.0870666503906
+      ]
+    },
+    {
+      "id": "fig31",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig31.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=35",
+      "sha256": "f346a99678577a1de963c7af13b421c64b7d5e09408b28201b1997b73966a35f",
+      "bytes": 440564,
+      "width": 892,
+      "height": 627,
+      "pdf_page": 35,
+      "clip": [
+        100,
+        401.046875,
+        546,
+        714.0719604492188
+      ]
+    },
+    {
+      "id": "fig32",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig32.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=36",
+      "sha256": "4662d2bfb35c5328cbf6422e08c770389f6fd2abdc2b0c578d5f5a7ac63b7e18",
+      "bytes": 383086,
+      "width": 892,
+      "height": 627,
+      "pdf_page": 36,
+      "clip": [
+        100,
+        73.06184387207031,
+        546,
+        386.0870666503906
+      ]
+    },
+    {
+      "id": "fig33",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig33.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=36",
+      "sha256": "d7fe16f4b674c9bdb386e18b5c37cc3105eac613ec65db09dc31850ceb5f9b52",
+      "bytes": 455694,
+      "width": 892,
+      "height": 627,
+      "pdf_page": 36,
+      "clip": [
+        100,
+        401.046875,
+        546,
+        714.0719604492188
+      ]
+    },
+    {
+      "id": "fig34",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig34.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=37",
+      "sha256": "56f76b3dbaa28e17870a4d20ab58df9170112e14a400d9cbc112ae515b3dd645",
+      "bytes": 425334,
+      "width": 892,
+      "height": 627,
+      "pdf_page": 37,
+      "clip": [
+        100,
+        73.06184387207031,
+        546,
+        386.0870666503906
+      ]
+    },
+    {
+      "id": "fig35",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig35.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=37",
+      "sha256": "6d418054f20eedea061c977084914b67c9a3dc19a5d9a1afddd4edc7b8f56184",
+      "bytes": 386886,
+      "width": 892,
+      "height": 627,
+      "pdf_page": 37,
+      "clip": [
+        100,
+        401.046875,
+        546,
+        714.0719604492188
+      ]
+    },
+    {
+      "id": "fig36",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig36.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=38",
+      "sha256": "0c01b9cf34ac5230df07f87b5d39ed4e40b3eeecdb2050746d106ee0c9dc80a5",
+      "bytes": 303116,
+      "width": 892,
+      "height": 627,
+      "pdf_page": 38,
+      "clip": [
+        100,
+        237.05389404296875,
+        546,
+        550.0800170898438
+      ]
+    },
+    {
+      "id": "fig37",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig37.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=39",
+      "sha256": "ba36c6a7385a7b37bf24689a9fc4bae8f2d14513314323c1714a3b86104bbf98",
+      "bytes": 817560,
+      "width": 892,
+      "height": 886,
+      "pdf_page": 39,
+      "clip": [
+        100,
+        172.20201110839844,
+        546,
+        614.9320678710938
+      ]
+    },
+    {
+      "id": "fig38",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig38.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=40",
+      "sha256": "c0a9a3cfbf9d32da43185fb8a16765322ce43fcb77b2ae436d14961cfed2fd60",
+      "bytes": 673528,
+      "width": 892,
+      "height": 864,
+      "pdf_page": 40,
+      "clip": [
+        100,
+        177.65699768066406,
+        546,
+        609.47802734375
+      ]
+    },
+    {
+      "id": "fig39",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig39.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=41",
+      "sha256": "783563011fc0487314036e291728735d60c40f9628c4733ae3eb40fabdd04c49",
+      "bytes": 855754,
+      "width": 892,
+      "height": 864,
+      "pdf_page": 41,
+      "clip": [
+        100,
+        177.65699768066406,
+        546,
+        609.47802734375
+      ]
+    },
+    {
+      "id": "fig40",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig40.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=42",
+      "sha256": "56cbe4c3f3168f1d709c498928c2ec9b40e504ff2cefbe3b5599983962b11dce",
+      "bytes": 558780,
+      "width": 892,
+      "height": 864,
+      "pdf_page": 42,
+      "clip": [
+        100,
+        177.65699768066406,
+        546,
+        609.47802734375
+      ]
+    },
+    {
+      "id": "fig41",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-fig41.webp",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=43",
+      "sha256": "8307cf442c16148ed7e7bddc4f9ae253cf6501638e9b294b203c23ef00c04de8",
+      "bytes": 683450,
+      "width": 892,
+      "height": 864,
+      "pdf_page": 43,
+      "clip": [
+        100,
+        177.65699768066406,
+        546,
+        609.453857421875
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-table1.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=5",
+      "sha256": "7a0d9e14a99fae30ccca20491d8a1a3a9f0f3cd8bf13b24da4014adbcae77830",
+      "bytes": 107276,
+      "width": 1290,
+      "height": 503,
+      "pdf_page": 5,
+      "clip": [
+        105,
+        488,
+        508,
+        645
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-table2.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=6",
+      "sha256": "9c54e20f1029dcd1e5737d44cb222ddf6b03b972f116cc2dd7fbdf81cd4b6dc8",
+      "bytes": 113810,
+      "width": 1290,
+      "height": 536,
+      "pdf_page": 6,
+      "clip": [
+        105,
+        279,
+        508,
+        446
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-table3.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=7",
+      "sha256": "adc9b234c9498f343e1d4a753c9808a0031591307eb010ebf0b834d05aedc7bf",
+      "bytes": 181060,
+      "width": 1290,
+      "height": 814,
+      "pdf_page": 7,
+      "clip": [
+        105,
+        352,
+        508,
+        606
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-table4.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=9",
+      "sha256": "64b56f15d6c7a1b54cb9b52ee46d59c3f5afca3bb99eb66dd05edd1ce06faa55",
+      "bytes": 133380,
+      "width": 1290,
+      "height": 497,
+      "pdf_page": 9,
+      "clip": [
+        105,
+        61,
+        508,
+        216
+      ]
+    },
+    {
+      "id": "table5",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-table5.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=9",
+      "sha256": "0db4fbe51cd03e067d8ad4457ae7526b1d27109561ac97ec914116d268aa5938",
+      "bytes": 98927,
+      "width": 1290,
+      "height": 420,
+      "pdf_page": 9,
+      "clip": [
+        105,
+        219,
+        508,
+        350
+      ]
+    },
+    {
+      "id": "table6",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-table6.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=9",
+      "sha256": "3fc974c91f7a5d7ab61727af970c4b2b6d749ce8070b04dc5e7cac309e84b4b8",
+      "bytes": 48870,
+      "width": 532,
+      "height": 395,
+      "pdf_page": 9,
+      "clip": [
+        342,
+        363,
+        508,
+        486
+      ]
+    },
+    {
+      "id": "table7",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-table7.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=17",
+      "sha256": "43c8bc048c63a05f415930ffb26fbeaa7a75e5acb3adbeab26a5ffcbebc2db23",
+      "bytes": 52101,
+      "width": 1290,
+      "height": 209,
+      "pdf_page": 17,
+      "clip": [
+        105,
+        478,
+        508,
+        543
+      ]
+    },
+    {
+      "id": "table8",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-table8.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=19",
+      "sha256": "4da8856d4c973ddb788978521af12325dc43498430bd7901e5e21ceaa34b70fa",
+      "bytes": 142245,
+      "width": 1290,
+      "height": 868,
+      "pdf_page": 19,
+      "clip": [
+        105,
+        76,
+        508,
+        347
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-teaching.png",
+      "source_url": "https://arxiv.org/pdf/2607.20048v3#page=4",
+      "sha256": "25d4de67b35ae44821e6adc41650986bc8b060fced1829f0381b169982f5afb7",
+      "bytes": 52314,
+      "width": 1440,
+      "height": 600,
+      "pdf_page": 4,
+      "clip": null
+    },
+    {
+      "id": "gallery",
+      "kind": "paper",
+      "repo_file": "papers/importance-obs-arxiv-2607.20048v3/obs-gallery.webp",
+      "source_url": "https://sasukepn1999.github.io/importance-obs-pruning/",
+      "sha256": "cba4ac6f058a788b13573591d4fd029951ead777f84a085702aa13532da3538a",
+      "bytes": 942622,
+      "width": 1740,
+      "height": 810,
+      "pdf_page": null,
+      "clip": null
+    }
+  ],
+  "author_gallery_originals": [
+    {
+      "filename": "dense.jpg",
+      "url": "https://sasukepn1999.github.io/importance-obs-pruning/static/images/sd3/00780/dense.jpg",
+      "sha256": "d5466f471fe800385eb246e14cc93bbe896c5393514e9c350a5a98fbdb78c990",
+      "bytes": 55874,
+      "exact": true
+    },
+    {
+      "filename": "obs_30.jpg",
+      "url": "https://sasukepn1999.github.io/importance-obs-pruning/static/images/sd3/00780/obs_30.jpg",
+      "sha256": "8cb3f193ff1d3627d5dd588812d1509069eedf105244710ad205d826d74a6062",
+      "bytes": 58123,
+      "exact": true
+    },
+    {
+      "filename": "obs_40.jpg",
+      "url": "https://sasukepn1999.github.io/importance-obs-pruning/static/images/sd3/00780/obs_40.jpg",
+      "sha256": "a22f3c78a44d2c3db6eee572751afe153b36f84b7ecaf9f974330895b90a69d2",
+      "bytes": 52512,
+      "exact": true
+    },
+    {
+      "filename": "obs_45.jpg",
+      "url": "https://sasukepn1999.github.io/importance-obs-pruning/static/images/sd3/00780/obs_45.jpg",
+      "sha256": "54af3d613fba6a2c1c043855ab797d0cee78e20f1bbdc3aa6e2776670bfaf761",
+      "bytes": 51973,
+      "exact": true
+    },
+    {
+      "filename": "obs_50.jpg",
+      "url": "https://sasukepn1999.github.io/importance-obs-pruning/static/images/sd3/00780/obs_50.jpg",
+      "sha256": "1047d7510d19358ea828513a9c8fb1d37d53f831ebcfd4084161206a8e23c586",
+      "bytes": 48105,
+      "exact": true
+    },
+    {
+      "filename": "ours_30.jpg",
+      "url": "https://sasukepn1999.github.io/importance-obs-pruning/static/images/sd3/00780/ours_30.jpg",
+      "sha256": "2034826950d3d2a370da2b800ae0b52c356ff2180a96cccaccd18d2c48b96501",
+      "bytes": 59260,
+      "exact": true
+    },
+    {
+      "filename": "ours_40.jpg",
+      "url": "https://sasukepn1999.github.io/importance-obs-pruning/static/images/sd3/00780/ours_40.jpg",
+      "sha256": "9be0069c6dc835dd7065457cdb6cceb4156257f8c9a2795a2f1ea10f65674cf4",
+      "bytes": 56595,
+      "exact": true
+    },
+    {
+      "filename": "ours_45.jpg",
+      "url": "https://sasukepn1999.github.io/importance-obs-pruning/static/images/sd3/00780/ours_45.jpg",
+      "sha256": "4a95d93be2229e6fd821020c257961f53d5cb98dd46c4bfcc2c29b8c93ed9a59",
+      "bytes": 53410,
+      "exact": true
+    },
+    {
+      "filename": "ours_50.jpg",
+      "url": "https://sasukepn1999.github.io/importance-obs-pruning/static/images/sd3/00780/ours_50.jpg",
+      "sha256": "4e0bf61b123277aa329f25c408fcf495d7ca83aa35bf42420d98d8f2789e7c7d",
+      "bytes": 53540,
+      "exact": true
+    }
+  ]
+}

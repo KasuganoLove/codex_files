@@ -1,0 +1,59 @@
+{
+  "paper": "Image Super-Resolution with Guarantees via Conformalized Generative Models",
+  "authors": [
+    "Eduardo Adame",
+    "Daniel Csillag",
+    "Guilherme Tegoni Goedert"
+  ],
+  "purpose": "Historical paper figure crops for attributed noncommercial teaching. Exact original archived crop bytes; source PDF visually compared.",
+  "figures": [
+    {
+      "repo_file": "papers/conformal-sr-neurips2025/historical-crops/conf-colorization.png",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/c37b07a300a2b7acb1e6d59363617a41-Paper-Conference.pdf#page=17",
+      "sha256": "fea4982a2e0c525580dbdad6701ba4bcd2146e10a41173e1252e2d6149cb585a",
+      "bytes": 2041602,
+      "dimensions": [
+        1215,
+        1527
+      ],
+      "source_pdf_sha256": "9b93b06912c83dda8142156b6e1ee55ccf248c702fa17d312270179494154300",
+      "caption": "原Figure7：将接口用于DDColor着色，展示三个α的mask。它是定性可迁移示例，不是额外的临床或所有复原任务保障。 原图来源"
+    },
+    {
+      "repo_file": "papers/conformal-sr-neurips2025/historical-crops/conf-comparison.png",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/c37b07a300a2b7acb1e6d59363617a41-Paper-Conference.pdf#page=8",
+      "sha256": "063e7413ac9940f34a246715c10cc1c8f4de15ef48be805d5e9f5b1f91ebcc4e",
+      "bytes": 1830060,
+      "dimensions": [
+        1215,
+        1107
+      ],
+      "source_pdf_sha256": "9b93b06912c83dda8142156b6e1ee55ccf248c702fa17d312270179494154300",
+      "caption": "原Figure5：与区间图像和连续score mask作定性比较。输出形式不同，本文没有给统一风险—保留面积预算下的量化胜负。 原图来源"
+    },
+    {
+      "repo_file": "papers/conformal-sr-neurips2025/historical-crops/conf-example.png",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/c37b07a300a2b7acb1e6d59363617a41-Paper-Conference.pdf#page=3",
+      "sha256": "77bebfe6cf67bb20a4e83d4e05ab0b901ac8fe878b797b92337950e986d8145c",
+      "bytes": 1005979,
+      "dimensions": [
+        1218,
+        807
+      ],
+      "source_pdf_sha256": "9b93b06912c83dda8142156b6e1ee55ccf248c702fa17d312270179494154300",
+      "caption": "原Figure1：从左到右是生成分歧图、低分辨率输入、GT、两种校准mask覆盖的预测、真实差异。红色遮罩表示“不信任”；数学M却表示保留下来的可信区域，两个方向要分清。 原图来源"
+    },
+    {
+      "repo_file": "papers/conformal-sr-neurips2025/historical-crops/conf-blur.png",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/c37b07a300a2b7acb1e6d59363617a41-Paper-Conference.pdf#page=9",
+      "sha256": "9d1867275acbe99b88ecb1844be84560dfbdd7272fe68182c0c17433fb76f62d",
+      "bytes": 839748,
+      "dimensions": [
+        1215,
+        912
+      ],
+      "source_pdf_sha256": "9b93b06912c83dda8142156b6e1ee55ccf248c702fa17d312270179494154300",
+      "caption": "原Figure6：横向改变Dp的空间尺度，纵向增加σ图的平滑，红色不信任区缩小且更连贯。改变Dp也改变“算错”的定义，不能把面积变大都解释为同一风险下更准。 原图来源"
+    }
+  ]
+}

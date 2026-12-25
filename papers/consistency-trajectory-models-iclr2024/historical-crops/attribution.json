@@ -1,0 +1,41 @@
+{
+  "paper": "Consistency Trajectory Models: Learning Probability Flow ODE Trajectory of Diffusion",
+  "authors": [
+    "Dongjun Kim",
+    "Chieh-Hsin Lai",
+    "Wei-Hsiang Liao",
+    "Naoki Murata",
+    "Yuhta Takida",
+    "Toshimitsu Uesaka",
+    "Yutong He",
+    "Yuki Mitsufuji",
+    "Stefano Ermon"
+  ],
+  "purpose": "Historical paper figure crops for attributed noncommercial teaching. Exact original archived crop bytes; source PDF visually compared.",
+  "figures": [
+    {
+      "repo_file": "papers/consistency-trajectory-models-iclr2024/historical-crops/ctm-fig16.png",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/c204d12afa0175285e5aac65188808b4-Paper-Conference.pdf#page=27",
+      "sha256": "f8a0c836435adeed256b15cb184386d1fc8c70198e7d87ac9e24da9d791270c1",
+      "bytes": 3130450,
+      "dimensions": [
+        1174,
+        1265
+      ],
+      "source_pdf_sha256": "2018a473f5125e55fc7efda0c8ad0568b041f9321089b0709813e0d8c28658c6",
+      "caption": "相同初始噪声的多类别样例比较不同生成路径，原论文 Figure 16。"
+    },
+    {
+      "repo_file": "papers/consistency-trajectory-models-iclr2024/historical-crops/ctm-fig14.png",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/c204d12afa0175285e5aac65188808b4-Paper-Conference.pdf#page=24",
+      "sha256": "4e72cc15f55a324299caf18f8eef07286cbbe5c07f606d282b3c99df5700af36",
+      "bytes": 1185499,
+      "dimensions": [
+        1172,
+        441
+      ],
+      "source_pdf_sha256": "2018a473f5125e55fc7efda0c8ad0568b041f9321089b0709813e0d8c28658c6",
+      "caption": "教师及有无 GAN 的 CTM 展示不同细节与形状，原论文 Figure 14。"
+    }
+  ]
+}

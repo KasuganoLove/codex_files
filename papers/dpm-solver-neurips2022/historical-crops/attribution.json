@@ -1,0 +1,98 @@
+{
+  "paper": "DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps",
+  "authors": [
+    "Cheng Lu",
+    "Yuhao Zhou",
+    "Fan Bao",
+    "Jianfei Chen",
+    "Chongxuan Li",
+    "Jun Zhu"
+  ],
+  "purpose": "Historical paper figure crops for attributed noncommercial teaching. Exact original archived crop bytes; source PDF visually compared.",
+  "figures": [
+    {
+      "repo_file": "papers/dpm-solver-neurips2022/historical-crops/dpm-fig3.png",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/260a14acce2a89dad36adc8eefe7c59e-Supplemental-Conference.pdf#page=16",
+      "sha256": "6f0cab0133aa012ab170cd9db9c55b8c9319443a2ff69fae0726f4c1f0e3541d",
+      "bytes": 2480556,
+      "dimensions": [
+        1164,
+        1030
+      ],
+      "source_pdf_sha256": "6e93b06195b76a8164ab0fcaaad5f69f01502d64adfb4605c14a620b76bc6bca",
+      "caption": "相同随机种子下的 DDIM 与 DPM-Solver 跨预算样例，补充 Figure 3。"
+    },
+    {
+      "repo_file": "papers/dpm-solver-neurips2022/historical-crops/dpm-fig8.png",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/260a14acce2a89dad36adc8eefe7c59e-Supplemental-Conference.pdf#page=18",
+      "sha256": "91b43568315de5c1b4f488bcf1f193291ed3c179eea8c4fb0865163fe19c7f7f",
+      "bytes": 1493508,
+      "dimensions": [
+        1173,
+        623
+      ],
+      "source_pdf_sha256": "6e93b06195b76a8164ab0fcaaad5f69f01502d64adfb4605c14a620b76bc6bca",
+      "caption": "类别引导下的鹦鹉生成样例，补充 Figure 8。"
+    },
+    {
+      "repo_file": "papers/dpm-solver-neurips2022/historical-crops/dpm-fig5.png",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/260a14acce2a89dad36adc8eefe7c59e-Supplemental-Conference.pdf#page=17",
+      "sha256": "de3ef2cd42ccb6aecf8b06f6d1449447b0ca458289bb397ca9defa751a0e02de",
+      "bytes": 1416701,
+      "dimensions": [
+        1173,
+        617
+      ],
+      "source_pdf_sha256": "6e93b06195b76a8164ab0fcaaad5f69f01502d64adfb4605c14a620b76bc6bca",
+      "caption": "CelebA 少步图像中的纹理与轮廓变化，补充 Figure 5。"
+    },
+    {
+      "repo_file": "papers/dpm-solver-neurips2022/historical-crops/dpm-fig6.png",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/260a14acce2a89dad36adc8eefe7c59e-Supplemental-Conference.pdf#page=17",
+      "sha256": "4d0ea0997da638f6c3795006368578904c5fdfda9755a93b0f8720e097f38f5c",
+      "bytes": 1391180,
+      "dimensions": [
+        1173,
+        616
+      ],
+      "source_pdf_sha256": "6e93b06195b76a8164ab0fcaaad5f69f01502d64adfb4605c14a620b76bc6bca",
+      "caption": "ImageNet64 的少步生成样例，补充 Figure 6。"
+    },
+    {
+      "repo_file": "papers/dpm-solver-neurips2022/historical-crops/dpm-fig7.png",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/260a14acce2a89dad36adc8eefe7c59e-Supplemental-Conference.pdf#page=18",
+      "sha256": "2de592418cc0e44dd8e7e878283d73916ff27b3a3cadd802191a7ce59bd8719f",
+      "bytes": 1353606,
+      "dimensions": [
+        1173,
+        614
+      ],
+      "source_pdf_sha256": "6e93b06195b76a8164ab0fcaaad5f69f01502d64adfb4605c14a620b76bc6bca",
+      "caption": "LSUN256 少步结果中的结构与细节，补充 Figure 7。"
+    },
+    {
+      "repo_file": "papers/dpm-solver-neurips2022/historical-crops/dpm-fig1.png",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2022/file/260a14acce2a89dad36adc8eefe7c59e-Paper-Conference.pdf#page=2",
+      "sha256": "16963998219fa818791cb1e58f9ab034ffea084243d2f1213b85cc48feb7fc10",
+      "bytes": 1273907,
+      "dimensions": [
+        1193,
+        529
+      ],
+      "source_pdf_sha256": "ab49ae982d82e683a62d9475284a3adfa53760cdbbf11431a32c82c84d7bd91d",
+      "caption": "相同预训练网络下，少量调用的 DPM-Solver 保留更多图像细节，原论文 Figure 1。"
+    },
+    {
+      "repo_file": "papers/dpm-solver-neurips2022/historical-crops/dpm-fig4.png",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/260a14acce2a89dad36adc8eefe7c59e-Supplemental-Conference.pdf#page=16",
+      "sha256": "041432d0b3e653c07c296c90bf409ab8ec43de5e020d491f2d512aa4a9fef562",
+      "bytes": 1227629,
+      "dimensions": [
+        1171,
+        617
+      ],
+      "source_pdf_sha256": "6e93b06195b76a8164ab0fcaaad5f69f01502d64adfb4605c14a620b76bc6bca",
+      "caption": "相同随机种子下的 CIFAR-10 样例，补充 Figure 4。"
+    }
+  ]
+}

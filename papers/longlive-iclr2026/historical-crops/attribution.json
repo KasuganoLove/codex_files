@@ -1,0 +1,32 @@
+{
+  "paper": "LongLive: Real-Time Interactive Long Video Generation",
+  "authors": [
+    "Shuai Yang",
+    "Wei Huang",
+    "Ruihang Chu",
+    "Yicheng Xiao",
+    "Yuyang Zhao",
+    "Xianbang Wang",
+    "Muyang Li",
+    "Enze Xie",
+    "Yingcong Chen",
+    "Yao Lu",
+    "Song Han",
+    "Yukang Chen"
+  ],
+  "purpose": "Historical paper figure crops for attributed noncommercial teaching. Exact original archived crop bytes; source PDF visually compared.",
+  "figures": [
+    {
+      "repo_file": "papers/longlive-iclr2026/historical-crops/ll-sink-visual.png",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/91a1610c6ed9e02d33f826b46f472b92-Paper-Conference.pdf#page=18",
+      "sha256": "af180d7da775bc8a33e1e742be9e8d873ed11b7f949f0ffcc7f17f8bef8738a4",
+      "bytes": 1105661,
+      "dimensions": [
+        1203,
+        570
+      ],
+      "source_pdf_sha256": "7c3101ae80a7d7235007f016dfe65d0f6c5cc06f2dc41e37027a011b7f144133",
+      "caption": "原图 A：锚点过多时，旧画面变得过强并引入跳变 原图来源"
+    }
+  ]
+}
