@@ -1,0 +1,333 @@
+{
+  "title": "Spectral Guidance for Flexible and Efficient Control of Diffusion Models",
+  "authors": [
+    "Gabriel Moreira",
+    "Manuel Marques",
+    "João Paulo Costeira",
+    "Chenyan Xiong"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2605.28900v1",
+  "pdf_sha256": "e194bce84eb4371cf2eec842181f12e895b63158b58d2da5f3e028fe164953a1",
+  "purpose": "Attributed paper crops and original educational diagrams for explanations; no paper PDF, private notes, or credentials.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "bytes": 69951,
+      "sha256": "e2cc813fcdaaedc48db903304870f7d2eb72fcafed9f88366332d24b810f89d8",
+      "width": 480,
+      "height": 224,
+      "pdf_page": 3,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=3",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-fig1.png",
+      "display_url": null,
+      "clip": [
+        305,
+        65,
+        545,
+        177
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "bytes": 225942,
+      "sha256": "3f4cba8bebe98c614581d5c1f993fb0db5869229cb259e735d37628be37e1814",
+      "width": 470,
+      "height": 282,
+      "pdf_page": 7,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=7",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-fig2.png",
+      "display_url": null,
+      "clip": [
+        54,
+        160,
+        289,
+        301
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "bytes": 254514,
+      "sha256": "a9c3f2633537188d1fcc095f7ebf3c508e21b56b2461f13632c71853f62a49cf",
+      "width": 472,
+      "height": 262,
+      "pdf_page": 7,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=7",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-fig3.png",
+      "display_url": null,
+      "clip": [
+        54,
+        453,
+        290,
+        584
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "bytes": 250223,
+      "sha256": "ae56be2b1907894e7853abd6f2dd56d4d5e96ea58482ec2315860f859a8825a0",
+      "width": 480,
+      "height": 208,
+      "pdf_page": 7,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=7",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-fig4.png",
+      "display_url": null,
+      "clip": [
+        305,
+        159,
+        545,
+        263
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "bytes": 24597,
+      "sha256": "2305e4e92c462b9b9014af44d8bca90e9f31fefc5ce34b89428e4a04146b4cd5",
+      "width": 460,
+      "height": 246,
+      "pdf_page": 7,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=7",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-fig5.png",
+      "display_url": null,
+      "clip": [
+        315,
+        302,
+        545,
+        425
+      ]
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "bytes": 177905,
+      "sha256": "e256c5d77ae94ad33e9994f56bd58de1c96212a1187a20795f36a129bcf956cc",
+      "width": 988,
+      "height": 220,
+      "pdf_page": 8,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=8",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-fig6.png",
+      "display_url": null,
+      "clip": [
+        53,
+        248,
+        547,
+        358
+      ]
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "bytes": 23648,
+      "sha256": "ab0e8c9341377df0ae91218ef2882898cc02def692a51ab0fbda49f4984c5dd4",
+      "width": 462,
+      "height": 214,
+      "pdf_page": 8,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=8",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-fig7.png",
+      "display_url": null,
+      "clip": [
+        56,
+        407,
+        287,
+        514
+      ]
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "bytes": 63760,
+      "sha256": "4d6b25ce7f6fb8ea91d0675553365959e6312be7a280e131514cfd5d2edf5feb",
+      "width": 982,
+      "height": 224,
+      "pdf_page": 23,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=23",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-fig8.png",
+      "display_url": null,
+      "clip": [
+        54,
+        65,
+        545,
+        177
+      ]
+    },
+    {
+      "id": "fig9",
+      "kind": "paper",
+      "bytes": 500886,
+      "sha256": "a13caca5bdcde8464408c52d0bd9ed620c1ce0c70c6588b9f15b39f1fb775542",
+      "width": 988,
+      "height": 720,
+      "pdf_page": 24,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=24",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-fig9.png",
+      "display_url": null,
+      "clip": [
+        53,
+        65,
+        547,
+        425
+      ]
+    },
+    {
+      "id": "fig10",
+      "kind": "paper",
+      "bytes": 887991,
+      "sha256": "d3807eac20e557962d3d89333401161a38ed496674c85a0a7cd8fa2524b8e198",
+      "width": 984,
+      "height": 446,
+      "pdf_page": 26,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=26",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-fig10.png",
+      "display_url": null,
+      "clip": [
+        53,
+        66,
+        545,
+        289
+      ]
+    },
+    {
+      "id": "fig11",
+      "kind": "paper",
+      "bytes": 2304520,
+      "sha256": "b7975b52e88aeef5dac81e2f071c193b6a0a6f2fc21bd60c4ae3c65b8b0ee40d",
+      "width": 984,
+      "height": 1092,
+      "pdf_page": 28,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=28",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-fig11.png",
+      "display_url": null,
+      "clip": [
+        53,
+        109,
+        545,
+        655
+      ]
+    },
+    {
+      "id": "alg1",
+      "kind": "paper",
+      "bytes": 61991,
+      "sha256": "eb1adba88ddea0fee82e5868c3564f8fef0749bb06894c337d581ea945ecebfc",
+      "width": 586,
+      "height": 459,
+      "pdf_page": 5,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=5",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-alg1.png",
+      "display_url": null,
+      "clip": [
+        50,
+        64,
+        294,
+        255
+      ]
+    },
+    {
+      "id": "alg2",
+      "kind": "paper",
+      "bytes": 40824,
+      "sha256": "87299e09c984368c6898041d44515b33c966f7b48266ec92e728afb91e64ff2b",
+      "width": 586,
+      "height": 325,
+      "pdf_page": 6,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=6",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-alg2.png",
+      "display_url": null,
+      "clip": [
+        50,
+        64,
+        294,
+        199
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "bytes": 58602,
+      "sha256": "1fff64a30ba9814b624cd6080daa36a36e1e2548fdb798a09cd40960cd51a7f8",
+      "width": 1196,
+      "height": 217,
+      "pdf_page": 7,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=7",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-table1.png",
+      "display_url": null,
+      "clip": [
+        50,
+        62,
+        548,
+        152
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "bytes": 111013,
+      "sha256": "1894021165c4f2ad4848f140908b43f48f6a26d623a63c538a4323adaf1fe25f",
+      "width": 1196,
+      "height": 431,
+      "pdf_page": 8,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=8",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-table2.png",
+      "display_url": null,
+      "clip": [
+        50,
+        62,
+        548,
+        241
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "bytes": 57172,
+      "sha256": "60163ec158d084c7ba490aaeddeb1116f1571a5239861fa1652c0e2310c1da37",
+      "width": 586,
+      "height": 424,
+      "pdf_page": 9,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=9",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-table3.png",
+      "display_url": null,
+      "clip": [
+        50,
+        62,
+        294,
+        238
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "bytes": 61845,
+      "sha256": "d82236512fd4d528dd0d2b9fba7e568feb49475b84a236b35ef6b1b9f7931033",
+      "width": 471,
+      "height": 548,
+      "pdf_page": 27,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1#page=27",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-table4.png",
+      "display_url": null,
+      "clip": [
+        204,
+        62,
+        400,
+        290
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "bytes": 65471,
+      "sha256": "35a9fd4fcff3cb9a709eb26b44130a17e74bab52df75444980e676e0ed644dce",
+      "width": 1200,
+      "height": 600,
+      "pdf_page": null,
+      "source_url": "https://arxiv.org/pdf/2605.28900v1",
+      "repo_file": "papers/spectral/arxiv-2605.28900v1/spectral-teaching.png",
+      "display_url": null,
+      "clip": null
+    }
+  ]
+}

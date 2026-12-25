@@ -1,0 +1,134 @@
+{
+  "title": "From Scores to Gibbs Correctors: Accelerating Uniform-Rate Discrete Diffusion Models",
+  "authors": [
+    "Yuchen Liang",
+    "Ness Shroff",
+    "Yingbin Liang"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2605.27352v1",
+  "pdf_sha256": "32b872b5bd30d8a92259b9d4cd74d311d917b4ad8757ffe3fc452b2057037cff",
+  "purpose": "Attributed paper crops and original educational diagrams for explanations; no paper PDF, private notes, or credentials.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "bytes": 56589,
+      "sha256": "19f093b1309043fc760b83331baba0e9e726341d05cead071fe5d33df7bfa91c",
+      "width": 1151,
+      "height": 404,
+      "pdf_page": 9,
+      "source_url": "https://arxiv.org/pdf/2605.27352v1#page=9",
+      "repo_file": "papers/gadd/arxiv-2605.27352v1/gadd-fig1.png",
+      "display_url": null,
+      "clip": [
+        67,
+        385,
+        546,
+        553
+      ]
+    },
+    {
+      "id": "alg1",
+      "kind": "paper",
+      "bytes": 66572,
+      "sha256": "2a0e12da369bb3f191897603e903f29b8734bef351c04ae8594e247b8f90feda",
+      "width": 1162,
+      "height": 468,
+      "pdf_page": 6,
+      "source_url": "https://arxiv.org/pdf/2605.27352v1#page=6",
+      "repo_file": "papers/gadd/arxiv-2605.27352v1/gadd-alg1.png",
+      "display_url": null,
+      "clip": [
+        65,
+        70,
+        549,
+        265
+      ]
+    },
+    {
+      "id": "alg2",
+      "kind": "paper",
+      "bytes": 60323,
+      "sha256": "7757301c4e94d99da948d9ce07d49ad8720572d72fc300d053a45dd2997d9470",
+      "width": 1162,
+      "height": 424,
+      "pdf_page": 16,
+      "source_url": "https://arxiv.org/pdf/2605.27352v1#page=16",
+      "repo_file": "papers/gadd/arxiv-2605.27352v1/gadd-alg2.png",
+      "display_url": null,
+      "clip": [
+        65,
+        402,
+        549,
+        578
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "bytes": 55831,
+      "sha256": "d2a8cd79d72a9dd26f31918f70421babebddb34bff1c92dad105c734c247aa95",
+      "width": 911,
+      "height": 466,
+      "pdf_page": 3,
+      "source_url": "https://arxiv.org/pdf/2605.27352v1#page=3",
+      "repo_file": "papers/gadd/arxiv-2605.27352v1/gadd-table1.png",
+      "display_url": null,
+      "clip": [
+        117,
+        65,
+        496,
+        259
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "bytes": 42865,
+      "sha256": "b25ec0849ac5af558230078b1f19274fb6eec2328c46597efc1020da9af9582c",
+      "width": 1148,
+      "height": 171,
+      "pdf_page": 10,
+      "source_url": "https://arxiv.org/pdf/2605.27352v1#page=10",
+      "repo_file": "papers/gadd/arxiv-2605.27352v1/gadd-table2.png",
+      "display_url": null,
+      "clip": [
+        68,
+        64,
+        546,
+        135
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "bytes": 39469,
+      "sha256": "984f4f43d1e82b87bd283d4df45d19c127f3d4f288ce9886122993ba9a2530f7",
+      "width": 1014,
+      "height": 216,
+      "pdf_page": 10,
+      "source_url": "https://arxiv.org/pdf/2605.27352v1#page=10",
+      "repo_file": "papers/gadd/arxiv-2605.27352v1/gadd-table3.png",
+      "display_url": null,
+      "clip": [
+        96,
+        165,
+        518,
+        255
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "bytes": 89788,
+      "sha256": "756c533bdf6cd6ab5913fd6cb9371bd7660190f70fd20ee751ab1e6a99d551d0",
+      "width": 1200,
+      "height": 600,
+      "pdf_page": null,
+      "source_url": "https://arxiv.org/pdf/2605.27352v1",
+      "repo_file": "papers/gadd/arxiv-2605.27352v1/gadd-teaching.png",
+      "display_url": null,
+      "clip": null
+    }
+  ]
+}
