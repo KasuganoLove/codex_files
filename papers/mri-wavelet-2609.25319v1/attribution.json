@@ -1,0 +1,56 @@
+{
+  "title": "Uncertainty-Aware 3D Residual Wavelet Diffusion for Ultra Low-Field MRI Super-Resolution",
+  "authors": [
+    "Rui W. Yeow",
+    "Millie Beament",
+    "Fred Dick",
+    "Raha Razin",
+    "Martina Bocchetta",
+    "David L. Thomas",
+    "Henry F. J. Tregidgo",
+    "Daniel C. Alexander",
+    "James H. Cole"
+  ],
+  "venue": "arXiv:2609.25319v1",
+  "official_page": "https://arxiv.org/abs/2609.25319v1",
+  "original_pdf": "https://arxiv.org/pdf/2609.25319v1",
+  "original_pdf_sha256": "462a172f005b4c804d39485be5bcf99c61dfafa5a90c44add2490c18f8700a0e",
+  "assets": [
+    {
+      "id": "tab1",
+      "page": 7,
+      "crop": [
+        130,
+        110,
+        486,
+        226
+      ],
+      "file": "media/tab1.webp",
+      "bytes": 80016,
+      "sha256": "097db3f87914f5a4cf48f5a4d6c45d24b4935c87158c2ad589b27185812f8453",
+      "dimensions": [
+        1068,
+        348
+      ],
+      "kind": "table",
+      "source_url": "https://arxiv.org/pdf/2609.25319v1#page=7",
+      "repo_file": "papers/mri-wavelet-2609.25319v1/tab1.webp"
+    },
+    {
+      "id": "teaching-uncertainty",
+      "page": null,
+      "crop": null,
+      "file": "media/teaching-uncertainty.png",
+      "bytes": 104738,
+      "sha256": "584121913ec1f1a5480bd8674a8c1f4a1adfba9dbe61359896b53ee50c5a2f2a",
+      "dimensions": [
+        1811,
+        622
+      ],
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2609.25319v1#page=5",
+      "repo_file": "papers/mri-wavelet-2609.25319v1/teaching-uncertainty.png"
+    }
+  ],
+  "note": "The three original brain image figures remain official arXiv direct links and are not uploaded here. Only original public paper aggregate table and independently drawn numerical teaching graphic."
+}

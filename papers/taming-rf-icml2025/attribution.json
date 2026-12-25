@@ -1,0 +1,336 @@
+{
+  "title": "Taming Rectified Flow for Inversion and Editing",
+  "authors": [
+    "Jiangshan Wang",
+    "Junfu Pu",
+    "Zhongang Qi",
+    "Jiayi Guo",
+    "Yue Ma",
+    "Nisha Huang",
+    "Yuxin Chen",
+    "Xiu Li",
+    "Ying Shan"
+  ],
+  "venue": "ICML 2025 / PMLR 267",
+  "official_page": "https://proceedings.mlr.press/v267/wang25ce.html",
+  "original_pdf": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf",
+  "original_pdf_sha256": "88f4cf28074608cd448772090fbdb3a259920647ca8cd05e176e11fc0fb09b8e",
+  "assets": [
+    {
+      "id": "fig1",
+      "page": 1,
+      "crop": [
+        52,
+        170,
+        546,
+        466
+      ],
+      "file": "media/fig1.webp",
+      "bytes": 228036,
+      "sha256": "cf2645bca8b3c6e934a0f17970421028749a7ec041ca6207f21386d6133eed36",
+      "dimensions": [
+        1285,
+        770
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=1",
+      "repo_file": "papers/taming-rf-icml2025/fig1.webp"
+    },
+    {
+      "id": "fig2",
+      "page": 2,
+      "crop": [
+        305,
+        62,
+        546,
+        178
+      ],
+      "file": "media/fig2.webp",
+      "bytes": 24370,
+      "sha256": "b3430abe206c7daa564d5c226c1c977c04e811e17356215667274ab30a4258fb",
+      "dimensions": [
+        627,
+        302
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=2",
+      "repo_file": "papers/taming-rf-icml2025/fig2.webp"
+    },
+    {
+      "id": "fig3",
+      "page": 5,
+      "crop": [
+        52,
+        58,
+        546,
+        264
+      ],
+      "file": "media/fig3.webp",
+      "bytes": 77692,
+      "sha256": "3759ccbc83f66737342afc43c34140ef42960a0a86b22372bf0dd300468fe71b",
+      "dimensions": [
+        1285,
+        537
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=5",
+      "repo_file": "papers/taming-rf-icml2025/fig3.webp"
+    },
+    {
+      "id": "fig4",
+      "page": 6,
+      "crop": [
+        52,
+        60,
+        546,
+        208
+      ],
+      "file": "media/fig4.webp",
+      "bytes": 140142,
+      "sha256": "3ed6c8f9de165d80995bb179c4403f83b7ccbd71e856908623b49cc7a9358819",
+      "dimensions": [
+        1285,
+        385
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=6",
+      "repo_file": "papers/taming-rf-icml2025/fig4.webp"
+    },
+    {
+      "id": "fig5",
+      "page": 7,
+      "crop": [
+        52,
+        58,
+        546,
+        340
+      ],
+      "file": "media/fig5.webp",
+      "bytes": 329346,
+      "sha256": "384b18e1443d0f7a0779e489a191adb12c61923b662bb4589311618d33e08276",
+      "dimensions": [
+        1285,
+        734
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=7",
+      "repo_file": "papers/taming-rf-icml2025/fig5.webp"
+    },
+    {
+      "id": "fig6",
+      "page": 8,
+      "crop": [
+        52,
+        58,
+        546,
+        193
+      ],
+      "file": "media/fig6.webp",
+      "bytes": 110746,
+      "sha256": "b68af802409d6b636a2e9e160d42d91e17628df0a0e84f5fe9720819c628cc71",
+      "dimensions": [
+        1285,
+        352
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=8",
+      "repo_file": "papers/taming-rf-icml2025/fig6.webp"
+    },
+    {
+      "id": "fig7",
+      "page": 8,
+      "crop": [
+        305,
+        360,
+        548,
+        508
+      ],
+      "file": "media/fig7.webp",
+      "bytes": 69334,
+      "sha256": "ef58969995771724a07db7675a20a8fa2a086ae2091cf87c21309f248eae1b21",
+      "dimensions": [
+        632,
+        385
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=8",
+      "repo_file": "papers/taming-rf-icml2025/fig7.webp"
+    },
+    {
+      "id": "fig8",
+      "page": 14,
+      "crop": [
+        90,
+        60,
+        520,
+        401
+      ],
+      "file": "media/fig8.webp",
+      "bytes": 210714,
+      "sha256": "1fbdf4255243fb9f16965b81f64b3b145a9488e52388855a7f5da9990dc2f32d",
+      "dimensions": [
+        1118,
+        887
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=14",
+      "repo_file": "papers/taming-rf-icml2025/fig8.webp"
+    },
+    {
+      "id": "fig9",
+      "page": 15,
+      "crop": [
+        52,
+        58,
+        546,
+        443
+      ],
+      "file": "media/fig9.webp",
+      "bytes": 314930,
+      "sha256": "74a55a071aa54890873612d47b7184d39b4737e7792bea9f711bdddbabbceb04",
+      "dimensions": [
+        1285,
+        1002
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=15",
+      "repo_file": "papers/taming-rf-icml2025/fig9.webp"
+    },
+    {
+      "id": "fig10",
+      "page": 15,
+      "crop": [
+        52,
+        464,
+        294,
+        628
+      ],
+      "file": "media/fig10.webp",
+      "bytes": 65042,
+      "sha256": "3a924958b38b7cfd8e2d818d0abcf1718be5e4b675867dbc7f36dc16d22bf0d2",
+      "dimensions": [
+        630,
+        427
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=15",
+      "repo_file": "papers/taming-rf-icml2025/fig10.webp"
+    },
+    {
+      "id": "tab1",
+      "page": 6,
+      "crop": [
+        52,
+        241,
+        294,
+        304
+      ],
+      "file": "media/tab1.webp",
+      "bytes": 18886,
+      "sha256": "986818f0a8f0db6134a49bf5968aefaa10d446a433ca195501566bb7e8ae11d2",
+      "dimensions": [
+        630,
+        165
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=6",
+      "repo_file": "papers/taming-rf-icml2025/tab1.webp"
+    },
+    {
+      "id": "tab2",
+      "page": 6,
+      "crop": [
+        305,
+        241,
+        546,
+        362
+      ],
+      "file": "media/tab2.webp",
+      "bytes": 38886,
+      "sha256": "902db37eeec70cb058e277707ceb8e4a6262d18db54a3e0ee20256017cdd323a",
+      "dimensions": [
+        627,
+        316
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=6",
+      "repo_file": "papers/taming-rf-icml2025/tab2.webp"
+    },
+    {
+      "id": "tab3",
+      "page": 7,
+      "crop": [
+        52,
+        374,
+        294,
+        445
+      ],
+      "file": "media/tab3.webp",
+      "bytes": 24550,
+      "sha256": "2bb3340b221a58af83a0168a866ed25b26b89a9f8ab648c815691c90f5138450",
+      "dimensions": [
+        630,
+        185
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=7",
+      "repo_file": "papers/taming-rf-icml2025/tab3.webp"
+    },
+    {
+      "id": "tab4",
+      "page": 7,
+      "crop": [
+        305,
+        374,
+        546,
+        456
+      ],
+      "file": "media/tab4.webp",
+      "bytes": 30768,
+      "sha256": "78e0ec2b93749a2278d8289729642ce136209e1aa38aa13b394a5f97e5383876",
+      "dimensions": [
+        627,
+        214
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=7",
+      "repo_file": "papers/taming-rf-icml2025/tab4.webp"
+    },
+    {
+      "id": "tab5",
+      "page": 8,
+      "crop": [
+        52,
+        529,
+        294,
+        663
+      ],
+      "file": "media/tab5.webp",
+      "bytes": 44984,
+      "sha256": "42cadbbdedf01478e23a80c5dfa0e786f98e3480e93ec30ae15969adfdaba3c7",
+      "dimensions": [
+        630,
+        349
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=8",
+      "repo_file": "papers/taming-rf-icml2025/tab5.webp"
+    },
+    {
+      "id": "teaching-roundtrip",
+      "page": null,
+      "crop": null,
+      "file": "media/teaching-roundtrip.png",
+      "bytes": 140361,
+      "sha256": "633cde9062cb4f273e8f1e356d31552efb039f4cb17a5c45abea6b3077a2c349",
+      "dimensions": [
+        1795,
+        654
+      ],
+      "kind": "teaching",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/43d6e14a466b83b1e3a159e9ec930a505cd8e13a/assets/wang25ce/wang25ce.pdf#page=4",
+      "repo_file": "papers/taming-rf-icml2025/teaching-roundtrip.png"
+    }
+  ],
+  "note": "Attributed original figure/table excerpts or independent teaching graphic. No original PDF or private prose included."
+}
