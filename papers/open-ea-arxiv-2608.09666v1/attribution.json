@@ -1,0 +1,214 @@
+{
+  "paper": "Open Evaluation Agent: Efficient and Promptable Evaluation of Visual Generative Models",
+  "authors": [
+    "Shulin Tian",
+    "Ziqi Huang",
+    "Fan Zhang",
+    "Hongyuan Zhu",
+    "Yu Qiao",
+    "Ziwei Liu"
+  ],
+  "source": "https://arxiv.org/pdf/2608.09666v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/open-ea-arxiv-2608.09666v1/ea-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.09666v1#page=4",
+      "sha256": "0c014d7a1dd9df183c766cda55ef2ddd4fa628ca1f7925d6793bf0c3cd81ca81",
+      "bytes": 95026,
+      "width": 1034,
+      "height": 544,
+      "pdf_page": 4,
+      "clip": [
+        48,
+        46,
+        565,
+        318
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/open-ea-arxiv-2608.09666v1/ea-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2608.09666v1#page=6",
+      "sha256": "311351d0ff6a8d3e91f754a90db823fe5ec5eaf08c0679c30dba60dfd6416afc",
+      "bytes": 52498,
+      "width": 1034,
+      "height": 356,
+      "pdf_page": 6,
+      "clip": [
+        48,
+        42,
+        565,
+        220
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/open-ea-arxiv-2608.09666v1/ea-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2608.09666v1#page=7",
+      "sha256": "bd06e91e1fb99ba591be25d916833eb867c498a8e5b74440c05a818f128488b8",
+      "bytes": 19642,
+      "width": 450,
+      "height": 402,
+      "pdf_page": 7,
+      "clip": [
+        325,
+        242,
+        550,
+        443
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/open-ea-arxiv-2608.09666v1/ea-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2608.09666v1#page=9",
+      "sha256": "429ac2a8c0d0cedfbb224649d005451f714d7dc59ef8356203409a3ad22162fe",
+      "bytes": 23834,
+      "width": 944,
+      "height": 280,
+      "pdf_page": 9,
+      "clip": [
+        70,
+        40,
+        542,
+        180
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/open-ea-arxiv-2608.09666v1/ea-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2608.09666v1#page=10",
+      "sha256": "6090a60a2b7d2a2ca72f6294e2e96746943017d88cc9b16d93879da8b56b46d2",
+      "bytes": 128518,
+      "width": 510,
+      "height": 808,
+      "pdf_page": 10,
+      "clip": [
+        48,
+        39,
+        303,
+        443
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/open-ea-arxiv-2608.09666v1/ea-table1.png",
+      "source_url": "https://arxiv.org/pdf/2608.09666v1#page=2",
+      "sha256": "ddc24f21b2d89aa0ca4278be010bcfbbb77c9d3f49f6226835592d46c14400b0",
+      "bytes": 138501,
+      "width": 1658,
+      "height": 490,
+      "pdf_page": 2,
+      "clip": [
+        47,
+        42,
+        565,
+        195
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/open-ea-arxiv-2608.09666v1/ea-table2.png",
+      "source_url": "https://arxiv.org/pdf/2608.09666v1#page=4",
+      "sha256": "66201f025a0393c31fd4ed0d91262af001a1b2443c7996b5412e1b91313864ac",
+      "bytes": 161349,
+      "width": 1658,
+      "height": 654,
+      "pdf_page": 4,
+      "clip": [
+        47,
+        379,
+        565,
+        583
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "repo_file": "papers/open-ea-arxiv-2608.09666v1/ea-table3.png",
+      "source_url": "https://arxiv.org/pdf/2608.09666v1#page=5",
+      "sha256": "61e5f66257058c7f18ae5ca6669e6fc3ec3d9b46aafcc9e89be9e44bc8603825",
+      "bytes": 93702,
+      "width": 1658,
+      "height": 407,
+      "pdf_page": 5,
+      "clip": [
+        47,
+        42,
+        565,
+        169
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "repo_file": "papers/open-ea-arxiv-2608.09666v1/ea-table4.png",
+      "source_url": "https://arxiv.org/pdf/2608.09666v1#page=7",
+      "sha256": "a44e3263a818cb2579d0c25a14b29acc5f1a1cdfa5a617d5d426a948aba4f783",
+      "bytes": 182307,
+      "width": 1658,
+      "height": 602,
+      "pdf_page": 7,
+      "clip": [
+        47,
+        42,
+        565,
+        230
+      ]
+    },
+    {
+      "id": "table5",
+      "kind": "paper",
+      "repo_file": "papers/open-ea-arxiv-2608.09666v1/ea-table5.png",
+      "source_url": "https://arxiv.org/pdf/2608.09666v1#page=8",
+      "sha256": "34f25b421dc8eb3a390c2a01827290a4398acade7f8a70076783cb9d5243bfef",
+      "bytes": 255409,
+      "width": 1658,
+      "height": 1082,
+      "pdf_page": 8,
+      "clip": [
+        47,
+        42,
+        565,
+        380
+      ]
+    },
+    {
+      "id": "table6",
+      "kind": "paper",
+      "repo_file": "papers/open-ea-arxiv-2608.09666v1/ea-table6.png",
+      "source_url": "https://arxiv.org/pdf/2608.09666v1#page=8",
+      "sha256": "f40c9c5632431e018f295ba8cd353e3f30f2a71be74b58bcbfd06c44a3081db7",
+      "bytes": 101931,
+      "width": 820,
+      "height": 603,
+      "pdf_page": 8,
+      "clip": [
+        309,
+        399,
+        565,
+        587
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/open-ea-arxiv-2608.09666v1/ea-teaching.png",
+      "source_url": "https://arxiv.org/pdf/2608.09666v1#page=8",
+      "sha256": "61c6948fad2874dcce0fffd1c103875e30dee287e1790050eec56b0274b1aee9",
+      "bytes": 32037,
+      "width": 1200,
+      "height": 456,
+      "pdf_page": 8,
+      "clip": null
+    }
+  ]
+}

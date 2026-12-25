@@ -1,0 +1,197 @@
+{
+  "paper": "PPDM: Pixel Puzzling Diffusion Model for Speed and Memory Efficient Volumetric Medical Image Translation",
+  "authors": [
+    "Tianqi Chen",
+    "Jun Hou",
+    "Yinchi Zhou",
+    "James S. Duncan",
+    "Chi Liu",
+    "Bo Zhou"
+  ],
+  "source": "https://arxiv.org/pdf/2606.15323v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/ppdm-arxiv-2606.15323v1/ppdm-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2606.15323v1#page=4",
+      "sha256": "1924be10e535f7641f1eabe212e0a46515539333cc0c2a7d097dc4386d1f4197",
+      "bytes": 109570,
+      "width": 744,
+      "height": 772,
+      "pdf_page": 4,
+      "clip": [
+        120,
+        48,
+        492,
+        434
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/ppdm-arxiv-2606.15323v1/ppdm-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2606.15323v1#page=6",
+      "sha256": "c6be8e6b3c6ab0c0a2176550c2b60083c401b19b150b18c6c5f267b3017ef04b",
+      "bytes": 320320,
+      "width": 894,
+      "height": 544,
+      "pdf_page": 6,
+      "clip": [
+        83,
+        48,
+        530,
+        320
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/ppdm-arxiv-2606.15323v1/ppdm-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2606.15323v1#page=6",
+      "sha256": "0df419402e7e0aec83a65573bf09ad4d2a9078b8915fbe3db15d0e139dc4e05d",
+      "bytes": 245514,
+      "width": 876,
+      "height": 592,
+      "pdf_page": 6,
+      "clip": [
+        87,
+        365,
+        525,
+        661
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/ppdm-arxiv-2606.15323v1/ppdm-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2606.15323v1#page=7",
+      "sha256": "cc49aa19a65a64a35567b2c100b4f316ed90f32871463bce1c4d66a3711d2fa4",
+      "bytes": 13604,
+      "width": 484,
+      "height": 310,
+      "pdf_page": 7,
+      "clip": [
+        65,
+        309,
+        307,
+        464
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/ppdm-arxiv-2606.15323v1/ppdm-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2606.15323v1#page=8",
+      "sha256": "111aa4e40e5284e34e0b9faf9df127c6d019f8d398a80f5a52c64f960176f0cb",
+      "bytes": 143494,
+      "width": 472,
+      "height": 420,
+      "pdf_page": 8,
+      "clip": [
+        312,
+        48,
+        548,
+        258
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/ppdm-arxiv-2606.15323v1/ppdm-table1.png",
+      "source_url": "https://arxiv.org/pdf/2606.15323v1#page=7",
+      "sha256": "9aa5a49aad9866d7ae5e6ac56c28c1c309e09eac130d327b32eacdf763317826",
+      "bytes": 204713,
+      "width": 1550,
+      "height": 782,
+      "pdf_page": 7,
+      "clip": [
+        64,
+        58,
+        548,
+        302
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/ppdm-arxiv-2606.15323v1/ppdm-table2.png",
+      "source_url": "https://arxiv.org/pdf/2606.15323v1#page=9",
+      "sha256": "4dd7a18dd749d36031759f4fb0e693062fdaf68e01710bac9305e754bce23a95",
+      "bytes": 73761,
+      "width": 1550,
+      "height": 251,
+      "pdf_page": 9,
+      "clip": [
+        64,
+        58,
+        548,
+        136
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "repo_file": "papers/ppdm-arxiv-2606.15323v1/ppdm-table3.png",
+      "source_url": "https://arxiv.org/pdf/2606.15323v1#page=9",
+      "sha256": "0bf9a363dce302a6b5a536378f30f1f793bde37f7680e996df9e515a8ca4e048",
+      "bytes": 50425,
+      "width": 756,
+      "height": 276,
+      "pdf_page": 9,
+      "clip": [
+        64,
+        155,
+        300,
+        241
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "repo_file": "papers/ppdm-arxiv-2606.15323v1/ppdm-table4.png",
+      "source_url": "https://arxiv.org/pdf/2606.15323v1#page=9",
+      "sha256": "d94ab106d5a7633f8c4da1007b96c33c3b21ddc1cc7fa057ac721095f8431ac5",
+      "bytes": 43370,
+      "width": 756,
+      "height": 244,
+      "pdf_page": 9,
+      "clip": [
+        64,
+        257,
+        300,
+        333
+      ]
+    },
+    {
+      "id": "table5",
+      "kind": "paper",
+      "repo_file": "papers/ppdm-arxiv-2606.15323v1/ppdm-table5.png",
+      "source_url": "https://arxiv.org/pdf/2606.15323v1#page=9",
+      "sha256": "ee9e2a7174a31c2984265046f6880f1a0c1b687f5a723665e273d7610793742d",
+      "bytes": 64525,
+      "width": 756,
+      "height": 443,
+      "pdf_page": 9,
+      "clip": [
+        64,
+        348,
+        300,
+        486
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/ppdm-arxiv-2606.15323v1/ppdm-teaching.png",
+      "source_url": "https://arxiv.org/pdf/2606.15323v1#page=9",
+      "sha256": "13ceaf5fb783abd639a980bb254e1ba8cbab5b08545b8657fd52a9e62ea70f77",
+      "bytes": 36764,
+      "width": 1200,
+      "height": 456,
+      "pdf_page": 9,
+      "clip": null
+    }
+  ]
+}
