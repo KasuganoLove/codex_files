@@ -1,0 +1,493 @@
+{
+  "title": "Discrete Diffusion Bridges for Spatiotemporally Aligned Image Translation and Generation",
+  "authors": [
+    "Xing Xie",
+    "Jiawei Liu",
+    "Shijun Zhou",
+    "Huijie Fan",
+    "Zhi Han",
+    "Yandong Tang",
+    "Liangqiong Qu"
+  ],
+  "edition": "arXiv:2608.29997v1",
+  "source_pdf": "https://arxiv.org/pdf/2608.29997v1",
+  "source_pdf_sha256": "5ac24efa70c8b8af34e71c4d4ecab942e08230cd039b45bb07f4b65cc0f462ab",
+  "purpose": "Attributed original research figures/tables and independently drawn teaching example; original PDF linked, no full paper or private content copied.",
+  "assets": [
+    {
+      "name": "ddb-fig1.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=2",
+      "pdf_page": 2,
+      "clip": [
+        132,
+        114,
+        483,
+        271
+      ],
+      "bytes": 317470,
+      "sha256": "40f954e762b929ce549d15fe35377939dbac5ff98b173285465a8e46901bd13a",
+      "width": 984,
+      "height": 440
+    },
+    {
+      "name": "ddb-fig2.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=5",
+      "pdf_page": 5,
+      "clip": [
+        132,
+        114,
+        483,
+        289
+      ],
+      "bytes": 225593,
+      "sha256": "8c1fd00e2525c653a2fd8e3dcc1d9b9f5166ede1c189148c9f6de5f073619adc",
+      "width": 984,
+      "height": 491
+    },
+    {
+      "name": "ddb-fig3.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=10",
+      "pdf_page": 10,
+      "clip": [
+        132,
+        116,
+        483,
+        253
+      ],
+      "bytes": 587736,
+      "sha256": "cd96260c08a3a8b09718c57d379375928e4c8c614a9361470022c81a4e6bb18d",
+      "width": 984,
+      "height": 385
+    },
+    {
+      "name": "ddb-fig4.webp",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=11",
+      "pdf_page": 11,
+      "clip": [
+        132,
+        116,
+        483,
+        267
+      ],
+      "bytes": 161932,
+      "sha256": "c5f6c52be573fdd988b8bb5779132cd66e96bc199f6e0db6c77164005d366686",
+      "width": 702,
+      "height": 302
+    },
+    {
+      "name": "ddb-fig5.webp",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=12",
+      "pdf_page": 12,
+      "clip": [
+        132,
+        113,
+        483,
+        225
+      ],
+      "bytes": 68100,
+      "sha256": "691e402704a293db5e6dc7b8b02208b20f78647faa407da89ed2da5f3bab7389",
+      "width": 702,
+      "height": 224
+    },
+    {
+      "name": "ddb-table1.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=10",
+      "pdf_page": 10,
+      "clip": [
+        132,
+        300,
+        483,
+        464
+      ],
+      "bytes": 112518,
+      "sha256": "f6608839392b2483b1f45e72e4167ea02b962a0ecefd022b9c13f68ac40cce9c",
+      "width": 984,
+      "height": 460
+    },
+    {
+      "name": "ddb-table2.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=11",
+      "pdf_page": 11,
+      "clip": [
+        132,
+        306,
+        483,
+        418
+      ],
+      "bytes": 72084,
+      "sha256": "0e3967e23974debe97ecb4f49a4c2eeb94f1e783fbcc2d357021ca5ffbc7469f",
+      "width": 984,
+      "height": 315
+    },
+    {
+      "name": "ddb-table3.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=12",
+      "pdf_page": 12,
+      "clip": [
+        300,
+        297,
+        483,
+        407
+      ],
+      "bytes": 43287,
+      "sha256": "cc9c31b123d485f896e4d40a223b0f083621995b5296eb610ede75d9612c041d",
+      "width": 513,
+      "height": 309
+    },
+    {
+      "name": "ddb-table4.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=13",
+      "pdf_page": 13,
+      "clip": [
+        132,
+        112,
+        483,
+        237
+      ],
+      "bytes": 61098,
+      "sha256": "58713be1d8e5f0f3f1072856bd6d88aa8a590b7101b05be2148f7621f8430e8c",
+      "width": 984,
+      "height": 351
+    },
+    {
+      "name": "ddb-table5.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=13",
+      "pdf_page": 13,
+      "clip": [
+        132,
+        239,
+        483,
+        362
+      ],
+      "bytes": 72761,
+      "sha256": "7f5ae45e1dfcd46237caf37da8f83ae7fa803d811924ee7a157f3cbf700f6e2a",
+      "width": 984,
+      "height": 345
+    },
+    {
+      "name": "ddb-table6.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=14",
+      "pdf_page": 14,
+      "clip": [
+        132,
+        112,
+        483,
+        234
+      ],
+      "bytes": 70811,
+      "sha256": "000456063640dc4ce8a07e97e5c8460efbd7f002614d7ca5b8705280d9df47fb",
+      "width": 984,
+      "height": 343
+    },
+    {
+      "name": "ddb-table7.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=14",
+      "pdf_page": 14,
+      "clip": [
+        132,
+        238,
+        483,
+        361
+      ],
+      "bytes": 63494,
+      "sha256": "dc790b68298daf7f83af2a5de2672dcfbc8f2a9cb34672df5649bd946e965288",
+      "width": 984,
+      "height": 345
+    },
+    {
+      "name": "ddb-table8.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=23",
+      "pdf_page": 23,
+      "clip": [
+        132,
+        112,
+        483,
+        378
+      ],
+      "bytes": 189758,
+      "sha256": "53d3e4623706221b5458ce363310bd3d15cbf63df57477a4d7f07e90c4438017",
+      "width": 984,
+      "height": 746
+    },
+    {
+      "name": "ddb-table9.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=23",
+      "pdf_page": 23,
+      "clip": [
+        156,
+        386,
+        459,
+        496
+      ],
+      "bytes": 43686,
+      "sha256": "9184c1312c20c59c10650ff9b06af00e4cd2330e0398631cdbaf7076af1a1cb3",
+      "width": 850,
+      "height": 309
+    },
+    {
+      "name": "ddb-table10.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=24",
+      "pdf_page": 24,
+      "clip": [
+        132,
+        112,
+        483,
+        226
+      ],
+      "bytes": 74773,
+      "sha256": "9656da4868df649e446f27b2cb804289aed73344c4ce7fbc9f42fe5a40a8ae41",
+      "width": 984,
+      "height": 320
+    },
+    {
+      "name": "ddb-table11.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=24",
+      "pdf_page": 24,
+      "clip": [
+        132,
+        233,
+        483,
+        345
+      ],
+      "bytes": 68485,
+      "sha256": "ea95af4891c41bda1685b44822e7b03f6ee3552e654efcfd808b38ca32daec08",
+      "width": 984,
+      "height": 314
+    },
+    {
+      "name": "ddb-fig6.webp",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=25",
+      "pdf_page": 25,
+      "clip": [
+        132,
+        113,
+        483,
+        382
+      ],
+      "bytes": 448184,
+      "sha256": "69553c3d6d249881961c7ec4581e1b28fc9f51b4a83192ccd28bc7d335448344",
+      "width": 702,
+      "height": 538
+    },
+    {
+      "name": "ddb-fig7.webp",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=26",
+      "pdf_page": 26,
+      "clip": [
+        132,
+        113,
+        483,
+        183
+      ],
+      "bytes": 122630,
+      "sha256": "1db485c06c5946506b1f82b7a778eb4ddfdef343a0c4dcd5102944fd3dc5b95f",
+      "width": 702,
+      "height": 140
+    },
+    {
+      "name": "ddb-table12.png",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=26",
+      "pdf_page": 26,
+      "clip": [
+        132,
+        218,
+        483,
+        322
+      ],
+      "bytes": 38868,
+      "sha256": "0d0759b3105c5de77472e725aed69feac8cc8d017f37c97a75cd8a307ab8bacf",
+      "width": 984,
+      "height": 292
+    },
+    {
+      "name": "ddb-fig8.webp",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=27",
+      "pdf_page": 27,
+      "clip": [
+        132,
+        167,
+        483,
+        349
+      ],
+      "bytes": 303922,
+      "sha256": "e0535f1bdc70d4db62c1375007bdef0ebdc427d8e44366419f797296298ce821",
+      "width": 702,
+      "height": 364
+    },
+    {
+      "name": "ddb-fig9.webp",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=28",
+      "pdf_page": 28,
+      "clip": [
+        132,
+        136,
+        483,
+        317
+      ],
+      "bytes": 306440,
+      "sha256": "d1ed0d94d020397125ff14b9e0d8904da8d984e1b46a8c0a9df585516a20bbfe",
+      "width": 702,
+      "height": 362
+    },
+    {
+      "name": "ddb-fig10.webp",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=28",
+      "pdf_page": 28,
+      "clip": [
+        132,
+        408,
+        483,
+        600
+      ],
+      "bytes": 259870,
+      "sha256": "e44acd425588c354ae078419f3b82d50766cb3c9e446113d820e7b1ffbb77cc9",
+      "width": 702,
+      "height": 384
+    },
+    {
+      "name": "ddb-fig11.webp",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=29",
+      "pdf_page": 29,
+      "clip": [
+        132,
+        131,
+        483,
+        331
+      ],
+      "bytes": 292106,
+      "sha256": "7137d93af3ec0de51d483eac4600ecd1703c06565e3321fea093624b566748b6",
+      "width": 702,
+      "height": 400
+    },
+    {
+      "name": "ddb-fig12.webp",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=29",
+      "pdf_page": 29,
+      "clip": [
+        132,
+        412,
+        483,
+        605
+      ],
+      "bytes": 275424,
+      "sha256": "0a9df46250feefd732483ada5b4dbe18376ead9ee58cf69b5decbc879b7d149d",
+      "width": 702,
+      "height": 386
+    },
+    {
+      "name": "ddb-fig13.webp",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=30",
+      "pdf_page": 30,
+      "clip": [
+        132,
+        128,
+        483,
+        331
+      ],
+      "bytes": 248196,
+      "sha256": "61859fb6d1035d651f7e367cbfc083a0377cd0ff3885dbb72faf62e83ed73e82",
+      "width": 702,
+      "height": 406
+    },
+    {
+      "name": "ddb-fig14.webp",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=30",
+      "pdf_page": 30,
+      "clip": [
+        132,
+        405,
+        483,
+        608
+      ],
+      "bytes": 276992,
+      "sha256": "a8eb48f84767627cab6b5daff05d7675df2e2857b9143e15357c1d51a0f9971f",
+      "width": 702,
+      "height": 406
+    },
+    {
+      "name": "ddb-fig15.webp",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=31",
+      "pdf_page": 31,
+      "clip": [
+        132,
+        124,
+        483,
+        371
+      ],
+      "bytes": 131288,
+      "sha256": "be0ac25440d50fe0b3f9c5be19e6d71a09f7cbe30f4b4756d0250bcfc039e0f0",
+      "width": 702,
+      "height": 494
+    },
+    {
+      "name": "ddb-fig16.webp",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=31",
+      "pdf_page": 31,
+      "clip": [
+        132,
+        415,
+        483,
+        624
+      ],
+      "bytes": 118982,
+      "sha256": "beb6ab5d6fe76185df8090b88b2e50eedf770378cdfa2b6b128477d06918c0d1",
+      "width": 702,
+      "height": 418
+    },
+    {
+      "name": "ddb-fig17.webp",
+      "kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1#page=32",
+      "pdf_page": 32,
+      "clip": [
+        132,
+        249,
+        483,
+        499
+      ],
+      "bytes": 228096,
+      "sha256": "c21dd4865dc960a140bd9ba7f1c1f0cfffa267aaee5f8fec5f3b47837e986e1e",
+      "width": 702,
+      "height": 500
+    },
+    {
+      "name": "ddb-teaching.png",
+      "kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2608.29997v1",
+      "pdf_page": null,
+      "clip": null,
+      "bytes": 94209,
+      "sha256": "db46c1b46c9ceed70957a3aae3a6105169e098f230ae08f747d9cc14172f96e3",
+      "width": 1200,
+      "height": 600
+    }
+  ]
+}

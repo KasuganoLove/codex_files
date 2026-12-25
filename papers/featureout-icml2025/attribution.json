@@ -1,0 +1,316 @@
+{
+  "title": "Feature out! Let Raw Image as Your Condition for Blind Face Restoration",
+  "authors": [
+    "Xinmin Qiu",
+    "Gege Chen",
+    "Bonan Li",
+    "Congying Han",
+    "Tiande Guo",
+    "Zicheng Zhang"
+  ],
+  "edition": "ICML 2025 / PMLR 267 publisher PDF",
+  "source_pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf",
+  "source_pdf_sha256": "eef88a2f025b13d843ebb340b3705cc397d8413bca05f2f2c20be22e56e74012",
+  "purpose": "Attributed original research figures/tables and independently drawn teaching example; original PDF linked, no full paper or private content copied.",
+  "assets": [
+    {
+      "name": "featureout-fig1.png",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=2",
+      "pdf_page": 2,
+      "clip": [
+        303,
+        64,
+        544,
+        243
+      ],
+      "bytes": 213110,
+      "sha256": "d9772e128a09a814ab393630f4a8a91901a5370e136a463508412f4e42165125",
+      "width": 676,
+      "height": 502
+    },
+    {
+      "name": "featureout-fig2.png",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=4",
+      "pdf_page": 4,
+      "clip": [
+        52,
+        58,
+        544,
+        337
+      ],
+      "bytes": 651149,
+      "sha256": "d44d5b156929299cdb96f9b4bc973d11b9ca24e6d3fee089a8e44a54a4358b4a",
+      "width": 1379,
+      "height": 782
+    },
+    {
+      "name": "featureout-fig3.png",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=6",
+      "pdf_page": 6,
+      "clip": [
+        52,
+        64,
+        292,
+        185
+      ],
+      "bytes": 113219,
+      "sha256": "cce9a8f6c2fde5723fca9703e5dd326c6842f8f80d61cca37ae9a8dba3058215",
+      "width": 673,
+      "height": 339
+    },
+    {
+      "name": "featureout-fig4.webp",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=7",
+      "pdf_page": 7,
+      "clip": [
+        52,
+        64,
+        544,
+        300
+      ],
+      "bytes": 528628,
+      "sha256": "fccbea889e2d59c53e28d456b90a4aa37bbbd1397fd440c08ab77b7e690fa409",
+      "width": 984,
+      "height": 472
+    },
+    {
+      "name": "featureout-fig5.webp",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=8",
+      "pdf_page": 8,
+      "clip": [
+        52,
+        64,
+        544,
+        249
+      ],
+      "bytes": 464088,
+      "sha256": "85a8ebfc94fa3d37036e51b7b8e2d374a4ed2ff599f001550411f761a0098725",
+      "width": 984,
+      "height": 370
+    },
+    {
+      "name": "featureout-table1.png",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=8",
+      "pdf_page": 8,
+      "clip": [
+        52,
+        276,
+        544,
+        433
+      ],
+      "bytes": 163819,
+      "sha256": "db58bdb4fa66ec19d85ec1877b9872f3c16b3578bee3133a54d1b4c1b0940fbf",
+      "width": 1379,
+      "height": 441
+    },
+    {
+      "name": "featureout-table2.png",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=9",
+      "pdf_page": 9,
+      "clip": [
+        52,
+        68,
+        544,
+        248
+      ],
+      "bytes": 168244,
+      "sha256": "9ba332dad00cdeeea9f36259c81f38eeba258adec57906ceae363b17bb45ae71",
+      "width": 1379,
+      "height": 505
+    },
+    {
+      "name": "featureout-table3.png",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=9",
+      "pdf_page": 9,
+      "clip": [
+        52,
+        252,
+        294,
+        407
+      ],
+      "bytes": 89275,
+      "sha256": "5b8828d8cf482ca10fc4cca39188f163f6603beb51f822780bb6dfff34073f57",
+      "width": 679,
+      "height": 435
+    },
+    {
+      "name": "featureout-table4.png",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=15",
+      "pdf_page": 15,
+      "clip": [
+        58,
+        73,
+        540,
+        140
+      ],
+      "bytes": 47353,
+      "sha256": "4586eff1b20595cd45ba34141b96da3db3993234cd4202f829e9f9c6cefacf32",
+      "width": 1350,
+      "height": 188
+    },
+    {
+      "name": "featureout-fig6.webp",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=15",
+      "pdf_page": 15,
+      "clip": [
+        52,
+        158,
+        544,
+        330
+      ],
+      "bytes": 83124,
+      "sha256": "02a1e0a84b48b0b7451e03a10a4e70893d1b5fecc828e1d797618228e2759f07",
+      "width": 984,
+      "height": 344
+    },
+    {
+      "name": "featureout-fig7.webp",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=16",
+      "pdf_page": 16,
+      "clip": [
+        52,
+        64,
+        544,
+        303
+      ],
+      "bytes": 322872,
+      "sha256": "9828c639efaaa909dd500674d166b24c090c92fd29f806246edfb093941b8aa7",
+      "width": 984,
+      "height": 478
+    },
+    {
+      "name": "featureout-fig8.webp",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=18",
+      "pdf_page": 18,
+      "clip": [
+        52,
+        87,
+        544,
+        667
+      ],
+      "bytes": 1024066,
+      "sha256": "8817faa6c690d2b17db87ce2b38af394c302763eef95facd2f9ac2ff642aada3",
+      "width": 984,
+      "height": 1160
+    },
+    {
+      "name": "featureout-fig9.webp",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=19",
+      "pdf_page": 19,
+      "clip": [
+        52,
+        146,
+        544,
+        607
+      ],
+      "bytes": 866404,
+      "sha256": "e2243b4e7abad5f45e7cebf4a28ceb2d242ba0a0b025064b93223d6ec007ec28",
+      "width": 984,
+      "height": 922
+    },
+    {
+      "name": "featureout-fig10.webp",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=20",
+      "pdf_page": 20,
+      "clip": [
+        52,
+        150,
+        544,
+        604
+      ],
+      "bytes": 799258,
+      "sha256": "f5103804d9935e5748ab5fb9793f4fdafc18beb877c2235bd66c9b6bbee09510",
+      "width": 984,
+      "height": 908
+    },
+    {
+      "name": "featureout-fig11.webp",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=21",
+      "pdf_page": 21,
+      "clip": [
+        52,
+        150,
+        544,
+        604
+      ],
+      "bytes": 758788,
+      "sha256": "b5ce9705a111dc46ae51aec047aa489d7588a58a052452aaab75c3da20f41f7d",
+      "width": 984,
+      "height": 908
+    },
+    {
+      "name": "featureout-fig12.webp",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=22",
+      "pdf_page": 22,
+      "clip": [
+        52,
+        148,
+        544,
+        606
+      ],
+      "bytes": 872994,
+      "sha256": "99321ec0077397692b90542b77dbe7e7034a8030c0b2d70c01126f764269bdb8",
+      "width": 984,
+      "height": 916
+    },
+    {
+      "name": "featureout-fig13.webp",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=23",
+      "pdf_page": 23,
+      "clip": [
+        52,
+        148,
+        544,
+        606
+      ],
+      "bytes": 889466,
+      "sha256": "b49178daf4d737b39ca48e668662b96fb5c35d81429b846afc3deb91997e3b45",
+      "width": 984,
+      "height": 916
+    },
+    {
+      "name": "featureout-fig14.webp",
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf#page=24",
+      "pdf_page": 24,
+      "clip": [
+        52,
+        170,
+        544,
+        586
+      ],
+      "bytes": 802006,
+      "sha256": "acff12d66d3fcd6e790bd8d04458d7c80bb66930d8f9420ce2af2accf24c9bac",
+      "width": 984,
+      "height": 832
+    },
+    {
+      "name": "featureout-teaching.png",
+      "kind": "teaching",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qiu25c/qiu25c.pdf",
+      "pdf_page": null,
+      "clip": null,
+      "bytes": 77506,
+      "sha256": "bcbd5fd2e9edfa50783edc103a7be750b6750864305cd7d93d2d169a84027c51",
+      "width": 1200,
+      "height": 600
+    }
+  ]
+}
