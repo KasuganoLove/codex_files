@@ -1,0 +1,75 @@
+{
+  "paper": "Diffusion Models Adapt to Low-Dimensional Structure Under Flexible Coefficient Choices",
+  "authors": [
+    "Changxiao Cai",
+    "Yuchen Jiao",
+    "Gen Li"
+  ],
+  "source": "https://arxiv.org/pdf/2606.23627v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/flexible-coefficients-arxiv-2606.23627v1/flex-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2606.23627v1#page=3",
+      "sha256": "99edf9a674c1634de028d01776d6da68d441880a7fe65f21caf37f53d1cf9e1a",
+      "bytes": 15032,
+      "width": 558,
+      "height": 394,
+      "pdf_page": 3,
+      "clip": [
+        167,
+        80,
+        446,
+        277
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/flexible-coefficients-arxiv-2606.23627v1/flex-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2606.23627v1#page=9",
+      "sha256": "e598c591cc437fecc58b510dfb72b1482390994a202ed977f7f049fe837a984c",
+      "bytes": 18738,
+      "width": 864,
+      "height": 408,
+      "pdf_page": 9,
+      "clip": [
+        87,
+        67,
+        519,
+        271
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/flexible-coefficients-arxiv-2606.23627v1/flex-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2606.23627v1#page=10",
+      "sha256": "412d3adca7f3c12354f2e1b24d9ebca25a6e79dddae192c57f9a4fc3bd2dcdbe",
+      "bytes": 22934,
+      "width": 844,
+      "height": 414,
+      "pdf_page": 10,
+      "clip": [
+        93,
+        68,
+        515,
+        275
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/flexible-coefficients-arxiv-2606.23627v1/flex-teaching.png",
+      "source_url": "https://arxiv.org/pdf/2606.23627v1#page=6",
+      "sha256": "d5af54c73e06ec6b3e9cb02a212a925115bdbe51b52ebe25e91a79f155856664",
+      "bytes": 64820,
+      "width": 1484,
+      "height": 560,
+      "pdf_page": 6,
+      "clip": null
+    }
+  ]
+}

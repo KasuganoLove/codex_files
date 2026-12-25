@@ -1,0 +1,196 @@
+{
+  "paper": "FDM-MFVT: Few-step Sampling Diffusion Model for Mask-Free Virtual Try-On",
+  "authors": [
+    "Jiaxin Liu",
+    "Xiaoye Liang",
+    "Lai Jiang",
+    "Mai Xu",
+    "Jun Liu"
+  ],
+  "source": "https://arxiv.org/pdf/2606.29319v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/fdm-mfvt-arxiv-2606.29319v1/fdm-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2606.29319v1#page=1",
+      "sha256": "4af0d5ed696046ad077894527ac7ae2231a97403cb362eed7814e2644568e42f",
+      "bytes": 196796,
+      "width": 702,
+      "height": 538,
+      "pdf_page": 1,
+      "clip": [
+        132,
+        278,
+        483,
+        547
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/fdm-mfvt-arxiv-2606.29319v1/fdm-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2606.29319v1#page=5",
+      "sha256": "021f837aeafcf41295e295b066b0e56cf88f1c0185a14de1cdb55626542c434b",
+      "bytes": 78438,
+      "width": 702,
+      "height": 394,
+      "pdf_page": 5,
+      "clip": [
+        132,
+        113,
+        483,
+        310
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/fdm-mfvt-arxiv-2606.29319v1/fdm-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2606.29319v1#page=9",
+      "sha256": "be917e9e9a30563f297005680215c916250c5d16a58ea33c15171e3488a26f4c",
+      "bytes": 51468,
+      "width": 702,
+      "height": 342,
+      "pdf_page": 9,
+      "clip": [
+        132,
+        112,
+        483,
+        283
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/fdm-mfvt-arxiv-2606.29319v1/fdm-table1.png",
+      "source_url": "https://arxiv.org/pdf/2606.29319v1#page=10",
+      "sha256": "d7d2d810530d429a2c0ae55be847baddac8514b0c7cb39255350fcde97a6d599",
+      "bytes": 98569,
+      "width": 1124,
+      "height": 442,
+      "pdf_page": 10,
+      "clip": [
+        132,
+        112,
+        483,
+        250
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/fdm-mfvt-arxiv-2606.29319v1/fdm-table2.png",
+      "source_url": "https://arxiv.org/pdf/2606.29319v1#page=10",
+      "sha256": "96edb25ea396809213e0a892d43feafd6255a5e28ed424b801c28ddfe6802512",
+      "bytes": 145706,
+      "width": 1124,
+      "height": 516,
+      "pdf_page": 10,
+      "clip": [
+        132,
+        260,
+        483,
+        421
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/fdm-mfvt-arxiv-2606.29319v1/fdm-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2606.29319v1#page=11",
+      "sha256": "45bad07e976160978fba4bc49757d0f8af6cebff33fbe0ef0f37356cf07eb635",
+      "bytes": 186962,
+      "width": 702,
+      "height": 364,
+      "pdf_page": 11,
+      "clip": [
+        132,
+        114,
+        483,
+        296
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/fdm-mfvt-arxiv-2606.29319v1/fdm-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2606.29319v1#page=12",
+      "sha256": "958e6406919c6c780a7e20a381ee0410a5e6016e7829fcfb8793bfdb23479642",
+      "bytes": 171028,
+      "width": 702,
+      "height": 408,
+      "pdf_page": 12,
+      "clip": [
+        132,
+        114,
+        483,
+        318
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "repo_file": "papers/fdm-mfvt-arxiv-2606.29319v1/fdm-table3.png",
+      "source_url": "https://arxiv.org/pdf/2606.29319v1#page=12",
+      "sha256": "e4d8a50095975274e1168575192d356fc9c20852e5a826cdb7aafaa57f879cc6",
+      "bytes": 38774,
+      "width": 749,
+      "height": 247,
+      "pdf_page": 12,
+      "clip": [
+        191,
+        491,
+        425,
+        568
+      ]
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "repo_file": "papers/fdm-mfvt-arxiv-2606.29319v1/fdm-fig6.webp",
+      "source_url": "https://arxiv.org/pdf/2606.29319v1#page=13",
+      "sha256": "9b9039457581cba177e5379b76e690ad8edf0a7530a3d3a0e89a22599802d586",
+      "bytes": 358558,
+      "width": 702,
+      "height": 750,
+      "pdf_page": 13,
+      "clip": [
+        132,
+        114,
+        483,
+        489
+      ]
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "repo_file": "papers/fdm-mfvt-arxiv-2606.29319v1/fdm-fig7.webp",
+      "source_url": "https://arxiv.org/pdf/2606.29319v1#page=14",
+      "sha256": "9be81f6fb46ca200cd22e91a52777e49dac565d8bb03dc5155a344ce75d92352",
+      "bytes": 195934,
+      "width": 702,
+      "height": 436,
+      "pdf_page": 14,
+      "clip": [
+        132,
+        114,
+        483,
+        332
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/fdm-mfvt-arxiv-2606.29319v1/fdm-teaching.png",
+      "source_url": "https://arxiv.org/pdf/2606.29319v1#page=5",
+      "sha256": "342f309ec6e53f7e2849786c53650b19cc8917908781874db1a76f989a846da1",
+      "bytes": 78754,
+      "width": 1329,
+      "height": 513,
+      "pdf_page": 5,
+      "clip": null
+    }
+  ]
+}
