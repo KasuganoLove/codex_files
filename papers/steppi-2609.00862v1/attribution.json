@@ -1,0 +1,264 @@
+{
+  "title": "Training-Free Inpainting Across Domains with a Frozen Text-to-Image Diffusion Model",
+  "authors": [
+    "Zhenhuan Wang",
+    "Fengyi Yuan"
+  ],
+  "paper_url": "https://arxiv.org/pdf/2609.00862v1",
+  "source_pdf_sha256": "7c1f24b1b53402e22a824f1253deb2e582ac66d326c620a08cb5aa30713e3848",
+  "purpose": "Attributed paper figures and original teaching diagrams for noncommercial explanations. Paper figures remain attributed to their authors.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "sha256": "cca8233dd941eb07ca661f9da9d68962b5d4f30824a2ac41af41f588e863b4c4",
+      "bytes": 152382,
+      "dimensions": [
+        390,
+        246
+      ],
+      "source_page": 1,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=1",
+      "display_url": "https://arxiv.org/html/2609.00862v1/first_page_cross_domain_teaser.png",
+      "repo_file": null
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "sha256": "79aad30bbe266e3be1f13eefeeed035ad4c62604d618ec3a0c02342136359fc6",
+      "bytes": 15702,
+      "dimensions": [
+        636,
+        268
+      ],
+      "source_page": 3,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=3",
+      "display_url": null,
+      "repo_file": "papers/steppi-2609.00862v1/fig2.webp"
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "sha256": "7ba7c6941114c1e8eb3b4c3a1222751fa81c3a01a99c6638b6d931f1f8eeae72",
+      "bytes": 57808,
+      "dimensions": [
+        1309,
+        550
+      ],
+      "source_page": 6,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=6",
+      "display_url": null,
+      "repo_file": "papers/steppi-2609.00862v1/fig3.webp"
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "sha256": "ca3bcc089747620224b2f1f2572939e5f674968704a61efc58c9ff6a89d9383e",
+      "bytes": 79719,
+      "dimensions": [
+        2172,
+        724
+      ],
+      "source_page": 7,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=7",
+      "display_url": "https://arxiv.org/html/2609.00862v1/figures/quantitative/Figure4_native_pi_effects_presentation.png",
+      "repo_file": null
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "sha256": "da9486a17e6306a731f62a0a559731de69050705ec18c517e4c46f7c4dd50ed0",
+      "bytes": 1320444,
+      "dimensions": [
+        1372,
+        584
+      ],
+      "source_page": 8,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=8",
+      "display_url": "https://arxiv.org/html/2609.00862v1/external_benchmark_inpainting_grid.png",
+      "repo_file": null
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "sha256": "1924ab1a0383c43a9ee89915e7a7fbc726af5b045bcd21039b16c4e08f9807c2",
+      "bytes": 1288362,
+      "dimensions": [
+        1238,
+        672
+      ],
+      "source_page": 22,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=22",
+      "display_url": "https://arxiv.org/html/2609.00862v1/internal_inpainting_grid.png",
+      "repo_file": null
+    },
+    {
+      "id": "fig7a",
+      "kind": "paper",
+      "sha256": "7bb284aebf28c42fd265172c3f3de6d35cb14e3cf465ebefe55afc728680b4d7",
+      "bytes": 227432,
+      "dimensions": [
+        852,
+        406
+      ],
+      "source_page": 23,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=23",
+      "display_url": "https://arxiv.org/html/2609.00862v1/text_condition_presence_afhq.png",
+      "repo_file": null
+    },
+    {
+      "id": "fig7b",
+      "kind": "paper",
+      "sha256": "aa380ddd86006a06f2cbe13a95db6381054e3718c89eea26bf744b7b033b66d3",
+      "bytes": 229182,
+      "dimensions": [
+        852,
+        406
+      ],
+      "source_page": 23,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=23",
+      "display_url": "https://arxiv.org/html/2609.00862v1/text_condition_presence_celebahq.png",
+      "repo_file": null
+    },
+    {
+      "id": "fig7c",
+      "kind": "paper",
+      "sha256": "f49e55556fc046173fd7d3e05115b6a4e0beb2444e819291db99da27024424f2",
+      "bytes": 257333,
+      "dimensions": [
+        852,
+        406
+      ],
+      "source_page": 23,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=23",
+      "display_url": "https://arxiv.org/html/2609.00862v1/text_condition_presence_places2.png",
+      "repo_file": null
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "sha256": "7c569786ee98aea367cf2d3c2321def2c64269d68bce77166b0fd0be43682cd7",
+      "bytes": 1145600,
+      "dimensions": [
+        2145,
+        2106
+      ],
+      "source_page": 24,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=24",
+      "display_url": "https://arxiv.org/html/2609.00862v1/figures/qualitative/supp_external_atlas/expanded_afhq_arxiv.jpg",
+      "repo_file": null
+    },
+    {
+      "id": "fig9",
+      "kind": "paper",
+      "sha256": "369cdad2fd83329418bcd51ea7d2caf3f73294ddd057afb9e7a6452476f1e80e",
+      "bytes": 1037999,
+      "dimensions": [
+        2145,
+        2106
+      ],
+      "source_page": 25,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=25",
+      "display_url": "https://arxiv.org/html/2609.00862v1/figures/qualitative/supp_external_atlas/expanded_celebahq_arxiv.jpg",
+      "repo_file": null
+    },
+    {
+      "id": "fig10",
+      "kind": "paper",
+      "sha256": "0b85f6c4d819681d6b719b9709553d6f4bb0438ea156bddc093fb675081392f8",
+      "bytes": 1000117,
+      "dimensions": [
+        2145,
+        2106
+      ],
+      "source_page": 26,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=26",
+      "display_url": "https://arxiv.org/html/2609.00862v1/figures/qualitative/supp_external_atlas/expanded_places2_arxiv.jpg",
+      "repo_file": null
+    },
+    {
+      "id": "fig11",
+      "kind": "paper",
+      "sha256": "0176b1e959d589ca039e0d6fe2690d99d90a80b770af03f9da58e7319d535a38",
+      "bytes": 1157605,
+      "dimensions": [
+        2145,
+        2106
+      ],
+      "source_page": 27,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=27",
+      "display_url": "https://arxiv.org/html/2609.00862v1/figures/qualitative/supp_external_atlas/failure_cross_domain_arxiv.jpg",
+      "repo_file": null
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "sha256": "db589d396e1e8c7290844eb21d0fa0d697e897c473d6763aca216d2bb81ff375",
+      "bytes": 45574,
+      "dimensions": [
+        1309,
+        711
+      ],
+      "source_page": 7,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=7",
+      "display_url": null,
+      "repo_file": "papers/steppi-2609.00862v1/table1.webp"
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "sha256": "2312fa4c761b267faf6a9bdb320f9e539094bbaa0bc3e458f4b3ae6f7fe0f8fc",
+      "bytes": 31190,
+      "dimensions": [
+        1309,
+        365
+      ],
+      "source_page": 8,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=8",
+      "display_url": null,
+      "repo_file": "papers/steppi-2609.00862v1/table2.webp"
+    },
+    {
+      "id": "table14",
+      "kind": "paper",
+      "sha256": "ef5f187bfe30e9414a5bbdddbd3d313be2192e431ad56f6ef19704c4afea0eca",
+      "bytes": 37742,
+      "dimensions": [
+        1309,
+        565
+      ],
+      "source_page": 28,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=28",
+      "display_url": null,
+      "repo_file": "papers/steppi-2609.00862v1/table14.webp"
+    },
+    {
+      "id": "table15",
+      "kind": "paper",
+      "sha256": "2584cf72387844a30e70157cffa95a1fe40cd1c137cd2b463e464b1757af9bad",
+      "bytes": 36510,
+      "dimensions": [
+        1309,
+        381
+      ],
+      "source_page": 28,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1#page=28",
+      "display_url": null,
+      "repo_file": "papers/steppi-2609.00862v1/table15.webp"
+    },
+    {
+      "id": "teaching-memory",
+      "kind": "teaching",
+      "sha256": "3878c6a1c71fb65097c1303d9878338bdcfa1f61da28c662fae7b4a2385c1c9b",
+      "bytes": 79019,
+      "dimensions": [
+        1530,
+        714
+      ],
+      "source_page": null,
+      "source_url": "https://arxiv.org/pdf/2609.00862v1",
+      "display_url": null,
+      "repo_file": "papers/steppi-2609.00862v1/teaching-memory.png"
+    }
+  ]
+}

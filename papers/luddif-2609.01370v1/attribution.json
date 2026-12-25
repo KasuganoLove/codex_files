@@ -1,0 +1,225 @@
+{
+  "title": "Diffusion Based Unpaired Data Learning for Inverse Problems",
+  "authors": [
+    "Chenglong Bao",
+    "Yiming Dang",
+    "Chenguang Duan",
+    "Yuling Jiao",
+    "Defeng Sun"
+  ],
+  "paper_url": "https://arxiv.org/pdf/2609.01370v1",
+  "source_pdf_sha256": "fce0167ea402f0136c4905eeca2874c2fb331718a9f7299600e16f38411d7e24",
+  "purpose": "Attributed paper figures and original teaching diagrams for noncommercial explanations. Paper figures remain attributed to their authors.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "sha256": "d52c2e55802ee0747bc36e18c2fdcfc0f4842787c6876de899b5519decb4c238",
+      "bytes": 1116549,
+      "dimensions": [
+        3312,
+        1279
+      ],
+      "source_page": 10,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1#page=10",
+      "display_url": "https://arxiv.org/html/2609.01370v1/src/5-1.png",
+      "repo_file": null
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "sha256": "e8db5237cd27bd252217a28f0fd6310abc4690cd5dbc5a1c085677373c83dbf5",
+      "bytes": 593507,
+      "dimensions": [
+        2111,
+        1322
+      ],
+      "source_page": 12,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1#page=12",
+      "display_url": "https://arxiv.org/html/2609.01370v1/src/noisy-generation.jpg",
+      "repo_file": null
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "sha256": "96c1f3d6531cd97f5eb43107eeff528a34b32b8cc8dd3f24f4e99f9bd952ad6f",
+      "bytes": 1301396,
+      "dimensions": [
+        1387,
+        1011
+      ],
+      "source_page": 26,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1#page=26",
+      "display_url": "https://arxiv.org/html/2609.01370v1/src/3.png",
+      "repo_file": null
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "sha256": "36f1706ec5dad1c1466042a2b644be9af7c32123a328877ef1acf4b60f8bd2f4",
+      "bytes": 282416,
+      "dimensions": [
+        1570,
+        791
+      ],
+      "source_page": 27,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1#page=27",
+      "display_url": "https://arxiv.org/html/2609.01370v1/src/6.png",
+      "repo_file": null
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "sha256": "7c7a4db01dfebcf99eeb2b64a742aac360b03e6903d96bfeb2bfcf85d2cdf958",
+      "bytes": 92707,
+      "dimensions": [
+        989,
+        590
+      ],
+      "source_page": 28,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1#page=28",
+      "display_url": "https://arxiv.org/html/2609.01370v1/src/4.png",
+      "repo_file": null
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "sha256": "c67047f36917b3db6d9f9cb4f1954edc5df0ea80d43737595a0611248be640f6",
+      "bytes": 281622,
+      "dimensions": [
+        1610,
+        790
+      ],
+      "source_page": 29,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1#page=29",
+      "display_url": "https://arxiv.org/html/2609.01370v1/src/7.png",
+      "repo_file": null
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "sha256": "2ba703a6d0714de73543025318f4b09f061b27f4fd7df6e1f588c8289e5755df",
+      "bytes": 157576,
+      "dimensions": [
+        1180,
+        590
+      ],
+      "source_page": 29,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1#page=29",
+      "display_url": "https://arxiv.org/html/2609.01370v1/src/8.png",
+      "repo_file": null
+    },
+    {
+      "id": "algorithm1",
+      "kind": "paper",
+      "sha256": "15b10f7a18eafefc3af01abdf90aadaf449cee620b144f544982aa116d5c0a7c",
+      "bytes": 29880,
+      "dimensions": [
+        1328,
+        418
+      ],
+      "source_page": 7,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1#page=7",
+      "display_url": null,
+      "repo_file": "papers/luddif-2609.01370v1/algorithm1.webp"
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "sha256": "443ca56200e2573bba76d5b4ff7ff75232c661615b747ca316180de4ce6f6941",
+      "bytes": 13520,
+      "dimensions": [
+        1194,
+        189
+      ],
+      "source_page": 11,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1#page=11",
+      "display_url": null,
+      "repo_file": "papers/luddif-2609.01370v1/table1.webp"
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "sha256": "7279ecf119711db281f9bfa12e5def47586c69fc3d953871b2f8faadbc884112",
+      "bytes": 40158,
+      "dimensions": [
+        1328,
+        488
+      ],
+      "source_page": 13,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1#page=13",
+      "display_url": null,
+      "repo_file": "papers/luddif-2609.01370v1/table2.webp"
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "sha256": "f7e22c7cb6dc55f30699e4c158a80171c65c558365b7bd1a495f4f56c45241ce",
+      "bytes": 20460,
+      "dimensions": [
+        1129,
+        357
+      ],
+      "source_page": 13,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1#page=13",
+      "display_url": null,
+      "repo_file": "papers/luddif-2609.01370v1/table3.webp"
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "sha256": "27db7f5eb86e8ebb5b13f50d52c1bcef1553f2768d99197594a5003a9f0ed5fa",
+      "bytes": 24150,
+      "dimensions": [
+        1328,
+        385
+      ],
+      "source_page": 14,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1#page=14",
+      "display_url": null,
+      "repo_file": "papers/luddif-2609.01370v1/table4.webp"
+    },
+    {
+      "id": "table5",
+      "kind": "paper",
+      "sha256": "ffb3868326fc814875c303c655b49b4f3270b5a0286407bd63a3c871bce3d6a4",
+      "bytes": 31852,
+      "dimensions": [
+        1331,
+        418
+      ],
+      "source_page": 14,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1#page=14",
+      "display_url": null,
+      "repo_file": "papers/luddif-2609.01370v1/table5.webp"
+    },
+    {
+      "id": "table6",
+      "kind": "paper",
+      "sha256": "889e509662129240993eae5c41abd39cf81f04200b5406577c6fbe3fd3c5c954",
+      "bytes": 12768,
+      "dimensions": [
+        936,
+        157
+      ],
+      "source_page": 30,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1#page=30",
+      "display_url": null,
+      "repo_file": "papers/luddif-2609.01370v1/table6.webp"
+    },
+    {
+      "id": "teaching-weak-pair",
+      "kind": "teaching",
+      "sha256": "de34b1981b3cffca130a16f819be7abcba0308ce001448f56a672ae7f28011bb",
+      "bytes": 144204,
+      "dimensions": [
+        1768,
+        820
+      ],
+      "source_page": null,
+      "source_url": "https://arxiv.org/pdf/2609.01370v1",
+      "display_url": null,
+      "repo_file": "papers/luddif-2609.01370v1/teaching-weak-pair.png"
+    }
+  ]
+}

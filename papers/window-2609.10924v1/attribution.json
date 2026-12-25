@@ -1,0 +1,54 @@
+{
+  "title": "Why we should condition denoising diffusion generative models on windows of past observations",
+  "authors": [
+    "Matthias Morzfeld",
+    "Daniel Hodyss"
+  ],
+  "paper_url": "https://arxiv.org/pdf/2609.10924v1",
+  "source_pdf_sha256": "db6c4ed36b48b5b114c8ba11113032c143948d1ff6fb61cb4e42adaff1b65900",
+  "purpose": "Attributed paper figures and original teaching diagrams for noncommercial explanations. Paper figures remain attributed to their authors.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "sha256": "54d09842a48e2d6f74b5cf3e271f9264730f4589f3973b65e617f523f54a5cb1",
+      "bytes": 113878,
+      "dimensions": [
+        1223,
+        521
+      ],
+      "source_page": 11,
+      "source_url": "https://arxiv.org/pdf/2609.10924v1#page=11",
+      "display_url": "https://arxiv.org/html/2609.10924v1/DA_Results.png",
+      "repo_file": null
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "sha256": "fbb07a6ba539f41310ddde96290f9e5a5ef87943cbcaf056b31730965cbf445e",
+      "bytes": 123343,
+      "dimensions": [
+        1228,
+        514
+      ],
+      "source_page": 13,
+      "source_url": "https://arxiv.org/pdf/2609.10924v1#page=13",
+      "display_url": "https://arxiv.org/html/2609.10924v1/DOP_Results.png",
+      "repo_file": null
+    },
+    {
+      "id": "teaching-memory",
+      "kind": "teaching",
+      "sha256": "61323603044d4eab36d53ac8dbc496f86daea3bd0497772b33577042c66838e2",
+      "bytes": 115212,
+      "dimensions": [
+        1760,
+        704
+      ],
+      "source_page": null,
+      "source_url": "https://arxiv.org/pdf/2609.10924v1",
+      "display_url": null,
+      "repo_file": "papers/window-2609.10924v1/teaching-memory.png"
+    }
+  ]
+}
