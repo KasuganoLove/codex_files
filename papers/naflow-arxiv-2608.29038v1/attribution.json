@@ -1,0 +1,350 @@
+{
+  "paper": "sRGB Real Noise Modeling via Noise-Aware Sampling with Normalizing Flows",
+  "authors": [
+    "Dongjin Kim",
+    "Donggoo Jung",
+    "Sungyong Baik",
+    "Tae Hyun Kim"
+  ],
+  "source": "https://arxiv.org/pdf/2608.29038v1",
+  "publication": "ICLR 2024; this version arXiv v1",
+  "purpose": "Noncommercial research explanation; necessary original figures, tables and algorithm reproduced with attribution; teaching figure authored for explanation.",
+  "original_pdf_sha256": "b7292ea978f1e1739104393cf779fbb12817d7616a8424e9167c4a2e645caf03",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-fig1.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=3",
+      "sha256": "67d2913cf511eddc3660d28ea33925fcd56d343a5f9d6d962240a4e3918382c4",
+      "bytes": 115862,
+      "width": 822,
+      "height": 310,
+      "pdf_page": 3,
+      "clip": [
+        100,
+        78,
+        511,
+        233
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-fig2.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=4",
+      "sha256": "4c90f9e3512ea5eaa0790921564a52636619f573d45a0828e2288fe084bd957f",
+      "bytes": 249766,
+      "width": 1069,
+      "height": 261,
+      "pdf_page": 4,
+      "clip": [
+        100,
+        66,
+        511,
+        166
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-fig3.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=5",
+      "sha256": "d7d9922dd4cc208f606f307863ab44ebbd90585cdaf7432530fac8fac44bbcb3",
+      "bytes": 67448,
+      "width": 822,
+      "height": 306,
+      "pdf_page": 5,
+      "clip": [
+        100,
+        79,
+        511,
+        232
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-fig4.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=7",
+      "sha256": "26ae2e02873d9edb0ae5399a30dfc52421785af9507089c1dd052bef99324fcf",
+      "bytes": 379272,
+      "width": 822,
+      "height": 306,
+      "pdf_page": 7,
+      "clip": [
+        100,
+        298,
+        511,
+        451
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-fig5.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=8",
+      "sha256": "131b414bb076e0d81b2eac8419113df40cd1c723c32d27286c9bafaa482412d1",
+      "bytes": 68028,
+      "width": 440,
+      "height": 236,
+      "pdf_page": 8,
+      "clip": [
+        291,
+        74,
+        511,
+        192
+      ]
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-fig6.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=9",
+      "sha256": "58d98aabaeaa22b0b92e9336d6490cee5f8c891fd5b228749f377a311f10c41a",
+      "bytes": 148184,
+      "width": 822,
+      "height": 170,
+      "pdf_page": 9,
+      "clip": [
+        100,
+        161,
+        511,
+        246
+      ]
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-fig7.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=12",
+      "sha256": "118037695a37d2f408bf38f439b4a42bbbc25c115a46fdda7fd986ead872f0e2",
+      "bytes": 38370,
+      "width": 810,
+      "height": 310,
+      "pdf_page": 12,
+      "clip": [
+        106,
+        127,
+        511,
+        282
+      ]
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-fig8.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=14",
+      "sha256": "d672f02b6922b0b2126643814fd1ede5075c55470a8ef308b9876536d616bc49",
+      "bytes": 1397478,
+      "width": 822,
+      "height": 970,
+      "pdf_page": 14,
+      "clip": [
+        100,
+        172,
+        511,
+        657
+      ]
+    },
+    {
+      "id": "fig9",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-fig9.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=15",
+      "sha256": "150dd2147d4713172d6396db32415e4038af9fc27bc0724b29483086e884b85f",
+      "bytes": 878184,
+      "width": 822,
+      "height": 714,
+      "pdf_page": 15,
+      "clip": [
+        100,
+        82,
+        511,
+        439
+      ]
+    },
+    {
+      "id": "fig10",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-fig10.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=15",
+      "sha256": "7f13d0385d88e9f17cce4786447734871ef327653ce99fedf280bd3aab41c566",
+      "bytes": 993806,
+      "width": 822,
+      "height": 556,
+      "pdf_page": 15,
+      "clip": [
+        100,
+        449,
+        511,
+        727
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-table1.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=2",
+      "sha256": "29afe9bc481b0e5a8b77665d6fdd25a636ee67593bd94d79f867a574fc831ade",
+      "bytes": 34589,
+      "width": 823,
+      "height": 228,
+      "pdf_page": 2,
+      "clip": [
+        251,
+        82,
+        508,
+        153
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-table2.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=7",
+      "sha256": "9462da64a0ad8be5bb16030be7bcea743985717b4368105f2051c35bd88cb38c",
+      "bytes": 142240,
+      "width": 1287,
+      "height": 695,
+      "pdf_page": 7,
+      "clip": [
+        105,
+        78,
+        507,
+        295
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-table3.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=8",
+      "sha256": "547e3d58dc2e47665dce03a35cf2d41f4e2f0566fddc14bbbf30c1cc97ec7d62",
+      "bytes": 39028,
+      "width": 586,
+      "height": 320,
+      "pdf_page": 8,
+      "clip": [
+        105,
+        80,
+        288,
+        180
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-table4.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=8",
+      "sha256": "c3ba6544557ce5f419975769cc44b45fda5bd084bb0e9bcb0c3cc3619ade7460",
+      "bytes": 59632,
+      "width": 1290,
+      "height": 292,
+      "pdf_page": 8,
+      "clip": [
+        105,
+        188,
+        508,
+        279
+      ]
+    },
+    {
+      "id": "table5",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-table5.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=9",
+      "sha256": "4d02c0687d780a74d9984843d8229e4023604f8088cef65e1c26ee28c02205b6",
+      "bytes": 43254,
+      "width": 778,
+      "height": 267,
+      "pdf_page": 9,
+      "clip": [
+        105,
+        78,
+        348,
+        161
+      ]
+    },
+    {
+      "id": "table6",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-table6.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=9",
+      "sha256": "a4b3d50030d7b6a559b8e8d31aa5b50a9edca81047abc19c06d5e0928557ddc0",
+      "bytes": 34005,
+      "width": 519,
+      "height": 267,
+      "pdf_page": 9,
+      "clip": [
+        350,
+        78,
+        512,
+        161
+      ]
+    },
+    {
+      "id": "table7",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-table7.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=9",
+      "sha256": "81820e87138413416e3e4fa03c4617f845c506992c0a7a0d4a720555425bec57",
+      "bytes": 27812,
+      "width": 458,
+      "height": 315,
+      "pdf_page": 9,
+      "clip": [
+        231,
+        244,
+        374,
+        342
+      ]
+    },
+    {
+      "id": "table8",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-table8.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=9",
+      "sha256": "b77c801e84924ef6a0d8fcb594ad41ab5243b3a8bbbb9ce4003e82099e17a5fb",
+      "bytes": 25025,
+      "width": 423,
+      "height": 315,
+      "pdf_page": 9,
+      "clip": [
+        380,
+        244,
+        512,
+        342
+      ]
+    },
+    {
+      "id": "algorithm1",
+      "kind": "paper",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-algorithm1.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=5",
+      "sha256": "8b516ba8b0d7c7beaf4f53f1c7a79d67a12db0fda07c6d8e1b63ea7082bd4791",
+      "bytes": 42810,
+      "width": 1287,
+      "height": 260,
+      "pdf_page": 5,
+      "clip": [
+        105,
+        350,
+        507,
+        431
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/naflow-arxiv-2608.29038v1/srgb-noise-teaching.png",
+      "source_url": "https://arxiv.org/pdf/2608.29038v1#page=5",
+      "sha256": "aa79b48d43003b65288dea7e387177fb6ed90f3262074d91847ac4894ede0b8b",
+      "bytes": 129052,
+      "width": 1440,
+      "height": 600,
+      "pdf_page": 5,
+      "clip": null
+    }
+  ]
+}
