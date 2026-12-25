@@ -1,0 +1,572 @@
+{
+  "title": "FIRM: Flow-based Imaging via Regularized Minimization",
+  "authors": [
+    "Shirin Shoushtari",
+    "Edward P. Chandler",
+    "Xiao Shi",
+    "Ulugbek S. Kamilov"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2609.12953v2",
+  "source_pdf_sha256": "0c8cb3264dde25f498e385d7c1a10d629807b92ca3ee0039ed1caa9ab22337d2",
+  "asset_note": "Attributed original-paper figures, tables and educational diagrams; fixed original paper source, no project private notes or PDF uploaded.",
+  "assets": [
+    {
+      "id": "firm-inner-images",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "e08865da7884d8c413d12183ab29da14c201d4bc5cddcfbaec92cf5d54c5bec2",
+      "original_bytes": 657314,
+      "display_sha256": "e08865da7884d8c413d12183ab29da14c201d4bc5cddcfbaec92cf5d54c5bec2",
+      "display_bytes": 657314,
+      "dimensions": [
+        1212,
+        1008
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=35",
+      "source_locator": "AppendixE / Figure16；PDF第35页",
+      "source_page": 35,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-inner-images.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-inner-images.webp"
+    },
+    {
+      "id": "firm-algorithm",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "0cc93b6c36387cb3a58bc6a5eb6c27ccb221f336f4718ae1890ff53b83a0a56f",
+      "original_bytes": 19776,
+      "display_sha256": "0cc93b6c36387cb3a58bc6a5eb6c27ccb221f336f4718ae1890ff53b83a0a56f",
+      "display_bytes": 19776,
+      "dimensions": [
+        1212,
+        387
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=19",
+      "source_locator": "AppendixB / Algorithm3；PDF第19页",
+      "source_page": 19,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-algorithm.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-algorithm.webp"
+    },
+    {
+      "id": "firm-train-sample",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "68689ea9fdcda5454f44dd5685e5690a76a3daeebcde1e33937c03a96a72a3de",
+      "original_bytes": 33848,
+      "display_sha256": "68689ea9fdcda5454f44dd5685e5690a76a3daeebcde1e33937c03a96a72a3de",
+      "display_bytes": 33848,
+      "dimensions": [
+        1212,
+        384
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=5",
+      "source_locator": "Algorithms1–2；PDF第5页",
+      "source_page": 5,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-train-sample.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-train-sample.webp"
+    },
+    {
+      "id": "firm-step-tradeoff",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "d554e528eaaca38cfdfcfe47fe31364de990f7a886fd549634fb236a853fdc5d",
+      "original_bytes": 287892,
+      "display_sha256": "d554e528eaaca38cfdfcfe47fe31364de990f7a886fd549634fb236a853fdc5d",
+      "display_bytes": 287892,
+      "dimensions": [
+        1200,
+        459
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=7",
+      "source_locator": "MainFigure3；PDF第7页",
+      "source_page": 7,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-step-tradeoff.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-step-tradeoff.webp"
+    },
+    {
+      "id": "firm-toy-posterior",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "6846a053aa28868e463ce06e21437665be5eb8b8a503df216d692950002f0fb8",
+      "original_bytes": 83556,
+      "display_sha256": "6846a053aa28868e463ce06e21437665be5eb8b8a503df216d692950002f0fb8",
+      "display_bytes": 83556,
+      "dimensions": [
+        1212,
+        1146
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=24",
+      "source_locator": "AppendixE.3 / Figure4；PDF第24页",
+      "source_page": 24,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-toy-posterior.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-toy-posterior.webp"
+    },
+    {
+      "id": "firm-toy-table",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "67b399e83929767ca2a44c502836e6d278a785c12100ccbc4c588f42c0358645",
+      "original_bytes": 18480,
+      "display_sha256": "67b399e83929767ca2a44c502836e6d278a785c12100ccbc4c588f42c0358645",
+      "display_bytes": 18480,
+      "dimensions": [
+        1212,
+        297
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=24",
+      "source_locator": "AppendixE.3 / Table10；PDF第24页",
+      "source_page": 24,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-toy-table.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-toy-table.webp"
+    },
+    {
+      "id": "firm-toy-steps",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "9e281c1f962c08b4d1bdf50ea56e7738550567d3420b9c4ec88ef6195d7ff5d0",
+      "original_bytes": 109522,
+      "display_sha256": "9e281c1f962c08b4d1bdf50ea56e7738550567d3420b9c4ec88ef6195d7ff5d0",
+      "display_bytes": 109522,
+      "dimensions": [
+        1212,
+        909
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=25",
+      "source_locator": "AppendixE.3 / Figure5；PDF第25页",
+      "source_page": 25,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-toy-steps.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-toy-steps.webp"
+    },
+    {
+      "id": "firm-diversity",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "f1de70ffb8154815ad21a0e63a28a04a129f123501774eb5323005cb881d52b7",
+      "original_bytes": 534732,
+      "display_sha256": "f1de70ffb8154815ad21a0e63a28a04a129f123501774eb5323005cb881d52b7",
+      "display_bytes": 534732,
+      "dimensions": [
+        1212,
+        849
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=34",
+      "source_locator": "AppendixE / Figure14；PDF第34页",
+      "source_page": 34,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-diversity.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-diversity.webp"
+    },
+    {
+      "id": "firm-qual-cat",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "87bdd010f0baded8507fb5418969698b00e5c618f5b3b7c82f450e7d67c37f41",
+      "original_bytes": 882064,
+      "display_sha256": "87bdd010f0baded8507fb5418969698b00e5c618f5b3b7c82f450e7d67c37f41",
+      "display_bytes": 882064,
+      "dimensions": [
+        1200,
+        780
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=6",
+      "source_locator": "MainFigure1；PDF第6页",
+      "source_page": 6,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-qual-cat.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-qual-cat.webp"
+    },
+    {
+      "id": "firm-qual-face",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "36f248c91e2f3ac91a18f28e2b5beda5426e72de703aba446bb511265adb1470",
+      "original_bytes": 939816,
+      "display_sha256": "36f248c91e2f3ac91a18f28e2b5beda5426e72de703aba446bb511265adb1470",
+      "display_bytes": 939816,
+      "dimensions": [
+        1200,
+        1002
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=7",
+      "source_locator": "MainFigure2；PDF第7页",
+      "source_page": 7,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-qual-face.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-qual-face.webp"
+    },
+    {
+      "id": "firm-table-celeba",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "996ccabd4d47bc82b7277730aa2e2e91114edf7a53afe7fa944fa986304fef21",
+      "original_bytes": 56928,
+      "display_sha256": "996ccabd4d47bc82b7277730aa2e2e91114edf7a53afe7fa944fa986304fef21",
+      "display_bytes": 56928,
+      "dimensions": [
+        1212,
+        630
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=5",
+      "source_locator": "MainTable1；PDF第5页",
+      "source_page": 5,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-table-celeba.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-table-celeba.webp"
+    },
+    {
+      "id": "firm-table-afhq",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "ff083a24193368ba603b5d4e9b137c9b07f7bdfc47dff7e3b099c6b5e559f65b",
+      "original_bytes": 59738,
+      "display_sha256": "ff083a24193368ba603b5d4e9b137c9b07f7bdfc47dff7e3b099c6b5e559f65b",
+      "display_bytes": 59738,
+      "dimensions": [
+        1212,
+        630
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=8",
+      "source_locator": "MainTable2；PDF第8页",
+      "source_page": 8,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-table-afhq.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-table-afhq.webp"
+    },
+    {
+      "id": "firm-cost",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "e4ccaf660dba549fbd47409d9807afa9e416fed802355902be6227726467542d",
+      "original_bytes": 28806,
+      "display_sha256": "e4ccaf660dba549fbd47409d9807afa9e416fed802355902be6227726467542d",
+      "display_bytes": 28806,
+      "dimensions": [
+        1212,
+        306
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=8",
+      "source_locator": "MainTable3；PDF第8页",
+      "source_page": 8,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-cost.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-cost.webp"
+    },
+    {
+      "id": "firm-hqs-ablation",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "a9ca74d98310eadfaa29e955c20a98e369f29219880090e9e215aa7a20587c77",
+      "original_bytes": 36106,
+      "display_sha256": "a9ca74d98310eadfaa29e955c20a98e369f29219880090e9e215aa7a20587c77",
+      "display_bytes": 36106,
+      "dimensions": [
+        1212,
+        516
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=23",
+      "source_locator": "AppendixE.2 / Table9；PDF第23页",
+      "source_page": 23,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-hqs-ablation.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-hqs-ablation.webp"
+    },
+    {
+      "id": "firm-k-noise",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "004228c2b6839cf95f3545eadd2865d7c6237a7479d25dbd93f3c25375f8c06a",
+      "original_bytes": 16978,
+      "display_sha256": "004228c2b6839cf95f3545eadd2865d7c6237a7479d25dbd93f3c25375f8c06a",
+      "display_bytes": 16978,
+      "dimensions": [
+        1212,
+        228
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=9",
+      "source_locator": "MainTables4–5；PDF第9页",
+      "source_page": 9,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-k-noise.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-k-noise.webp"
+    },
+    {
+      "id": "firm-beta",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "4c1115c8c1116741262d2f8b50a46334827f16fa6fdf4d1da700778c9bcc34d3",
+      "original_bytes": 7220,
+      "display_sha256": "4c1115c8c1116741262d2f8b50a46334827f16fa6fdf4d1da700778c9bcc34d3",
+      "display_bytes": 7220,
+      "dimensions": [
+        513,
+        255
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=23",
+      "source_locator": "AppendixE.1 / Table8；PDF第23页",
+      "source_page": 23,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-beta.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-beta.webp"
+    },
+    {
+      "id": "firm-mask-table",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "e9992bc2fdba6d6845e560cdbcad8de2de30b0ffb022c43b10e0fe4463aab083",
+      "original_bytes": 19072,
+      "display_sha256": "e9992bc2fdba6d6845e560cdbcad8de2de30b0ffb022c43b10e0fe4463aab083",
+      "display_bytes": 19072,
+      "dimensions": [
+        591,
+        426
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=9",
+      "source_locator": "MainTable6；PDF第9页",
+      "source_page": 9,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-mask-table.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-mask-table.webp"
+    },
+    {
+      "id": "firm-fourier-table",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "a6b6b0a66d4daccb0d52de1bede066a2c61e31090a90281d1d891d38b32076e3",
+      "original_bytes": 18140,
+      "display_sha256": "a6b6b0a66d4daccb0d52de1bede066a2c61e31090a90281d1d891d38b32076e3",
+      "display_bytes": 18140,
+      "dimensions": [
+        1212,
+        276
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=27",
+      "source_locator": "AppendixE.4 / Table13；PDF第27页",
+      "source_page": 27,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-fourier-table.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-fourier-table.webp"
+    },
+    {
+      "id": "firm-fourier-qual",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "d6f4cf604b38444649a0130c195100652b4040042693958bbcb16ec20bfadc22",
+      "original_bytes": 247420,
+      "display_sha256": "d6f4cf604b38444649a0130c195100652b4040042693958bbcb16ec20bfadc22",
+      "display_bytes": 247420,
+      "dimensions": [
+        1212,
+        576
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=35",
+      "source_locator": "AppendixE.4 / Figure17；PDF第35页",
+      "source_page": 35,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-fourier-qual.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-fourier-qual.webp"
+    },
+    {
+      "id": "firm-large-celeba",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "4936ca2b03b7067973782d6a831dcf440ce00a04edaa288162d5f9ca8b35608e",
+      "original_bytes": 51034,
+      "display_sha256": "4936ca2b03b7067973782d6a831dcf440ce00a04edaa288162d5f9ca8b35608e",
+      "display_bytes": 51034,
+      "dimensions": [
+        1212,
+        969
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=26",
+      "source_locator": "AppendixE / Table11；PDF第26页",
+      "source_page": 26,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-large-celeba.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-large-celeba.webp"
+    },
+    {
+      "id": "firm-large-afhq",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "bed7b199bbc4b7825bf6a03cc9cca06531aed8eb70f121a76acc13e0a8f2bee4",
+      "original_bytes": 55962,
+      "display_sha256": "bed7b199bbc4b7825bf6a03cc9cca06531aed8eb70f121a76acc13e0a8f2bee4",
+      "display_bytes": 55962,
+      "dimensions": [
+        1212,
+        1065
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=27",
+      "source_locator": "AppendixE / Table12；PDF第27页",
+      "source_page": 27,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-large-afhq.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-large-afhq.webp"
+    },
+    {
+      "id": "firm-mask-qual",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "8abb9b57093a756a818f746583be1064d835c91c048343d366143576580b5500",
+      "original_bytes": 842420,
+      "display_sha256": "8abb9b57093a756a818f746583be1064d835c91c048343d366143576580b5500",
+      "display_bytes": 842420,
+      "dimensions": [
+        1212,
+        1506
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=28",
+      "source_locator": "AppendixE / Figure6；PDF第28页",
+      "source_page": 28,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-mask-qual.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-mask-qual.webp"
+    },
+    {
+      "id": "firm-face-sweep",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "3351d4e9e5e5e97198b525af944760f96d4bc2a10e9d31c4d5f262ad480417b9",
+      "original_bytes": 998520,
+      "display_sha256": "3351d4e9e5e5e97198b525af944760f96d4bc2a10e9d31c4d5f262ad480417b9",
+      "display_bytes": 998520,
+      "dimensions": [
+        1212,
+        1092
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=29",
+      "source_locator": "AppendixE / Figure7；PDF第29页",
+      "source_page": 29,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-face-sweep.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-face-sweep.webp"
+    },
+    {
+      "id": "firm-cat-sweep",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "f83260857aa0236ebce031ccd7bd467de1a8acaabb1d065e608eb9095a1c51c3",
+      "original_bytes": 1182354,
+      "display_sha256": "f83260857aa0236ebce031ccd7bd467de1a8acaabb1d065e608eb9095a1c51c3",
+      "display_bytes": 1182354,
+      "dimensions": [
+        1212,
+        1092
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=30",
+      "source_locator": "AppendixE / Figure8；PDF第30页",
+      "source_page": 30,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-cat-sweep.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-cat-sweep.webp"
+    },
+    {
+      "id": "firm-errors",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "8d6a49c9d158e7ffdd08a2a0de570e0d4725baf2f0fba0a395e37d88cad72ede",
+      "original_bytes": 1827898,
+      "display_sha256": "8d6a49c9d158e7ffdd08a2a0de570e0d4725baf2f0fba0a395e37d88cad72ede",
+      "display_bytes": 1827898,
+      "dimensions": [
+        1212,
+        1914
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=31",
+      "source_locator": "AppendixE / Figure9；PDF第31页",
+      "source_page": 31,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-errors.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-errors.webp"
+    },
+    {
+      "id": "firm-wallclock",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "23a06ce00f1b6df8b64fc3baf8d2de072d3a7e6748c4c85e7bc5b5dbb28f6957",
+      "original_bytes": 61496,
+      "display_sha256": "23a06ce00f1b6df8b64fc3baf8d2de072d3a7e6748c4c85e7bc5b5dbb28f6957",
+      "display_bytes": 61496,
+      "dimensions": [
+        1212,
+        759
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=32",
+      "source_locator": "AppendixE / Figure10；PDF第32页",
+      "source_page": 32,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-wallclock.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-wallclock.webp"
+    },
+    {
+      "id": "firm-trajectory-inpaint",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "b68092c3050e1af91c4e772e8617a1cd3c32405435acc6477f9dfd8194639b7b",
+      "original_bytes": 487734,
+      "display_sha256": "b68092c3050e1af91c4e772e8617a1cd3c32405435acc6477f9dfd8194639b7b",
+      "display_bytes": 487734,
+      "dimensions": [
+        1212,
+        942
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=32",
+      "source_locator": "AppendixE / Figure11；PDF第32页",
+      "source_page": 32,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-trajectory-inpaint.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-trajectory-inpaint.webp"
+    },
+    {
+      "id": "firm-trajectory-deblur",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "58c876961f2aae3545bb2b4744b49ff71cc4b1c2d1e56368e0ee6bb4366ff58d",
+      "original_bytes": 702734,
+      "display_sha256": "58c876961f2aae3545bb2b4744b49ff71cc4b1c2d1e56368e0ee6bb4366ff58d",
+      "display_bytes": 702734,
+      "dimensions": [
+        1212,
+        954
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=33",
+      "source_locator": "AppendixE / Figure12；PDF第33页",
+      "source_page": 33,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-trajectory-deblur.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-trajectory-deblur.webp"
+    },
+    {
+      "id": "firm-trajectory-sr",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "b5661cbea9676abc8456d2183483cf29033a300e7a63d67cb7fe872a20c28269",
+      "original_bytes": 667232,
+      "display_sha256": "b5661cbea9676abc8456d2183483cf29033a300e7a63d67cb7fe872a20c28269",
+      "display_bytes": 667232,
+      "dimensions": [
+        1212,
+        948
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=33",
+      "source_locator": "AppendixE / Figure13；PDF第33页",
+      "source_page": 33,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-trajectory-sr.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-trajectory-sr.webp"
+    },
+    {
+      "id": "firm-diversity-zoom",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "1b2912d0bb7947b0134475cc511f7b89d18a76972963b625234881adee8960ab",
+      "original_bytes": 239824,
+      "display_sha256": "1b2912d0bb7947b0134475cc511f7b89d18a76972963b625234881adee8960ab",
+      "display_bytes": 239824,
+      "dimensions": [
+        1212,
+        591
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=34",
+      "source_locator": "AppendixE / Figure15；PDF第34页",
+      "source_page": 34,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-diversity-zoom.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-diversity-zoom.webp"
+    },
+    {
+      "id": "firm-hparams",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_sha256": "993a70c35fec06233fc117b3ddcd0e82a1045ee4f0c99337817c21882d3ec076",
+      "original_bytes": 34800,
+      "display_sha256": "993a70c35fec06233fc117b3ddcd0e82a1045ee4f0c99337817c21882d3ec076",
+      "display_bytes": 34800,
+      "dimensions": [
+        1212,
+        807
+      ],
+      "source_url": "https://arxiv.org/pdf/2609.12953v2#page=22",
+      "source_locator": "AppendixD / Table7；PDF第22页",
+      "source_page": 22,
+      "original_repo_file": "papers/firm-2609.12953v2/historical/firm-hparams.webp",
+      "display_repo_file": "papers/firm-2609.12953v2/historical/firm-hparams.webp"
+    }
+  ]
+}
