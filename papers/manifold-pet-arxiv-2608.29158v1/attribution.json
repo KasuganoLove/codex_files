@@ -1,0 +1,197 @@
+{
+  "paper": "Manifold-Constrained PET Reconstruction with Learned Flow-Matching Priors",
+  "authors": [
+    "Hengjia Ran",
+    "Jie Luo",
+    "Yutao Zhu",
+    "Rui Hu",
+    "Huafeng Liu",
+    "Bo Zhao"
+  ],
+  "source": "https://arxiv.org/pdf/2608.29158v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/manifold-pet-arxiv-2608.29158v1/pet-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.29158v1#page=5",
+      "sha256": "a5bbc9019c6aaef3be0e1a6f5926cfb7d20dfdcaeb19a0ca2f85a576af6b6133",
+      "bytes": 328396,
+      "width": 1034,
+      "height": 582,
+      "pdf_page": 5,
+      "clip": [
+        48,
+        46,
+        565,
+        337
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/manifold-pet-arxiv-2608.29158v1/pet-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2608.29158v1#page=5",
+      "sha256": "237c1ea555e1949832ec15ac0a5596f791788e554c6bf7ac3aa6cffa56ec85bc",
+      "bytes": 22092,
+      "width": 506,
+      "height": 378,
+      "pdf_page": 5,
+      "clip": [
+        49,
+        377,
+        302,
+        566
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/manifold-pet-arxiv-2608.29158v1/pet-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2608.29158v1#page=6",
+      "sha256": "7141682f4f4825934dce5ba63cacb2d36a52d4b4fd8e052fed10aab9eecc31ca",
+      "bytes": 50938,
+      "width": 1034,
+      "height": 298,
+      "pdf_page": 6,
+      "clip": [
+        48,
+        46,
+        565,
+        195
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/manifold-pet-arxiv-2608.29158v1/pet-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2608.29158v1#page=7",
+      "sha256": "2cd5eb82b87a0c8228237526ee14d132160d5fa8183d5c337949e548e2d25b03",
+      "bytes": 14424,
+      "width": 506,
+      "height": 332,
+      "pdf_page": 7,
+      "clip": [
+        49,
+        50,
+        302,
+        216
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/manifold-pet-arxiv-2608.29158v1/pet-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2608.29158v1#page=7",
+      "sha256": "81bf35cee43fea834e07a9bbbb61c1034f7038604a7c1f653ddefeb4c4dafc2c",
+      "bytes": 9226,
+      "width": 506,
+      "height": 308,
+      "pdf_page": 7,
+      "clip": [
+        49,
+        280,
+        302,
+        434
+      ]
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "repo_file": "papers/manifold-pet-arxiv-2608.29158v1/pet-fig6.webp",
+      "source_url": "https://arxiv.org/pdf/2608.29158v1#page=8",
+      "sha256": "12a052d2e01a743868c160731cfb7cf57d9e5874190342ac4efbab19dce48822",
+      "bytes": 592416,
+      "width": 1036,
+      "height": 704,
+      "pdf_page": 8,
+      "clip": [
+        47,
+        49,
+        565,
+        401
+      ]
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "repo_file": "papers/manifold-pet-arxiv-2608.29158v1/pet-fig7.webp",
+      "source_url": "https://arxiv.org/pdf/2608.29158v1#page=9",
+      "sha256": "a189304eed8f638ddd6802dd55f87a8ed9c76a315e5def6119a050a49d9e6d41",
+      "bytes": 521864,
+      "width": 1036,
+      "height": 926,
+      "pdf_page": 9,
+      "clip": [
+        47,
+        49,
+        565,
+        512
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/manifold-pet-arxiv-2608.29158v1/pet-table1.png",
+      "source_url": "https://arxiv.org/pdf/2608.29158v1#page=5",
+      "sha256": "acc046a6eec4fed7e6d174cda3050e62d172ff686c7025ed23cf438612027981",
+      "bytes": 161984,
+      "width": 813,
+      "height": 708,
+      "pdf_page": 5,
+      "clip": [
+        311,
+        381,
+        565,
+        602
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/manifold-pet-arxiv-2608.29158v1/pet-table2.png",
+      "source_url": "https://arxiv.org/pdf/2608.29158v1#page=7",
+      "sha256": "ec8d90aa10d937178068ae9e2836fe3bc3564ca67fa5a8aafb897b47d1c3b63f",
+      "bytes": 162553,
+      "width": 813,
+      "height": 711,
+      "pdf_page": 7,
+      "clip": [
+        311,
+        55,
+        565,
+        277
+      ]
+    },
+    {
+      "id": "alg1",
+      "kind": "paper",
+      "repo_file": "papers/manifold-pet-arxiv-2608.29158v1/pet-alg1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.29158v1#page=3",
+      "sha256": "4017e540e605e934f16d221219d2687de36746a326d723e6df8ba4dc48a0d9d1",
+      "bytes": 23292,
+      "width": 510,
+      "height": 482,
+      "pdf_page": 3,
+      "clip": [
+        310,
+        49,
+        565,
+        290
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/manifold-pet-arxiv-2608.29158v1/pet-teaching.png",
+      "source_url": "https://arxiv.org/pdf/2608.29158v1#page=3",
+      "sha256": "2adf5a8bbf77849fad4cea540b6fc0fecc93d5c20e0858e9e1f0a3d698d788e8",
+      "bytes": 47828,
+      "width": 1200,
+      "height": 456,
+      "pdf_page": 3,
+      "clip": null
+    }
+  ]
+}

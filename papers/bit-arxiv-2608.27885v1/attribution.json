@@ -1,0 +1,264 @@
+{
+  "paper": "There and Back Again: Bidirectional Diffusion Bridges for Multimodality Translation",
+  "authors": [
+    "Gabe Guo",
+    "Elon Litman",
+    "Thanawat Sornwanee",
+    "Jose Blanchet",
+    "Stefano Ermon"
+  ],
+  "source": "https://arxiv.org/pdf/2608.27885v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=3",
+      "sha256": "7c215478cc80cb3241bd65c217e453128507575489e4a5fac896a0eb0ab7a400",
+      "bytes": 158590,
+      "width": 800,
+      "height": 306,
+      "pdf_page": 3,
+      "clip": [
+        106,
+        79,
+        506,
+        232
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=7",
+      "sha256": "7381d6836a7e25ab62d8907ba5ea89e95d7947e9bcdea13de91e6a300bf111e0",
+      "bytes": 250886,
+      "width": 800,
+      "height": 444,
+      "pdf_page": 7,
+      "clip": [
+        106,
+        79,
+        506,
+        301
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=8",
+      "sha256": "5c2febc96b57424bb46444f135e9775445d0747a744d19ff78b7b790e86ef33d",
+      "bytes": 34790,
+      "width": 524,
+      "height": 420,
+      "pdf_page": 8,
+      "clip": [
+        244,
+        277,
+        506,
+        487
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=43",
+      "sha256": "4df63c85638dfbe45798a082d1bf4f724004f420891741d1a7635c9bf13d151f",
+      "bytes": 591354,
+      "width": 800,
+      "height": 1054,
+      "pdf_page": 43,
+      "clip": [
+        106,
+        130,
+        506,
+        657
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=45",
+      "sha256": "d709d31f1dd3a2903507b428b981b0ef370d1d25cb768b971c93c1e9569abb7f",
+      "bytes": 222292,
+      "width": 800,
+      "height": 258,
+      "pdf_page": 45,
+      "clip": [
+        106,
+        120,
+        506,
+        249
+      ]
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-fig6.webp",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=45",
+      "sha256": "4c5a87c65a6a6cdd006d3044c4ae2d29d0473331919f8b4c93c29900df5fb709",
+      "bytes": 16668,
+      "width": 800,
+      "height": 326,
+      "pdf_page": 45,
+      "clip": [
+        106,
+        287,
+        506,
+        450
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-table1.png",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=7",
+      "sha256": "91b9b0fed85e01ff48a5f6e558c9a7887907a02ff634c1cbc6f9308e90c8a2e3",
+      "bytes": 72009,
+      "width": 840,
+      "height": 315,
+      "pdf_page": 7,
+      "clip": [
+        244,
+        594,
+        506,
+        692
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-table2.png",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=9",
+      "sha256": "2957aa2a3570618e9938d6fcf6fc9ac1e2b97e3055b720fc91078811f02551f9",
+      "bytes": 49145,
+      "width": 840,
+      "height": 286,
+      "pdf_page": 9,
+      "clip": [
+        244,
+        322,
+        506,
+        411
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-table3.png",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=9",
+      "sha256": "f891fbf75de9bfe06eb83f23f4772beadf16d8434a44837f0b64094232bf29ef",
+      "bytes": 115930,
+      "width": 1281,
+      "height": 362,
+      "pdf_page": 9,
+      "clip": [
+        106,
+        77,
+        506,
+        190
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-table4.png",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=44",
+      "sha256": "291c520ec0cc200ef21dc9321f6fd4ba9a787c71932994746207179b4c703214",
+      "bytes": 47821,
+      "width": 1281,
+      "height": 253,
+      "pdf_page": 44,
+      "clip": [
+        106,
+        171,
+        506,
+        250
+      ]
+    },
+    {
+      "id": "alg1",
+      "kind": "paper",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-alg1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=34",
+      "sha256": "9b1e9ffd26c21ae47f95bf6da83b1347c68119080fc06f68a27b0c3f242b428d",
+      "bytes": 32512,
+      "width": 800,
+      "height": 576,
+      "pdf_page": 34,
+      "clip": [
+        106,
+        127,
+        506,
+        415
+      ]
+    },
+    {
+      "id": "alg2",
+      "kind": "paper",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-alg2.webp",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=37",
+      "sha256": "83cf0c9e535f02f4fa4c9c06da1a8a74e493fb7f54b1b0690e2a3dd32cb2a00a",
+      "bytes": 21614,
+      "width": 800,
+      "height": 460,
+      "pdf_page": 37,
+      "clip": [
+        106,
+        79,
+        506,
+        309
+      ]
+    },
+    {
+      "id": "alg3",
+      "kind": "paper",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-alg3.webp",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=39",
+      "sha256": "4e8f9aea5f6c9128dbaf09c272e8eeb949eddae7719743af1a0e533383b4442e",
+      "bytes": 56098,
+      "width": 800,
+      "height": 1158,
+      "pdf_page": 39,
+      "clip": [
+        106,
+        127,
+        506,
+        706
+      ]
+    },
+    {
+      "id": "alg4",
+      "kind": "paper",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-alg4.webp",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=40",
+      "sha256": "a45d04c158ca47ada2ff788cf1b26540b7a0cc3963583e339d2b1a658d0ebba9",
+      "bytes": 42818,
+      "width": 800,
+      "height": 950,
+      "pdf_page": 40,
+      "clip": [
+        106,
+        127,
+        506,
+        602
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/bit-arxiv-2608.27885v1/bit-teaching.png",
+      "source_url": "https://arxiv.org/pdf/2608.27885v1#page=7",
+      "sha256": "3016823549bfa6df0a646aa34904d09313cd2801b5fd7662a0644805ca5c0112",
+      "bytes": 59553,
+      "width": 1200,
+      "height": 456,
+      "pdf_page": 7,
+      "clip": null
+    }
+  ]
+}
