@@ -1,0 +1,121 @@
+{
+  "paper": "Flow Matching-Based PET Image Reconstruction",
+  "authors": [
+    "Fumio Hashimoto",
+    "Ziqian Huang",
+    "Tatsuya Yokota",
+    "Kuang Gong"
+  ],
+  "source": "https://arxiv.org/pdf/2608.20112v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/flow-matching-pet-arxiv-2608.20112v1/pet-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.20112v1#page=3",
+      "sha256": "4940ae4ef115b1772a4f5b464fcd44ae880cc7aad6b4e9586e5c8d80584628b4",
+      "bytes": 81702,
+      "width": 1824,
+      "height": 868,
+      "pdf_page": 3,
+      "clip": null
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/flow-matching-pet-arxiv-2608.20112v1/pet-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2608.20112v1#page=5",
+      "sha256": "01fcb2835a726e0f041e3a1bf939d732677f3a7c64ca363437a3b7df74652ca2",
+      "bytes": 54556,
+      "width": 622,
+      "height": 990,
+      "pdf_page": 5,
+      "clip": null
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/flow-matching-pet-arxiv-2608.20112v1/pet-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2608.20112v1#page=6",
+      "sha256": "c30d954d579d65c651d59098783bab895dd7ad9e9c9c823db3a8e1abbb0d960f",
+      "bytes": 30170,
+      "width": 633,
+      "height": 517,
+      "pdf_page": 6,
+      "clip": null
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/flow-matching-pet-arxiv-2608.20112v1/pet-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2608.20112v1#page=7",
+      "sha256": "3ed6fcb8139a59300800f48e3687b8b9faad445abc511f87f966549822fe7258",
+      "bytes": 81240,
+      "width": 1440,
+      "height": 634,
+      "pdf_page": 7,
+      "clip": null
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/flow-matching-pet-arxiv-2608.20112v1/pet-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2608.20112v1#page=7",
+      "sha256": "adb91117ca5a9517ccab091a9dcc281c3f678383690bf80f507029cc966daa64",
+      "bytes": 31830,
+      "width": 686,
+      "height": 612,
+      "pdf_page": 7,
+      "clip": null
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "repo_file": "papers/flow-matching-pet-arxiv-2608.20112v1/pet-fig6.webp",
+      "source_url": "https://arxiv.org/pdf/2608.20112v1#page=8",
+      "sha256": "7f6084678eecaa56fc759db32d863380f45119d87056590c7e28e515d366ce1b",
+      "bytes": 184302,
+      "width": 1852,
+      "height": 947,
+      "pdf_page": 8,
+      "clip": null
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "repo_file": "papers/flow-matching-pet-arxiv-2608.20112v1/pet-fig7.webp",
+      "source_url": "https://arxiv.org/pdf/2608.20112v1#page=9",
+      "sha256": "0691dd29792a205f044a721fb783b6fac89aa0652b0295c14d0731a6e518f976",
+      "bytes": 111682,
+      "width": 1691,
+      "height": 678,
+      "pdf_page": 9,
+      "clip": null
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "repo_file": "papers/flow-matching-pet-arxiv-2608.20112v1/pet-fig8.webp",
+      "source_url": "https://arxiv.org/pdf/2608.20112v1#page=9",
+      "sha256": "00694e8664a1b053630cbee9d2039f87bf599f7454291229fa86c3ea65bb2783",
+      "bytes": 39052,
+      "width": 741,
+      "height": 649,
+      "pdf_page": 9,
+      "clip": null
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/flow-matching-pet-arxiv-2608.20112v1/pet-teaching.webp",
+      "source_url": "https://arxiv.org/abs/2608.20112v1",
+      "sha256": "3577898ed8b75553a1c7161096fd36a4e739075e7bf8480af4635d1af55fecb1",
+      "bytes": 43814,
+      "width": 1440,
+      "height": 576,
+      "pdf_page": null,
+      "clip": null
+    }
+  ]
+}

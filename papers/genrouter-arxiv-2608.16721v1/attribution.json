@@ -1,0 +1,385 @@
+{
+  "paper": "GenRouter: Unified Workflow Routing for Agentic Image Generation",
+  "authors": [
+    "Harold Haodong Chen",
+    "Zhiyu Hou",
+    "Wen-Jie Shu",
+    "Weilin Ruan",
+    "Yingjie Xu",
+    "Litao Guo",
+    "Ying-Cong Chen"
+  ],
+  "source": "https://arxiv.org/pdf/2608.16721v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=1",
+      "sha256": "cb1c454d2764667e3b0fb85b22f163a2c528e5069b7b7d3d9ba8b7531cc4334a",
+      "bytes": 453748,
+      "width": 1422,
+      "height": 978,
+      "pdf_page": 1,
+      "clip": [
+        61,
+        205,
+        535,
+        531
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=2",
+      "sha256": "f976d07d0c7a86be1d38ff4731d3f7f5c50505626d3db0fce221611d607fc58b",
+      "bytes": 151576,
+      "width": 723,
+      "height": 768,
+      "pdf_page": 2,
+      "clip": [
+        294,
+        105,
+        535,
+        361
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=5",
+      "sha256": "1921db640dece1dbf51c1fe7a29ba1353f50ab8ace548cff919370800cfd2cfa",
+      "bytes": 234018,
+      "width": 1422,
+      "height": 642,
+      "pdf_page": 5,
+      "clip": [
+        61,
+        73,
+        535,
+        287
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=10",
+      "sha256": "492ce7ce1207ee7b2fd0d0fc0706b43138ebe99de9250930846eedae076d997b",
+      "bytes": 519600,
+      "width": 1422,
+      "height": 1224,
+      "pdf_page": 10,
+      "clip": [
+        61,
+        83,
+        535,
+        491
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=11",
+      "sha256": "9c6a44cc2c886abe352657408cc7ab260a7626f65deec34b560644093ebb25ae",
+      "bytes": 134210,
+      "width": 1422,
+      "height": 531,
+      "pdf_page": 11,
+      "clip": [
+        61,
+        83,
+        535,
+        260
+      ]
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-fig6.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=11",
+      "sha256": "ccbd2a14f66bc222243cfdcd423629da93f85150493fb96975b2b5282871ed2d",
+      "bytes": 78018,
+      "width": 666,
+      "height": 444,
+      "pdf_page": 11,
+      "clip": [
+        313,
+        460,
+        535,
+        608
+      ]
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-fig7.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=19",
+      "sha256": "46a821014b31590e5d3bbafe1858f38d7240f8b0da2dc81417cb7ac542639e83",
+      "bytes": 276126,
+      "width": 1422,
+      "height": 678,
+      "pdf_page": 19,
+      "clip": [
+        61,
+        296,
+        535,
+        522
+      ]
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-fig8.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=19",
+      "sha256": "1e9f9079fadd475ab5bfc1c7efc9d60404e7a443e46df403f4177556cef80ec9",
+      "bytes": 109374,
+      "width": 1422,
+      "height": 690,
+      "pdf_page": 19,
+      "clip": [
+        61,
+        524,
+        535,
+        754
+      ]
+    },
+    {
+      "id": "fig9",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-fig9.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=20",
+      "sha256": "e7aed5d6707b0572b2173963d4be955439b84a1b98a9d1225aea965d789d7f19",
+      "bytes": 277204,
+      "width": 1422,
+      "height": 819,
+      "pdf_page": 20,
+      "clip": [
+        61,
+        83,
+        535,
+        356
+      ]
+    },
+    {
+      "id": "fig10",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-fig10.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=21",
+      "sha256": "b322b7cda824977ddcfd1e5d459d6afa7082ca8b01557902d12534824160d6df",
+      "bytes": 456418,
+      "width": 1422,
+      "height": 1314,
+      "pdf_page": 21,
+      "clip": [
+        61,
+        83,
+        535,
+        521
+      ]
+    },
+    {
+      "id": "fig11",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-fig11.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=24",
+      "sha256": "81ef5403dbe74fd43cb4080f78884903b9cba86ca800b7e36a1471de2e949fe3",
+      "bytes": 41352,
+      "width": 495,
+      "height": 615,
+      "pdf_page": 24,
+      "clip": [
+        370,
+        200,
+        535,
+        405
+      ]
+    },
+    {
+      "id": "fig12",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-fig12.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=24",
+      "sha256": "2d4009256a05fe88e175953396b536de9cf90a2eb44fea916bc9121ca34e584d",
+      "bytes": 42528,
+      "width": 495,
+      "height": 624,
+      "pdf_page": 24,
+      "clip": [
+        370,
+        404,
+        535,
+        612
+      ]
+    },
+    {
+      "id": "fig13",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-fig13.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=26",
+      "sha256": "2614267f1b44a1f27458006e7eccdbd9fcbc7378a7905c5fd62a782897ee718a",
+      "bytes": 718120,
+      "width": 1422,
+      "height": 1689,
+      "pdf_page": 26,
+      "clip": [
+        61,
+        133,
+        535,
+        696
+      ]
+    },
+    {
+      "id": "fig14",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-fig14.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=27",
+      "sha256": "c79d57f6ea8cce551cff1e39d2c5ee24ad9d773b7481c0a168456a8d17f13c16",
+      "bytes": 754032,
+      "width": 1360,
+      "height": 1921,
+      "pdf_page": 27,
+      "clip": [
+        61,
+        83,
+        535,
+        753
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-table1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=6",
+      "sha256": "20c08ef03fa32d008d1feb2d365d99dd62aa0422a53ce33a48394246121d944c",
+      "bytes": 119642,
+      "width": 1422,
+      "height": 558,
+      "pdf_page": 6,
+      "clip": [
+        61,
+        84,
+        535,
+        270
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-table2.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=9",
+      "sha256": "0f08609d798c52a3d837beac857baa5b7b8f8f060ee16de06569b178e2d248cd",
+      "bytes": 102868,
+      "width": 1422,
+      "height": 570,
+      "pdf_page": 9,
+      "clip": [
+        61,
+        84,
+        535,
+        274
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-table3.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=9",
+      "sha256": "29e24bfda3f3761bd78601d79320d8318c46bcf47467b7bd7e2c79434c1ee920",
+      "bytes": 107164,
+      "width": 1422,
+      "height": 555,
+      "pdf_page": 9,
+      "clip": [
+        61,
+        273,
+        535,
+        458
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-table4.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=22",
+      "sha256": "0b5b2cefbc6569bfe3bbb52a3e0c302f0a377e16ade586dbcb7fb2ff524632d4",
+      "bytes": 29770,
+      "width": 1422,
+      "height": 207,
+      "pdf_page": 22,
+      "clip": [
+        61,
+        689,
+        535,
+        758
+      ]
+    },
+    {
+      "id": "table5",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-table5.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=24",
+      "sha256": "01469a5b1dfa911e2a63a360913eace8d0877859b5e86f0e7130cd375002b237",
+      "bytes": 30588,
+      "width": 624,
+      "height": 339,
+      "pdf_page": 24,
+      "clip": [
+        327,
+        626,
+        535,
+        739
+      ]
+    },
+    {
+      "id": "table6",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-table6.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=25",
+      "sha256": "373a5e34264a58b7eb377c99cb8206076c28e8aa4bcdb770017d06699966ca01",
+      "bytes": 26516,
+      "width": 618,
+      "height": 282,
+      "pdf_page": 25,
+      "clip": [
+        329,
+        296,
+        535,
+        390
+      ]
+    },
+    {
+      "id": "alg1",
+      "kind": "paper",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-alg1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.16721v1#page=23",
+      "sha256": "c08c3743e081a59a474bd6f5d73ffbc70d82da6b51860b194fbe72f35d0dbcfe",
+      "bytes": 146670,
+      "width": 1422,
+      "height": 1263,
+      "pdf_page": 23,
+      "clip": [
+        61,
+        84,
+        535,
+        505
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/genrouter-arxiv-2608.16721v1/gen-teaching.webp",
+      "source_url": "https://arxiv.org/abs/2608.16721v1",
+      "sha256": "0e558e3b0a49c4404d6455584ea5f277d836fc1a4724e4c02d07958d4d1f6139",
+      "bytes": 35454,
+      "width": 1440,
+      "height": 630,
+      "pdf_page": null,
+      "clip": null
+    }
+  ]
+}
