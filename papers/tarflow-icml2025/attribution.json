@@ -1,0 +1,397 @@
+{
+  "title": "Normalizing Flows are Capable Generative Models",
+  "authors": [
+    "Shuangfei Zhai",
+    "Ruixiang Zhang",
+    "Preetum Nakkiran",
+    "David Berthelot",
+    "Jiatao Gu",
+    "Huangjie Zheng",
+    "Tianrong Chen",
+    "Miguel Ángel Bautista",
+    "Navdeep Jaitly",
+    "Joshua M. Susskind"
+  ],
+  "venue": "ICML 2025, PMLR 267:74348–74369",
+  "official_page": "https://proceedings.mlr.press/v267/zhai25d.html",
+  "original_pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf",
+  "original_pdf_sha256": "fa4da23dfea18485ea0d8c0d4b15aa8a3f5f4e1c65bd8d6fd843c6389f9a9698",
+  "assets": [
+    {
+      "id": "fig1",
+      "page": 1,
+      "crop": [
+        287,
+        176,
+        546,
+        317
+      ],
+      "file": "media/fig1.webp",
+      "bytes": 47416,
+      "sha256": "39103e29c6122cd0078985fc30ff9674b6bbaca91db2a887ae5fc8769b1635a2",
+      "dimensions": [
+        674,
+        368
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=1",
+      "repo_file": "papers/tarflow-icml2025/fig1.webp"
+    },
+    {
+      "id": "fig2",
+      "page": 3,
+      "crop": [
+        52,
+        58,
+        546,
+        258
+      ],
+      "file": "media/fig2.webp",
+      "bytes": 107252,
+      "sha256": "99ae0af02c0e817ec322325af98e27a4e7f00f8f60637b36fd1ab9a2f932f460",
+      "dimensions": [
+        1285,
+        521
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=3",
+      "repo_file": "papers/tarflow-icml2025/fig2.webp"
+    },
+    {
+      "id": "fig3",
+      "page": 5,
+      "crop": [
+        52,
+        62,
+        546,
+        261
+      ],
+      "file": "media/fig3.webp",
+      "bytes": 221070,
+      "sha256": "983f04b1e32e8cbc3fe79515ed396bf8642defbc321a46936757ebbe8f49ead3",
+      "dimensions": [
+        1285,
+        518
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=5",
+      "repo_file": "papers/tarflow-icml2025/fig3.webp"
+    },
+    {
+      "id": "fig4",
+      "page": 7,
+      "crop": [
+        52,
+        65,
+        294,
+        333
+      ],
+      "file": "media/fig4.webp",
+      "bytes": 47466,
+      "sha256": "3fb29ad06f046aa09c7f123a2a52a28b8842b6eb9f164f734a5c6a010ac55c3e",
+      "dimensions": [
+        630,
+        697
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=7",
+      "repo_file": "papers/tarflow-icml2025/fig4.webp"
+    },
+    {
+      "id": "fig5",
+      "page": 7,
+      "crop": [
+        305,
+        65,
+        546,
+        218
+      ],
+      "file": "media/fig5.webp",
+      "bytes": 25126,
+      "sha256": "14f9b74d602eb5ce380cd912b7e7e9f4b4fc558d987caaece5e4ee07970e4df7",
+      "dimensions": [
+        627,
+        398
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=7",
+      "repo_file": "papers/tarflow-icml2025/fig5.webp"
+    },
+    {
+      "id": "fig6",
+      "page": 8,
+      "crop": [
+        52,
+        58,
+        546,
+        224
+      ],
+      "file": "media/fig6.webp",
+      "bytes": 52416,
+      "sha256": "e75bf12140cb0f2cc9be4d028707908f8b7164905361317c1c7a0428c6c58219",
+      "dimensions": [
+        1285,
+        433
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=8",
+      "repo_file": "papers/tarflow-icml2025/fig6.webp"
+    },
+    {
+      "id": "fig7",
+      "page": 18,
+      "crop": [
+        52,
+        116,
+        546,
+        384
+      ],
+      "file": "media/fig7.webp",
+      "bytes": 183472,
+      "sha256": "5af2a0777f0a0c14fc05816870f4f1c19842cde366db31ce7b62f00ddb4a6974",
+      "dimensions": [
+        1285,
+        698
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=18",
+      "repo_file": "papers/tarflow-icml2025/fig7.webp"
+    },
+    {
+      "id": "fig8",
+      "page": 18,
+      "crop": [
+        52,
+        520,
+        546,
+        637
+      ],
+      "file": "media/fig8.webp",
+      "bytes": 149064,
+      "sha256": "57ee3de3ce513d8b46370ce1870d581d2db81e9bf8fce056246f812485ece776",
+      "dimensions": [
+        1285,
+        305
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=18",
+      "repo_file": "papers/tarflow-icml2025/fig8.webp"
+    },
+    {
+      "id": "fig9",
+      "page": 19,
+      "crop": [
+        52,
+        115,
+        546,
+        658
+      ],
+      "file": "media/fig9.webp",
+      "bytes": 473884,
+      "sha256": "00984ff788ef575bc2c6a3c8769c9c44ee7934b524cb8a8ae9a25c95184674f1",
+      "dimensions": [
+        1285,
+        1412
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=19",
+      "repo_file": "papers/tarflow-icml2025/fig9.webp"
+    },
+    {
+      "id": "fig10",
+      "page": 20,
+      "crop": [
+        52,
+        115,
+        546,
+        658
+      ],
+      "file": "media/fig10.webp",
+      "bytes": 521696,
+      "sha256": "b04733ca5807ff924aae72a8cc0fbefbf5a6f5482159c1d59117803a01f9e17c",
+      "dimensions": [
+        1285,
+        1412
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=20",
+      "repo_file": "papers/tarflow-icml2025/fig10.webp"
+    },
+    {
+      "id": "fig11",
+      "page": 21,
+      "crop": [
+        52,
+        115,
+        546,
+        658
+      ],
+      "file": "media/fig11.webp",
+      "bytes": 635802,
+      "sha256": "1af0f42cab9eed1dc6d9fef26a38528a4a2618711fc0ae2647f1da42741f333c",
+      "dimensions": [
+        1285,
+        1412
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=21",
+      "repo_file": "papers/tarflow-icml2025/fig11.webp"
+    },
+    {
+      "id": "fig12",
+      "page": 22,
+      "crop": [
+        52,
+        115,
+        546,
+        658
+      ],
+      "file": "media/fig12.webp",
+      "bytes": 573492,
+      "sha256": "4386756ae8912ba925ba9571e7bb295981ef36384c8c0c76e56763cfa5af24f0",
+      "dimensions": [
+        1285,
+        1412
+      ],
+      "kind": "paper",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=22",
+      "repo_file": "papers/tarflow-icml2025/fig12.webp"
+    },
+    {
+      "id": "tab2",
+      "page": 6,
+      "crop": [
+        305,
+        72,
+        546,
+        274
+      ],
+      "file": "media/tab2.webp",
+      "bytes": 73710,
+      "sha256": "83a5f4a35400a177063a4cb9318c77505228e617c608088bf2af0e91e45d2411",
+      "dimensions": [
+        627,
+        526
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=6",
+      "repo_file": "papers/tarflow-icml2025/tab2.webp"
+    },
+    {
+      "id": "tab3",
+      "page": 6,
+      "crop": [
+        305,
+        295,
+        546,
+        474
+      ],
+      "file": "media/tab3.webp",
+      "bytes": 67664,
+      "sha256": "549fbc70507793ba62aa3fc4cca5e45f2146802c36b28f136334a5a13c1cef2e",
+      "dimensions": [
+        627,
+        466
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=6",
+      "repo_file": "papers/tarflow-icml2025/tab3.webp"
+    },
+    {
+      "id": "tab4",
+      "page": 6,
+      "crop": [
+        305,
+        493,
+        546,
+        653
+      ],
+      "file": "media/tab4.webp",
+      "bytes": 55538,
+      "sha256": "3c4312191ef01580f48e0bd4ba10d2539d37040906f683fcdf96357e063ac7d7",
+      "dimensions": [
+        627,
+        417
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=6",
+      "repo_file": "papers/tarflow-icml2025/tab4.webp"
+    },
+    {
+      "id": "tab5",
+      "page": 9,
+      "crop": [
+        52,
+        72,
+        295,
+        136
+      ],
+      "file": "media/tab5.webp",
+      "bytes": 12600,
+      "sha256": "df43835651d30b64c6b32957dc2d74b46c5ed210a54922dbd5a74f7831d76030",
+      "dimensions": [
+        632,
+        167
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=9",
+      "repo_file": "papers/tarflow-icml2025/tab5.webp"
+    },
+    {
+      "id": "tab6",
+      "page": 17,
+      "crop": [
+        52,
+        72,
+        546,
+        192
+      ],
+      "file": "media/tab6.webp",
+      "bytes": 45914,
+      "sha256": "052d3dc3473701a7c504705efeb88721353e4687323314968262b55c544e2378",
+      "dimensions": [
+        1285,
+        313
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=17",
+      "repo_file": "papers/tarflow-icml2025/tab6.webp"
+    },
+    {
+      "id": "tab7",
+      "page": 17,
+      "crop": [
+        52,
+        293,
+        546,
+        390
+      ],
+      "file": "media/tab7.webp",
+      "bytes": 35372,
+      "sha256": "018955d792cfb51f6120b4f25193b7831b2465b4608e20179eb3b93986cb4059",
+      "dimensions": [
+        1285,
+        253
+      ],
+      "kind": "table",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=17",
+      "repo_file": "papers/tarflow-icml2025/tab7.webp"
+    },
+    {
+      "id": "teaching-affine-tweedie",
+      "page": null,
+      "crop": null,
+      "file": "media/teaching-affine-tweedie.png",
+      "bytes": 112051,
+      "sha256": "c267f159f345f3d064842a56542f9c92ede845c567136ea4629237a2e7209488",
+      "dimensions": [
+        1817,
+        675
+      ],
+      "kind": "teaching",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhai25d/zhai25d.pdf#page=5",
+      "repo_file": "papers/tarflow-icml2025/teaching-affine-tweedie.png"
+    }
+  ],
+  "note": "Source paper figure and table excerpts with author attribution; teaching graphic is independently drawn math example. No paper PDF or private notes included."
+}
