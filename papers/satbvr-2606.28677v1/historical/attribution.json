@@ -1,0 +1,528 @@
+{
+  "paper": {
+    "title": "SATB-VR: Training Few-Step Video Restoration Diffusion Model using SNR-Aware Trajectory Blending",
+    "authors": [
+      "Haoran Bai",
+      "Xiaoxu Chen",
+      "Xiaoyu Liu",
+      "Zongsheng Yue",
+      "Sibin Deng",
+      "Wangmeng Zuo",
+      "Ying Chen"
+    ],
+    "source_pdf": "https://arxiv.org/pdf/2606.28677v1",
+    "source_pdf_sha256": "ac8b7fdbbfb2789da0da8d491eaef7e6589a3a99d2f59ba16bf9aa61653d97d4"
+  },
+  "purpose": "Noncommercial educational explanation and recovery of attributed paper figure crops and teaching diagrams. The paper figures remain attributed to the paper authors; teaching assets are separate.",
+  "assets": [
+    {
+      "id": "sb-fig1",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 2905863,
+      "original_sha256": "304d0ec40e8404e25e9253212609f1660d32b179e92c12bed33292226129f4ac",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=1",
+      "source_locator": "Figure 1",
+      "source_page": 1,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig1.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig1.png",
+      "display_bytes": 2905863,
+      "display_sha256": "304d0ec40e8404e25e9253212609f1660d32b179e92c12bed33292226129f4ac",
+      "dimensions": [
+        1494,
+        1083
+      ],
+      "author_direct_url": "https://arxiv.org/html/2606.28677v1/figs-teaser.png",
+      "author_direct_sha256": "71569b8919a26c3677c8cc187c8325794e571657259a4254f39eb9f1a639b689",
+      "author_direct_bytes": 5227780,
+      "author_direct_dimensions": [
+        2037,
+        1318
+      ]
+    },
+    {
+      "id": "sb-fig2",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 357918,
+      "original_sha256": "2c9b1a6ec158a27daffd125812fd780641164a4ec903d73997dd73ad86903cae",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=3",
+      "source_locator": "Figure 2",
+      "source_page": 3,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig2.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig2.png",
+      "display_bytes": 357918,
+      "display_sha256": "2c9b1a6ec158a27daffd125812fd780641164a4ec903d73997dd73ad86903cae",
+      "dimensions": [
+        1494,
+        933
+      ],
+      "author_direct_url": "https://arxiv.org/html/2606.28677v1/figs-framework.png",
+      "author_direct_sha256": "1a9dc653775a62dfde7bf8afac618ec6bd5b78bb9c07dc368fae68f167e3de78",
+      "author_direct_bytes": 504317,
+      "author_direct_dimensions": [
+        2038,
+        1052
+      ]
+    },
+    {
+      "id": "sb-eq-start",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 14130,
+      "original_sha256": "6027ffa808868294e38f5c1eb621268222b20cf70899de06917b2d85180cbc21",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-eq-start.svg",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-eq-start.png",
+      "display_bytes": 47642,
+      "display_sha256": "14f977558d3ef41544f43091407b5f3b6deb012ae5a40e7d4e9eaece41f461a3",
+      "dimensions": [
+        1600,
+        362
+      ]
+    },
+    {
+      "id": "sb-eq-blend",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 15673,
+      "original_sha256": "afe7cd4041b57f4b714d1480c3421b28a2b08cda2b0d6cf681b01a1a1bcc088b",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-eq-blend.svg",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-eq-blend.png",
+      "display_bytes": 74603,
+      "display_sha256": "1064df641659c5a76cbdf607ebab84cd94171dd1645d526732d1a0ae55cd991f",
+      "dimensions": [
+        1600,
+        715
+      ]
+    },
+    {
+      "id": "sb-snr-teaching",
+      "kind": "teaching",
+      "mime": "image/png",
+      "original_bytes": 74186,
+      "original_sha256": "69f60dc7add3f890e070df6a5b79e6426a553c3f6c8163b0d428eb1133a05071",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1",
+      "source_locator": "Eq4的显式数值例子",
+      "source_page": null,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-snr-teaching.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-snr-teaching.png",
+      "display_bytes": 74186,
+      "display_sha256": "69f60dc7add3f890e070df6a5b79e6426a553c3f6c8163b0d428eb1133a05071",
+      "dimensions": [
+        1776,
+        557
+      ]
+    },
+    {
+      "id": "sb-eq-posterior",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 15765,
+      "original_sha256": "7ca036ab3edadef340b2df9542bda1fee08506597c07b08c983acfdd5d8579b4",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-eq-posterior.svg",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-eq-posterior.png",
+      "display_bytes": 60182,
+      "display_sha256": "6b37638703a4755190ad07a29244c46e607fc6a10837d4ff70a7793796546395",
+      "dimensions": [
+        1600,
+        489
+      ]
+    },
+    {
+      "id": "sb-eq-variance",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 17764,
+      "original_sha256": "1ffd9153c8756c1a4ec6ccac28aeb2a16074d044af48564ffe035c481499fc24",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-eq-variance.svg",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-eq-variance.png",
+      "display_bytes": 56242,
+      "display_sha256": "03a3bc84582f46ec639b9a2c07dddd9aeceb18bf67497f23da03a749cd8f6621",
+      "dimensions": [
+        1600,
+        354
+      ]
+    },
+    {
+      "id": "sb-eq-vloss",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 15106,
+      "original_sha256": "2c50de8f803fe2f5c5eda7c0c42cff713332d285e387771e03fc0f29566e2263",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-eq-vloss.svg",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-eq-vloss.png",
+      "display_bytes": 59733,
+      "display_sha256": "878791293d5af8e5d35218538ed0f521511336988e368112f6c81768e3515422",
+      "dimensions": [
+        1600,
+        520
+      ]
+    },
+    {
+      "id": "sb-eq-vboundary",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 13725,
+      "original_sha256": "1aa22e6753dbae4926c9e18015d7a447cc1b03a2bd4509e4ae535490611560e2",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-eq-vboundary.svg",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-eq-vboundary.png",
+      "display_bytes": 46979,
+      "display_sha256": "1627fbd000ad3987f9f6e9d453ca4b3fd8d1771f96c72223cfad32e7fc5e1c8d",
+      "dimensions": [
+        1600,
+        317
+      ]
+    },
+    {
+      "id": "sb-fig8",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 716990,
+      "original_sha256": "3e16ee3fcf4a376230167463698fb8c8cfd6537712cc7a8f5fa40fa1cbc8020e",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=8",
+      "source_locator": "Figure 8",
+      "source_page": 8,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig8.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig8.png",
+      "display_bytes": 716990,
+      "display_sha256": "3e16ee3fcf4a376230167463698fb8c8cfd6537712cc7a8f5fa40fa1cbc8020e",
+      "dimensions": [
+        714,
+        600
+      ],
+      "author_direct_url": "https://arxiv.org/html/2606.28677v1/figs-ablation-ddc.png",
+      "author_direct_sha256": "2cb17666eabd6131777caf56d5943ec0287b29435e25a23e63537a2d64c454b3",
+      "author_direct_bytes": 2192794,
+      "author_direct_dimensions": [
+        1355,
+        809
+      ]
+    },
+    {
+      "id": "sb-eq-ddc",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 22558,
+      "original_sha256": "a93f235eedc5a94a098b9d58c2fe42cf97f6bfcf0acb17da26b2ab3222b21423",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-eq-ddc.svg",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-eq-ddc.png",
+      "display_bytes": 87058,
+      "display_sha256": "54804870810f3d5d472fcce2bb68f5653b4fbcad8ba8c654229708c01feb9c1c",
+      "dimensions": [
+        1600,
+        524
+      ]
+    },
+    {
+      "id": "sb-table1",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 360521,
+      "original_sha256": "1b41635d0f13733fe7d2b76fd4c474700557334e76d7ae1de6b1f73a7ea64453",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=5",
+      "source_locator": "Table 1",
+      "source_page": 5,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-table1.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-table1.png",
+      "display_bytes": 360521,
+      "display_sha256": "1b41635d0f13733fe7d2b76fd4c474700557334e76d7ae1de6b1f73a7ea64453",
+      "dimensions": [
+        1494,
+        1191
+      ]
+    },
+    {
+      "id": "sb-fig6",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 893878,
+      "original_sha256": "3715974943675bc6a653f78d193b99b94e66102f129738a1981c8bb37107bd87",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=7",
+      "source_locator": "Figure 6",
+      "source_page": 7,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig6.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig6.png",
+      "display_bytes": 893878,
+      "display_sha256": "3715974943675bc6a653f78d193b99b94e66102f129738a1981c8bb37107bd87",
+      "dimensions": [
+        1494,
+        546
+      ],
+      "author_direct_url": "https://arxiv.org/html/2606.28677v1/figs-inference-steps.png",
+      "author_direct_sha256": "97f2bd808fb23b2d4df5eb0d3f1466d00217b1798a1c6f5dc885419d35722bb3",
+      "author_direct_bytes": 1506692,
+      "author_direct_dimensions": [
+        2027,
+        575
+      ]
+    },
+    {
+      "id": "sb-table4",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 37879,
+      "original_sha256": "0cadd3d21cf26b5923dd4cbedae430a480691441988957d430090fcae4e79bb6",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=13",
+      "source_locator": "Appendix A.2 Table 4",
+      "source_page": 13,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-table4.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-table4.png",
+      "display_bytes": 37879,
+      "display_sha256": "0cadd3d21cf26b5923dd4cbedae430a480691441988957d430090fcae4e79bb6",
+      "dimensions": [
+        714,
+        357
+      ]
+    },
+    {
+      "id": "sb-table5",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 343584,
+      "original_sha256": "c90838d32c62a3c3a090ac2217f9e6a9df50c58e918b44524c5163a436740f14",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=14",
+      "source_locator": "Appendix A.3 Table 5",
+      "source_page": 14,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-table5.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-table5.png",
+      "display_bytes": 343584,
+      "display_sha256": "c90838d32c62a3c3a090ac2217f9e6a9df50c58e918b44524c5163a436740f14",
+      "dimensions": [
+        1494,
+        1191
+      ]
+    },
+    {
+      "id": "sb-table2",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 117267,
+      "original_sha256": "7beb4f8bdbd4aacfa21855504cf412fd518d3995c26a4cc880472cbadce080a9",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=7",
+      "source_locator": "Table 2",
+      "source_page": 7,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-table2.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-table2.png",
+      "display_bytes": 117267,
+      "display_sha256": "7beb4f8bdbd4aacfa21855504cf412fd518d3995c26a4cc880472cbadce080a9",
+      "dimensions": [
+        1494,
+        456
+      ]
+    },
+    {
+      "id": "sb-fig3",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 636983,
+      "original_sha256": "7573944488d4c49ccdcdedd178a437afc7fd3b34e3723b6866a3a0739909508c",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=4",
+      "source_locator": "Figure 3",
+      "source_page": 4,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig3.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig3.png",
+      "display_bytes": 636983,
+      "display_sha256": "7573944488d4c49ccdcdedd178a437afc7fd3b34e3723b6866a3a0739909508c",
+      "dimensions": [
+        714,
+        606
+      ],
+      "author_direct_url": "https://arxiv.org/html/2606.28677v1/figs-visual-artifact.png",
+      "author_direct_sha256": "6ea525db83439cc7d8f38b08399e1e45ebf9ee2bf894bf4341ac56dd8a6280d1",
+      "author_direct_bytes": 4137803,
+      "author_direct_dimensions": [
+        2028,
+        1241
+      ]
+    },
+    {
+      "id": "sb-fig7",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 538561,
+      "original_sha256": "b6e91730e33894350961083159559d929092426a43907b03c7515b26767f1463",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=8",
+      "source_locator": "Figure 7",
+      "source_page": 8,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig7.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig7.png",
+      "display_bytes": 538561,
+      "display_sha256": "b6e91730e33894350961083159559d929092426a43907b03c7515b26767f1463",
+      "dimensions": [
+        714,
+        576
+      ],
+      "author_direct_url": "https://arxiv.org/html/2606.28677v1/figs-ablation-satb.png",
+      "author_direct_sha256": "893778f95ee8caad611df8c0a548a1184d76d73851d67c28aa4528d8a62f3886",
+      "author_direct_bytes": 1807620,
+      "author_direct_dimensions": [
+        1432,
+        874
+      ]
+    },
+    {
+      "id": "sb-fig4",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 3305723,
+      "original_sha256": "6bb48d498503638901a90bffd070710df2068b1d30131902701ff82f9ab4ce70",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=6",
+      "source_locator": "Figure 4",
+      "source_page": 6,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig4.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig4.png",
+      "display_bytes": 3305723,
+      "display_sha256": "6bb48d498503638901a90bffd070710df2068b1d30131902701ff82f9ab4ce70",
+      "dimensions": [
+        1494,
+        1206
+      ],
+      "author_direct_url": "https://arxiv.org/html/2606.28677v1/figs-visual-compare.png",
+      "author_direct_sha256": "b840699cffebde6a5b2148677045b44828ab54f3c132840391343f413548bf23",
+      "author_direct_bytes": 5733128,
+      "author_direct_dimensions": [
+        2038,
+        1561
+      ]
+    },
+    {
+      "id": "sb-fig5",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 553570,
+      "original_sha256": "e92c2904c824be75e6097cbf2eb712941d0f58bd4a7849979df4305895ace200",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=6",
+      "source_locator": "Figure 5",
+      "source_page": 6,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig5.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig5.png",
+      "display_bytes": 553570,
+      "display_sha256": "e92c2904c824be75e6097cbf2eb712941d0f58bd4a7849979df4305895ace200",
+      "dimensions": [
+        714,
+        489
+      ],
+      "author_direct_url": "https://arxiv.org/html/2606.28677v1/figs-temporal-profile.png",
+      "author_direct_sha256": "6295f0d4c3179c2569a1be9151fa85569767ba0fecb06e39803eb26a25100698",
+      "author_direct_bytes": 932590,
+      "author_direct_dimensions": [
+        969,
+        544
+      ]
+    },
+    {
+      "id": "sb-fig9",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 1903471,
+      "original_sha256": "639eac4bd930ca35ddc087bd25d7962a5c50be4d5a28c3b3b078807d3950fde4",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=14",
+      "source_locator": "Appendix A.3 Figure 9",
+      "source_page": 14,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig9.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig9.png",
+      "display_bytes": 1903471,
+      "display_sha256": "639eac4bd930ca35ddc087bd25d7962a5c50be4d5a28c3b3b078807d3950fde4",
+      "dimensions": [
+        1494,
+        720
+      ],
+      "author_direct_url": "https://arxiv.org/html/2606.28677v1/figs-supp-inference-steps.png",
+      "author_direct_sha256": "e359a015b768c7b491bdfc5cfbdd668dfb894b95ded42ae4477ac3647c94e74a",
+      "author_direct_bytes": 3241046,
+      "author_direct_dimensions": [
+        2032,
+        880
+      ]
+    },
+    {
+      "id": "sb-fig10",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 2141709,
+      "original_sha256": "ff8f262f92726a4d3ebfdb6574c4eea1335a398e4804acca9d9592c12999ccc3",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=15",
+      "source_locator": "Appendix A.4 Figure 10",
+      "source_page": 15,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig10.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig10.png",
+      "display_bytes": 2141709,
+      "display_sha256": "ff8f262f92726a4d3ebfdb6574c4eea1335a398e4804acca9d9592c12999ccc3",
+      "dimensions": [
+        1494,
+        681
+      ],
+      "author_direct_url": "https://arxiv.org/html/2606.28677v1/figs-supp-visual-artifact.png",
+      "author_direct_sha256": "07464a26268a5732e6270fe277a3ecf593d5263a3bc9a6fad9f43711735a6ebe",
+      "author_direct_bytes": 3845729,
+      "author_direct_dimensions": [
+        2043,
+        838
+      ]
+    },
+    {
+      "id": "sb-fig11",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 2780790,
+      "original_sha256": "430ae5f80bb1ebd49b5bf3d69be8a1a17be85735fbe9c8dd56b4c1f7c5ce219e",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=15",
+      "source_locator": "Appendix A.4 Figure 11",
+      "source_page": 15,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig11.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-fig11.png",
+      "display_bytes": 2780790,
+      "display_sha256": "430ae5f80bb1ebd49b5bf3d69be8a1a17be85735fbe9c8dd56b4c1f7c5ce219e",
+      "dimensions": [
+        1494,
+        1197
+      ],
+      "author_direct_url": "https://arxiv.org/html/2606.28677v1/figs-supp-visual-compare.png",
+      "author_direct_sha256": "924a67ec45778d33151ca82dc4e4cde1bec50b5a0c46c48170592a63b432d8f2",
+      "author_direct_bytes": 4879376,
+      "author_direct_dimensions": [
+        2041,
+        1559
+      ]
+    },
+    {
+      "id": "sb-table3",
+      "kind": "paper",
+      "mime": "image/png",
+      "original_bytes": 50466,
+      "original_sha256": "fabfbb645137ca67535ffdbd6b197ba5b5e5c49d9c45a0e422e8ed350fc4b46b",
+      "source_url": "https://arxiv.org/pdf/2606.28677v1#page=8",
+      "source_locator": "Table 3",
+      "source_page": 8,
+      "original_repo_file": "papers/satbvr-2606.28677v1/historical/sb-table3.png",
+      "display_repo_file": "papers/satbvr-2606.28677v1/historical/sb-table3.png",
+      "display_bytes": 50466,
+      "display_sha256": "fabfbb645137ca67535ffdbd6b197ba5b5e5c49d9c45a0e422e8ed350fc4b46b",
+      "dimensions": [
+        720,
+        330
+      ]
+    }
+  ]
+}
