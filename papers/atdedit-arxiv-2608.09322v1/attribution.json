@@ -1,0 +1,147 @@
+{
+  "paper": "Diffusion Image Editing via Asynchronous Token Decoding",
+  "authors": [
+    "Yang Shi",
+    "Liangsi Lu",
+    "Minzhe Guo",
+    "Yifeng Xie",
+    "Yanhui Chen",
+    "Jingchao Wang",
+    "Xuhang Chen"
+  ],
+  "source": "https://arxiv.org/pdf/2608.09322v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/atdedit-arxiv-2608.09322v1/atd-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.09322v1#page=1",
+      "sha256": "3e5f4273ab709932ea105e8969ad5d7658019e0e79e4425c93dd1a3ace0c819e",
+      "bytes": 699762,
+      "width": 1022,
+      "height": 706,
+      "pdf_page": 1,
+      "clip": [
+        51,
+        255,
+        562,
+        608
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/atdedit-arxiv-2608.09322v1/atd-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2608.09322v1#page=2",
+      "sha256": "c9abb9831bdefa55b303dc9bd588f136467057204748cc645fb04fda8dd2919b",
+      "bytes": 88760,
+      "width": 498,
+      "height": 742,
+      "pdf_page": 2,
+      "clip": [
+        314,
+        81,
+        563,
+        452
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/atdedit-arxiv-2608.09322v1/atd-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2608.09322v1#page=4",
+      "sha256": "13494d2156758b14a92497c66a31c4a487d1130f3afead069ca764d0fa69ab0e",
+      "bytes": 111722,
+      "width": 1022,
+      "height": 482,
+      "pdf_page": 4,
+      "clip": [
+        51,
+        78,
+        562,
+        319
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/atdedit-arxiv-2608.09322v1/atd-table1.png",
+      "source_url": "https://arxiv.org/pdf/2608.09322v1#page=7",
+      "sha256": "23d9f28999e015df313d768c0899fffee2fbc2f55929eb7994d841b74e9d6c9a",
+      "bytes": 197296,
+      "width": 1636,
+      "height": 657,
+      "pdf_page": 7,
+      "clip": [
+        51,
+        81,
+        562,
+        286
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/atdedit-arxiv-2608.09322v1/atd-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2608.09322v1#page=7",
+      "sha256": "363c5fb4669a652850b1be9cb3f1227dba22d4281e2d2a2154cca2c94ae6c328",
+      "bytes": 741586,
+      "width": 1022,
+      "height": 672,
+      "pdf_page": 7,
+      "clip": [
+        51,
+        290,
+        562,
+        626
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/atdedit-arxiv-2608.09322v1/atd-table2.png",
+      "source_url": "https://arxiv.org/pdf/2608.09322v1#page=8",
+      "sha256": "96dc4d634185abb749daa1afbedd8a5279a50076727d9f2237bc98c22cec15fe",
+      "bytes": 96031,
+      "width": 1636,
+      "height": 356,
+      "pdf_page": 8,
+      "clip": [
+        51,
+        81,
+        562,
+        192
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/atdedit-arxiv-2608.09322v1/atd-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2608.09322v1#page=8",
+      "sha256": "353ff153123679935d918f3835375de0c82b0aad2752b00f49f28eae00176f1a",
+      "bytes": 93540,
+      "width": 494,
+      "height": 592,
+      "pdf_page": 8,
+      "clip": [
+        51,
+        201,
+        298,
+        497
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/atdedit-arxiv-2608.09322v1/atd-teaching.png",
+      "source_url": "https://arxiv.org/pdf/2608.09322v1#page=4",
+      "sha256": "7dce3a04cf4e73f42502e7ebfdd60dff02ca84209a5d6d3389ec9e2bd3162342",
+      "bytes": 52600,
+      "width": 1300,
+      "height": 468,
+      "pdf_page": 4,
+      "clip": null
+    }
+  ]
+}

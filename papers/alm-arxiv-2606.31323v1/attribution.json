@@ -1,0 +1,534 @@
+{
+  "paper": "Accelerated Likelihood Maximization for Diffusion-based Versatile Content Generation",
+  "authors": [
+    "Hyunsoo Lee",
+    "Inwoo Hwang",
+    "Young Min Kim"
+  ],
+  "source": "https://arxiv.org/pdf/2606.31323v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=4",
+      "sha256": "1cc2580c3166bcd0749083a026ebfc0be83cde00a67d172bc8664febc7f5c7ac",
+      "bytes": 49082,
+      "width": 702,
+      "height": 258,
+      "pdf_page": 4,
+      "clip": [
+        132,
+        116,
+        483,
+        245
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=8",
+      "sha256": "48c9b93f0ffbb788c7756e346e8a84cf97982d50b004094f5b4422229a1666b7",
+      "bytes": 364022,
+      "width": 702,
+      "height": 460,
+      "pdf_page": 8,
+      "clip": [
+        132,
+        434,
+        483,
+        664
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-table1.png",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=9",
+      "sha256": "95071fea9f3f18c2e1801847c8eade53facad62f380e141bf1cb4610e03b702f",
+      "bytes": 111562,
+      "width": 1124,
+      "height": 397,
+      "pdf_page": 9,
+      "clip": [
+        132,
+        110,
+        483,
+        234
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=10",
+      "sha256": "67e36b012bf5d29d9a1b930f233926619a62459a0ece2adaa67f2954d92ce777",
+      "bytes": 202382,
+      "width": 702,
+      "height": 292,
+      "pdf_page": 10,
+      "clip": [
+        132,
+        116,
+        483,
+        262
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-table2.png",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=10",
+      "sha256": "7257eca34c45cedb87db71e477a989af4a4db81d6e14ec1831081130a6a57007",
+      "bytes": 66355,
+      "width": 1124,
+      "height": 244,
+      "pdf_page": 10,
+      "clip": [
+        132,
+        325,
+        483,
+        401
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-table3.png",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=11",
+      "sha256": "4cceb312303ffb3d1cfecaec946e413574f545a52fcb5e6bfe21d88735a87b3c",
+      "bytes": 64878,
+      "width": 1124,
+      "height": 279,
+      "pdf_page": 11,
+      "clip": [
+        132,
+        111,
+        483,
+        198
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=11",
+      "sha256": "f7e6739d68dfda324335b8607386b9abd7a7b4a2a96f68ba42e36ef7d4b44bbe",
+      "bytes": 303316,
+      "width": 702,
+      "height": 448,
+      "pdf_page": 11,
+      "clip": [
+        132,
+        201,
+        483,
+        425
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-table4.png",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=12",
+      "sha256": "522115fce824908418b8e118221456edd68bdc5c91e57b3aa04cd211c330e15e",
+      "bytes": 52319,
+      "width": 1124,
+      "height": 247,
+      "pdf_page": 12,
+      "clip": [
+        132,
+        168,
+        483,
+        245
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=12",
+      "sha256": "009d357056679f8e083ae59513d268185cb1057cc316506f9fe27c8639926566",
+      "bytes": 410142,
+      "width": 702,
+      "height": 520,
+      "pdf_page": 12,
+      "clip": [
+        132,
+        248,
+        483,
+        508
+      ]
+    },
+    {
+      "id": "table5",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-table5.png",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=13",
+      "sha256": "e01cfcf99bc6bcb31caf36beacdec60f8e472c62c7f2f59cb5e389fdb54f4813",
+      "bytes": 104454,
+      "width": 1124,
+      "height": 362,
+      "pdf_page": 13,
+      "clip": [
+        132,
+        225,
+        483,
+        338
+      ]
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig6.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=13",
+      "sha256": "688ba70ce4e17c240702981d5c6a07ffc0ddcafa924daf8ccb6312f348fdc675",
+      "bytes": 184002,
+      "width": 702,
+      "height": 416,
+      "pdf_page": 13,
+      "clip": [
+        132,
+        348,
+        483,
+        556
+      ]
+    },
+    {
+      "id": "table6",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-table6.png",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=14",
+      "sha256": "791f0b3198e5a2e70ab3676f7cd29e21ee38882053d43472ccd398e91260c4d4",
+      "bytes": 47864,
+      "width": 1124,
+      "height": 180,
+      "pdf_page": 14,
+      "clip": [
+        132,
+        242,
+        483,
+        298
+      ]
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig7.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=14",
+      "sha256": "434c6bc35fa1857697aa12b264ba2172968295060cf32e8a27d9beba21b19f77",
+      "bytes": 175360,
+      "width": 702,
+      "height": 408,
+      "pdf_page": 14,
+      "clip": [
+        132,
+        306,
+        483,
+        510
+      ]
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig8.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=14",
+      "sha256": "ad92e54c2f5504312e9dd6d8da2310183654d063c5ff1d3f68b9fc5ed5a25858",
+      "bytes": 56788,
+      "width": 702,
+      "height": 258,
+      "pdf_page": 14,
+      "clip": [
+        132,
+        514,
+        483,
+        643
+      ]
+    },
+    {
+      "id": "table7",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-table7.png",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=23",
+      "sha256": "f66c387d3108ad879df7310353a437be394ae5460877afef0ce294da7db4314e",
+      "bytes": 113083,
+      "width": 1124,
+      "height": 369,
+      "pdf_page": 23,
+      "clip": [
+        132,
+        218,
+        483,
+        333
+      ]
+    },
+    {
+      "id": "fig9",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig9.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=23",
+      "sha256": "a8a20c7a7a6c3e69d097d55eafc73080a007739b13eb4ab0b38013e2cf308928",
+      "bytes": 388378,
+      "width": 702,
+      "height": 550,
+      "pdf_page": 23,
+      "clip": [
+        132,
+        340,
+        483,
+        615
+      ]
+    },
+    {
+      "id": "fig10",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig10.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=24",
+      "sha256": "477ef97a32053d7b4a4a30971cc7c37a620f617cec89fe9838de3759d377c53a",
+      "bytes": 132636,
+      "width": 702,
+      "height": 322,
+      "pdf_page": 24,
+      "clip": [
+        132,
+        172,
+        483,
+        333
+      ]
+    },
+    {
+      "id": "table8",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-table8.png",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=25",
+      "sha256": "dec1cac333a284189a01b6c2455a568a89230ec7bdcdfb60fc0ce41b828fea77",
+      "bytes": 51795,
+      "width": 1124,
+      "height": 218,
+      "pdf_page": 25,
+      "clip": [
+        132,
+        197,
+        483,
+        265
+      ]
+    },
+    {
+      "id": "fig11",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig11.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=25",
+      "sha256": "ba02291d122971bd716190ccf0218a9f19869ae2f5b40aaf0b474408e7f90410",
+      "bytes": 97318,
+      "width": 702,
+      "height": 182,
+      "pdf_page": 25,
+      "clip": [
+        132,
+        272,
+        483,
+        363
+      ]
+    },
+    {
+      "id": "fig12",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig12.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=26",
+      "sha256": "f7205894cf1252b33b0b4b84abb22d3855a7af4bd300ef1220e8ea396f7ad115",
+      "bytes": 586338,
+      "width": 702,
+      "height": 756,
+      "pdf_page": 26,
+      "clip": [
+        132,
+        263,
+        483,
+        641
+      ]
+    },
+    {
+      "id": "fig13",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig13.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=27",
+      "sha256": "4f8900e06f153fe98c366ebc3f9be96ff3c02d9d5576bca835a57e71e5e44b6e",
+      "bytes": 197204,
+      "width": 702,
+      "height": 442,
+      "pdf_page": 27,
+      "clip": [
+        132,
+        285,
+        483,
+        506
+      ]
+    },
+    {
+      "id": "fig14",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig14.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=27",
+      "sha256": "e6d8ef0e407ab7714cc76545f432526a8ce8d2fb88e9dcb6ed4bcbea7b08488c",
+      "bytes": 125272,
+      "width": 702,
+      "height": 308,
+      "pdf_page": 27,
+      "clip": [
+        132,
+        510,
+        483,
+        664
+      ]
+    },
+    {
+      "id": "fig15",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig15.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=28",
+      "sha256": "f51f3d4628fe7c44e0c603655a22d7af92b168116e89825fa7155f9518674bf7",
+      "bytes": 78298,
+      "width": 712,
+      "height": 336,
+      "pdf_page": 28,
+      "clip": [
+        132,
+        460,
+        488,
+        628
+      ]
+    },
+    {
+      "id": "fig16",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig16.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=29",
+      "sha256": "cd5dba1e270b6f121abf820378fbf11c609f140a286e6007ce2e5f9fbe0fafbb",
+      "bytes": 239740,
+      "width": 702,
+      "height": 446,
+      "pdf_page": 29,
+      "clip": [
+        132,
+        441,
+        483,
+        664
+      ]
+    },
+    {
+      "id": "table9",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-table9.png",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=30",
+      "sha256": "59e812252af8b47d9b59ce9de126208415bf7533b8a389b6ec3741f2ac838db0",
+      "bytes": 59894,
+      "width": 1124,
+      "height": 286,
+      "pdf_page": 30,
+      "clip": [
+        132,
+        114,
+        483,
+        203
+      ]
+    },
+    {
+      "id": "fig17",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig17.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=31",
+      "sha256": "e61b7f32d592992c6c98cb7aecab0ede0c0be3b38cf9b1ccfc64d88bf2f6de58",
+      "bytes": 22140,
+      "width": 702,
+      "height": 388,
+      "pdf_page": 31,
+      "clip": [
+        132,
+        115,
+        483,
+        309
+      ]
+    },
+    {
+      "id": "fig18",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig18.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=32",
+      "sha256": "637333aca66ac9731f8823a1554b19a416c8416a6e27598a859c135c97230f18",
+      "bytes": 30624,
+      "width": 702,
+      "height": 916,
+      "pdf_page": 32,
+      "clip": [
+        132,
+        173,
+        483,
+        631
+      ]
+    },
+    {
+      "id": "table10",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-table10.png",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=33",
+      "sha256": "f2a19d569ee13d60f579182da22567f04f8a28514cde16df7954df37d4ffb2d8",
+      "bytes": 66025,
+      "width": 1124,
+      "height": 337,
+      "pdf_page": 33,
+      "clip": [
+        132,
+        217,
+        483,
+        322
+      ]
+    },
+    {
+      "id": "table11",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-table11.png",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=33",
+      "sha256": "8f010105e658b34a3c5fc74c70183ac3becd32c6a9abe0988e03000d1744b54d",
+      "bytes": 82074,
+      "width": 1124,
+      "height": 269,
+      "pdf_page": 33,
+      "clip": [
+        132,
+        451,
+        483,
+        535
+      ]
+    },
+    {
+      "id": "fig19",
+      "kind": "paper",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-fig19.webp",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=33",
+      "sha256": "eb7934453efe6f09b056ddde4aad82b6e1e9f6468ecbf78a8c7cc388922d4bbb",
+      "bytes": 89932,
+      "width": 702,
+      "height": 188,
+      "pdf_page": 33,
+      "clip": [
+        132,
+        540,
+        483,
+        634
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/alm-arxiv-2606.31323v1/alm-teaching.png",
+      "source_url": "https://arxiv.org/pdf/2606.31323v1#page=4",
+      "sha256": "43d07829d701ee93152d662d1ff756b0de02d011fa0b27f4b8bc893b5b3ad004",
+      "bytes": 50360,
+      "width": 1300,
+      "height": 494,
+      "pdf_page": 4,
+      "clip": null
+    }
+  ]
+}
