@@ -1,0 +1,386 @@
+{
+  "paper": "UniCanvas: A Diffusion-based Unified Model for Text-in-Image Joint Generation",
+  "authors": [
+    "Zeyuan Yang",
+    "Hao-Wei Chen",
+    "Xueyang Yu",
+    "Yuncong Yang",
+    "Haoyu Zhen",
+    "Ziqiao Ma",
+    "Maohao Shen",
+    "Chuang Gan"
+  ],
+  "source": "https://arxiv.org/pdf/2606.04264v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=2",
+      "sha256": "ae719f0e711475e96132349c1b689b8ca35108135496f86fe1ba3f87412c3a78",
+      "bytes": 301604,
+      "width": 704,
+      "height": 676,
+      "pdf_page": 2,
+      "clip": [
+        31,
+        33,
+        383,
+        371
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-table1.png",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=4",
+      "sha256": "c69ad763efbe99e0217d62bd125308348177cd7b23b33551e85e5bb22c9852ac",
+      "bytes": 98671,
+      "width": 1127,
+      "height": 478,
+      "pdf_page": 4,
+      "clip": [
+        31,
+        32,
+        383,
+        181
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=5",
+      "sha256": "350f7d3c9698946110b58809b699dfe9199fe376e23e42b4572e3f27367bdb3a",
+      "bytes": 101626,
+      "width": 704,
+      "height": 320,
+      "pdf_page": 5,
+      "clip": [
+        31,
+        32,
+        383,
+        192
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=6",
+      "sha256": "56b58afd20511e67572c94640285d2c05055a4c203c03f6b7de60f092228f2d1",
+      "bytes": 93774,
+      "width": 704,
+      "height": 322,
+      "pdf_page": 6,
+      "clip": [
+        31,
+        32,
+        383,
+        193
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-table2.png",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=9",
+      "sha256": "9c8e79a47246be880be04d552348f0a17aedac581df517886141f6119df424c2",
+      "bytes": 112645,
+      "width": 1127,
+      "height": 564,
+      "pdf_page": 9,
+      "clip": [
+        31,
+        32,
+        383,
+        208
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=10",
+      "sha256": "897a7d917583bd4c8a139e0e1bdea88efebcd5aae302f7ad9be421de1a6335d1",
+      "bytes": 234678,
+      "width": 704,
+      "height": 606,
+      "pdf_page": 10,
+      "clip": [
+        31,
+        32,
+        383,
+        335
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=11",
+      "sha256": "55c96fafe4aec67ce113ec0a7705a81babc96c8356fb92f09a07febef4d26f9e",
+      "bytes": 86446,
+      "width": 426,
+      "height": 456,
+      "pdf_page": 11,
+      "clip": [
+        170,
+        175,
+        383,
+        403
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-table3.png",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=12",
+      "sha256": "7c0e3f369bf9b17188209efe0f7a588b90f3fad62252a637534e166141d279d3",
+      "bytes": 58097,
+      "width": 1127,
+      "height": 308,
+      "pdf_page": 12,
+      "clip": [
+        31,
+        32,
+        383,
+        128
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-table4.png",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=13",
+      "sha256": "5ad77af72ada9dd8c3417114446cad130ff2ed456f2f4fac60142dda85d951f7",
+      "bytes": 60975,
+      "width": 1127,
+      "height": 318,
+      "pdf_page": 13,
+      "clip": [
+        31,
+        32,
+        383,
+        131
+      ]
+    },
+    {
+      "id": "table5",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-table5.png",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=14",
+      "sha256": "f6f2124081c25cf66a503fd582c9b953448ebec4c4c0843a2e0538292117e4d8",
+      "bytes": 63359,
+      "width": 1127,
+      "height": 308,
+      "pdf_page": 14,
+      "clip": [
+        31,
+        32,
+        383,
+        128
+      ]
+    },
+    {
+      "id": "table6",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-table6.png",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=14",
+      "sha256": "4c4cc5fb530e860eeaaf510a1bb0caa42c114adeb7a92dcbc02a5bd5c818ed5e",
+      "bytes": 42847,
+      "width": 458,
+      "height": 304,
+      "pdf_page": 14,
+      "clip": [
+        240,
+        345,
+        383,
+        440
+      ]
+    },
+    {
+      "id": "table7",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-table7.png",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=17",
+      "sha256": "593e7ccd2b6a2b98d247f3a8ac94d497fc1664598a984d96f048118bcda5b35c",
+      "bytes": 111219,
+      "width": 1127,
+      "height": 426,
+      "pdf_page": 17,
+      "clip": [
+        31,
+        32,
+        383,
+        165
+      ]
+    },
+    {
+      "id": "table8",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-table8.png",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=17",
+      "sha256": "c026c3601338d19de9a91ba4135be2416213de1107942695ecb5684148cd60d7",
+      "bytes": 132009,
+      "width": 1127,
+      "height": 462,
+      "pdf_page": 17,
+      "clip": [
+        31,
+        177,
+        383,
+        321
+      ]
+    },
+    {
+      "id": "table9",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-table9.png",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=18",
+      "sha256": "8c8f2cff2cea66dcd6e844b798688ad5cf654ea4e5674a03bbe1d1b7747e529d",
+      "bytes": 93977,
+      "width": 1127,
+      "height": 362,
+      "pdf_page": 18,
+      "clip": [
+        31,
+        32,
+        383,
+        145
+      ]
+    },
+    {
+      "id": "table10",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-table10.png",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=18",
+      "sha256": "a00f5e1704881d6563d29e9c7203882c2999621ae54034a930fe7a6a62cbb42b",
+      "bytes": 76024,
+      "width": 1127,
+      "height": 443,
+      "pdf_page": 18,
+      "clip": [
+        31,
+        154,
+        383,
+        292
+      ]
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-fig6.webp",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=19",
+      "sha256": "dd1a446a0829f836db993e1b58b20e0b99b867acbcdde1d201b5989a60715bee",
+      "bytes": 144988,
+      "width": 704,
+      "height": 258,
+      "pdf_page": 19,
+      "clip": [
+        31,
+        32,
+        383,
+        161
+      ]
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-fig7.webp",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=20",
+      "sha256": "31109c0db567d27dab57781735272db55f7bb216a69516dfc08501cfab08792f",
+      "bytes": 262298,
+      "width": 704,
+      "height": 440,
+      "pdf_page": 20,
+      "clip": [
+        31,
+        32,
+        383,
+        252
+      ]
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-fig8.webp",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=21",
+      "sha256": "7c052f1e2928c73eef81588a9a1d46a9b141499a4dab876d9a22ee4fcd8a9622",
+      "bytes": 199796,
+      "width": 704,
+      "height": 442,
+      "pdf_page": 21,
+      "clip": [
+        31,
+        32,
+        383,
+        253
+      ]
+    },
+    {
+      "id": "fig9",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-fig9.webp",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=22",
+      "sha256": "31b4f7128b9783aba4c847bbb92ff2f6a631e09c934603d9167a8d36a7697b76",
+      "bytes": 95274,
+      "width": 704,
+      "height": 206,
+      "pdf_page": 22,
+      "clip": [
+        31,
+        32,
+        383,
+        135
+      ]
+    },
+    {
+      "id": "fig10",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-fig10.webp",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=22",
+      "sha256": "2f1cdee90c80541eac19ed3cd240104c846b92b47da4f511a346c43b607d9e2f",
+      "bytes": 145264,
+      "width": 704,
+      "height": 492,
+      "pdf_page": 22,
+      "clip": [
+        31,
+        144,
+        383,
+        390
+      ]
+    },
+    {
+      "id": "table11",
+      "kind": "paper",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-table11.png",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=23",
+      "sha256": "7068ae06516c66e15a6ec670886947634146343d206d6f4b6b74ecc49096ae52",
+      "bytes": 55661,
+      "width": 1127,
+      "height": 282,
+      "pdf_page": 23,
+      "clip": [
+        31,
+        32,
+        383,
+        120
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/unicanvas-arxiv-2606.04264v1/uni-teaching.png",
+      "source_url": "https://arxiv.org/pdf/2606.04264v1#page=6",
+      "sha256": "bb5b62f72035f8bcd489f2a3117fc7db56a3e1e8c4ad4353e26e7c45c4c095b8",
+      "bytes": 57888,
+      "width": 1200,
+      "height": 456,
+      "pdf_page": 6,
+      "clip": null
+    }
+  ]
+}

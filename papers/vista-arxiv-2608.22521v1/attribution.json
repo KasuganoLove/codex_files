@@ -1,0 +1,228 @@
+{
+  "paper": "VISTA: Test-Time Compositional Alignment for Visual Autoregressive Generation",
+  "authors": [
+    "Hossein Shahabadi",
+    "Niki Sepasian",
+    "Mahdieh Soleymani Baghshah"
+  ],
+  "source": "https://arxiv.org/pdf/2608.22521v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/vista-arxiv-2608.22521v1/vista-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.22521v1#page=4",
+      "sha256": "86455cd486fb9f3f603d9648d70e2eaaf486f1651ffe229b5f8e9ed6f3d49dde",
+      "bytes": 151122,
+      "width": 804,
+      "height": 590,
+      "pdf_page": 4,
+      "clip": [
+        105,
+        80,
+        507,
+        375
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/vista-arxiv-2608.22521v1/vista-table1.png",
+      "source_url": "https://arxiv.org/pdf/2608.22521v1#page=7",
+      "sha256": "ee529105a83010d739b4363968ef8e5be9366be124964b4f9be5be9c8cf9d0c8",
+      "bytes": 189284,
+      "width": 1287,
+      "height": 545,
+      "pdf_page": 7,
+      "clip": [
+        105,
+        88,
+        507,
+        258
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "repo_file": "papers/vista-arxiv-2608.22521v1/vista-table2.png",
+      "source_url": "https://arxiv.org/pdf/2608.22521v1#page=8",
+      "sha256": "6ae5307ea7deeea0989962092108f81c855f44329d65a64860988d752c9c1d8c",
+      "bytes": 90318,
+      "width": 1287,
+      "height": 327,
+      "pdf_page": 8,
+      "clip": [
+        105,
+        88,
+        507,
+        190
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "repo_file": "papers/vista-arxiv-2608.22521v1/vista-table3.png",
+      "source_url": "https://arxiv.org/pdf/2608.22521v1#page=9",
+      "sha256": "acebba1fa249ecb4cf338aff15c5b15d2cf5e8060c6e5f3f967d9276b41f5f48",
+      "bytes": 90691,
+      "width": 1287,
+      "height": 395,
+      "pdf_page": 9,
+      "clip": [
+        105,
+        88,
+        507,
+        211
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/vista-arxiv-2608.22521v1/vista-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2608.22521v1#page=13",
+      "sha256": "19eddd23ff606d67df7ea0a58cc12b4384d9f11ca3714bfe47e735a36c8ae36c",
+      "bytes": 249628,
+      "width": 804,
+      "height": 458,
+      "pdf_page": 13,
+      "clip": [
+        105,
+        80,
+        507,
+        309
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "repo_file": "papers/vista-arxiv-2608.22521v1/vista-table4.png",
+      "source_url": "https://arxiv.org/pdf/2608.22521v1#page=14",
+      "sha256": "c8addb32d41e0e3d2936330b605594921a4335ca6bdebdf37d8dc2485ef3cd16",
+      "bytes": 86511,
+      "width": 1287,
+      "height": 455,
+      "pdf_page": 14,
+      "clip": [
+        105,
+        88,
+        507,
+        230
+      ]
+    },
+    {
+      "id": "table5",
+      "kind": "paper",
+      "repo_file": "papers/vista-arxiv-2608.22521v1/vista-table5.png",
+      "source_url": "https://arxiv.org/pdf/2608.22521v1#page=15",
+      "sha256": "ddab662fe9a4cb0a6be6d0e93f763b786bc661015c417f9492588977a1fd24e6",
+      "bytes": 73820,
+      "width": 1287,
+      "height": 487,
+      "pdf_page": 15,
+      "clip": [
+        105,
+        88,
+        507,
+        240
+      ]
+    },
+    {
+      "id": "table6",
+      "kind": "paper",
+      "repo_file": "papers/vista-arxiv-2608.22521v1/vista-table6.png",
+      "source_url": "https://arxiv.org/pdf/2608.22521v1#page=17",
+      "sha256": "e002f561fc4aa55732beb46d1ee843287fc4409df21f2817d285e197184eb44c",
+      "bytes": 97377,
+      "width": 1287,
+      "height": 455,
+      "pdf_page": 17,
+      "clip": [
+        105,
+        88,
+        507,
+        230
+      ]
+    },
+    {
+      "id": "table7",
+      "kind": "paper",
+      "repo_file": "papers/vista-arxiv-2608.22521v1/vista-table7.png",
+      "source_url": "https://arxiv.org/pdf/2608.22521v1#page=18",
+      "sha256": "fbaeff370fd4843d8819424cb7b01836b498e828876f437bc2f22ecf7bdb3b94",
+      "bytes": 89102,
+      "width": 1287,
+      "height": 372,
+      "pdf_page": 18,
+      "clip": [
+        105,
+        88,
+        507,
+        204
+      ]
+    },
+    {
+      "id": "table8",
+      "kind": "paper",
+      "repo_file": "papers/vista-arxiv-2608.22521v1/vista-table8.png",
+      "source_url": "https://arxiv.org/pdf/2608.22521v1#page=19",
+      "sha256": "9ffa30d6170af6afe5d0727a0d426b4be65fc5ef807e2a13d483e01257a73841",
+      "bytes": 98588,
+      "width": 1287,
+      "height": 420,
+      "pdf_page": 19,
+      "clip": [
+        105,
+        88,
+        507,
+        219
+      ]
+    },
+    {
+      "id": "table9",
+      "kind": "paper",
+      "repo_file": "papers/vista-arxiv-2608.22521v1/vista-table9.png",
+      "source_url": "https://arxiv.org/pdf/2608.22521v1#page=20",
+      "sha256": "67ff79771ca54e9d91704a76ee0cc927eae434d6172a7859063d971343d4729b",
+      "bytes": 62529,
+      "width": 628,
+      "height": 391,
+      "pdf_page": 20,
+      "clip": [
+        105,
+        88,
+        301,
+        210
+      ]
+    },
+    {
+      "id": "table10",
+      "kind": "paper",
+      "repo_file": "papers/vista-arxiv-2608.22521v1/vista-table10.png",
+      "source_url": "https://arxiv.org/pdf/2608.22521v1#page=20",
+      "sha256": "c1a6b25856543160993e731428f546dc0e9574ba6fb08cf19f3e33221873f7b1",
+      "bytes": 58543,
+      "width": 628,
+      "height": 363,
+      "pdf_page": 20,
+      "clip": [
+        311,
+        88,
+        507,
+        201
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/vista-arxiv-2608.22521v1/vista-teaching.png",
+      "source_url": "https://arxiv.org/pdf/2608.22521v1#page=4",
+      "sha256": "2f5fa04e4aa93d3502a4353f23ffa9fca7949eae916f530f9509ef6b9edd3fb0",
+      "bytes": 42991,
+      "width": 1200,
+      "height": 456,
+      "pdf_page": 4,
+      "clip": null
+    }
+  ]
+}
