@@ -1,0 +1,253 @@
+{
+  "title": "Energy Matching: Unifying Flow Matching and Energy-Based Models for Generative Modeling",
+  "authors": [
+    "Michal Balcerak",
+    "Tamaz Amiranashvili",
+    "Antonio Terpin",
+    "Suprosanna Shit",
+    "Lea Bogensperger",
+    "Sebastian Kaltenbach",
+    "Petros Koumoutsakos",
+    "Bjoern Menze"
+  ],
+  "venue": "NeurIPS 2025",
+  "source_pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/0cbbdfb0a4098af8dc7a497a5e59aff7-Paper-Conference.pdf",
+  "source_sha256": "bb0ad9829f829dde0c685058f8d96eb2889c1d48ffdf4f146cedc3b0d8f7fc34",
+  "assets": [
+    {
+      "id": "fig1",
+      "file": "fig1.webp",
+      "page": 2,
+      "box": [
+        106,
+        72,
+        506,
+        199
+      ],
+      "width": 1081,
+      "height": 344,
+      "bytes": 82702,
+      "sha256": "bc43a2a1bb997ce83fde6b5d40e3054c263d760ed4eaa2d7f203d53c9c58313b",
+      "kind": "paper"
+    },
+    {
+      "id": "alg1",
+      "file": "alg1.webp",
+      "page": 5,
+      "box": [
+        106,
+        225,
+        506,
+        358
+      ],
+      "width": 1081,
+      "height": 360,
+      "bytes": 50774,
+      "sha256": "709d319ed4cf5e75c272edbd02d812e855cae05b11424a08da07934229602064",
+      "kind": "paper"
+    },
+    {
+      "id": "alg2",
+      "file": "alg2.webp",
+      "page": 6,
+      "box": [
+        106,
+        71,
+        506,
+        275
+      ],
+      "width": 1081,
+      "height": 552,
+      "bytes": 61682,
+      "sha256": "cceb84898f714e145d756de57151941677428d17e5c1b726ea7e6daa0451babc",
+      "kind": "paper"
+    },
+    {
+      "id": "tab1",
+      "file": "tab1.webp",
+      "page": 6,
+      "box": [
+        106,
+        293,
+        507,
+        456
+      ],
+      "width": 1083,
+      "height": 441,
+      "bytes": 88958,
+      "sha256": "ceed69c08e3bcfc73468657592a339d15e478df537c180461d19aaa26ae81136",
+      "kind": "paper"
+    },
+    {
+      "id": "tab2",
+      "file": "tab2.webp",
+      "page": 7,
+      "box": [
+        106,
+        69,
+        506,
+        199
+      ],
+      "width": 1081,
+      "height": 352,
+      "bytes": 58968,
+      "sha256": "14fb9bb4eb3d064e4ec37d510a0f08d1eb4d17562678f676e9ecca5e13cfaa2a",
+      "kind": "paper"
+    },
+    {
+      "id": "alg3",
+      "file": "alg3.webp",
+      "page": 7,
+      "box": [
+        106,
+        457,
+        506,
+        634
+      ],
+      "width": 1081,
+      "height": 479,
+      "bytes": 56984,
+      "sha256": "c7b474afc355703cf57173a83693da82fc06938fad1d152cf4cb5288542a5057",
+      "kind": "paper"
+    },
+    {
+      "id": "fig2",
+      "file": "fig2.webp",
+      "page": 8,
+      "box": [
+        143,
+        143,
+        466,
+        299
+      ],
+      "width": 873,
+      "height": 422,
+      "bytes": 42454,
+      "sha256": "05738b58f1733c51fec123333393a48b5100ef237f1512bf518e038561e59b46",
+      "kind": "paper"
+    },
+    {
+      "id": "tab3",
+      "file": "tab3.webp",
+      "page": 9,
+      "box": [
+        106,
+        300,
+        507,
+        382
+      ],
+      "width": 1083,
+      "height": 222,
+      "bytes": 36994,
+      "sha256": "383b5eaba153d4377374a699074781740c8213344ef0720366d64cb892ae826a",
+      "kind": "paper"
+    },
+    {
+      "id": "fig4",
+      "file": "fig4.webp",
+      "page": 9,
+      "box": [
+        106,
+        538,
+        506,
+        630
+      ],
+      "width": 1081,
+      "height": 249,
+      "bytes": 17470,
+      "sha256": "5ea5c1350064e8546c58d1a4616dddd65fc3676a77b10224dcac6b7cbad42618",
+      "kind": "paper"
+    },
+    {
+      "id": "fig5",
+      "file": "fig5.webp",
+      "page": 15,
+      "box": [
+        123,
+        73,
+        486,
+        220
+      ],
+      "width": 981,
+      "height": 397,
+      "bytes": 69172,
+      "sha256": "34cfc34579202fb7ba9f34863c99304bb7ebf92cdfd3f8f2c28ee11e87ac4518",
+      "kind": "paper"
+    },
+    {
+      "id": "fig6",
+      "file": "fig6.webp",
+      "page": 16,
+      "box": [
+        189,
+        71,
+        411,
+        285
+      ],
+      "width": 600,
+      "height": 579,
+      "bytes": 21068,
+      "sha256": "3cb3ebecacd55d3c3877ccb12dc9c50c78f6d7105a67b9a8b21cb90d9861daa8",
+      "kind": "paper"
+    },
+    {
+      "id": "tab4",
+      "file": "tab4.webp",
+      "page": 17,
+      "box": [
+        106,
+        195,
+        506,
+        306
+      ],
+      "width": 1081,
+      "height": 301,
+      "bytes": 53018,
+      "sha256": "56882b509a911cb4319c5741a8c0912c020bcfffb1ede767df25deae37b7e876",
+      "kind": "paper"
+    },
+    {
+      "id": "fig7",
+      "file": "fig7.webp",
+      "page": 20,
+      "box": [
+        155,
+        248,
+        455,
+        400
+      ],
+      "width": 811,
+      "height": 411,
+      "bytes": 35134,
+      "sha256": "872a19bcf52ffefa5e2c03a61f19dc00f14d4f65259a55a26e7b1993c6ef420f",
+      "kind": "paper"
+    },
+    {
+      "id": "fig8",
+      "file": "fig8.webp",
+      "page": 20,
+      "box": [
+        155,
+        462,
+        455,
+        614
+      ],
+      "width": 811,
+      "height": 411,
+      "bytes": 35294,
+      "sha256": "8c45845f6886b3fdb00f374f779a25a6058cc804bd2fb8f6ba5c45c677dc8322",
+      "kind": "paper"
+    },
+    {
+      "id": "teaching-energy",
+      "file": "teaching-energy.png",
+      "page": null,
+      "width": 1470,
+      "height": 552,
+      "bytes": 130021,
+      "sha256": "a4e61158c2f14c7793f1bc4beff3a95af1569a97f382ab14abd8ee72d6aacabc",
+      "kind": "teaching"
+    }
+  ],
+  "provenance": "Cropped original paper figures, tables and visual generative-model algorithms for explanation; teaching chart original. Full PDF linked; no full PDF uploaded."
+}
