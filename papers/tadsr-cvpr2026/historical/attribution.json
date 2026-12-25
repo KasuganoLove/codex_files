@@ -1,0 +1,521 @@
+{
+  "papers": [
+    {
+      "id": "tadsr-2026",
+      "title": "Time-Aware One Step Diffusion Network for Real-World Image Super-Resolution",
+      "authors": [
+        "Tianyi Zhang",
+        "Zheng-Peng Duan",
+        "Chun-Le Guo",
+        "Peng-Tao Jiang",
+        "Bo Li",
+        "Ming-Ming Cheng",
+        "Chongyi Li"
+      ],
+      "venue": "CVPR 2026",
+      "main_pdf_sha256": "5796a328e3b21f102141665cc79f7775079bf6fc9fbf645408a012eb68020367",
+      "supplement_pdf_sha256": "c73a51552de4c84ddf3da3be3c7628f8f463a0cf427c8c22c1eae86a00390112"
+    },
+    {
+      "id": "odtsr-2026",
+      "title": "One-Step Diffusion Transformer for Controllable Real-World Image Super-Resolution",
+      "authors": [
+        "Yushun Fang",
+        "Yuxiang Chen",
+        "Shibo Yin",
+        "Qiang Hu",
+        "Jiangchao Yao",
+        "Ya Zhang",
+        "Xiaoyun Zhang",
+        "Yanfeng Wang"
+      ],
+      "venue": "CVPR 2026"
+    }
+  ],
+  "assets": [
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-fig1.png",
+      "id": "tad-fig1",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 212130,
+      "original_sha256": "7b6e4044ef3755f73de5be9c8268f742a8b3e4c85323816519ef9b770288b01a",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=1",
+      "source_locator": "正文 Fig.1",
+      "source_page": 1,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig1.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig1.webp",
+      "display_bytes": 212130,
+      "display_sha256": "7b6e4044ef3755f73de5be9c8268f742a8b3e4c85323816519ef9b770288b01a",
+      "dimensions": [
+        605,
+        780
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-fig2.png",
+      "id": "tad-fig2",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 193608,
+      "original_sha256": "510c341ac58f3a2f5489ffa394d97f900711c47d0e2d21abedb4097ace38bc8e",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=3",
+      "source_locator": "正文 Fig.2",
+      "source_page": 3,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig2.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig2.webp",
+      "display_bytes": 193608,
+      "display_sha256": "510c341ac58f3a2f5489ffa394d97f900711c47d0e2d21abedb4097ace38bc8e",
+      "dimensions": [
+        1253,
+        688
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/typeset-equations/tad-eq-interface.svg",
+      "id": "tad-eq-interface",
+      "paper_id": "tadsr-2026",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 30989,
+      "original_sha256": "cbf8c2db3cc9890898bc08235b1cfe3acd6fd28254b079e64a3dca393f9ea1fb",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-eq-interface.svg",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-eq-interface.png",
+      "display_bytes": 90942,
+      "display_sha256": "37825de8c398d32311a51cbad748de2e5e6099f9c333e5ef2bb44b6d6d32ea18",
+      "dimensions": [
+        1600,
+        577
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-fig3.png",
+      "id": "tad-fig3",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 94544,
+      "original_sha256": "ab35f676eda1f5957420fe8e9f271a5d8c35f6d3c22ba15c637912a944602d60",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=4",
+      "source_locator": "正文 Fig.3",
+      "source_page": 4,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig3.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig3.webp",
+      "display_bytes": 94544,
+      "display_sha256": "ab35f676eda1f5957420fe8e9f271a5d8c35f6d3c22ba15c637912a944602d60",
+      "dimensions": [
+        605,
+        575
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-fig4.png",
+      "id": "tad-fig4",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 115200,
+      "original_sha256": "78a8524ca3aee2758ed7a9a077d4fd0a7119a27387ae27dd977ceca56f1c61d8",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=5",
+      "source_locator": "正文 Fig.4",
+      "source_page": 5,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig4.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig4.webp",
+      "display_bytes": 115200,
+      "display_sha256": "78a8524ca3aee2758ed7a9a077d4fd0a7119a27387ae27dd977ceca56f1c61d8",
+      "dimensions": [
+        605,
+        500
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/typeset-equations/tad-eq-gradient.svg",
+      "id": "tad-eq-gradient",
+      "paper_id": "tadsr-2026",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 26657,
+      "original_sha256": "690b73f2f1fb62b907f9b78f8e96206c3a3bee4338abe8a67ad24f626010dd5c",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-eq-gradient.svg",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-eq-gradient.png",
+      "display_bytes": 103335,
+      "display_sha256": "5023aaa7c73b12248cd4e547c179a230bd08ebe6604d9cf0954ab00d6a98f44c",
+      "dimensions": [
+        1600,
+        796
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-time-teaching.png",
+      "id": "tad-time-teaching",
+      "paper_id": "tadsr-2026",
+      "kind": "teaching",
+      "mime": "image/webp",
+      "original_bytes": 30776,
+      "original_sha256": "96a7adfd21f55a94dd6d5b23d7e6f8bb3806aa8f17a074abda832b0c0ea88f7d",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=5",
+      "source_locator": "正文Eq5、补充Eq14；教学简化",
+      "source_page": null,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-time-teaching.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-time-teaching.webp",
+      "display_bytes": 30776,
+      "display_sha256": "96a7adfd21f55a94dd6d5b23d7e6f8bb3806aa8f17a074abda832b0c0ea88f7d",
+      "dimensions": [
+        1400,
+        420
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/typeset-equations/tad-eq-loss.svg",
+      "id": "tad-eq-loss",
+      "paper_id": "tadsr-2026",
+      "kind": "equation",
+      "mime": "image/svg+xml",
+      "original_bytes": 27642,
+      "original_sha256": "2700afa123156b199fc43b00d811e5acc6f8316a607aa6abd617ae13d07d15bf",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf",
+      "source_locator": null,
+      "source_page": null,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-eq-loss.svg",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-eq-loss.png",
+      "display_bytes": 91495,
+      "display_sha256": "61e1475a90f9f76a77f581bcc0656b4c555c45249852a34c6d42b6886fe0494c",
+      "dimensions": [
+        1600,
+        685
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-table4.png",
+      "id": "tad-table4",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 16544,
+      "original_sha256": "01a51acc13d13262c129a93a277d776272225af7bb484c7b0db396fd83c92b8e",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_Time-Aware_One_Step_CVPR_2026_supplemental.pdf#page=1",
+      "source_locator": "补充 Table 4",
+      "source_page": 1,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-table4.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-table4.webp",
+      "display_bytes": 16544,
+      "display_sha256": "01a51acc13d13262c129a93a277d776272225af7bb484c7b0db396fd83c92b8e",
+      "dimensions": [
+        616,
+        200
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-fig8.png",
+      "id": "tad-fig8",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 497660,
+      "original_sha256": "9ef6723fde315492652ef961a256977a40600a3a8c6e2729676fcd7c3d68b166",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_Time-Aware_One_Step_CVPR_2026_supplemental.pdf#page=2",
+      "source_locator": "补充 Fig.8",
+      "source_page": 2,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig8.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig8.webp",
+      "display_bytes": 497660,
+      "display_sha256": "9ef6723fde315492652ef961a256977a40600a3a8c6e2729676fcd7c3d68b166",
+      "dimensions": [
+        1256,
+        913
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-fig6.png",
+      "id": "tad-fig6",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 37560,
+      "original_sha256": "e9beb4c98de8ae8203b8c73dc0bbf322ae9c11a8a8db294a86edd7f5e5ab9ee0",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=8",
+      "source_locator": "正文 Fig.6",
+      "source_page": 8,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig6.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig6.webp",
+      "display_bytes": 37560,
+      "display_sha256": "e9beb4c98de8ae8203b8c73dc0bbf322ae9c11a8a8db294a86edd7f5e5ab9ee0",
+      "dimensions": [
+        608,
+        478
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-table3.png",
+      "id": "tad-table3",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 20690,
+      "original_sha256": "a06e2b43e13ac4523c8da29c737f5a4cf12129cfccf7cb02ccba2cc1bff57e7a",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_Time-Aware_One_Step_CVPR_2026_supplemental.pdf#page=1",
+      "source_locator": "补充 Table 3",
+      "source_page": 1,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-table3.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-table3.webp",
+      "display_bytes": 20690,
+      "display_sha256": "a06e2b43e13ac4523c8da29c737f5a4cf12129cfccf7cb02ccba2cc1bff57e7a",
+      "dimensions": [
+        616,
+        305
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-table5.png",
+      "id": "tad-table5",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 20084,
+      "original_sha256": "4ad12e07c16f630654206af0ac25c73d56bcc0d7def46a0a9fe0facb664913a2",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_Time-Aware_One_Step_CVPR_2026_supplemental.pdf#page=2",
+      "source_locator": "补充 Table 5",
+      "source_page": 2,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-table5.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-table5.webp",
+      "display_bytes": 20084,
+      "display_sha256": "4ad12e07c16f630654206af0ac25c73d56bcc0d7def46a0a9fe0facb664913a2",
+      "dimensions": [
+        611,
+        283
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-table1.png",
+      "id": "tad-table1",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 89026,
+      "original_sha256": "7c1c5e41f8f0fc4f1d39342a0ed04b2885d5c7d5e23e50ece5d0d2e3130a91d3",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=6",
+      "source_locator": "正文 Table 1",
+      "source_page": 6,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-table1.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-table1.webp",
+      "display_bytes": 89026,
+      "display_sha256": "7c1c5e41f8f0fc4f1d39342a0ed04b2885d5c7d5e23e50ece5d0d2e3130a91d3",
+      "dimensions": [
+        1253,
+        1073
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-fig5.png",
+      "id": "tad-fig5",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 541428,
+      "original_sha256": "f00fc0ee87cbb4a98c93e6f82c5c4a401d08fb99ced1405a7f09c52e5ca046ad",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=7",
+      "source_locator": "正文 Fig.5",
+      "source_page": 7,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig5.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig5.webp",
+      "display_bytes": 541428,
+      "display_sha256": "f00fc0ee87cbb4a98c93e6f82c5c4a401d08fb99ced1405a7f09c52e5ca046ad",
+      "dimensions": [
+        1253,
+        655
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-fig7.png",
+      "id": "tad-fig7",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 60614,
+      "original_sha256": "fe34d5930636f6e33748ef8e8f0b2f0f226fe689725db17fac07a199a1c53403",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=8",
+      "source_locator": "正文 Fig.7",
+      "source_page": 8,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig7.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig7.webp",
+      "display_bytes": 60614,
+      "display_sha256": "fe34d5930636f6e33748ef8e8f0b2f0f226fe689725db17fac07a199a1c53403",
+      "dimensions": [
+        611,
+        235
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-table2.png",
+      "id": "tad-table2",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 24146,
+      "original_sha256": "1db569180f40f8e8f6e0b81c64eb33222c2cc98ea61cac6fb706b2fdd06efd68",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.pdf#page=8",
+      "source_locator": "正文 Table 2",
+      "source_page": 8,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-table2.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-table2.webp",
+      "display_bytes": 24146,
+      "display_sha256": "1db569180f40f8e8f6e0b81c64eb33222c2cc98ea61cac6fb706b2fdd06efd68",
+      "dimensions": [
+        638,
+        366
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-table7.png",
+      "id": "tad-table7",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 19384,
+      "original_sha256": "d5262d9d5e2d31f29b51d5e22486efaa789b076a65c58945bb2805187e7f7079",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_Time-Aware_One_Step_CVPR_2026_supplemental.pdf#page=3",
+      "source_locator": "补充 Table 7",
+      "source_page": 3,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-table7.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-table7.webp",
+      "display_bytes": 19384,
+      "display_sha256": "d5262d9d5e2d31f29b51d5e22486efaa789b076a65c58945bb2805187e7f7079",
+      "dimensions": [
+        1263,
+        211
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-table6.png",
+      "id": "tad-table6",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 39314,
+      "original_sha256": "210d320fdddbf986a6b56296880d734810afa994065283c0fb72c52e6e28f531",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_Time-Aware_One_Step_CVPR_2026_supplemental.pdf#page=3",
+      "source_locator": "补充 Table 6",
+      "source_page": 3,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-table6.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-table6.webp",
+      "display_bytes": 39314,
+      "display_sha256": "210d320fdddbf986a6b56296880d734810afa994065283c0fb72c52e6e28f531",
+      "dimensions": [
+        1263,
+        531
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-fig9.png",
+      "id": "tad-fig9",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 1034840,
+      "original_sha256": "67ed5e199da910a0c0d727d95678624d10284c785c56634f41de9d433ce85b23",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_Time-Aware_One_Step_CVPR_2026_supplemental.pdf#page=4",
+      "source_locator": "补充 Fig.9",
+      "source_page": 4,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig9.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig9.webp",
+      "display_bytes": 1034840,
+      "display_sha256": "67ed5e199da910a0c0d727d95678624d10284c785c56634f41de9d433ce85b23",
+      "dimensions": [
+        1261,
+        1328
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-fig10.png",
+      "id": "tad-fig10",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 1064174,
+      "original_sha256": "e1f7fff1e38bd6cffe4439051db5d34c59a1dde62073eb1d19ec5212fbf2759f",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_Time-Aware_One_Step_CVPR_2026_supplemental.pdf#page=5",
+      "source_locator": "补充 Fig.10",
+      "source_page": 5,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig10.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig10.webp",
+      "display_bytes": 1064174,
+      "display_sha256": "e1f7fff1e38bd6cffe4439051db5d34c59a1dde62073eb1d19ec5212fbf2759f",
+      "dimensions": [
+        1261,
+        1583
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-fig11.png",
+      "id": "tad-fig11",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 1056800,
+      "original_sha256": "39eab0b2448f1f10fdac733cfac8b6f2d6c22991ded85f652b8f3abc48c5c8b7",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_Time-Aware_One_Step_CVPR_2026_supplemental.pdf#page=6",
+      "source_locator": "补充 Fig.11",
+      "source_page": 6,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig11.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig11.webp",
+      "display_bytes": 1056800,
+      "display_sha256": "39eab0b2448f1f10fdac733cfac8b6f2d6c22991ded85f652b8f3abc48c5c8b7",
+      "dimensions": [
+        1261,
+        1583
+      ]
+    },
+    {
+      "volume": "research-atlas-time-controlled-restoration-volume.zip",
+      "key": "assets/promoted/tadsr-2026/tad-fig12.png",
+      "id": "tad-fig12",
+      "paper_id": "tadsr-2026",
+      "kind": "paper",
+      "mime": "image/webp",
+      "original_bytes": 1649298,
+      "original_sha256": "d503f5965da765f682ae26db9b568568fd5471d5a2b2157b66732b59e90286b4",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_Time-Aware_One_Step_CVPR_2026_supplemental.pdf#page=7",
+      "source_locator": "补充 Fig.12",
+      "source_page": 7,
+      "original_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig12.webp",
+      "display_repo_file": "papers/tadsr-cvpr2026/historical/tad-fig12.webp",
+      "display_bytes": 1649298,
+      "display_sha256": "d503f5965da765f682ae26db9b568568fd5471d5a2b2157b66732b59e90286b4",
+      "dimensions": [
+        1261,
+        1568
+      ]
+    }
+  ],
+  "source": "Attributable official paper figure/table excerpts; independent formula render and teaching plot; no original PDF or private interpretation included."
+}
