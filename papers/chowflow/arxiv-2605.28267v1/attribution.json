@@ -1,0 +1,68 @@
+{
+  "title": "Parameter-Efficient Generative Modeling with Controlled Vector Fields",
+  "authors": [
+    "Peyman Morteza"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2605.28267v1",
+  "pdf_sha256": "ae079fd1918313653a223338055d4046843a00d1aa82ac98eda78f1ceb58b8e4",
+  "purpose": "Attributed paper figures and original educational diagrams, no PDFs, private notes, or credentials.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "bytes": 140336,
+      "sha256": "dcf0266975dbc78df727a45093496747b8ad90b6df57391f88b4db525cf66fd5",
+      "width": 1060,
+      "height": 620,
+      "pdf_page": 10,
+      "source_url": "https://arxiv.org/pdf/2605.28267v1#page=10",
+      "repo_file": "papers/chowflow/arxiv-2605.28267v1/chow-fig1.png",
+      "display_url": null,
+      "clip": null
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "bytes": 45705,
+      "sha256": "b7aaed37467e0ca5bccae0b162562a1209c8514c65a6fcfa264644d51816497c",
+      "width": 880,
+      "height": 310,
+      "pdf_page": 19,
+      "source_url": "https://arxiv.org/pdf/2605.28267v1#page=19",
+      "repo_file": "papers/chowflow/arxiv-2605.28267v1/chow-fig2.png",
+      "display_url": null,
+      "clip": null
+    },
+    {
+      "id": "alg1",
+      "kind": "paper",
+      "bytes": 166016,
+      "sha256": "cf126c0f97d728d6a2df21b6c6c2b6ccd46aebb482e9227894e167caa57f249e",
+      "width": 1150,
+      "height": 1221,
+      "pdf_page": 8,
+      "source_url": "https://arxiv.org/pdf/2605.28267v1#page=8",
+      "repo_file": "papers/chowflow/arxiv-2605.28267v1/chow-alg1.png",
+      "display_url": null,
+      "clip": [
+        76,
+        77,
+        536,
+        565
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "bytes": 62539,
+      "sha256": "6c6bbf9c42f938379555e358e0921137804dc1119248fc097910680ce74113a8",
+      "width": 1200,
+      "height": 600,
+      "pdf_page": null,
+      "source_url": "https://arxiv.org/pdf/2605.28267v1",
+      "repo_file": "papers/chowflow/arxiv-2605.28267v1/chow-teaching.png",
+      "display_url": null,
+      "clip": null
+    }
+  ]
+}

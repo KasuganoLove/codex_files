@@ -1,0 +1,336 @@
+{
+  "title": "Hyperspectral Diffusion Equivariant Imaging (HyDiff-EI): A Self-supervised Framework for Hyperspectral Image Inpainting",
+  "authors": [
+    "Shuo Li",
+    "Mike Davies",
+    "Mehrdad Yaghoobi"
+  ],
+  "source_pdf": "https://arxiv.org/pdf/2608.26812v1",
+  "pdf_sha256": "bf18e8ba4aaf22b1304e0a920e4187c82ea6c2dd051d0bca1eb35de9afe183cd",
+  "purpose": "Attributed paper figures and original educational diagrams, no PDFs, private notes, or credentials.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "bytes": 49204,
+      "sha256": "aa63961f03d642c2f0bbeb4a6af7056b8ca2adcfcbb1ead0c9565ca909ead61f",
+      "width": 544,
+      "height": 192,
+      "pdf_page": 3,
+      "source_url": "https://arxiv.org/html/2608.26812v1/EI_Flow_Chart.png",
+      "repo_file": null,
+      "display_url": "https://arxiv.org/html/2608.26812v1/EI_Flow_Chart.png",
+      "clip": null
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "bytes": 78456,
+      "sha256": "34f1ec5954f3b446113f8054fe283d102f4d27e976fcbcfc8c8e835745b472d7",
+      "width": 899,
+      "height": 380,
+      "pdf_page": 5,
+      "source_url": "https://arxiv.org/html/2608.26812v1/Flow_chart_horizental.png",
+      "repo_file": null,
+      "display_url": "https://arxiv.org/html/2608.26812v1/Flow_chart_horizental.png",
+      "clip": null
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "bytes": 1302391,
+      "sha256": "49b4bbef9ff1255de3fbb81669e7e08f6ac08cb2f2ac551b4e197f8bd3c78629",
+      "width": 2000,
+      "height": 1100,
+      "pdf_page": 6,
+      "source_url": "https://arxiv.org/html/2608.26812v1/All_Figures/Results_Chikusei.png",
+      "repo_file": null,
+      "display_url": "https://arxiv.org/html/2608.26812v1/All_Figures/Results_Chikusei.png",
+      "clip": null
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "bytes": 1615174,
+      "sha256": "4f7690d450fa93c7ba44b1d28ab6300e24906d12cca221bc0ee6b111dd20790d",
+      "width": 2000,
+      "height": 1100,
+      "pdf_page": 7,
+      "source_url": "https://arxiv.org/html/2608.26812v1/All_Figures/Results_Noisy.png",
+      "repo_file": null,
+      "display_url": "https://arxiv.org/html/2608.26812v1/All_Figures/Results_Noisy.png",
+      "clip": null
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "bytes": 1199967,
+      "sha256": "b709e140d8016e15edf8078dcf2596a2c822970f0feca982b6f04775ed02af06",
+      "width": 2000,
+      "height": 1100,
+      "pdf_page": 7,
+      "source_url": "https://arxiv.org/html/2608.26812v1/All_Figures/Results_EMIT.png",
+      "repo_file": null,
+      "display_url": "https://arxiv.org/html/2608.26812v1/All_Figures/Results_EMIT.png",
+      "clip": null
+    },
+    {
+      "id": "fig6a",
+      "kind": "paper",
+      "bytes": 584700,
+      "sha256": "da8a44ad5147d20618eeac080ea91949d66ee52699bf4e80e1759a2b8ba2fbf8",
+      "width": 3240,
+      "height": 1890,
+      "pdf_page": 8,
+      "source_url": "https://arxiv.org/html/2608.26812v1/sec/clean_central.png",
+      "repo_file": null,
+      "display_url": "https://arxiv.org/html/2608.26812v1/sec/clean_central.png",
+      "clip": null
+    },
+    {
+      "id": "fig6b",
+      "kind": "paper",
+      "bytes": 725420,
+      "sha256": "4f7e6c504d2da386460a63a335a0febb5ffaeef3f00596b0b7b0464079855d20",
+      "width": 3240,
+      "height": 1890,
+      "pdf_page": 8,
+      "source_url": "https://arxiv.org/html/2608.26812v1/sec/noisy_central.png",
+      "repo_file": null,
+      "display_url": "https://arxiv.org/html/2608.26812v1/sec/noisy_central.png",
+      "clip": null
+    },
+    {
+      "id": "fig6c",
+      "kind": "paper",
+      "bytes": 537046,
+      "sha256": "a4e5d24aa6501506001f093ffd67a4adc0dd75f633a3b5f85d989753a349e0fd",
+      "width": 3240,
+      "height": 1890,
+      "pdf_page": 8,
+      "source_url": "https://arxiv.org/html/2608.26812v1/sec/clean_boundary.png",
+      "repo_file": null,
+      "display_url": "https://arxiv.org/html/2608.26812v1/sec/clean_boundary.png",
+      "clip": null
+    },
+    {
+      "id": "fig6d",
+      "kind": "paper",
+      "bytes": 715381,
+      "sha256": "2d8faa7a88a4ac8aa6a5bc759e5a227555901c499626b26d7f77fd06f7d8896d",
+      "width": 3240,
+      "height": 1890,
+      "pdf_page": 8,
+      "source_url": "https://arxiv.org/html/2608.26812v1/sec/noisy_boundary.png",
+      "repo_file": null,
+      "display_url": "https://arxiv.org/html/2608.26812v1/sec/noisy_boundary.png",
+      "clip": null
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "bytes": 268638,
+      "sha256": "c4f6fc243c9888c3ebf7c6e794b6a2c8bb10c229414c1bc8ba922fda8894a65b",
+      "width": 5411,
+      "height": 1286,
+      "pdf_page": 13,
+      "source_url": "https://arxiv.org/html/2608.26812v1/All_Figures/Ablation_offline_training.png",
+      "repo_file": null,
+      "display_url": "https://arxiv.org/html/2608.26812v1/All_Figures/Ablation_offline_training.png",
+      "clip": null
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "bytes": 73673,
+      "sha256": "ce51faf112c8a2a52b5fad60089f4da2c0a83f9b58b9e76e29215de53af8cff6",
+      "width": 1310,
+      "height": 265,
+      "pdf_page": 6,
+      "source_url": "https://arxiv.org/pdf/2608.26812v1#page=6",
+      "repo_file": "papers/hydiff-ei/arxiv-2608.26812v1/hydiff-table1.png",
+      "display_url": null,
+      "clip": [
+        44,
+        66,
+        568,
+        172
+      ]
+    },
+    {
+      "id": "table2",
+      "kind": "paper",
+      "bytes": 149819,
+      "sha256": "a112527b68d361b061562dd767c7e9f556643473f11657913208b5257a30ec31",
+      "width": 1310,
+      "height": 498,
+      "pdf_page": 6,
+      "source_url": "https://arxiv.org/pdf/2608.26812v1#page=6",
+      "repo_file": "papers/hydiff-ei/arxiv-2608.26812v1/hydiff-table2.png",
+      "display_url": null,
+      "clip": [
+        44,
+        531,
+        568,
+        730
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "bytes": 72820,
+      "sha256": "51b548e35d0a328f46cbed4498a8bdf952573f33ed8f6edcf84e9b6999d5101b",
+      "width": 1310,
+      "height": 270,
+      "pdf_page": 8,
+      "source_url": "https://arxiv.org/pdf/2608.26812v1#page=8",
+      "repo_file": "papers/hydiff-ei/arxiv-2608.26812v1/hydiff-table3.png",
+      "display_url": null,
+      "clip": [
+        44,
+        50,
+        568,
+        158
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "bytes": 64973,
+      "sha256": "9434092e0675dcfe91316b4a2006951f4addf2170ae810808e4cb466a81b9101",
+      "width": 648,
+      "height": 385,
+      "pdf_page": 9,
+      "source_url": "https://arxiv.org/pdf/2608.26812v1#page=9",
+      "repo_file": "papers/hydiff-ei/arxiv-2608.26812v1/hydiff-table4.png",
+      "display_url": null,
+      "clip": [
+        45,
+        480,
+        304,
+        634
+      ]
+    },
+    {
+      "id": "table5",
+      "kind": "paper",
+      "bytes": 25681,
+      "sha256": "7b13008f73ebf6965adb41268c60c910f977bdf7eda1f8dfbb021ba6694cbf70",
+      "width": 638,
+      "height": 198,
+      "pdf_page": 9,
+      "source_url": "https://arxiv.org/pdf/2608.26812v1#page=9",
+      "repo_file": "papers/hydiff-ei/arxiv-2608.26812v1/hydiff-table5.png",
+      "display_url": null,
+      "clip": [
+        310,
+        326,
+        565,
+        405
+      ]
+    },
+    {
+      "id": "table6",
+      "kind": "paper",
+      "bytes": 29856,
+      "sha256": "da5375accde800ab2644a0e65d4cfb3bba805f4d8496337e406c69b1c1701953",
+      "width": 638,
+      "height": 231,
+      "pdf_page": 9,
+      "source_url": "https://arxiv.org/pdf/2608.26812v1#page=9",
+      "repo_file": "papers/hydiff-ei/arxiv-2608.26812v1/hydiff-table6.png",
+      "display_url": null,
+      "clip": [
+        310,
+        555,
+        565,
+        647
+      ]
+    },
+    {
+      "id": "table7",
+      "kind": "paper",
+      "bytes": 47116,
+      "sha256": "32f69075d53210ac71b0f873df16efe1315ae4680a334989a0a33aff772a3ad8",
+      "width": 648,
+      "height": 361,
+      "pdf_page": 10,
+      "source_url": "https://arxiv.org/pdf/2608.26812v1#page=10",
+      "repo_file": "papers/hydiff-ei/arxiv-2608.26812v1/hydiff-table7.png",
+      "display_url": null,
+      "clip": [
+        45,
+        137,
+        304,
+        281
+      ]
+    },
+    {
+      "id": "table8",
+      "kind": "paper",
+      "bytes": 33029,
+      "sha256": "fda4e464e50a245c4dcabc2dc2a57bd0a0c15dc22c325116dbf044f33be54c0b",
+      "width": 651,
+      "height": 235,
+      "pdf_page": 14,
+      "source_url": "https://arxiv.org/pdf/2608.26812v1#page=14",
+      "repo_file": "papers/hydiff-ei/arxiv-2608.26812v1/hydiff-table8.png",
+      "display_url": null,
+      "clip": [
+        45,
+        52,
+        305,
+        146
+      ]
+    },
+    {
+      "id": "alg1",
+      "kind": "paper",
+      "bytes": 70740,
+      "sha256": "54812fcbcd0c5f27a36f8fc1716f5de6dcd3bca942bcb19d32356c9fceb49390",
+      "width": 651,
+      "height": 570,
+      "pdf_page": 3,
+      "source_url": "https://arxiv.org/pdf/2608.26812v1#page=3",
+      "repo_file": "papers/hydiff-ei/arxiv-2608.26812v1/hydiff-alg1.png",
+      "display_url": null,
+      "clip": [
+        307,
+        514,
+        567,
+        742
+      ]
+    },
+    {
+      "id": "alg2",
+      "kind": "paper",
+      "bytes": 74391,
+      "sha256": "5a9645cf41e1707bf10c5a5e2ff6826333bd5497e7a295e5cb00e48b5d988fc6",
+      "width": 651,
+      "height": 588,
+      "pdf_page": 4,
+      "source_url": "https://arxiv.org/pdf/2608.26812v1#page=4",
+      "repo_file": "papers/hydiff-ei/arxiv-2608.26812v1/hydiff-alg2.png",
+      "display_url": null,
+      "clip": [
+        45,
+        48,
+        305,
+        283
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "bytes": 64217,
+      "sha256": "609ddd2cb5ddd563e0ed3f8bd36f0e99fa3b5424d17587cd9713ae452764c7c1",
+      "width": 1200,
+      "height": 600,
+      "pdf_page": null,
+      "source_url": "https://arxiv.org/pdf/2608.26812v1",
+      "repo_file": "papers/hydiff-ei/arxiv-2608.26812v1/hydiff-teaching.png",
+      "display_url": null,
+      "clip": null
+    }
+  ]
+}
