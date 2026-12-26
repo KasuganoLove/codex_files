@@ -1,0 +1,101 @@
+{
+  "paper": "Compositional Cross-Modality Translation via Whole-Volume Multitask Latent Flow Matching",
+  "authors": [
+    "Daniele Molino",
+    "Alessio Zoboli",
+    "Camillo Maria Caruso",
+    "Valerio Guarrasi",
+    "Paolo Soda"
+  ],
+  "source": "https://arxiv.org/pdf/2608.08135v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/volumeflow-arxiv-2608.08135v1/volume-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.08135v1#page=3",
+      "sha256": "c3eb59385f4cb9ee338e4615e45ec8a4529ca2a4e0a11d860560582b07a14d51",
+      "bytes": 52026,
+      "width": 1232,
+      "height": 406,
+      "pdf_page": 3,
+      "clip": null
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/volumeflow-arxiv-2608.08135v1/volume-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2608.08135v1#page=7",
+      "sha256": "9ceb146647de37b6a81d06ce4bcd0a602ff8a8eff3f66f3ce14a2c027a55e0df",
+      "bytes": 138488,
+      "width": 2000,
+      "height": 1125,
+      "pdf_page": 7,
+      "clip": null
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/volumeflow-arxiv-2608.08135v1/volume-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2608.08135v1#page=8",
+      "sha256": "728c69a45b893bf6edf275a4b8f3eb13af74b59f8f030ad25a04c98638f238ff",
+      "bytes": 44450,
+      "width": 1035,
+      "height": 483,
+      "pdf_page": 8,
+      "clip": [
+        135,
+        214,
+        480,
+        375
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/volumeflow-arxiv-2608.08135v1/volume-table1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.08135v1#page=6",
+      "sha256": "b25541202ec1847805e46242c615e357cc5f2a2df6246ec918b5b74f3132143d",
+      "bytes": 238424,
+      "width": 1047,
+      "height": 1038,
+      "pdf_page": 6,
+      "clip": [
+        133,
+        114,
+        482,
+        460
+      ]
+    },
+    {
+      "id": "table3-4",
+      "kind": "paper",
+      "repo_file": "papers/volumeflow-arxiv-2608.08135v1/volume-table3-4.webp",
+      "source_url": "https://arxiv.org/pdf/2608.08135v1#page=8",
+      "sha256": "5e6ecf9ab2ca04c59850890f201ec23cb36d16eacfb7be25f53f5f8d26396e2e",
+      "bytes": 52826,
+      "width": 1047,
+      "height": 288,
+      "pdf_page": 8,
+      "clip": [
+        133,
+        114,
+        482,
+        210
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/volumeflow-arxiv-2608.08135v1/volume-teaching.webp",
+      "source_url": "https://arxiv.org/abs/2608.08135v1",
+      "sha256": "06881a1fce299f6e4b0983ee3cfffc56c41ba0a1aa3bfc2af1f898580cbe41bc",
+      "bytes": 35134,
+      "width": 1360,
+      "height": 646,
+      "pdf_page": null,
+      "clip": null
+    }
+  ]
+}

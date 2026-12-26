@@ -1,0 +1,159 @@
+{
+  "paper": "Spatially-Grounded Flow Matching: Structured Source Distributions for Image Generation",
+  "authors": [
+    "Arman Zarei",
+    "Mahdi M. Kalayeh"
+  ],
+  "source": "https://arxiv.org/pdf/2608.15452v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/structflow-arxiv-2608.15452v1/spatial-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.15452v1#page=3",
+      "sha256": "3a0f9c0e6c1f586b6dbb0a911f9205b56763901ffa5df0d6b056d66921d2e23d",
+      "bytes": 218824,
+      "width": 1350,
+      "height": 765,
+      "pdf_page": 3,
+      "clip": [
+        70,
+        55,
+        520,
+        310
+      ]
+    },
+    {
+      "id": "fig12",
+      "kind": "paper",
+      "repo_file": "papers/structflow-arxiv-2608.15452v1/spatial-fig12.webp",
+      "source_url": "https://arxiv.org/pdf/2608.15452v1#page=15",
+      "sha256": "d5119f8463f5662042d8eb95303b30c94729a92fef1452b8c27403f994c769aa",
+      "bytes": 194890,
+      "width": 1350,
+      "height": 507,
+      "pdf_page": 15,
+      "clip": [
+        70,
+        65,
+        520,
+        234
+      ]
+    },
+    {
+      "id": "fig13",
+      "kind": "paper",
+      "repo_file": "papers/structflow-arxiv-2608.15452v1/spatial-fig13.webp",
+      "source_url": "https://arxiv.org/pdf/2608.15452v1#page=15",
+      "sha256": "d4e2ec0fe3a74f40bcd196e513497444eb2a40f0c58061edf98f6fdaebfc3223",
+      "bytes": 69914,
+      "width": 1320,
+      "height": 408,
+      "pdf_page": 15,
+      "clip": [
+        70,
+        234,
+        510,
+        370
+      ]
+    },
+    {
+      "id": "fig14-15",
+      "kind": "paper",
+      "repo_file": "papers/structflow-arxiv-2608.15452v1/spatial-fig14-15.webp",
+      "source_url": "https://arxiv.org/pdf/2608.15452v1#page=16",
+      "sha256": "a95ca051b00a1032632a56cf3d657de94ba52ff89875581cb2937553564d3dbd",
+      "bytes": 251616,
+      "width": 1320,
+      "height": 1041,
+      "pdf_page": 16,
+      "clip": [
+        70,
+        65,
+        510,
+        412
+      ]
+    },
+    {
+      "id": "fig18",
+      "kind": "paper",
+      "repo_file": "papers/structflow-arxiv-2608.15452v1/spatial-fig18.webp",
+      "source_url": "https://arxiv.org/pdf/2608.15452v1#page=17",
+      "sha256": "3278157f2a454fc0d90e3deb4a85eb0edcea4ee1b1a252a929c69bba230e5655",
+      "bytes": 130398,
+      "width": 1260,
+      "height": 711,
+      "pdf_page": 17,
+      "clip": [
+        100,
+        268,
+        520,
+        505
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/structflow-arxiv-2608.15452v1/spatial-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2608.15452v1#page=6",
+      "sha256": "ebe30feb68706bd9e3a2c0b5cc47e7ab304ff396071f60f5ca992b509c071661",
+      "bytes": 172838,
+      "width": 1194,
+      "height": 459,
+      "pdf_page": 6,
+      "clip": [
+        107,
+        70,
+        505,
+        223
+      ]
+    },
+    {
+      "id": "fig3table1",
+      "kind": "paper",
+      "repo_file": "papers/structflow-arxiv-2608.15452v1/spatial-fig3table1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.15452v1#page=6",
+      "sha256": "e6190e997db0ddf4b32cab32a55d6b81c42866365da853b19ce43a44aef49ad2",
+      "bytes": 138040,
+      "width": 1194,
+      "height": 591,
+      "pdf_page": 6,
+      "clip": [
+        107,
+        226,
+        505,
+        423
+      ]
+    },
+    {
+      "id": "fig21-22",
+      "kind": "paper",
+      "repo_file": "papers/structflow-arxiv-2608.15452v1/spatial-fig21-22.webp",
+      "source_url": "https://arxiv.org/pdf/2608.15452v1#page=20",
+      "sha256": "714df9e0689a346152c94010bad1896353bf680fb24d371d4c14686ba704b110",
+      "bytes": 272608,
+      "width": 1194,
+      "height": 1026,
+      "pdf_page": 20,
+      "clip": [
+        107,
+        65,
+        505,
+        407
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/structflow-arxiv-2608.15452v1/spatial-teaching.webp",
+      "source_url": "https://arxiv.org/abs/2608.15452v1",
+      "sha256": "68decc1fe1ab34ea8a3f0de31d7fedd1c1faba388c265bde7f85fab79534b067",
+      "bytes": 43034,
+      "width": 1360,
+      "height": 612,
+      "pdf_page": null,
+      "clip": null
+    }
+  ]
+}
