@@ -1,0 +1,193 @@
+{
+  "title": "Dimension-Reduction Attack! Video Generative Models are Experts on Controllable Image Synthesis",
+  "authors": [
+    "Hengyuan Cao",
+    "Yutong Feng",
+    "Biao Gong",
+    "Yijing Tian",
+    "Yunhong Lu",
+    "Chuang Liu",
+    "Bin Wang"
+  ],
+  "version": "NeurIPS2025-published",
+  "source": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf",
+  "purpose": "Noncommercial paper commentary; faithful paper crops with source; original teaching curve",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "page": 1,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=1",
+      "repo_file": "papers/dra-ctrl-neurips2025/fig1.webp",
+      "sha256": "e1267a6d0aeecfb83d0c0b984e14fdb788c998dd512fb634b80103e3226b61a1",
+      "bytes": 256900,
+      "width": 802,
+      "height": 468
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "page": 4,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=4",
+      "repo_file": "papers/dra-ctrl-neurips2025/fig2.webp",
+      "sha256": "bebe617d1f78909145ed0dc145ca4ff72b31f8291df4fb032765d39933337c09",
+      "bytes": 119704,
+      "width": 804,
+      "height": 420
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "page": 5,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=5",
+      "repo_file": "papers/dra-ctrl-neurips2025/fig3.webp",
+      "sha256": "54376caa4d28f0a5e3b2509ce520d90a794b4354eab7b9b3563ca4e3fd66ed74",
+      "bytes": 118598,
+      "width": 804,
+      "height": 342
+    },
+    {
+      "id": "eq1",
+      "kind": "paper",
+      "page": 4,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=4",
+      "repo_file": "papers/dra-ctrl-neurips2025/eq1.webp",
+      "sha256": "ef2379693351932b484a2234e3bc4b3e1b27aba8c5db5715653e54b8727696bd",
+      "bytes": 1754,
+      "width": 804,
+      "height": 42
+    },
+    {
+      "id": "eq2",
+      "kind": "paper",
+      "page": 5,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=5",
+      "repo_file": "papers/dra-ctrl-neurips2025/eq2.webp",
+      "sha256": "26152938e4ee7af7f2c55b670e917bbaab4454c32f92466cdb6299239f769612",
+      "bytes": 9540,
+      "width": 804,
+      "height": 204
+    },
+    {
+      "id": "eq3",
+      "kind": "paper",
+      "page": 6,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=6",
+      "repo_file": "papers/dra-ctrl-neurips2025/eq3.webp",
+      "sha256": "676b6702c8d0c4f929e75764966c42531ca41f1c28e9d91ea52eb0922cb9edbe",
+      "bytes": 4424,
+      "width": 804,
+      "height": 72
+    },
+    {
+      "id": "tab1",
+      "kind": "paper",
+      "page": 7,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=7",
+      "repo_file": "papers/dra-ctrl-neurips2025/tab1.webp",
+      "sha256": "789c2d8076ddef5f6b20eac4c859b1e92e8b7920cc0b0dfdbb6a2d5621854227",
+      "bytes": 25138,
+      "width": 804,
+      "height": 644
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "page": 8,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=8",
+      "repo_file": "papers/dra-ctrl-neurips2025/fig4.webp",
+      "sha256": "0ee05136d5e65d019557ab3c7591d95d0b0b823704f3c7ec78428fc9897f072b",
+      "bytes": 233250,
+      "width": 804,
+      "height": 314
+    },
+    {
+      "id": "tab2",
+      "kind": "paper",
+      "page": 8,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=8",
+      "repo_file": "papers/dra-ctrl-neurips2025/tab2.webp",
+      "sha256": "68de641bb2dd25984f632327db6d3861a812883a004214e3f51da8c756156986",
+      "bytes": 24790,
+      "width": 490,
+      "height": 450
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "page": 8,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=8",
+      "repo_file": "papers/dra-ctrl-neurips2025/fig6.webp",
+      "sha256": "96c6d2d73af1917653a16fd2267061880743fb739a476f9b78a991f3560e589a",
+      "bytes": 46854,
+      "width": 288,
+      "height": 190
+    },
+    {
+      "id": "tab3-7",
+      "kind": "paper",
+      "page": 9,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=9",
+      "repo_file": "papers/dra-ctrl-neurips2025/tab3-7.webp",
+      "sha256": "8391dc6a5a6cd05b8ca8719a316d38679f579571404c6f15ca39bbc99f0fdec2",
+      "bytes": 33390,
+      "width": 830,
+      "height": 434
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "page": 21,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=21",
+      "repo_file": "papers/dra-ctrl-neurips2025/fig7.webp",
+      "sha256": "3a287d28ec6df00aec6e6cb7065a0352fbb58dfbafcc2f239fa47243bcca81d6",
+      "bytes": 21108,
+      "width": 516,
+      "height": 282
+    },
+    {
+      "id": "eq4",
+      "kind": "paper",
+      "page": 21,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=21",
+      "repo_file": "papers/dra-ctrl-neurips2025/eq4.webp",
+      "sha256": "9caa3fda407cc577be3eef330fd132e37cb077a4dc177d348efb317b7d13361b",
+      "bytes": 4178,
+      "width": 804,
+      "height": 68
+    },
+    {
+      "id": "fig17",
+      "kind": "paper",
+      "page": 27,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=27",
+      "repo_file": "papers/dra-ctrl-neurips2025/fig17.webp",
+      "sha256": "1adaf8470b740e0e93a3f468650be0fd462dd311b1e5a5a86513c87a15a19fba",
+      "bytes": 529520,
+      "width": 804,
+      "height": 560
+    },
+    {
+      "id": "fig21",
+      "kind": "paper",
+      "page": 29,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=29",
+      "repo_file": "papers/dra-ctrl-neurips2025/fig21.webp",
+      "sha256": "f65d085f05ebb1a1eaea4e930250c896b84f697946463221076169424ad8231a",
+      "bytes": 30096,
+      "width": 370,
+      "height": 168
+    },
+    {
+      "id": "mixup",
+      "kind": "teaching",
+      "page": null,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74d056577c164d45f713ce297a4872df-Paper-Conference.pdf#page=5",
+      "repo_file": "papers/dra-ctrl-neurips2025/mixup.png",
+      "sha256": "3b8c37d4509382274b8e7a76d7d62b5d230ffab19a2a499f62c5f04995e4d198",
+      "bytes": 95160,
+      "width": 1184,
+      "height": 608
+    }
+  ]
+}
