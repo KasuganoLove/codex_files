@@ -1,0 +1,236 @@
+{
+  "paper": "One Step Diffusion-based Super-Resolution with Time-Aware Distillation",
+  "authors": [
+    "Xiao He",
+    "Huaao Tang",
+    "Zhijun Tu",
+    "Junchao Zhang",
+    "Kun Cheng",
+    "Hanting Chen",
+    "Yong Guo",
+    "Mingrui Zhu",
+    "Nannan Wang",
+    "Xinbo Gao",
+    "Jie Hu"
+  ],
+  "source": "https://arxiv.org/pdf/2408.07476v1",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/tad-sr-arxiv-2408.07476v1/tadsr-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2408.07476v1#page=2",
+      "sha256": "0d66f264caea30a5728081774591413d5b19fba05b048826f03c21f0ab91efea",
+      "bytes": 89030,
+      "width": 1551,
+      "height": 510,
+      "pdf_page": 2,
+      "clip": [
+        47,
+        55,
+        564,
+        225
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/tad-sr-arxiv-2408.07476v1/tadsr-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2408.07476v1#page=3",
+      "sha256": "b85ef997df93b71303228541030e2704f9362ab4b95a6087f7f43d67ceb12a7d",
+      "bytes": 610528,
+      "width": 1551,
+      "height": 492,
+      "pdf_page": 3,
+      "clip": [
+        47,
+        55,
+        564,
+        219
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/tad-sr-arxiv-2408.07476v1/tadsr-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2408.07476v1#page=4",
+      "sha256": "a47755de993f14b4c5adfc2f6c8895f79e7b2a6da7a9e11c210226643475f2dd",
+      "bytes": 319178,
+      "width": 1548,
+      "height": 882,
+      "pdf_page": 4,
+      "clip": [
+        48,
+        55,
+        564,
+        349
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/tad-sr-arxiv-2408.07476v1/tadsr-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2408.07476v1#page=5",
+      "sha256": "d2b07451dfcce8487c2bb4e54a85f89d3ea3e425e5824cdc06bb6665ef6a1e0e",
+      "bytes": 30484,
+      "width": 1545,
+      "height": 429,
+      "pdf_page": 5,
+      "clip": [
+        49,
+        55,
+        564,
+        198
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/tad-sr-arxiv-2408.07476v1/tadsr-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2408.07476v1#page=8",
+      "sha256": "0e2b2fa878f63373e5c9af894e2e59736d2b47da4ecec1d2b87cae5bda88b543",
+      "bytes": 556498,
+      "width": 1548,
+      "height": 387,
+      "pdf_page": 8,
+      "clip": [
+        48,
+        55,
+        564,
+        184
+      ]
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "repo_file": "papers/tad-sr-arxiv-2408.07476v1/tadsr-fig6.webp",
+      "source_url": "https://arxiv.org/pdf/2408.07476v1#page=8",
+      "sha256": "6b3c99d2bfdf4425e34310da34d5b1707fdac288cb4f1eb2bc32039b5589a242",
+      "bytes": 497882,
+      "width": 1548,
+      "height": 390,
+      "pdf_page": 8,
+      "clip": [
+        48,
+        224,
+        564,
+        354
+      ]
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "repo_file": "papers/tad-sr-arxiv-2408.07476v1/tadsr-fig7.webp",
+      "source_url": "https://arxiv.org/pdf/2408.07476v1#page=14",
+      "sha256": "c7476da3290ca83c07275af9ecc7ae0e66e5324215cbc862f9542bfb78f1c7ae",
+      "bytes": 764930,
+      "width": 1386,
+      "height": 903,
+      "pdf_page": 14,
+      "clip": [
+        75,
+        421,
+        537,
+        722
+      ]
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "repo_file": "papers/tad-sr-arxiv-2408.07476v1/tadsr-fig8.webp",
+      "source_url": "https://arxiv.org/pdf/2408.07476v1#page=15",
+      "sha256": "cbe948c0919905c9aee5d3f8f52be2317523b09e437c57adefb159dc627877d3",
+      "bytes": 1522178,
+      "width": 1401,
+      "height": 1335,
+      "pdf_page": 15,
+      "clip": [
+        73,
+        164,
+        540,
+        609
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/tad-sr-arxiv-2408.07476v1/tadsr-table1.webp",
+      "source_url": "https://arxiv.org/pdf/2408.07476v1#page=7",
+      "sha256": "a216a74a1cfda852b75745d79b9e394395d8e09ff1861ff6e86f36b6dad0970d",
+      "bytes": 49076,
+      "width": 1551,
+      "height": 579,
+      "pdf_page": 7,
+      "clip": [
+        48,
+        51,
+        565,
+        244
+      ]
+    },
+    {
+      "id": "table3",
+      "kind": "paper",
+      "repo_file": "papers/tad-sr-arxiv-2408.07476v1/tadsr-table3.webp",
+      "source_url": "https://arxiv.org/pdf/2408.07476v1#page=8",
+      "sha256": "124df3083e86f235f665bac968b95af7b90d8cc6109087bbd51684075e469dee",
+      "bytes": 40626,
+      "width": 1551,
+      "height": 447,
+      "pdf_page": 8,
+      "clip": [
+        48,
+        388,
+        565,
+        537
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "repo_file": "papers/tad-sr-arxiv-2408.07476v1/tadsr-table4.webp",
+      "source_url": "https://arxiv.org/pdf/2408.07476v1#page=9",
+      "sha256": "26ec02737ca29126872087e18c95263de12d74d6244a2c5d99a1a6ece337b338",
+      "bytes": 39662,
+      "width": 1551,
+      "height": 492,
+      "pdf_page": 9,
+      "clip": [
+        48,
+        51,
+        565,
+        215
+      ]
+    },
+    {
+      "id": "table6",
+      "kind": "paper",
+      "repo_file": "papers/tad-sr-arxiv-2408.07476v1/tadsr-table6.webp",
+      "source_url": "https://arxiv.org/pdf/2408.07476v1#page=13",
+      "sha256": "ea2c39511b2949ada175731eca1b8c526e4404182d5e797abd20a81fc6e8eee5",
+      "bytes": 49208,
+      "width": 1551,
+      "height": 516,
+      "pdf_page": 13,
+      "clip": [
+        48,
+        545,
+        565,
+        717
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/tad-sr-arxiv-2408.07476v1/tadsr-teaching.webp",
+      "source_url": "https://arxiv.org/abs/2408.07476v1",
+      "sha256": "a091d6fea0343bb5410c5791ad1f217eeda4035fbfe85f09ca5f06d3be0e92ad",
+      "bytes": 11842,
+      "width": 1332,
+      "height": 594,
+      "pdf_page": null,
+      "clip": null
+    }
+  ]
+}

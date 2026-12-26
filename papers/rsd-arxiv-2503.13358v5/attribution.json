@@ -1,0 +1,200 @@
+{
+  "paper": "One-Step Residual Shifting Diffusion for Image Super-Resolution via Distillation",
+  "authors": [
+    "Daniil Selikhanovych",
+    "David Li",
+    "Aleksei Leonov",
+    "Nikita Gushchin",
+    "Sergei Kushneriuk",
+    "Alexander Filippov",
+    "Evgeny Burnaev",
+    "Iaroslav Koshelev",
+    "Alexander Korotin"
+  ],
+  "source": "https://arxiv.org/pdf/2503.13358v5",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/rsd-arxiv-2503.13358v5/rsd-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2503.13358v5#page=2",
+      "sha256": "d19fbd0710bd89967064be438659d809d4dbcf304c44c0e8a81d0a1caac106ba",
+      "bytes": 306836,
+      "width": 1500,
+      "height": 546,
+      "pdf_page": 2,
+      "clip": [
+        52,
+        64,
+        552,
+        246
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/rsd-arxiv-2503.13358v5/rsd-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2503.13358v5#page=5",
+      "sha256": "fcec45ad63e5c18ff01a90a1e67b5ae6ee34d283e0148b0fa95d90ba85ed2a09",
+      "bytes": 328278,
+      "width": 1488,
+      "height": 735,
+      "pdf_page": 5,
+      "clip": [
+        52,
+        66,
+        548,
+        311
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/rsd-arxiv-2503.13358v5/rsd-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2503.13358v5#page=8",
+      "sha256": "a85f9716a3e26a748f08de9fcccc63ab0218a4fd2f39cee93ff1e99c4886543c",
+      "bytes": 991952,
+      "width": 1491,
+      "height": 972,
+      "pdf_page": 8,
+      "clip": [
+        52,
+        66,
+        549,
+        390
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/rsd-arxiv-2503.13358v5/rsd-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2503.13358v5#page=16",
+      "sha256": "82c6b04db4f32f88af25e522e92c7813d3e377523113b85f018f20e5a5871a01",
+      "bytes": 98144,
+      "width": 1491,
+      "height": 639,
+      "pdf_page": 16,
+      "clip": [
+        52,
+        65,
+        549,
+        278
+      ]
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "repo_file": "papers/rsd-arxiv-2503.13358v5/rsd-fig8.webp",
+      "source_url": "https://arxiv.org/pdf/2503.13358v5#page=36",
+      "sha256": "b10ddf32cc753a0054d093f69f14057337a0634b50d57c35fb30e7f075bf6387",
+      "bytes": 813818,
+      "width": 1488,
+      "height": 1116,
+      "pdf_page": 36,
+      "clip": [
+        53,
+        181,
+        549,
+        553
+      ]
+    },
+    {
+      "id": "fig9",
+      "kind": "paper",
+      "repo_file": "papers/rsd-arxiv-2503.13358v5/rsd-fig9.webp",
+      "source_url": "https://arxiv.org/pdf/2503.13358v5#page=37",
+      "sha256": "6994081173a05a9c5567a27848f9eaa6acd79be34b9685a2f08c6f98b5ac8674",
+      "bytes": 124530,
+      "width": 1488,
+      "height": 657,
+      "pdf_page": 37,
+      "clip": [
+        53,
+        301,
+        549,
+        520
+      ]
+    },
+    {
+      "id": "fig10",
+      "kind": "paper",
+      "repo_file": "papers/rsd-arxiv-2503.13358v5/rsd-fig10.webp",
+      "source_url": "https://arxiv.org/pdf/2503.13358v5#page=40",
+      "sha256": "bba07e43786781af0c99f4b1a3301ec0ecda9a7206759b8fe8bf2ea701101546",
+      "bytes": 434060,
+      "width": 1488,
+      "height": 558,
+      "pdf_page": 40,
+      "clip": [
+        53,
+        238,
+        549,
+        424
+      ]
+    },
+    {
+      "id": "fig11",
+      "kind": "paper",
+      "repo_file": "papers/rsd-arxiv-2503.13358v5/rsd-fig11.webp",
+      "source_url": "https://arxiv.org/pdf/2503.13358v5#page=40",
+      "sha256": "f7709ab6d0beb5c7a69461dca2c7c0e18a92c87a0993d970a9bc624654528fdc",
+      "bytes": 648202,
+      "width": 1488,
+      "height": 561,
+      "pdf_page": 40,
+      "clip": [
+        53,
+        433,
+        549,
+        620
+      ]
+    },
+    {
+      "id": "table4",
+      "kind": "paper",
+      "repo_file": "papers/rsd-arxiv-2503.13358v5/rsd-table4.webp",
+      "source_url": "https://arxiv.org/pdf/2503.13358v5#page=8",
+      "sha256": "47893e86e38297135a026d0ce093ba4c7eee4865dcc5eb7802180f5e8e22f634",
+      "bytes": 28178,
+      "width": 1488,
+      "height": 276,
+      "pdf_page": 8,
+      "clip": [
+        53,
+        397,
+        549,
+        489
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/rsd-arxiv-2503.13358v5/rsd-table1.webp",
+      "source_url": "https://arxiv.org/pdf/2503.13358v5#page=6",
+      "sha256": "4c9585b31883cc06f9de34c0e20fbb8469f020b28739ec7b73b7053c99a3727c",
+      "bytes": 47354,
+      "width": 1491,
+      "height": 597,
+      "pdf_page": 6,
+      "clip": [
+        53,
+        64,
+        550,
+        263
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/rsd-arxiv-2503.13358v5/rsd-teaching.webp",
+      "source_url": "https://arxiv.org/abs/2503.13358v5",
+      "sha256": "766e51c92edbbf659ed88d20514aef9dd66137eff9638f4dd2cf855cac2044bb",
+      "bytes": 13290,
+      "width": 1332,
+      "height": 594,
+      "pdf_page": null,
+      "clip": null
+    }
+  ]
+}
