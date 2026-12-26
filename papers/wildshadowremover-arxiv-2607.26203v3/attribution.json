@@ -1,0 +1,172 @@
+{
+  "title": "WildShadowRemover: In-the-Wild Video Shadow Removal via Detail-Preserving Video Diffusion Models",
+  "authors": [
+    "Jiamin Xu",
+    "Cong Wang",
+    "Zheng Dong",
+    "Chi Wang",
+    "Renshu Gu",
+    "Weiwei Xu",
+    "Gang Xu"
+  ],
+  "version": "arXiv:2607.26203v3",
+  "source": "https://arxiv.org/pdf/2607.26203v3",
+  "source_sha256": "73d6ee113b4fc0b596a314dfb7a9b9ffdb402b363bdf572e04b2187c755639bd",
+  "purpose": "Noncommercial explanatory figures, faithful source crops; original PDF linked",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "page": 1,
+      "source_url": "https://arxiv.org/pdf/2607.26203v3#page=1",
+      "repo_file": "papers/wildshadowremover-arxiv-2607.26203v3/fig1.png",
+      "sha256": "ffee92fd728a7c544478d76fb479a907d55143851b78fe17de8e165dab46bae4",
+      "bytes": 787440,
+      "width": 729,
+      "height": 684
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "page": 3,
+      "source_url": "https://arxiv.org/pdf/2607.26203v3#page=3",
+      "repo_file": "papers/wildshadowremover-arxiv-2607.26203v3/fig2.png",
+      "sha256": "28538e6daefef2597ad3bc889ada5212071ec051f901de069c043d7cd83f399e",
+      "bytes": 633713,
+      "width": 1530,
+      "height": 705
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "page": 5,
+      "source_url": "https://arxiv.org/pdf/2607.26203v3#page=5",
+      "repo_file": "papers/wildshadowremover-arxiv-2607.26203v3/fig3.png",
+      "sha256": "84307d21c6f5ddb9db3acba006b571858d57a4e5d35dbba5bbe759798076246e",
+      "bytes": 798147,
+      "width": 732,
+      "height": 804
+    },
+    {
+      "id": "tab1",
+      "kind": "paper",
+      "page": 6,
+      "source_url": "https://arxiv.org/pdf/2607.26203v3#page=6",
+      "repo_file": "papers/wildshadowremover-arxiv-2607.26203v3/tab1.png",
+      "sha256": "fd4bcc395bfc1b73e29dcfdc25a0d7143cdbed240c9d2a341db2212109b6eeb8",
+      "bytes": 133590,
+      "width": 1530,
+      "height": 546
+    },
+    {
+      "id": "tab2",
+      "kind": "paper",
+      "page": 6,
+      "source_url": "https://arxiv.org/pdf/2607.26203v3#page=6",
+      "repo_file": "papers/wildshadowremover-arxiv-2607.26203v3/tab2.png",
+      "sha256": "c7eabf6328d253959c8b53f045b5d05f8767690434fa6b830a6adf929d0af0e3",
+      "bytes": 72476,
+      "width": 732,
+      "height": 447
+    },
+    {
+      "id": "tab3",
+      "kind": "paper",
+      "page": 6,
+      "source_url": "https://arxiv.org/pdf/2607.26203v3#page=6",
+      "repo_file": "papers/wildshadowremover-arxiv-2607.26203v3/tab3.png",
+      "sha256": "5c85d9bdf85930cd69721cf7ca3a50698e1a57fdc94b89e95343c0b4abe75f3d",
+      "bytes": 37159,
+      "width": 717,
+      "height": 294
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "page": 7,
+      "source_url": "https://arxiv.org/pdf/2607.26203v3#page=7",
+      "repo_file": "papers/wildshadowremover-arxiv-2607.26203v3/fig4.png",
+      "sha256": "4601183a0f17667b276b98218e38ca2dbc11a4d6d53baea19ac77cbbe5c96765",
+      "bytes": 1095795,
+      "width": 1530,
+      "height": 807
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "page": 7,
+      "source_url": "https://arxiv.org/pdf/2607.26203v3#page=7",
+      "repo_file": "papers/wildshadowremover-arxiv-2607.26203v3/fig5.png",
+      "sha256": "2373107e73273c7a793077e4d06ae6920fecb1a089a3d0d334b9f65d77cec031",
+      "bytes": 545369,
+      "width": 732,
+      "height": 483
+    },
+    {
+      "id": "tab4",
+      "kind": "paper",
+      "page": 7,
+      "source_url": "https://arxiv.org/pdf/2607.26203v3#page=7",
+      "repo_file": "papers/wildshadowremover-arxiv-2607.26203v3/tab4.png",
+      "sha256": "6c91c9bb6fdc0a24a96e2df75fe7fe9b6dfdfde413bd280d427437e6253e444a",
+      "bytes": 65234,
+      "width": 732,
+      "height": 402
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "page": 11,
+      "source_url": "https://arxiv.org/pdf/2607.26203v3#page=11",
+      "repo_file": "papers/wildshadowremover-arxiv-2607.26203v3/fig6.png",
+      "sha256": "05c88bc906da0f4221e2ec85e257c44ac6722c8d9b425306a429e4b221afd696",
+      "bytes": 2314318,
+      "width": 1530,
+      "height": 1059
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "page": 11,
+      "source_url": "https://arxiv.org/pdf/2607.26203v3#page=11",
+      "repo_file": "papers/wildshadowremover-arxiv-2607.26203v3/fig7.png",
+      "sha256": "08df858b0bb724a2cc2852a56a1e9366056db099fdc6859d22d3ce79a228e86a",
+      "bytes": 1980168,
+      "width": 1530,
+      "height": 819
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "page": 12,
+      "source_url": "https://arxiv.org/pdf/2607.26203v3#page=12",
+      "repo_file": "papers/wildshadowremover-arxiv-2607.26203v3/fig8.png",
+      "sha256": "c42f1b3378902cf18a033801ccd19279a11163f5a729eee86f1a22daf65282bc",
+      "bytes": 2371418,
+      "width": 1530,
+      "height": 822
+    },
+    {
+      "id": "fig9",
+      "kind": "paper",
+      "page": 13,
+      "source_url": "https://arxiv.org/pdf/2607.26203v3#page=13",
+      "repo_file": "papers/wildshadowremover-arxiv-2607.26203v3/fig9.png",
+      "sha256": "3e35fc6ee9ac20600337111348b970ba8d509e9ba5cf08a913f9aec02d29f3f0",
+      "bytes": 1374343,
+      "width": 732,
+      "height": 984
+    },
+    {
+      "id": "tab5",
+      "kind": "paper",
+      "page": 13,
+      "source_url": "https://arxiv.org/pdf/2607.26203v3#page=13",
+      "repo_file": "papers/wildshadowremover-arxiv-2607.26203v3/tab5.png",
+      "sha256": "a27a5c9761eb65e42fd69c5dc8c02891a7497d09496f869c4290dc07df07a8bc",
+      "bytes": 31733,
+      "width": 732,
+      "height": 261
+    }
+  ]
+}
