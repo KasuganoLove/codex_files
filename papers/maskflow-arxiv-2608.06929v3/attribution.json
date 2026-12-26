@@ -1,0 +1,237 @@
+{
+  "paper": "MaskFlow: Precise, Consistent and Seamless Regional Image Editing",
+  "authors": [
+    "Rui Xu",
+    "Yang Yong",
+    "Shunzi Yang",
+    "Ruihao Gong",
+    "Chengtao Lv"
+  ],
+  "source": "https://arxiv.org/pdf/2608.06929v3",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/maskflow-arxiv-2608.06929v3/mask-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.06929v3#page=1",
+      "sha256": "3961ab39464c8e1f16f17573f738a25792134a85ea9de775d9416cb9a9e47ddf",
+      "bytes": 471122,
+      "width": 1604,
+      "height": 1248,
+      "pdf_page": 1,
+      "clip": [
+        105,
+        210,
+        506,
+        522
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/maskflow-arxiv-2608.06929v3/mask-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2608.06929v3#page=4",
+      "sha256": "bd432d8ef2df1c19fd9126c1da1573a432b58f1a59d90a27daf0a15cb767cf7e",
+      "bytes": 184814,
+      "width": 1600,
+      "height": 876,
+      "pdf_page": 4,
+      "clip": [
+        105,
+        64,
+        505,
+        283
+      ]
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "repo_file": "papers/maskflow-arxiv-2608.06929v3/mask-fig3.webp",
+      "source_url": "https://arxiv.org/pdf/2608.06929v3#page=5",
+      "sha256": "d73a741fbd2e4481bf289a4d5fb9516b0f21aeb1c79bc8568619bcbdc4810f15",
+      "bytes": 145246,
+      "width": 1600,
+      "height": 672,
+      "pdf_page": 5,
+      "clip": [
+        105,
+        57,
+        505,
+        225
+      ]
+    },
+    {
+      "id": "fig4a",
+      "kind": "paper",
+      "repo_file": "papers/maskflow-arxiv-2608.06929v3/mask-fig4a.webp",
+      "source_url": "https://arxiv.org/pdf/2608.06929v3#page=8",
+      "sha256": "fef7c6d9b6801db9c4fc268d4eaf32d8dd151bd13c6f3df5031b70e98ae6dec1",
+      "bytes": 363628,
+      "width": 2125,
+      "height": 895,
+      "pdf_page": 8,
+      "clip": [
+        80,
+        40,
+        505,
+        219
+      ]
+    },
+    {
+      "id": "fig4b",
+      "kind": "paper",
+      "repo_file": "papers/maskflow-arxiv-2608.06929v3/mask-fig4b.webp",
+      "source_url": "https://arxiv.org/pdf/2608.06929v3#page=8",
+      "sha256": "f335268c78a014df0b2d870f9d0f6256cf0fdf20821bef8e78e5159f179d837c",
+      "bytes": 476068,
+      "width": 2125,
+      "height": 920,
+      "pdf_page": 8,
+      "clip": [
+        80,
+        218,
+        505,
+        402
+      ]
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "repo_file": "papers/maskflow-arxiv-2608.06929v3/mask-fig7.webp",
+      "source_url": "https://arxiv.org/pdf/2608.06929v3#page=14",
+      "sha256": "0c5bc0d4da35a1ece12ea147f507eab99d4d588c9b6d3044feccf0de5bd11771",
+      "bytes": 90164,
+      "width": 1600,
+      "height": 568,
+      "pdf_page": 14,
+      "clip": [
+        105,
+        155,
+        505,
+        297
+      ]
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "repo_file": "papers/maskflow-arxiv-2608.06929v3/mask-table1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.06929v3#page=7",
+      "sha256": "130ca90cd2beb121a6728211db4552d48e03decaca94629ebaee6b2c39cc3cb5",
+      "bytes": 233602,
+      "width": 1200,
+      "height": 963,
+      "pdf_page": 7,
+      "clip": [
+        106,
+        86,
+        506,
+        407
+      ]
+    },
+    {
+      "id": "table2fig5",
+      "kind": "paper",
+      "repo_file": "papers/maskflow-arxiv-2608.06929v3/mask-table2fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2608.06929v3#page=9",
+      "sha256": "9ca7b9f5100413f19707bd938d45fb66504bff328e9dab851539d5ba071984e2",
+      "bytes": 40036,
+      "width": 1200,
+      "height": 321,
+      "pdf_page": 9,
+      "clip": [
+        106,
+        78,
+        506,
+        185
+      ]
+    },
+    {
+      "id": "table3fig6",
+      "kind": "paper",
+      "repo_file": "papers/maskflow-arxiv-2608.06929v3/mask-table3fig6.webp",
+      "source_url": "https://arxiv.org/pdf/2608.06929v3#page=9",
+      "sha256": "dd2fe39406bf954a9fdcabeba75a5496d34d58c845a1cbdba1a58fcaa26d64fc",
+      "bytes": 137538,
+      "width": 1200,
+      "height": 639,
+      "pdf_page": 9,
+      "clip": [
+        106,
+        198,
+        506,
+        411
+      ]
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "repo_file": "papers/maskflow-arxiv-2608.06929v3/mask-fig8.webp",
+      "source_url": "https://arxiv.org/pdf/2608.06929v3#page=18",
+      "sha256": "543ba8cd3374a01c39468f8dcd4c2bac9260e970109a28f0ff5fe740dd617729",
+      "bytes": 123400,
+      "width": 1197,
+      "height": 783,
+      "pdf_page": 18,
+      "clip": [
+        107,
+        90,
+        506,
+        351
+      ]
+    },
+    {
+      "id": "fig9",
+      "kind": "paper",
+      "repo_file": "papers/maskflow-arxiv-2608.06929v3/mask-fig9.webp",
+      "source_url": "https://arxiv.org/pdf/2608.06929v3#page=18",
+      "sha256": "e483f0209765a3586d83bbc57c911f9c90f854cd6b0ad924b4f92a655a7ee6a6",
+      "bytes": 61832,
+      "width": 663,
+      "height": 456,
+      "pdf_page": 18,
+      "clip": [
+        285,
+        388,
+        506,
+        540
+      ]
+    },
+    {
+      "id": "fig13-case3",
+      "kind": "paper",
+      "repo_file": "papers/maskflow-arxiv-2608.06929v3/mask-fig13-case3.webp",
+      "source_url": "https://arxiv.org/pdf/2608.06929v3#page=22",
+      "sha256": "348c38d256ee1f1d5dd6a3872e9bf4aee2692c99757f6b766bbf7f0116d73ba6",
+      "bytes": 542726,
+      "width": 2400,
+      "height": 1043,
+      "pdf_page": 22,
+      "clip": null
+    },
+    {
+      "id": "fig15-case1",
+      "kind": "paper",
+      "repo_file": "papers/maskflow-arxiv-2608.06929v3/mask-fig15-case1.webp",
+      "source_url": "https://arxiv.org/pdf/2608.06929v3#page=24",
+      "sha256": "268c80c54083d52f83d2afcbb92ad2e3197d10b1fc1609174f20fab397c0ba3c",
+      "bytes": 751012,
+      "width": 2400,
+      "height": 1368,
+      "pdf_page": 24,
+      "clip": null
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/maskflow-arxiv-2608.06929v3/mask-teaching.webp",
+      "source_url": "https://arxiv.org/abs/2608.06929v3",
+      "sha256": "63e9b9f93cd84eeadab63ff4a8345152f00c6e9a6c953a14683f28e3948fd6b2",
+      "bytes": 41422,
+      "width": 1332,
+      "height": 630,
+      "pdf_page": null,
+      "clip": null
+    }
+  ]
+}

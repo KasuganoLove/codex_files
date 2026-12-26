@@ -1,0 +1,245 @@
+{
+  "paper": "FlowMimic: Mask-free Visual Editing and Generation with Pixel-pair Warped Flow Field for Online Video Editing Data Generation and Modality Mimicry",
+  "authors": [
+    "Dingyun Zhang",
+    "Lixue Gong",
+    "Wei Liu"
+  ],
+  "source": "https://arxiv.org/pdf/2607.18227v3",
+  "purpose": "Attributed original figures and tables for noncommercial paper explanation; self-authored teaching plots separately identified.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "repo_file": "papers/flowmimic-arxiv-2607.18227v3/flow-fig1.webp",
+      "source_url": "https://arxiv.org/pdf/2607.18227v3#page=1",
+      "sha256": "badfadf281e50486a559d9bab4835f9898fe7a378ac5cc1541905e8a3b1e915d",
+      "bytes": 339186,
+      "width": 1497,
+      "height": 1263,
+      "pdf_page": 1,
+      "clip": [
+        48,
+        198,
+        547,
+        619
+      ]
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "repo_file": "papers/flowmimic-arxiv-2607.18227v3/flow-fig2.webp",
+      "source_url": "https://arxiv.org/pdf/2607.18227v3#page=5",
+      "sha256": "ef405de9afaf631f481d201c86c6fc720605e1f204d4af915f465ea29dfb693b",
+      "bytes": 267974,
+      "width": 1497,
+      "height": 1446,
+      "pdf_page": 5,
+      "clip": [
+        48,
+        70,
+        547,
+        552
+      ]
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "repo_file": "papers/flowmimic-arxiv-2607.18227v3/flow-fig4.webp",
+      "source_url": "https://arxiv.org/pdf/2607.18227v3#page=12",
+      "sha256": "916f20b17d6c5b7cf766b54585d697a05799d74cb2e308d3bfafacd6ef9948f7",
+      "bytes": 235362,
+      "width": 1497,
+      "height": 1458,
+      "pdf_page": 12,
+      "clip": [
+        48,
+        70,
+        547,
+        556
+      ]
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "repo_file": "papers/flowmimic-arxiv-2607.18227v3/flow-fig5.webp",
+      "source_url": "https://arxiv.org/pdf/2607.18227v3#page=13",
+      "sha256": "6f32217f6fe56f91c853c35377029d3c43ad568155825fe3d40b5775f7ea15df",
+      "bytes": 367084,
+      "width": 1497,
+      "height": 696,
+      "pdf_page": 13,
+      "clip": [
+        48,
+        70,
+        547,
+        302
+      ]
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "repo_file": "papers/flowmimic-arxiv-2607.18227v3/flow-fig6.webp",
+      "source_url": "https://arxiv.org/pdf/2607.18227v3#page=14",
+      "sha256": "029d12567c6b622394c2bb41d0a4829a44869ead872af6dec90644d0b8523893",
+      "bytes": 326640,
+      "width": 1497,
+      "height": 1350,
+      "pdf_page": 14,
+      "clip": [
+        48,
+        70,
+        547,
+        520
+      ]
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "repo_file": "papers/flowmimic-arxiv-2607.18227v3/flow-fig7.webp",
+      "source_url": "https://arxiv.org/pdf/2607.18227v3#page=18",
+      "sha256": "f585fd4ee9b08486e82c8383a6a022f3c6ea401929fdcdd1dde70186cda4bb20",
+      "bytes": 262180,
+      "width": 1497,
+      "height": 924,
+      "pdf_page": 18,
+      "clip": [
+        48,
+        69,
+        547,
+        377
+      ]
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "repo_file": "papers/flowmimic-arxiv-2607.18227v3/flow-fig8.webp",
+      "source_url": "https://arxiv.org/pdf/2607.18227v3#page=19",
+      "sha256": "409e24e0704997396d8d0913657d56d485990fab4dc814f0e08a25bc8c9fdee0",
+      "bytes": 870476,
+      "width": 1497,
+      "height": 1527,
+      "pdf_page": 19,
+      "clip": [
+        48,
+        70,
+        547,
+        579
+      ]
+    },
+    {
+      "id": "fig12",
+      "kind": "paper",
+      "repo_file": "papers/flowmimic-arxiv-2607.18227v3/flow-fig12.webp",
+      "source_url": "https://arxiv.org/pdf/2607.18227v3#page=24",
+      "sha256": "cb3c231e94511319cb6d81518ba32a4060fa415d6e1dda53a2227173d0389916",
+      "bytes": 819478,
+      "width": 1497,
+      "height": 1551,
+      "pdf_page": 24,
+      "clip": [
+        48,
+        70,
+        547,
+        587
+      ]
+    },
+    {
+      "id": "fig16",
+      "kind": "paper",
+      "repo_file": "papers/flowmimic-arxiv-2607.18227v3/flow-fig16.webp",
+      "source_url": "https://arxiv.org/pdf/2607.18227v3#page=28",
+      "sha256": "54462207293965d607d7c8ebc0cfa0de0eea4a654b1260c5a653b0e1799db89e",
+      "bytes": 650212,
+      "width": 1497,
+      "height": 1446,
+      "pdf_page": 28,
+      "clip": [
+        48,
+        70,
+        547,
+        552
+      ]
+    },
+    {
+      "id": "fig22",
+      "kind": "paper",
+      "repo_file": "papers/flowmimic-arxiv-2607.18227v3/flow-fig22.webp",
+      "source_url": "https://arxiv.org/pdf/2607.18227v3#page=34",
+      "sha256": "43809403d03b2470020526a4c35322922bfda8baaaf47422a4fde63d02dd74d1",
+      "bytes": 825500,
+      "width": 1497,
+      "height": 1785,
+      "pdf_page": 34,
+      "clip": [
+        48,
+        70,
+        547,
+        665
+      ]
+    },
+    {
+      "id": "fig25",
+      "kind": "paper",
+      "repo_file": "papers/flowmimic-arxiv-2607.18227v3/flow-fig25.webp",
+      "source_url": "https://arxiv.org/pdf/2607.18227v3#page=37",
+      "sha256": "e1f31f393655b175bfd69976739aea4a34482c5cb5dc476c7db3931dfebf8f7a",
+      "bytes": 334234,
+      "width": 1497,
+      "height": 807,
+      "pdf_page": 37,
+      "clip": [
+        48,
+        70,
+        547,
+        339
+      ]
+    },
+    {
+      "id": "fig26",
+      "kind": "paper",
+      "repo_file": "papers/flowmimic-arxiv-2607.18227v3/flow-fig26.webp",
+      "source_url": "https://arxiv.org/pdf/2607.18227v3#page=38",
+      "sha256": "8e6a001a52629e5f82e3eb33e1c0e9f330641c3cfb2b34a7d01fdded3ae9e5b2",
+      "bytes": 562308,
+      "width": 1497,
+      "height": 1179,
+      "pdf_page": 38,
+      "clip": [
+        48,
+        70,
+        547,
+        463
+      ]
+    },
+    {
+      "id": "fig28",
+      "kind": "paper",
+      "repo_file": "papers/flowmimic-arxiv-2607.18227v3/flow-fig28.webp",
+      "source_url": "https://arxiv.org/pdf/2607.18227v3#page=40",
+      "sha256": "a34a95dab78aba4b9982b20e6eff31d852f770a9cfd2d34db7abbe94f4022f2d",
+      "bytes": 342492,
+      "width": 720,
+      "height": 1602,
+      "pdf_page": 40,
+      "clip": [
+        48,
+        70,
+        288,
+        604
+      ]
+    },
+    {
+      "id": "teaching",
+      "kind": "teaching",
+      "repo_file": "papers/flowmimic-arxiv-2607.18227v3/flow-teaching.webp",
+      "source_url": "https://arxiv.org/abs/2607.18227v3",
+      "sha256": "20aca2839b003eac86ba4c4a358c72573df9c164c185b66c80dfda5344d7a138",
+      "bytes": 32436,
+      "width": 1365,
+      "height": 595,
+      "pdf_page": null,
+      "clip": null
+    }
+  ]
+}
