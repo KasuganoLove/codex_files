@@ -1,0 +1,253 @@
+{
+  "papers": [
+    {
+      "title": "Consistency Models for Fast MRI Reconstruction Using Regularization by Denoising",
+      "authors": "Author title page in fixed primary source",
+      "source": "https://arxiv.org/pdf/2608.20561v1",
+      "source_sha256": "81620b9b6fe0be559cf29f46724dd60b65d31a40644019a4383fcf3e8c47fcc3"
+    }
+  ],
+  "purpose": "Attributed original figures and self-authored teaching assets; byte-matched live native files, faithful PNG for SVG display. No note or unpublished content.",
+  "assets": [
+    {
+      "id": "eq-forward",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1",
+      "label": "Eq1; §4.2; functions/mri_function.py:A/At",
+      "native_sha256": "56dbc2e2a605968aef1ddaa0f887b34db63681dde7a14da63fe180b6c8ae2572",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/56dbc2e2a605968aef1ddaa0f887b34db63681dde7a14da63fe180b6c8ae2572.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/56dbc2e2a605968aef1ddaa0f887b34db63681dde7a14da63fe180b6c8ae2572.png",
+      "display_sha256": "7d7a2a91d335bae4b05ba9c805b8a9920b39271835cbf86c8aa0685c0b1ee21e",
+      "width": 1137,
+      "height": 290
+    },
+    {
+      "id": "fig1",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=4",
+      "label": "PDFp4 Figure1",
+      "native_sha256": "c14f5745a8eda480f5b656eb9a3638f1a4ae9971a03faf8a8f85a3577645d693",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/c14f5745a8eda480f5b656eb9a3638f1a4ae9971a03faf8a8f85a3577645d693.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/c14f5745a8eda480f5b656eb9a3638f1a4ae9971a03faf8a8f85a3577645d693.png",
+      "display_sha256": "4ef02475348f02786bd3566df887f0487593800cc4660b987a376e94f5ffbb13",
+      "width": 2496,
+      "height": 1038
+    },
+    {
+      "id": "algorithm1",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=6",
+      "label": "PDFp6 Algorithm1",
+      "native_sha256": "cc0e7a237276cd61695760d6beab08131d803aecf116e8bc7a090f87d3e110c2",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/cc0e7a237276cd61695760d6beab08131d803aecf116e8bc7a090f87d3e110c2.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/cc0e7a237276cd61695760d6beab08131d803aecf116e8bc7a090f87d3e110c2.png",
+      "display_sha256": "3beb705accb3928c3b5ed6243c6d2f2133e332c8b19f33ee2a4b0e113aef7521",
+      "width": 2496,
+      "height": 1596
+    },
+    {
+      "id": "fig2",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=6",
+      "label": "PDFp6 Figure2",
+      "native_sha256": "5fb6c1ea8db5bd09bc9afd2b5e801454df76c0ed0b64825fe917fef9a60b8567",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/5fb6c1ea8db5bd09bc9afd2b5e801454df76c0ed0b64825fe917fef9a60b8567.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/5fb6c1ea8db5bd09bc9afd2b5e801454df76c0ed0b64825fe917fef9a60b8567.png",
+      "display_sha256": "f3263c391c70c26c1c65bf54ea9e4162c674ce440f4f7ded251d7e7cab64381f",
+      "width": 2496,
+      "height": 1032
+    },
+    {
+      "id": "eq-loop",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1",
+      "label": "Eqs11–13; Algorithm1; explicit teaching reindexing",
+      "native_sha256": "82d6b015f5dc9c7665c6aee1ec9a84d018fb8a4fe963d1a54e6858c8cfd3016e",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/82d6b015f5dc9c7665c6aee1ec9a84d018fb8a4fe963d1a54e6858c8cfd3016e.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/82d6b015f5dc9c7665c6aee1ec9a84d018fb8a4fe963d1a54e6858c8cfd3016e.png",
+      "display_sha256": "2f6b541d16408d5710010a309b71fd2115be8e9e6d504f827530e3910d1ee96e",
+      "width": 1329,
+      "height": 453
+    },
+    {
+      "id": "teaching-loop",
+      "evidence_kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1",
+      "label": "Own synthesis of Algorithm1 and static CG call count",
+      "native_sha256": "a6370d14433be6024405ab3f0c758f62c82c8ac60cb9c328bda438120533533d",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/a6370d14433be6024405ab3f0c758f62c82c8ac60cb9c328bda438120533533d.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/a6370d14433be6024405ab3f0c758f62c82c8ac60cb9c328bda438120533533d.png",
+      "display_sha256": "cfd17c1b390da52e2cc474517bd5ad1bdd1c2071fa717b3f66440e60c46947e7",
+      "width": 1973,
+      "height": 925
+    },
+    {
+      "id": "eq-df",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1",
+      "label": "Eq12; Algorithm1 line5; own scalar reduction",
+      "native_sha256": "637413d45a8243297224c8dc7c86b4d5945b902bd254c9885f55d9e64fb8a732",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/637413d45a8243297224c8dc7c86b4d5945b902bd254c9885f55d9e64fb8a732.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/637413d45a8243297224c8dc7c86b4d5945b902bd254c9885f55d9e64fb8a732.png",
+      "display_sha256": "9e07b1c85f6c269d683a549815e533647d8f0cb36cfd26ad5874b66d1df9c19f",
+      "width": 1111,
+      "height": 471
+    },
+    {
+      "id": "teaching-df-tradeoff",
+      "evidence_kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1",
+      "label": "Own exact scalar solution",
+      "native_sha256": "5b3311c6e37119f5811449151101d9f1bf72197259d68805d9aafdb18ced9a8b",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/5b3311c6e37119f5811449151101d9f1bf72197259d68805d9aafdb18ced9a8b.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/5b3311c6e37119f5811449151101d9f1bf72197259d68805d9aafdb18ced9a8b.png",
+      "display_sha256": "dce88c24a6800e4c16f79557a5d451d0a56fb6ee5386b50fcec84171a591ccf6",
+      "width": 2266,
+      "height": 960
+    },
+    {
+      "id": "tab1",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=7",
+      "label": "PDFp7 Table1",
+      "native_sha256": "b963141c872cdbe6b80776574f8f792a04e8196e314c6889700583ec968639e8",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/b963141c872cdbe6b80776574f8f792a04e8196e314c6889700583ec968639e8.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/b963141c872cdbe6b80776574f8f792a04e8196e314c6889700583ec968639e8.png",
+      "display_sha256": "534975d07c8fe02471a507ac8e1f026e3f2150c14ab23fa87385fa1d3f124560",
+      "width": 2766,
+      "height": 630
+    },
+    {
+      "id": "eq-schedule",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1",
+      "label": "Eqs14–16; §4.3; teaching reindexing",
+      "native_sha256": "13c92efc2093d7fedcab87e1f55e8b775618d37162d6db407adcd32c95a810be",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/13c92efc2093d7fedcab87e1f55e8b775618d37162d6db407adcd32c95a810be.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/13c92efc2093d7fedcab87e1f55e8b775618d37162d6db407adcd32c95a810be.png",
+      "display_sha256": "10da6225496393cefe1dc808a019e5d949a5ce3dcce1cee599c8e22f48cdbc8d",
+      "width": 1210,
+      "height": 679
+    },
+    {
+      "id": "eq-cm",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1",
+      "label": "functions/cm_red_scheme.py:6–16,86–98",
+      "native_sha256": "4d3cb7dd09b65e1165b175cac095290b7b7aeb5220a6a6e2693761d9e7cde134",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/4d3cb7dd09b65e1165b175cac095290b7b7aeb5220a6a6e2693761d9e7cde134.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/4d3cb7dd09b65e1165b175cac095290b7b7aeb5220a6a6e2693761d9e7cde134.png",
+      "display_sha256": "1e1c21e23bf07534913c25dca87437fd115f32b124277ba4d7e19e86bbe4433d",
+      "width": 1515,
+      "height": 624
+    },
+    {
+      "id": "eq-red",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1",
+      "label": "Eq10 assumptions; own explicit derivative",
+      "native_sha256": "2c6d9b39c7b58a7a41abd6e85101ad1c0eb8d34f46f086c464dfde0fa1f93f53",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/2c6d9b39c7b58a7a41abd6e85101ad1c0eb8d34f46f086c464dfde0fa1f93f53.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/2c6d9b39c7b58a7a41abd6e85101ad1c0eb8d34f46f086c464dfde0fa1f93f53.png",
+      "display_sha256": "bceec0f60e71bda8f790c96f5962c11cbcc82579ce9596a6c89fb74d0fd86441",
+      "width": 1365,
+      "height": 466
+    },
+    {
+      "id": "fig3",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=8",
+      "label": "PDFp8 Figure3",
+      "native_sha256": "9ca60a2d927682d4fc6cccd105879cedbca1a5344d1c7f3261808d3290ea7989",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/9ca60a2d927682d4fc6cccd105879cedbca1a5344d1c7f3261808d3290ea7989.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/9ca60a2d927682d4fc6cccd105879cedbca1a5344d1c7f3261808d3290ea7989.png",
+      "display_sha256": "df8d1368793b26f9d56ba10a4749b5dc75b8d73a786f44be08297bfc4a080ad9",
+      "width": 2766,
+      "height": 3162
+    },
+    {
+      "id": "tab2",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=10",
+      "label": "PDFp10 Table2",
+      "native_sha256": "8dbf92c21c09d5cbfaefea5381999a92676e661047cdf07b8ab510bdb350880f",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/8dbf92c21c09d5cbfaefea5381999a92676e661047cdf07b8ab510bdb350880f.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/8dbf92c21c09d5cbfaefea5381999a92676e661047cdf07b8ab510bdb350880f.png",
+      "display_sha256": "5b7f3f58f35a89e55de9f7a25e853e65ed14c001bb27038a32b40a3d5d41a17b",
+      "width": 2766,
+      "height": 1332
+    },
+    {
+      "id": "fig4",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=9",
+      "label": "PDFp9 Figure4",
+      "native_sha256": "1a9008c0b561ce22f6279ab272e9ff89567598c89a150e59843d3dbc6c88680b",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/1a9008c0b561ce22f6279ab272e9ff89567598c89a150e59843d3dbc6c88680b.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/1a9008c0b561ce22f6279ab272e9ff89567598c89a150e59843d3dbc6c88680b.png",
+      "display_sha256": "1e3c15cf37052a17bc103a3fad6b8d682072afd28ff5cdd123475eeaa6f4270f",
+      "width": 2766,
+      "height": 3078
+    },
+    {
+      "id": "tab3",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=11",
+      "label": "PDFp11 Table3",
+      "native_sha256": "ec6e6f0da2a452828c45a88ddb1a14a9ccb0ae0f1ebea1a10e520a6f55616ac2",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/ec6e6f0da2a452828c45a88ddb1a14a9ccb0ae0f1ebea1a10e520a6f55616ac2.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/ec6e6f0da2a452828c45a88ddb1a14a9ccb0ae0f1ebea1a10e520a6f55616ac2.png",
+      "display_sha256": "05a57b8f27f10c1788fc2b9ad65110cddae1a1b04b352e4b3437de87f2ab9521",
+      "width": 2766,
+      "height": 1320
+    },
+    {
+      "id": "fig5",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=12",
+      "label": "PDFp12 Figure5",
+      "native_sha256": "06286c481d51791531f455d71e4278495c5fdd6e08fe0bcdacbd491be9604413",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/06286c481d51791531f455d71e4278495c5fdd6e08fe0bcdacbd491be9604413.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/06286c481d51791531f455d71e4278495c5fdd6e08fe0bcdacbd491be9604413.png",
+      "display_sha256": "cd61b9f573c865e0f992b9a3507db281f5d45a037ea2b2a14b394d573a6f3286",
+      "width": 2766,
+      "height": 1650
+    },
+    {
+      "id": "tab4",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=12",
+      "label": "PDFp12 Table4",
+      "native_sha256": "2905e062f4d94e5156494ac58728b53fbb9ba883d3d9717d8553e0fb89806511",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/2905e062f4d94e5156494ac58728b53fbb9ba883d3d9717d8553e0fb89806511.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/2905e062f4d94e5156494ac58728b53fbb9ba883d3d9717d8553e0fb89806511.png",
+      "display_sha256": "c0ad58d26cef94d35b93a4bfb146fbce7c8f3b3c97c6f224ae4f270399418d06",
+      "width": 2766,
+      "height": 846
+    },
+    {
+      "id": "fig6",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1#page=13",
+      "label": "PDFp13 Figure6",
+      "native_sha256": "726a3ade4cbf6d35909ee1c95440751ffd3311f89f656cccf8ab159384f6638f",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/726a3ade4cbf6d35909ee1c95440751ffd3311f89f656cccf8ab159384f6638f.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/726a3ade4cbf6d35909ee1c95440751ffd3311f89f656cccf8ab159384f6638f.png",
+      "display_sha256": "cdd726f4e3669532b08f4fb6acf318d4d80340e6ffa2fad0874dfc314b179a59",
+      "width": 2766,
+      "height": 1320
+    },
+    {
+      "id": "teaching-actual-masks",
+      "evidence_kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2608.20561v1",
+      "label": "Fixed source mask arrays; own visualization",
+      "native_sha256": "7038f5d290a2b38d91092d103d251fd9695d3a3c37fecfe73bc21c90ef65603b",
+      "original_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/7038f5d290a2b38d91092d103d251fd9695d3a3c37fecfe73bc21c90ef65603b.svg",
+      "display_repo_file": "papers/cmred-arxiv-2608.20561v1/historical/7038f5d290a2b38d91092d103d251fd9695d3a3c37fecfe73bc21c90ef65603b.png",
+      "display_sha256": "0cefccb857992ec76e96963dd7baa8bc51852c2046e08aa1c4cb000cf9e2eb64",
+      "width": 2496,
+      "height": 1152
+    }
+  ]
+}
