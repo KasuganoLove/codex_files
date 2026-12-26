@@ -1,0 +1,138 @@
+{
+  "title": "Dynamic-in-Few-Step: Unifying Dynamic Computation and Few-Step Distillation for Efficient Video Generation",
+  "authors": [
+    "Yu Cheng",
+    "Siyue Yao",
+    "Shanyan Guan",
+    "Wei Li",
+    "Fajie Yuan",
+    "Zhongang Qi"
+  ],
+  "version": "arXiv:2607.06631v2",
+  "source": "https://arxiv.org/pdf/2607.06631v2",
+  "source_sha256": "4ec4fbb5dafa14cbf0570c44713435afa085cc02d4aca32afc08ff0ca29905d1",
+  "purpose": "Noncommercial explanatory figures, faithful source crops; original PDF linked",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "page": 5,
+      "source_url": "https://arxiv.org/pdf/2607.06631v2#page=5",
+      "repo_file": "papers/difs-arxiv-2607.06631v2/fig1.png",
+      "sha256": "4ff18b3d32cd35db7da09f74ef0f3ced62776581bcf420ac466c2b3392e35610",
+      "bytes": 307125,
+      "width": 1212,
+      "height": 963
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "page": 8,
+      "source_url": "https://arxiv.org/pdf/2607.06631v2#page=8",
+      "repo_file": "papers/difs-arxiv-2607.06631v2/fig2.png",
+      "sha256": "4d736d44c7d19c508d7598a3ee3cd3a0a78f57600e6563cff723d65dcda6f753",
+      "bytes": 961875,
+      "width": 1212,
+      "height": 525
+    },
+    {
+      "id": "tab1",
+      "kind": "paper",
+      "page": 9,
+      "source_url": "https://arxiv.org/pdf/2607.06631v2#page=9",
+      "repo_file": "papers/difs-arxiv-2607.06631v2/tab1.png",
+      "sha256": "209b0c6766328de9b0bce09c3d77dac401b1ba08e1b750f6f8a56d74950bf74b",
+      "bytes": 201370,
+      "width": 1212,
+      "height": 756
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "page": 10,
+      "source_url": "https://arxiv.org/pdf/2607.06631v2#page=10",
+      "repo_file": "papers/difs-arxiv-2607.06631v2/fig3.png",
+      "sha256": "d5bb1041c1a0ac291cfe44c464c4fc88c542907cd7fc8741da8792924a2f3544",
+      "bytes": 1660174,
+      "width": 1212,
+      "height": 1053
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "page": 11,
+      "source_url": "https://arxiv.org/pdf/2607.06631v2#page=11",
+      "repo_file": "papers/difs-arxiv-2607.06631v2/fig4.png",
+      "sha256": "7470c235bf8b08ad689c3de9d7b020fa44c2c3ef9721adfb5caa8d83b3727891",
+      "bytes": 82161,
+      "width": 1212,
+      "height": 711
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "page": 15,
+      "source_url": "https://arxiv.org/pdf/2607.06631v2#page=15",
+      "repo_file": "papers/difs-arxiv-2607.06631v2/fig5.png",
+      "sha256": "09a6cbf59879f206c179c499d109cd073d65512493f72a5a2149228ee3858e54",
+      "bytes": 2003170,
+      "width": 1212,
+      "height": 981
+    },
+    {
+      "id": "tab2",
+      "kind": "paper",
+      "page": 16,
+      "source_url": "https://arxiv.org/pdf/2607.06631v2#page=16",
+      "repo_file": "papers/difs-arxiv-2607.06631v2/tab2.png",
+      "sha256": "e25e32cfccde0474666f738f91cffa44102cd2f0230e2b38baa0f79b91704c88",
+      "bytes": 116198,
+      "width": 1212,
+      "height": 432
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "page": 17,
+      "source_url": "https://arxiv.org/pdf/2607.06631v2#page=17",
+      "repo_file": "papers/difs-arxiv-2607.06631v2/fig6.png",
+      "sha256": "db48a59555fdb552486df333ff6dd9436c545211bd25f149dad0f53bc9365a6f",
+      "bytes": 2829505,
+      "width": 1212,
+      "height": 1563
+    },
+    {
+      "id": "tab3",
+      "kind": "paper",
+      "page": 17,
+      "source_url": "https://arxiv.org/pdf/2607.06631v2#page=17",
+      "repo_file": "papers/difs-arxiv-2607.06631v2/tab3.png",
+      "sha256": "611ae041847c73b5c5ed7a5de256eee5330b7de5160409975ef53dbe8f258975",
+      "bytes": 71875,
+      "width": 1212,
+      "height": 372
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "page": 18,
+      "source_url": "https://arxiv.org/pdf/2607.06631v2#page=18",
+      "repo_file": "papers/difs-arxiv-2607.06631v2/fig7.png",
+      "sha256": "46480812a033e0ffa9e3b1225325c2584629de5cc9f4698d02ba76b696513c55",
+      "bytes": 2194170,
+      "width": 1212,
+      "height": 1296
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "page": 19,
+      "source_url": "https://arxiv.org/pdf/2607.06631v2#page=19",
+      "repo_file": "papers/difs-arxiv-2607.06631v2/fig8.png",
+      "sha256": "2e8c526d47fa6d9424624324adfbaa35788e198029827129595d57c669cb0c28",
+      "bytes": 167884,
+      "width": 1212,
+      "height": 849
+    }
+  ]
+}
