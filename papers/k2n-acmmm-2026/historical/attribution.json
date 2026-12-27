@@ -1,0 +1,154 @@
+{
+  "papers": [
+    {
+      "title": "Detail Continuation over a Trustworthy Coarse Scale for Autoregressive Super-Resolution",
+      "authors": [
+        "Hongyi Fang",
+        "Jiahui Wu",
+        "Yichen Yue",
+        "Benjia Zhou",
+        "Dan Zeng"
+      ],
+      "source": "https://arxiv.org/pdf/2608.01823v2",
+      "source_sha256": "09abc2927f998ac578471d60df2e1406a14516f79c01e1bf81801629988fcc68",
+      "formal_doi": "10.1145/3767308.3836176",
+      "source_version": "arXiv:2608.01823v2",
+      "source_version_note": "Publication metadata only; formal ACM PDF equivalence unverified; crops from fixed arXiv v2."
+    }
+  ],
+  "purpose": "Attributed original paper crops and original teaching assets; byte-matched live native files, faithful PNG for SVG display. No notes or unpublished material.",
+  "assets": [
+    {
+      "id": "k2n-2",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.01823v2#page=3",
+      "label": "k2n-2",
+      "native_sha256": "b5a89091a06d8d83dee8df336a5e84ec02453e2fdf86d6590b9436ce1d6cdab0",
+      "original_repo_file": "papers/k2n-acmmm-2026/historical/b5a89091a06d8d83dee8df336a5e84ec02453e2fdf86d6590b9436ce1d6cdab0.webp",
+      "display_repo_file": "papers/k2n-acmmm-2026/historical/b5a89091a06d8d83dee8df336a5e84ec02453e2fdf86d6590b9436ce1d6cdab0.webp",
+      "display_sha256": "b5a89091a06d8d83dee8df336a5e84ec02453e2fdf86d6590b9436ce1d6cdab0",
+      "width": 990,
+      "height": 541
+    },
+    {
+      "id": "k2n-eq-1",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.01823v2",
+      "label": "https://arxiv.org/pdf/2608.01823v2",
+      "native_sha256": "fdecb07cdb8084d75e6b4268ade564463a86e697627502a88981af2d70f7cbd5",
+      "original_repo_file": "papers/k2n-acmmm-2026/historical/fdecb07cdb8084d75e6b4268ade564463a86e697627502a88981af2d70f7cbd5.svg",
+      "display_repo_file": "papers/k2n-acmmm-2026/historical/fdecb07cdb8084d75e6b4268ade564463a86e697627502a88981af2d70f7cbd5.png",
+      "display_sha256": "961fb94baa5015c6771cf63b80e1b6848528c31e9782c80b6d51099cf40401a4",
+      "width": 1047,
+      "height": 215
+    },
+    {
+      "id": "k2n-1",
+      "evidence_kind": "teaching",
+      "source_url": "https://arxiv.org/html/2608.01823v2#S3",
+      "label": "k2n-1",
+      "native_sha256": "6ab527b28decb9c1d2e043b089899cacd7ce6e3c58d1b37e729a81b4ff82552e",
+      "original_repo_file": "papers/k2n-acmmm-2026/historical/6ab527b28decb9c1d2e043b089899cacd7ce6e3c58d1b37e729a81b4ff82552e.webp",
+      "display_repo_file": "papers/k2n-acmmm-2026/historical/6ab527b28decb9c1d2e043b089899cacd7ce6e3c58d1b37e729a81b4ff82552e.webp",
+      "display_sha256": "6ab527b28decb9c1d2e043b089899cacd7ce6e3c58d1b37e729a81b4ff82552e",
+      "width": 1120,
+      "height": 857
+    },
+    {
+      "id": "k2n-eq-2",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.01823v2",
+      "label": "https://arxiv.org/pdf/2608.01823v2",
+      "native_sha256": "0deb0c5a5c627531409df2b97812b982811be2a54eed5bdc63b5c6923ef4d752",
+      "original_repo_file": "papers/k2n-acmmm-2026/historical/0deb0c5a5c627531409df2b97812b982811be2a54eed5bdc63b5c6923ef4d752.svg",
+      "display_repo_file": "papers/k2n-acmmm-2026/historical/0deb0c5a5c627531409df2b97812b982811be2a54eed5bdc63b5c6923ef4d752.png",
+      "display_sha256": "a415383bcd07ae888dd5e1aa6d89c8b5327c09704cceaadb8d1ab70066dfd4b4",
+      "width": 1008,
+      "height": 171
+    },
+    {
+      "id": "k2n-eq-6",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.01823v2",
+      "label": "旧章单位置手算",
+      "native_sha256": "2b632970202ed12f68d2c685c1a22d58e59cb2cbec5e12585bd247681258ce46",
+      "original_repo_file": "papers/k2n-acmmm-2026/historical/2b632970202ed12f68d2c685c1a22d58e59cb2cbec5e12585bd247681258ce46.svg",
+      "display_repo_file": "papers/k2n-acmmm-2026/historical/2b632970202ed12f68d2c685c1a22d58e59cb2cbec5e12585bd247681258ce46.png",
+      "display_sha256": "1bc73b4fec2e0f756532495b6c31f75107883a0a3e1712fedcfacd1bc300004b",
+      "width": 897,
+      "height": 609
+    },
+    {
+      "id": "k2n-eq-3",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.01823v2",
+      "label": "https://arxiv.org/pdf/2608.01823v2",
+      "native_sha256": "34fd1cd9c2eb661077d953b9322fcbb21d1c5b1644a2fc8554c653f82034a77c",
+      "original_repo_file": "papers/k2n-acmmm-2026/historical/34fd1cd9c2eb661077d953b9322fcbb21d1c5b1644a2fc8554c653f82034a77c.svg",
+      "display_repo_file": "papers/k2n-acmmm-2026/historical/34fd1cd9c2eb661077d953b9322fcbb21d1c5b1644a2fc8554c653f82034a77c.png",
+      "display_sha256": "090243e2c28804080ee5fba23ae41f6706eb32fe92a742e58e828314db924c35",
+      "width": 791,
+      "height": 283
+    },
+    {
+      "id": "k2n-eq-5",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.01823v2",
+      "label": "https://arxiv.org/pdf/2608.01823v2",
+      "native_sha256": "6acd058cffbf51a6aefcec8af2e1e9d53e2f9f40291c8d27ef6e2eb259655856",
+      "original_repo_file": "papers/k2n-acmmm-2026/historical/6acd058cffbf51a6aefcec8af2e1e9d53e2f9f40291c8d27ef6e2eb259655856.svg",
+      "display_repo_file": "papers/k2n-acmmm-2026/historical/6acd058cffbf51a6aefcec8af2e1e9d53e2f9f40291c8d27ef6e2eb259655856.png",
+      "display_sha256": "4cba21e85d26a423e5a2609f3989521e93517303c4db911cc24ad7b69086237d",
+      "width": 874,
+      "height": 826
+    },
+    {
+      "id": "k2n-eq-7",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.01823v2",
+      "label": "旧章单位置损失教学例",
+      "native_sha256": "598250b23df970424ee4d9544e81b5227cc466640b76f291269970ab605806fa",
+      "original_repo_file": "papers/k2n-acmmm-2026/historical/598250b23df970424ee4d9544e81b5227cc466640b76f291269970ab605806fa.svg",
+      "display_repo_file": "papers/k2n-acmmm-2026/historical/598250b23df970424ee4d9544e81b5227cc466640b76f291269970ab605806fa.png",
+      "display_sha256": "cc6bac9aedae74a7fe2a79fa7fa0355c69ad452fce5880067de93f8db7ab0d6c",
+      "width": 802,
+      "height": 456
+    },
+    {
+      "id": "k2n-eq-4",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.01823v2",
+      "label": "https://arxiv.org/pdf/2608.01823v2",
+      "native_sha256": "de707b0b451e7c79bdabae1be29825b653e26dae44924a5e9eb155f80f5df092",
+      "original_repo_file": "papers/k2n-acmmm-2026/historical/de707b0b451e7c79bdabae1be29825b653e26dae44924a5e9eb155f80f5df092.svg",
+      "display_repo_file": "papers/k2n-acmmm-2026/historical/de707b0b451e7c79bdabae1be29825b653e26dae44924a5e9eb155f80f5df092.png",
+      "display_sha256": "a19f3aa1c6061bcbdc62ca15d9844e8d5c4fb3329e348b2d9fd3ca003f14f420",
+      "width": 1045,
+      "height": 332
+    },
+    {
+      "id": "k2n-3",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.01823v2#page=4",
+      "label": "k2n-3",
+      "native_sha256": "3d38d1ca46b1d6544ce9123c0902968038052c87d45a7a5963f477aa8e4f8d3e",
+      "original_repo_file": "papers/k2n-acmmm-2026/historical/3d38d1ca46b1d6544ce9123c0902968038052c87d45a7a5963f477aa8e4f8d3e.webp",
+      "display_repo_file": "papers/k2n-acmmm-2026/historical/3d38d1ca46b1d6544ce9123c0902968038052c87d45a7a5963f477aa8e4f8d3e.webp",
+      "display_sha256": "3d38d1ca46b1d6544ce9123c0902968038052c87d45a7a5963f477aa8e4f8d3e",
+      "width": 974,
+      "height": 654
+    },
+    {
+      "id": "k2n-4",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2608.01823v2#page=7",
+      "label": "k2n-4",
+      "native_sha256": "a9fb4caa23bb51cb9e17ed1877ddb87d926c57243f55dc1511fece57db2b93da",
+      "original_repo_file": "papers/k2n-acmmm-2026/historical/a9fb4caa23bb51cb9e17ed1877ddb87d926c57243f55dc1511fece57db2b93da.webp",
+      "display_repo_file": "papers/k2n-acmmm-2026/historical/a9fb4caa23bb51cb9e17ed1877ddb87d926c57243f55dc1511fece57db2b93da.webp",
+      "display_sha256": "a9fb4caa23bb51cb9e17ed1877ddb87d926c57243f55dc1511fece57db2b93da",
+      "width": 474,
+      "height": 512
+    }
+  ]
+}
