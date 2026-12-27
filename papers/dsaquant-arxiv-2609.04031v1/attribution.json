@@ -1,0 +1,520 @@
+{
+  "title": "DSAQuant: Denoising-Stage-Aligned Quantization-Aware Training for Video Generation",
+  "authors": [
+    "Shuaiting Li",
+    "Zelin Gao",
+    "Haibin Shen",
+    "Yujun Shen",
+    "Haotong Qin",
+    "Yinghao Xu"
+  ],
+  "paper_version": "arXiv:2609.04031v1",
+  "source": "https://arxiv.org/pdf/2609.04031v1",
+  "scope": "Noncommercial research explanation: attributed original figure/table/equation excerpts and a separately labeled formula-derived teaching diagram. No whole PDF, videos, private notes or checkpoints.",
+  "assets": [
+    {
+      "name": "fig1.webp",
+      "key": "fig1",
+      "kind": "paper",
+      "page": 3,
+      "caption": "原图1：常规QAT与分阶段量化诊断",
+      "clip": [
+        105,
+        73,
+        508,
+        221
+      ],
+      "width": 1612,
+      "height": 592,
+      "bytes": 527734,
+      "sha256": "eed9638e65784f693633c446779e5769c44db286911533c75d267b0f44401d82"
+    },
+    {
+      "name": "fig2.webp",
+      "key": "fig2",
+      "kind": "paper",
+      "page": 4,
+      "caption": "原图2：阶段监督与CFG门控",
+      "clip": [
+        108,
+        70,
+        504,
+        258
+      ],
+      "width": 1584,
+      "height": 752,
+      "bytes": 248584,
+      "sha256": "1b20be4d4a9390e87cc681f6fa7a76b77e548e33132aacb071ec39288dc2e4d0"
+    },
+    {
+      "name": "fig3.webp",
+      "key": "fig3",
+      "kind": "paper",
+      "page": 6,
+      "caption": "原图3：条件与无条件分支的预测MSE",
+      "clip": [
+        307,
+        373,
+        501,
+        469
+      ],
+      "width": 776,
+      "height": 384,
+      "bytes": 46222,
+      "sha256": "16295d9e6a78d1ad48099c548955bce9bf2cef6faef114e4381ac4204909e1a6"
+    },
+    {
+      "name": "fig4.webp",
+      "key": "fig4",
+      "kind": "paper",
+      "page": 9,
+      "caption": "原图4：关闭CFG的步数消融",
+      "clip": [
+        308,
+        345,
+        502,
+        462
+      ],
+      "width": 776,
+      "height": 468,
+      "bytes": 35632,
+      "sha256": "b53e168aae73079f2f80eebc790eb2bae049ed1dd363926687ceb5c7b7208c98"
+    },
+    {
+      "name": "fig5.webp",
+      "key": "fig5",
+      "kind": "paper",
+      "page": 21,
+      "caption": "原图5：Wan1.3B W4A4 水母",
+      "clip": [
+        127,
+        71,
+        486,
+        332
+      ],
+      "width": 1436,
+      "height": 1044,
+      "bytes": 1503196,
+      "sha256": "f01ba25deb49c8e388d1535d4a75cd9970f8fdd5b23d947cbe7bf771efa1d8ce"
+    },
+    {
+      "name": "fig6.webp",
+      "key": "fig6",
+      "kind": "paper",
+      "page": 22,
+      "caption": "原图6：Wan1.3B W3A3 大象",
+      "clip": [
+        127,
+        75,
+        486,
+        336
+      ],
+      "width": 1436,
+      "height": 1044,
+      "bytes": 1603204,
+      "sha256": "3e0e098bac2da688386824a260d13a23518b8bfbc29b55d21da51277213e7f5d"
+    },
+    {
+      "name": "fig7.webp",
+      "key": "fig7",
+      "kind": "paper",
+      "page": 22,
+      "caption": "原图7：Wan2.2 5B W4A4 自行车",
+      "clip": [
+        127,
+        428,
+        486,
+        620
+      ],
+      "width": 1436,
+      "height": 768,
+      "bytes": 1064482,
+      "sha256": "ce696c02cd3fb6f3e3c0b3083804987142ac172738ada3ae300b3ac08ab2a70a"
+    },
+    {
+      "name": "fig8.webp",
+      "key": "fig8",
+      "kind": "paper",
+      "page": 23,
+      "caption": "原图8：Wan2.2 5B W3A3 猫咪",
+      "clip": [
+        127,
+        91,
+        486,
+        283
+      ],
+      "width": 1436,
+      "height": 768,
+      "bytes": 1050798,
+      "sha256": "7f0016db7ee61fd5191e8d311f37fd593b03fb70ffcf83e17e63b1db68adf5df"
+    },
+    {
+      "name": "fig9.webp",
+      "key": "fig9",
+      "kind": "paper",
+      "page": 23,
+      "caption": "原图9：Wan2.1 14B W4A4 化妆",
+      "clip": [
+        127,
+        427,
+        486,
+        623
+      ],
+      "width": 1436,
+      "height": 784,
+      "bytes": 684118,
+      "sha256": "6616ce7e3ea33e78d735e718cad6045fdc548ad6eabbcb32afbe5f399ebadb3e"
+    },
+    {
+      "name": "fig10.webp",
+      "key": "fig10",
+      "kind": "paper",
+      "page": 24,
+      "caption": "原图10：Wan2.1 14B W3A3 摩托",
+      "clip": [
+        127,
+        259,
+        486,
+        455
+      ],
+      "width": 1436,
+      "height": 784,
+      "bytes": 679844,
+      "sha256": "37b9f3c42ce14629b4dc35e98c8b7acdb56c70e89174caa42fbfacd54e6f650a"
+    },
+    {
+      "name": "tab1.webp",
+      "key": "tab1",
+      "kind": "paper",
+      "page": 6,
+      "caption": "原表1：标准VBench W4A4",
+      "clip": [
+        106,
+        68,
+        507,
+        366
+      ],
+      "width": 1604,
+      "height": 1192,
+      "bytes": 97008,
+      "sha256": "a3c6ca494d6f9af58c4178517841a1225e3efb2695685b99777e8c0882a435ce"
+    },
+    {
+      "name": "tab2.webp",
+      "key": "tab2",
+      "kind": "paper",
+      "page": 7,
+      "caption": "原表2：增强提示词 W4A4/W3A3",
+      "clip": [
+        106,
+        69,
+        507,
+        340
+      ],
+      "width": 1604,
+      "height": 1084,
+      "bytes": 92398,
+      "sha256": "1809e3390a1fa34494d3befa8b86268cf0964a7a3f9c35737e3304a9d21a4821"
+    },
+    {
+      "name": "tab3.webp",
+      "key": "tab3",
+      "kind": "paper",
+      "page": 7,
+      "caption": "原表3：VBench-2.0",
+      "clip": [
+        106,
+        340,
+        507,
+        550
+      ],
+      "width": 1604,
+      "height": 840,
+      "bytes": 66282,
+      "sha256": "ebc5036f75eb8def8a1c7345d60615f6b2a4d8bc722029673d298b0786269285"
+    },
+    {
+      "name": "tab4.webp",
+      "key": "tab4",
+      "kind": "paper",
+      "page": 8,
+      "caption": "原表4：两项核心组件消融",
+      "clip": [
+        106,
+        69,
+        507,
+        208
+      ],
+      "width": 1604,
+      "height": 556,
+      "bytes": 62922,
+      "sha256": "9608f45064d4c901dc3440bdffd486c97ccbad26b0ac5f322baf9776ef05dc92"
+    },
+    {
+      "name": "tab5.webp",
+      "key": "tab5",
+      "kind": "paper",
+      "page": 8,
+      "caption": "原表5：指数混合权重消融",
+      "clip": [
+        106,
+        216,
+        507,
+        347
+      ],
+      "width": 1604,
+      "height": 524,
+      "bytes": 56010,
+      "sha256": "e669cd2f9e82bc79eab13075a4c18f43858f47bc3da149b3a2c5a9f9b22402a8"
+    },
+    {
+      "name": "tab6.webp",
+      "key": "tab6",
+      "kind": "paper",
+      "page": 9,
+      "caption": "原表6：原始GPU-days训练成本",
+      "clip": [
+        106,
+        68,
+        507,
+        148
+      ],
+      "width": 1604,
+      "height": 320,
+      "bytes": 38024,
+      "sha256": "2f921735a4348f06d0615ede1e17e80f7724b92a46545dd4f50a87f7fe4e6334"
+    },
+    {
+      "name": "tab7.webp",
+      "key": "tab7",
+      "kind": "paper",
+      "page": 9,
+      "caption": "原表7：存储、显存与延迟",
+      "clip": [
+        106,
+        158,
+        507,
+        263
+      ],
+      "width": 1604,
+      "height": 420,
+      "bytes": 32456,
+      "sha256": "ed7053f5eef0f787166b2856d88359d1480c7baef32b56f41e8a23ce3c80850d"
+    },
+    {
+      "name": "tab8.webp",
+      "key": "tab8",
+      "kind": "paper",
+      "page": 15,
+      "caption": "原表8：三种模型同一CFG-drop控制",
+      "clip": [
+        106,
+        69,
+        507,
+        172
+      ],
+      "width": 1604,
+      "height": 412,
+      "bytes": 38336,
+      "sha256": "24216acc9d6d28040c85bd67645a0356ad8789e5532b287c722962d2061d5818"
+    },
+    {
+      "name": "tab9.webp",
+      "key": "tab9",
+      "kind": "paper",
+      "page": 16,
+      "caption": "原表9：训练配置",
+      "clip": [
+        106,
+        276,
+        507,
+        385
+      ],
+      "width": 1604,
+      "height": 436,
+      "bytes": 28220,
+      "sha256": "443ec596887ebed4442cbd365641caa4de145180887fb88c6768325b618dca6d"
+    },
+    {
+      "name": "tab10.webp",
+      "key": "tab10",
+      "kind": "paper",
+      "page": 19,
+      "caption": "原表10：时间条件LUT存储量",
+      "clip": [
+        106,
+        69,
+        507,
+        144
+      ],
+      "width": 1604,
+      "height": 300,
+      "bytes": 23648,
+      "sha256": "7c72b255236958d61b3348a16d313021d6d3dbcbcecf54d05fef5b2ed617059b"
+    },
+    {
+      "name": "tab11.webp",
+      "key": "tab11",
+      "kind": "paper",
+      "page": 19,
+      "caption": "原表11：标准VBench W3A3",
+      "clip": [
+        106,
+        152,
+        507,
+        284
+      ],
+      "width": 1604,
+      "height": 528,
+      "bytes": 31544,
+      "sha256": "29d359cfefe1ec968a63d2c726a09998b7b0344690f6226c72d3c35092626cb6"
+    },
+    {
+      "name": "tab12.webp",
+      "key": "tab12",
+      "kind": "paper",
+      "page": 20,
+      "caption": "原表12：组件消融全部维度",
+      "clip": [
+        106,
+        69,
+        507,
+        181
+      ],
+      "width": 1604,
+      "height": 448,
+      "bytes": 35234,
+      "sha256": "6297cfd5310c1e5474031a480a064b7548d782d0f7cbf18c56a1a4569623a7fe"
+    },
+    {
+      "name": "tab13.webp",
+      "key": "tab13",
+      "kind": "paper",
+      "page": 20,
+      "caption": "原表13：权重调度全部维度",
+      "clip": [
+        106,
+        189,
+        507,
+        316
+      ],
+      "width": 1604,
+      "height": 508,
+      "bytes": 33004,
+      "sha256": "ac4688ba0df19348a8835331887fe9515576b0526834809f8b268ef75d10a039"
+    },
+    {
+      "name": "tab14.webp",
+      "key": "tab14",
+      "kind": "paper",
+      "page": 20,
+      "caption": "原表14：结合SageAttention",
+      "clip": [
+        106,
+        380,
+        507,
+        509
+      ],
+      "width": 1604,
+      "height": 516,
+      "bytes": 22386,
+      "sha256": "94d49a4ce7fcad7c29d450f035d9d996bae36e59e7a7c66ebb2b45523fd0e169"
+    },
+    {
+      "name": "eq1.webp",
+      "key": "eq1",
+      "kind": "paper",
+      "page": 3,
+      "caption": "原公式1：噪声到数据的路径",
+      "clip": [
+        266,
+        501,
+        507,
+        518
+      ],
+      "width": 964,
+      "height": 68,
+      "bytes": 2004,
+      "sha256": "a6630a71f8bc273acf2e353d6d7b2182daca169e0f8eeab63970986f4075b63c"
+    },
+    {
+      "name": "eq5.webp",
+      "key": "eq5",
+      "kind": "paper",
+      "page": 5,
+      "caption": "原公式5：损失加权",
+      "clip": [
+        203,
+        240,
+        507,
+        257
+      ],
+      "width": 1216,
+      "height": 68,
+      "bytes": 4754,
+      "sha256": "710702f3e63a7361a55e52154fe851112a077216d3a31042922c802b970cb64c"
+    },
+    {
+      "name": "eq6.webp",
+      "key": "eq6",
+      "kind": "paper",
+      "page": 5,
+      "caption": "原公式6：指数权重",
+      "clip": [
+        185,
+        279,
+        507,
+        307
+      ],
+      "width": 1288,
+      "height": 112,
+      "bytes": 5514,
+      "sha256": "fd2faa4bd1f5fe43d1a06fe5eb38de904529e4645145dfbd78ae3cd5f358588b"
+    },
+    {
+      "name": "eq10.webp",
+      "key": "eq10",
+      "kind": "paper",
+      "page": 5,
+      "caption": "原公式10：CFG误差分解",
+      "clip": [
+        110,
+        535.9,
+        507,
+        569
+      ],
+      "width": 1588,
+      "height": 133,
+      "bytes": 12124,
+      "sha256": "cd3363a4671e7f633129ad1850c33a6a6d02077d13ca54261864fea7a1dd0f81"
+    },
+    {
+      "name": "eq11.webp",
+      "key": "eq11",
+      "kind": "paper",
+      "page": 6,
+      "caption": "原公式11：最后阶段使用条件预测",
+      "clip": [
+        107,
+        397,
+        299,
+        440
+      ],
+      "width": 768,
+      "height": 172,
+      "bytes": 6130,
+      "sha256": "700e1cb09602d01f065bee60f1dd6f39fe568701bfcc57ce1f71f0352026c266"
+    },
+    {
+      "name": "teaching-schedule.webp",
+      "key": "teaching-schedule",
+      "kind": "teaching",
+      "page": null,
+      "caption": "教学图：指数损失权重与CFG标量误差（公式6、10、11的算例）",
+      "width": 1967,
+      "height": 707,
+      "bytes": 48280,
+      "sha256": "1c36a4f64627cb47a4f0beac06020ee958019d586f5f179a88a2741b50f7284e"
+    }
+  ]
+}
