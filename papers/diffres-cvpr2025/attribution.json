@@ -1,0 +1,265 @@
+{
+  "title": "Adapting Text-to-Image Generation with Feature Difference Instruction for Generic Image Restoration",
+  "authors": [
+    "Chao Wang",
+    "Hehe Fan",
+    "Huichen Yang",
+    "Sarvnaz Karimi",
+    "Lina Yao",
+    "Yi Yang"
+  ],
+  "version": "CVPR2025-published",
+  "sources": {
+    "main": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf",
+    "supp": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Wang_Adapting_Text-to-Image_Generation_CVPR_2025_supplemental.pdf"
+  },
+  "source_sha256": {
+    "main": "7e4356103325906beb6f389794bf48962abc5270536b5bd2d9c24595991d0140",
+    "supp": "10fd9ccec550b8f39b82835b8ab5aa9948d99ae3e2c8efc6ee06b3e37681d6ca"
+  },
+  "purpose": "Noncommercial explanatory faithful paper crops and original teaching diagram; fixed PDFs directly linked",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "page": 1,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf#page=1",
+      "repo_file": "papers/diffres-cvpr2025/fig1.webp",
+      "sha256": "e1512500429c6bd8c674b256888c0512eff64651f280d3d95ab782992b0eee2f",
+      "bytes": 274402,
+      "width": 998,
+      "height": 312
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "page": 2,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf#page=2",
+      "repo_file": "papers/diffres-cvpr2025/fig2.webp",
+      "sha256": "ab1bfba0199455714cce59b2fa33ca63868f71197eb15be410d7ac7976d85d01",
+      "bytes": 69572,
+      "width": 480,
+      "height": 364
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "page": 3,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf#page=3",
+      "repo_file": "papers/diffres-cvpr2025/fig3.webp",
+      "sha256": "10420e002d179e89c978ffaf53ed7af1ed657f7a99a9a2b7e0e379fb61c418a1",
+      "bytes": 146924,
+      "width": 1000,
+      "height": 610
+    },
+    {
+      "id": "fig4",
+      "kind": "paper",
+      "page": 5,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf#page=5",
+      "repo_file": "papers/diffres-cvpr2025/fig4.webp",
+      "sha256": "3ae65a942d1117a797b1fb91f3925bf5da636600f5b009c57ce5309b4aac7a48",
+      "bytes": 90544,
+      "width": 480,
+      "height": 364
+    },
+    {
+      "id": "tab1",
+      "kind": "paper",
+      "page": 6,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf#page=6",
+      "repo_file": "papers/diffres-cvpr2025/tab1.webp",
+      "sha256": "2d130662eae5ae85cc64ad57dedabc256dc21ec0fe86647b1a8f67d157722857",
+      "bytes": 53018,
+      "width": 998,
+      "height": 634
+    },
+    {
+      "id": "tab2",
+      "kind": "paper",
+      "page": 6,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf#page=6",
+      "repo_file": "papers/diffres-cvpr2025/tab2.webp",
+      "sha256": "48723f2ba7c3794450bae58e6554ab0797632873c33d72ffc9b0789da2faecb0",
+      "bytes": 36426,
+      "width": 998,
+      "height": 320
+    },
+    {
+      "id": "fig5",
+      "kind": "paper",
+      "page": 7,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf#page=7",
+      "repo_file": "papers/diffres-cvpr2025/fig5.webp",
+      "sha256": "8b0fd13bda03938fd7b5ceaca2ca9d004dca5eb0542d661b43b0ba591f7b83bf",
+      "bytes": 314670,
+      "width": 998,
+      "height": 356
+    },
+    {
+      "id": "fig6",
+      "kind": "paper",
+      "page": 7,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf#page=7",
+      "repo_file": "papers/diffres-cvpr2025/fig6.webp",
+      "sha256": "1061e3b0ac4f5ff53e2af1f61ab5bf62c87a93e44228756bc019e3f6630160a6",
+      "bytes": 282230,
+      "width": 998,
+      "height": 312
+    },
+    {
+      "id": "tab3",
+      "kind": "paper",
+      "page": 7,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf#page=7",
+      "repo_file": "papers/diffres-cvpr2025/tab3.webp",
+      "sha256": "a2e55f5f54bed48601acb46dabb02e8b6a4031fbb8601a161aaf32cc3bba1124",
+      "bytes": 21258,
+      "width": 480,
+      "height": 284
+    },
+    {
+      "id": "tab4",
+      "kind": "paper",
+      "page": 7,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf#page=7",
+      "repo_file": "papers/diffres-cvpr2025/tab4.webp",
+      "sha256": "d32434f21ab339071d377975279b23ebe868ccdd43b81ee167b6f9161c6d08d4",
+      "bytes": 11034,
+      "width": 480,
+      "height": 108
+    },
+    {
+      "id": "fig7",
+      "kind": "paper",
+      "page": 8,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf#page=8",
+      "repo_file": "papers/diffres-cvpr2025/fig7.webp",
+      "sha256": "4306500264147c5217831f4edd32f95af57546725ffc343e5896ffcec65b3e1a",
+      "bytes": 170632,
+      "width": 480,
+      "height": 366
+    },
+    {
+      "id": "fig8",
+      "kind": "paper",
+      "page": 8,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf#page=8",
+      "repo_file": "papers/diffres-cvpr2025/fig8.webp",
+      "sha256": "acab11e62c0b743c5442a911584b16c0b4063e30a56cb462dc0aa98441d0b34a",
+      "bytes": 89364,
+      "width": 480,
+      "height": 264
+    },
+    {
+      "id": "tab5",
+      "kind": "paper",
+      "page": 8,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf#page=8",
+      "repo_file": "papers/diffres-cvpr2025/tab5.webp",
+      "sha256": "68e88982d14a0810192200c21ebe7c7b43bc60898fc30912d265964b0a72a3b1",
+      "bytes": 15782,
+      "width": 480,
+      "height": 262
+    },
+    {
+      "id": "fig9",
+      "kind": "paper",
+      "page": 2,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Wang_Adapting_Text-to-Image_Generation_CVPR_2025_supplemental.pdf#page=2",
+      "repo_file": "papers/diffres-cvpr2025/fig9.webp",
+      "sha256": "2804af6048a9ca76b3cbb411fa4338049d5f6e3301faf5545794ba351ea12d1e",
+      "bytes": 267046,
+      "width": 998,
+      "height": 352
+    },
+    {
+      "id": "fig10",
+      "kind": "paper",
+      "page": 2,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Wang_Adapting_Text-to-Image_Generation_CVPR_2025_supplemental.pdf#page=2",
+      "repo_file": "papers/diffres-cvpr2025/fig10.webp",
+      "sha256": "b8aa42868b659699fc947fac465de41eac06e0c96f38345e45c8d8f9a5ec7ab3",
+      "bytes": 132528,
+      "width": 998,
+      "height": 188
+    },
+    {
+      "id": "fig11",
+      "kind": "paper",
+      "page": 2,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Wang_Adapting_Text-to-Image_Generation_CVPR_2025_supplemental.pdf#page=2",
+      "repo_file": "papers/diffres-cvpr2025/fig11.webp",
+      "sha256": "8c919aa8e119ecca445a7cd7327971eecbe1d2ed6d48fc9fb4ba6c11dc2b7028",
+      "bytes": 37084,
+      "width": 480,
+      "height": 298
+    },
+    {
+      "id": "fig12",
+      "kind": "paper",
+      "page": 3,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Wang_Adapting_Text-to-Image_Generation_CVPR_2025_supplemental.pdf#page=3",
+      "repo_file": "papers/diffres-cvpr2025/fig12.webp",
+      "sha256": "87ec61673d8986b37fd5df4825b7ef63c46d7b4f32fe723e47492b583d2dd4a8",
+      "bytes": 481900,
+      "width": 998,
+      "height": 494
+    },
+    {
+      "id": "tab6",
+      "kind": "paper",
+      "page": 3,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Wang_Adapting_Text-to-Image_Generation_CVPR_2025_supplemental.pdf#page=3",
+      "repo_file": "papers/diffres-cvpr2025/tab6.webp",
+      "sha256": "a3cf75bc85940c38ed454632602aadb4e7c8a62e3367dc7903d02ea758625b94",
+      "bytes": 9128,
+      "width": 480,
+      "height": 136
+    },
+    {
+      "id": "tab7",
+      "kind": "paper",
+      "page": 3,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Wang_Adapting_Text-to-Image_Generation_CVPR_2025_supplemental.pdf#page=3",
+      "repo_file": "papers/diffres-cvpr2025/tab7.webp",
+      "sha256": "83526d4512e8027349575ad7afc4483e45b2ca65e4f37740fb2bac11d0e0d166",
+      "bytes": 9290,
+      "width": 480,
+      "height": 142
+    },
+    {
+      "id": "fig13",
+      "kind": "paper",
+      "page": 4,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Wang_Adapting_Text-to-Image_Generation_CVPR_2025_supplemental.pdf#page=4",
+      "repo_file": "papers/diffres-cvpr2025/fig13.webp",
+      "sha256": "6d9e54efb05d3f08c28818465846492e43bf7b3ff7a60eff5c4d37951dd5cf52",
+      "bytes": 427114,
+      "width": 998,
+      "height": 422
+    },
+    {
+      "id": "fig14",
+      "kind": "paper",
+      "page": 4,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Wang_Adapting_Text-to-Image_Generation_CVPR_2025_supplemental.pdf#page=4",
+      "repo_file": "papers/diffres-cvpr2025/fig14.webp",
+      "sha256": "5b1f35e80e99c73dcac19ecf3780ec0f569af200d4586455dce1a9ae5c5b25aa",
+      "bytes": 883678,
+      "width": 998,
+      "height": 814
+    },
+    {
+      "id": "difference",
+      "kind": "teaching",
+      "page": 4,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Adapting_Text-to-Image_Generation_with_Feature_Difference_Instruction_for_Generic_Image_CVPR_2025_paper.pdf#page=4",
+      "repo_file": "papers/diffres-cvpr2025/difference.png",
+      "sha256": "7fda286198e6a3c2deb35099d12f5d21394015a17198d343e20ebea3fafc55af",
+      "bytes": 60621,
+      "width": 990,
+      "height": 600
+    }
+  ]
+}
