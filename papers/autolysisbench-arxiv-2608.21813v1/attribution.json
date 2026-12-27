@@ -1,0 +1,113 @@
+{
+  "title": "Through the Schrödinger Bridge: Benchmarking Antemortem Image Restoration from Postmortem Autolysis to Enhance Forensic Diagnostics",
+  "authors": [
+    "Shuang Hao",
+    "Jiacheng Yue",
+    "Yaxuan Zhao",
+    "Fan Wang",
+    "Jianhua Ma",
+    "Erwen Huang",
+    "Chunfeng Lian"
+  ],
+  "version": "arXiv:2608.21813v1",
+  "source_url": "https://arxiv.org/pdf/2608.21813v1",
+  "source_sha256": "543e703634ff4e8c733da820c5dfacf036bf7b6bcd0697317bdf478fc67f77b6",
+  "purpose": "Attributed original published paper figure/table/equation crops and one original teaching diagram for private research explanation; no original video or PDF uploaded.",
+  "assets": [
+    {
+      "id": "fig1",
+      "kind": "paper",
+      "page": 2,
+      "clip": [
+        131,
+        113,
+        484,
+        300
+      ],
+      "caption": "原图1：相邻病例组织与数据集概览",
+      "width": 1059,
+      "height": 561,
+      "source_url": "https://arxiv.org/pdf/2608.21813v1#page=2",
+      "sha256": "fcfdc7a09aeab92f4b6919e702a28bb76a8389ab924753f9baf43d59d3b133de",
+      "bytes": 120108
+    },
+    {
+      "id": "fig2",
+      "kind": "paper",
+      "page": 5,
+      "clip": [
+        132,
+        110,
+        483,
+        489
+      ],
+      "caption": "原图2：数据、随机桥与病例级评价",
+      "width": 1053,
+      "height": 1137,
+      "source_url": "https://arxiv.org/pdf/2608.21813v1#page=5",
+      "sha256": "b382b148faa5ab425758646b9a976c5967fb7ed6583401d964f0776950e42cfc",
+      "bytes": 175632
+    },
+    {
+      "id": "eq3",
+      "kind": "paper",
+      "page": 6,
+      "clip": [
+        132,
+        171,
+        484,
+        259
+      ],
+      "caption": "原文公式3：从当前状态向预测端点推进",
+      "width": 1056,
+      "height": 264,
+      "source_url": "https://arxiv.org/pdf/2608.21813v1#page=6",
+      "sha256": "89df4efb1341542f0efa8d7f6b65f990b8932f1414e0c03451484dfdcbe479ca",
+      "bytes": 43578
+    },
+    {
+      "id": "table1",
+      "kind": "paper",
+      "page": 7,
+      "clip": [
+        130,
+        113,
+        486,
+        255
+      ],
+      "caption": "原表1：FID和病例级代理指标的分歧",
+      "width": 1068,
+      "height": 426,
+      "source_url": "https://arxiv.org/pdf/2608.21813v1#page=7",
+      "sha256": "a45065df804198ca89a5742857766127ca701bed5526a17a34e8ce9dcfa23944",
+      "bytes": 69976
+    },
+    {
+      "id": "fig3",
+      "kind": "paper",
+      "page": 8,
+      "clip": [
+        131,
+        111,
+        484,
+        386
+      ],
+      "caption": "原图3：同一输入的生成结果对比，无逐像素GT",
+      "width": 1059,
+      "height": 825,
+      "source_url": "https://arxiv.org/pdf/2608.21813v1#page=8",
+      "sha256": "0a3801036a0343dfd4a47d82686b9c5e385e36e24acaac4103af24a5d6ea6bcf",
+      "bytes": 276024
+    },
+    {
+      "id": "teaching-pair",
+      "kind": "teaching",
+      "caption": "教学图：同病例相邻块、无像素配对",
+      "width": 1600,
+      "height": 720,
+      "source_url": "https://arxiv.org/abs/2608.21813v1",
+      "sha256": "6b81f4403882f921f09d95d759a3f4124c0cde56f9a25677e9198453f2126c68",
+      "bytes": 74268
+    }
+  ]
+}
