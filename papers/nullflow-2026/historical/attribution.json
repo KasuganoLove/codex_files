@@ -1,0 +1,132 @@
+{
+  "papers": [
+    {
+      "title": "NullFlow: One-Step Generative Reconstruction",
+      "authors": [
+        "Xiao Shi",
+        "Edward P. Chandler",
+        "Chicago Y. Park",
+        "Shirin Shoushtari",
+        "Ulugbek S. Kamilov"
+      ],
+      "source": "https://arxiv.org/pdf/2606.22696v1",
+      "source_sha256": "eb57e12890c7e8b34c8f59ed3073a1a729c86a0abba07d506fd5b4d3fda4f4f0",
+      "source_version": "arxiv:2606.22696v1"
+    }
+  ],
+  "purpose": "Existing educational formula images; exact native SVG and faithful 192 DPI PNG display derivatives; linked fixed primary PDF for context.",
+  "assets": [
+    {
+      "id": "nf-eq-projection",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2606.22696v1",
+      "label": "§2；Eq2",
+      "native_sha256": "5d7e51fe0d4cd758dce940f67057400233c8bee3f83d3acfa9fc24eb07550c3c",
+      "original_repo_file": "papers/nullflow-2026/historical/5d7e51fe0d4cd758dce940f67057400233c8bee3f83d3acfa9fc24eb07550c3c.svg",
+      "display_repo_file": "papers/nullflow-2026/historical/5d7e51fe0d4cd758dce940f67057400233c8bee3f83d3acfa9fc24eb07550c3c.png",
+      "display_sha256": "dcbacecba78f9f3081663f80d05b0d376b9e45385a671c462b97b967c0c17c05",
+      "width": 922,
+      "height": 217,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "fixed primary PDF byte hash confirmed; existing tutorial equation SVG exact live content, rendered and visually checked",
+      "metadata_only": false
+    },
+    {
+      "id": "nf-eq-initial",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2606.22696v1",
+      "label": "§2.1；Appendix A",
+      "native_sha256": "539f7bcf2716ec226762321be8e83d51af84d61651c28030f19138e46aa39d67",
+      "original_repo_file": "papers/nullflow-2026/historical/539f7bcf2716ec226762321be8e83d51af84d61651c28030f19138e46aa39d67.svg",
+      "display_repo_file": "papers/nullflow-2026/historical/539f7bcf2716ec226762321be8e83d51af84d61651c28030f19138e46aa39d67.png",
+      "display_sha256": "c8422ac2bf2568ecd6daa92abdf57f59e82c000ff2173b813f3d03d49b7d4ddc",
+      "width": 758,
+      "height": 216,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "fixed primary PDF byte hash confirmed; existing tutorial equation SVG exact live content, rendered and visually checked",
+      "metadata_only": false
+    },
+    {
+      "id": "nf-eq-path",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2606.22696v1",
+      "label": "Eq7及Proposition1的z/v，重命名时间为s",
+      "native_sha256": "1e716bd835bb3ad4d00ee20a3366f9a481544608dcc2778235ae245826afc71a",
+      "original_repo_file": "papers/nullflow-2026/historical/1e716bd835bb3ad4d00ee20a3366f9a481544608dcc2778235ae245826afc71a.svg",
+      "display_repo_file": "papers/nullflow-2026/historical/1e716bd835bb3ad4d00ee20a3366f9a481544608dcc2778235ae245826afc71a.png",
+      "display_sha256": "6a4df893423342e558b06cf0082a38bdc6bcbb5493dcd5524b589ce143c48dac",
+      "width": 915,
+      "height": 226,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "fixed primary PDF byte hash confirmed; existing tutorial equation SVG exact live content, rendered and visually checked",
+      "metadata_only": false
+    },
+    {
+      "id": "nf-eq-mean",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2606.22696v1",
+      "label": "Eq9–10；MeanFlow附录B.3–B.4",
+      "native_sha256": "42670bbee05a29f3e1a30b10e5a246541a650dcd804b79a512a5397c48cbd5ec",
+      "original_repo_file": "papers/nullflow-2026/historical/42670bbee05a29f3e1a30b10e5a246541a650dcd804b79a512a5397c48cbd5ec.svg",
+      "display_repo_file": "papers/nullflow-2026/historical/42670bbee05a29f3e1a30b10e5a246541a650dcd804b79a512a5397c48cbd5ec.png",
+      "display_sha256": "f3a63772980c2eb5ac64484bedb88d84030325dddda0b8c18fdd599264c2776f",
+      "width": 744,
+      "height": 342,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "fixed primary PDF byte hash confirmed; existing tutorial equation SVG exact live content, rendered and visually checked",
+      "metadata_only": false
+    },
+    {
+      "id": "nf-eq-code",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2606.22696v1",
+      "label": "Algorithm 1，e_M按Algorithm2补充定义",
+      "native_sha256": "41509228a4a4283d8e8df6e06490b17ee55ace39b8e5391bed39a98eb91fcc4a",
+      "original_repo_file": "papers/nullflow-2026/historical/41509228a4a4283d8e8df6e06490b17ee55ace39b8e5391bed39a98eb91fcc4a.svg",
+      "display_repo_file": "papers/nullflow-2026/historical/41509228a4a4283d8e8df6e06490b17ee55ace39b8e5391bed39a98eb91fcc4a.png",
+      "display_sha256": "3e954371bdee014200aefb001852976cba21deb2c49bfb70df36aea0048d33e0",
+      "width": 947,
+      "height": 313,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "fixed primary PDF byte hash confirmed; existing tutorial equation SVG exact live content, rendered and visually checked",
+      "metadata_only": false
+    },
+    {
+      "id": "nf-eq-current",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2606.22696v1",
+      "label": "Appendix Lemma3代入Eq6；独立化简",
+      "native_sha256": "c38acf504d9ebc84a8371f047851599c8f8f67739df4bcf6e4023ade88de6a05",
+      "original_repo_file": "papers/nullflow-2026/historical/c38acf504d9ebc84a8371f047851599c8f8f67739df4bcf6e4023ade88de6a05.svg",
+      "display_repo_file": "papers/nullflow-2026/historical/c38acf504d9ebc84a8371f047851599c8f8f67739df4bcf6e4023ade88de6a05.png",
+      "display_sha256": "bb7158243fddcc49c698793551a0afe8082a4799abf526811d0e3fb5e32d8b8b",
+      "width": 698,
+      "height": 239,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "fixed primary PDF byte hash confirmed; existing tutorial equation SVG exact live content, rendered and visually checked",
+      "metadata_only": false
+    },
+    {
+      "id": "nf-eq-average",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2606.22696v1",
+      "label": "Figure3；独立统计解释",
+      "native_sha256": "16840a9d2b886066243ad5326d217c55f663457770c236aeefd355841221bb97",
+      "original_repo_file": "papers/nullflow-2026/historical/16840a9d2b886066243ad5326d217c55f663457770c236aeefd355841221bb97.svg",
+      "display_repo_file": "papers/nullflow-2026/historical/16840a9d2b886066243ad5326d217c55f663457770c236aeefd355841221bb97.png",
+      "display_sha256": "35c184887f1dac7ab14308fe7972d24dd9b7269dcb2f1d0f9f0d565b5b0140be",
+      "width": 666,
+      "height": 257,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "fixed primary PDF byte hash confirmed; existing tutorial equation SVG exact live content, rendered and visually checked",
+      "metadata_only": false
+    }
+  ]
+}
