@@ -1,0 +1,133 @@
+{
+  "papers": [
+    {
+      "title": "DiSA: Diffusion Step Annealing in Autoregressive Image Generation",
+      "authors": [
+        "Qinyu Zhao",
+        "Jaskirat Singh",
+        "Ming Xu",
+        "Akshay Asthana",
+        "Stephen Gould",
+        "Liang Zheng"
+      ],
+      "source": "https://arxiv.org/pdf/2505.20297v1",
+      "source_sha256": "c629e013e2418e1ae1449455088c164b348b4e9240354cd073cf9add5b7fc872",
+      "source_version": "2505.20297v1"
+    }
+  ],
+  "purpose": "Existing paper evidence and educational formulas; exact live native WebP/SVG and faithful PNG derivatives; fixed primary source.",
+  "assets": [
+    {
+      "id": "disa-1",
+      "evidence_kind": "teaching",
+      "source_url": "https://arxiv.org/html/2505.20297v1#S3.SS3",
+      "label": "disa-1",
+      "native_sha256": "693c5911fdee7711477919af801080d479ccd6bbe08d29af12fd49ba40b9f56f",
+      "original_repo_file": "papers/disa/historical/693c5911fdee7711477919af801080d479ccd6bbe08d29af12fd49ba40b9f56f.webp",
+      "display_repo_file": "papers/disa/historical/693c5911fdee7711477919af801080d479ccd6bbe08d29af12fd49ba40b9f56f.webp",
+      "display_sha256": "693c5911fdee7711477919af801080d479ccd6bbe08d29af12fd49ba40b9f56f",
+      "width": 1120,
+      "height": 838,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "disa-2",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2505.20297v1#page=5",
+      "label": "disa-2",
+      "native_sha256": "68cdcb338d1a7ce3b355f1a4dc63ed977d14bb2e0eb28045e7a4f749d6cb4992",
+      "original_repo_file": "papers/disa/historical/68cdcb338d1a7ce3b355f1a4dc63ed977d14bb2e0eb28045e7a4f749d6cb4992.webp",
+      "display_repo_file": "papers/disa/historical/68cdcb338d1a7ce3b355f1a4dc63ed977d14bb2e0eb28045e7a4f749d6cb4992.webp",
+      "display_sha256": "68cdcb338d1a7ce3b355f1a4dc63ed977d14bb2e0eb28045e7a4f749d6cb4992",
+      "width": 765,
+      "height": 540,
+      "verified_original_page": 5,
+      "verified_original_url": "https://arxiv.org/pdf/2505.20297v1#page=5",
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "disa-3",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2505.20297v1#page=6",
+      "label": "disa-3",
+      "native_sha256": "d35842114dc56427f682db7768f9e9d83137bd880af84b5062c86a2a88204cbd",
+      "original_repo_file": "papers/disa/historical/d35842114dc56427f682db7768f9e9d83137bd880af84b5062c86a2a88204cbd.webp",
+      "display_repo_file": "papers/disa/historical/d35842114dc56427f682db7768f9e9d83137bd880af84b5062c86a2a88204cbd.webp",
+      "display_sha256": "d35842114dc56427f682db7768f9e9d83137bd880af84b5062c86a2a88204cbd",
+      "width": 780,
+      "height": 385,
+      "verified_original_page": 6,
+      "verified_original_url": "https://arxiv.org/pdf/2505.20297v1#page=6",
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "disa-eq-1",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2505.20297v1",
+      "label": "https://arxiv.org/pdf/2505.20297v1",
+      "native_sha256": "e2df2c56c1b5667d3a8216e2e3a0c72103d69e3d269a82f3de77e0b4fbd86e21",
+      "original_repo_file": "papers/disa/historical/e2df2c56c1b5667d3a8216e2e3a0c72103d69e3d269a82f3de77e0b4fbd86e21.svg",
+      "display_repo_file": "papers/disa/historical/e2df2c56c1b5667d3a8216e2e3a0c72103d69e3d269a82f3de77e0b4fbd86e21.png",
+      "display_sha256": "b8f4536263a3d4b018fb0f1844662ae32fb527b05b3ec5606a0cae5a375a71c8",
+      "width": 820,
+      "height": 113,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "disa-eq-3",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2505.20297v1",
+      "label": "https://arxiv.org/pdf/2505.20297v1",
+      "native_sha256": "9089c18bcb47ffeda7c21203f1c16c8a6eb4cb44b2035d7a96f74c2bf9118048",
+      "original_repo_file": "papers/disa/historical/9089c18bcb47ffeda7c21203f1c16c8a6eb4cb44b2035d7a96f74c2bf9118048.svg",
+      "display_repo_file": "papers/disa/historical/9089c18bcb47ffeda7c21203f1c16c8a6eb4cb44b2035d7a96f74c2bf9118048.png",
+      "display_sha256": "99138221e3488853afaae9ffd895481d543d8de21f23987de8db8f5b78a5d417",
+      "width": 1082,
+      "height": 297,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "disa-eq-2",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2505.20297v1",
+      "label": "https://arxiv.org/pdf/2505.20297v1#page=6",
+      "native_sha256": "b5c86a62cdda68c7c5cfe511ff646fe3fac3d4044b732247f2a756996d185597",
+      "original_repo_file": "papers/disa/historical/b5c86a62cdda68c7c5cfe511ff646fe3fac3d4044b732247f2a756996d185597.svg",
+      "display_repo_file": "papers/disa/historical/b5c86a62cdda68c7c5cfe511ff646fe3fac3d4044b732247f2a756996d185597.png",
+      "display_sha256": "1cc7416f5a5980163b366eeda412b1c597c59f7da66a61142fe9f6e6bae19201",
+      "width": 1014,
+      "height": 142,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "disa-eq-4",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2505.20297v1",
+      "label": "https://arxiv.org/pdf/2505.20297v1",
+      "native_sha256": "46121a81baad694baeda4dcaef711895fa5f5f92a1c8b8a0589cf1f7e5e73742",
+      "original_repo_file": "papers/disa/historical/46121a81baad694baeda4dcaef711895fa5f5f92a1c8b8a0589cf1f7e5e73742.svg",
+      "display_repo_file": "papers/disa/historical/46121a81baad694baeda4dcaef711895fa5f5f92a1c8b8a0589cf1f7e5e73742.png",
+      "display_sha256": "c70de2d578b5a7179d97377931a85f4a46234acc03613fb2b78fcd97b62d38fb",
+      "width": 1062,
+      "height": 801,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    }
+  ]
+}

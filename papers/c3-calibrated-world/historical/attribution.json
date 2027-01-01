@@ -1,0 +1,116 @@
+{
+  "papers": [
+    {
+      "title": "World Models That Know When They Don’t Know: Controllable Video Generation with Calibrated Uncertainty (C3)",
+      "authors": [
+        "Zhiting Mei",
+        "Tenny Yin",
+        "Micah Baker",
+        "Ola Shorinwa",
+        "Anirudha Majumdar"
+      ],
+      "source": "https://arxiv.org/pdf/2512.05927v2",
+      "source_sha256": "629e69eeb57479467ab338b1582f8b364ec0a7539220506d2cb1a3254472b373",
+      "source_version": "2512.05927v2"
+    }
+  ],
+  "purpose": "Existing paper evidence and educational formulas; exact live native WebP/SVG and faithful PNG derivatives; fixed primary source.",
+  "assets": [
+    {
+      "id": "c3-teaching",
+      "evidence_kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2512.05927v2",
+      "label": "c3-teaching",
+      "native_sha256": "263162c1a0173279929b547f22b5a2665a6980094c50d9df4b2acda0cbc6033c",
+      "original_repo_file": "papers/c3-calibrated-world/historical/263162c1a0173279929b547f22b5a2665a6980094c50d9df4b2acda0cbc6033c.webp",
+      "display_repo_file": "papers/c3-calibrated-world/historical/263162c1a0173279929b547f22b5a2665a6980094c50d9df4b2acda0cbc6033c.webp",
+      "display_sha256": "263162c1a0173279929b547f22b5a2665a6980094c50d9df4b2acda0cbc6033c",
+      "width": 1200,
+      "height": 740,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "c3-method",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2512.05927v2#page=3",
+      "label": "c3-method",
+      "native_sha256": "18622c509d01c010ace7b9e4fb8e0f1ba864aa3370469106a6b11e6e235d9f7d",
+      "original_repo_file": "papers/c3-calibrated-world/historical/18622c509d01c010ace7b9e4fb8e0f1ba864aa3370469106a6b11e6e235d9f7d.webp",
+      "display_repo_file": "papers/c3-calibrated-world/historical/18622c509d01c010ace7b9e4fb8e0f1ba864aa3370469106a6b11e6e235d9f7d.webp",
+      "display_sha256": "18622c509d01c010ace7b9e4fb8e0f1ba864aa3370469106a6b11e6e235d9f7d",
+      "width": 2045,
+      "height": 505,
+      "verified_original_page": 3,
+      "verified_original_url": "https://arxiv.org/pdf/2512.05927v2#page=3",
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "c3-calibration",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2512.05927v2#page=6",
+      "label": "c3-calibration",
+      "native_sha256": "b4324968fc0b54f73efe352d6f63dc3eef88b5238467e949354b874744e73f61",
+      "original_repo_file": "papers/c3-calibrated-world/historical/b4324968fc0b54f73efe352d6f63dc3eef88b5238467e949354b874744e73f61.webp",
+      "display_repo_file": "papers/c3-calibrated-world/historical/b4324968fc0b54f73efe352d6f63dc3eef88b5238467e949354b874744e73f61.webp",
+      "display_sha256": "b4324968fc0b54f73efe352d6f63dc3eef88b5238467e949354b874744e73f61",
+      "width": 571,
+      "height": 533,
+      "verified_original_page": 6,
+      "verified_original_url": "https://arxiv.org/pdf/2512.05927v2#page=6",
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "c3-eq-1",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2512.05927v2",
+      "label": "§3.1–3.3；Eqs.3–8",
+      "native_sha256": "4a93519cd17b950688d655d5b1f451f2eb122305c6ec5e2aaff75502cc93aeb9",
+      "original_repo_file": "papers/c3-calibrated-world/historical/4a93519cd17b950688d655d5b1f451f2eb122305c6ec5e2aaff75502cc93aeb9.svg",
+      "display_repo_file": "papers/c3-calibrated-world/historical/4a93519cd17b950688d655d5b1f451f2eb122305c6ec5e2aaff75502cc93aeb9.png",
+      "display_sha256": "0d5db44337dc9b64ba64e001c41ff0c8f3c62bd980fe971cb17aa8b59ffe2358",
+      "width": 595,
+      "height": 387,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "c3-eq-2",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2512.05927v2",
+      "label": "Brier proper-scoring 教学推导，基于原文 §3",
+      "native_sha256": "539032deff093b42c4d071e36aa1318dcfa4c9e2132a8f7a4a587030b35877d1",
+      "original_repo_file": "papers/c3-calibrated-world/historical/539032deff093b42c4d071e36aa1318dcfa4c9e2132a8f7a4a587030b35877d1.svg",
+      "display_repo_file": "papers/c3-calibrated-world/historical/539032deff093b42c4d071e36aa1318dcfa4c9e2132a8f7a4a587030b35877d1.png",
+      "display_sha256": "2c034673c7664fcba2532c8c676dde293b556b7a883b184d235013b03c0b2968",
+      "width": 777,
+      "height": 512,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "c3-eq-3",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2512.05927v2",
+      "label": "Appendix F.1；Eq.13",
+      "native_sha256": "e97b32201bf083ca6f5bfc2433111858edc0cba11cb1e22ff7f4c5187fccc83d",
+      "original_repo_file": "papers/c3-calibrated-world/historical/e97b32201bf083ca6f5bfc2433111858edc0cba11cb1e22ff7f4c5187fccc83d.svg",
+      "display_repo_file": "papers/c3-calibrated-world/historical/e97b32201bf083ca6f5bfc2433111858edc0cba11cb1e22ff7f4c5187fccc83d.png",
+      "display_sha256": "3be4b587ac4dd44e26be4fc5979b3ae3c945dfb29ecf6ca5289b4794e50b1986",
+      "width": 537,
+      "height": 251,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    }
+  ]
+}
