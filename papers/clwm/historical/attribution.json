@@ -1,0 +1,129 @@
+{
+  "papers": [
+    {
+      "title": "Learning Counterfactual World Models for Embodied Reasoning under Partial Observability (CLWM)",
+      "authors": [
+        "Todd Y. Zhou",
+        "Daniel Zhang"
+      ],
+      "source": "https://arxiv.org/pdf/2609.05834v1",
+      "source_sha256": "8051a7150cfc5a10e05afc3ac4808468a18597e6294fc75049de12f91231e2c7",
+      "source_version": "2609.05834v1"
+    }
+  ],
+  "purpose": "Existing paper evidence and educational formulas; exact live native WebP/SVG and faithful PNG derivatives; fixed primary source.",
+  "assets": [
+    {
+      "id": "clwm-teaching",
+      "evidence_kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2609.05834v1#page=4",
+      "label": "clwm-teaching",
+      "native_sha256": "542340f6725a2676cf0bf8be230bff89bf2033db5c8ac71ccb997e2654b9b085",
+      "original_repo_file": "papers/clwm/historical/542340f6725a2676cf0bf8be230bff89bf2033db5c8ac71ccb997e2654b9b085.webp",
+      "display_repo_file": "papers/clwm/historical/542340f6725a2676cf0bf8be230bff89bf2033db5c8ac71ccb997e2654b9b085.webp",
+      "display_sha256": "542340f6725a2676cf0bf8be230bff89bf2033db5c8ac71ccb997e2654b9b085",
+      "width": 1200,
+      "height": 740,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "clwm-eq-1",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.05834v1",
+      "label": "§4.1；Eq.4–6",
+      "native_sha256": "4abcf30052b533f2ecb0294f0ad6e5d13aeeaa008c283134a7a6971df0a97926",
+      "original_repo_file": "papers/clwm/historical/4abcf30052b533f2ecb0294f0ad6e5d13aeeaa008c283134a7a6971df0a97926.svg",
+      "display_repo_file": "papers/clwm/historical/4abcf30052b533f2ecb0294f0ad6e5d13aeeaa008c283134a7a6971df0a97926.png",
+      "display_sha256": "aa45fb1de122ce354870327ea661e1d63a74d1803cd57d2058fa29448fae81b8",
+      "width": 625,
+      "height": 207,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "clwm-eq-2",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.05834v1",
+      "label": "§4.2–4.3",
+      "native_sha256": "4d7afdd4657aad634c7bd5a3f4a4aeaee66dc0c15a9f6118cbc8d4f9c448f831",
+      "original_repo_file": "papers/clwm/historical/4d7afdd4657aad634c7bd5a3f4a4aeaee66dc0c15a9f6118cbc8d4f9c448f831.svg",
+      "display_repo_file": "papers/clwm/historical/4d7afdd4657aad634c7bd5a3f4a4aeaee66dc0c15a9f6118cbc8d4f9c448f831.png",
+      "display_sha256": "9d0314c14deb8bff9cff2b77e3a37c513f789b1d469f3b77738473f8ca0ee489",
+      "width": 764,
+      "height": 329,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "clwm-eq-3",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.05834v1",
+      "label": "§4.3；Eq.11",
+      "native_sha256": "d62bf828bd953884931d9635a561a052f3b0d838bae5880f79e49e6456edfe58",
+      "original_repo_file": "papers/clwm/historical/d62bf828bd953884931d9635a561a052f3b0d838bae5880f79e49e6456edfe58.svg",
+      "display_repo_file": "papers/clwm/historical/d62bf828bd953884931d9635a561a052f3b0d838bae5880f79e49e6456edfe58.png",
+      "display_sha256": "c7130922d77f491433b998761626d885c6c690798acbdfc95265d4b102bbeccb",
+      "width": 723,
+      "height": 459,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "clwm-eq-4",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2609.05834v1",
+      "label": "§4.4；Eq.12–13",
+      "native_sha256": "d22295e8cb74c5a79ba45514be4a55c3c670846dd2f204ef4cd958506eb0d494",
+      "original_repo_file": "papers/clwm/historical/d22295e8cb74c5a79ba45514be4a55c3c670846dd2f204ef4cd958506eb0d494.svg",
+      "display_repo_file": "papers/clwm/historical/d22295e8cb74c5a79ba45514be4a55c3c670846dd2f204ef4cd958506eb0d494.png",
+      "display_sha256": "3e06fd0c050fc942a66ddd881a9b127a69375d0beefe7fc3317e48d9c3635e55",
+      "width": 577,
+      "height": 295,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "clwm-aliasing",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.05834v1#page=8",
+      "label": "clwm-aliasing",
+      "native_sha256": "08e1d19ea5bfc8ffcc62750d210749827b7c85938934e281d76eb86fee561e97",
+      "original_repo_file": "papers/clwm/historical/08e1d19ea5bfc8ffcc62750d210749827b7c85938934e281d76eb86fee561e97.webp",
+      "display_repo_file": "papers/clwm/historical/08e1d19ea5bfc8ffcc62750d210749827b7c85938934e281d76eb86fee561e97.webp",
+      "display_sha256": "08e1d19ea5bfc8ffcc62750d210749827b7c85938934e281d76eb86fee561e97",
+      "width": 1001,
+      "height": 533,
+      "verified_original_page": 8,
+      "verified_original_url": "https://arxiv.org/pdf/2609.05834v1#page=8",
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "clwm-ablation",
+      "evidence_kind": "paper",
+      "source_url": "https://arxiv.org/pdf/2609.05834v1#page=7",
+      "label": "clwm-ablation",
+      "native_sha256": "a0c7244ebcf5ad5d8c66c1330a60e521570d4037cc93cd7b493d0bdbef1411b3",
+      "original_repo_file": "papers/clwm/historical/a0c7244ebcf5ad5d8c66c1330a60e521570d4037cc93cd7b493d0bdbef1411b3.webp",
+      "display_repo_file": "papers/clwm/historical/a0c7244ebcf5ad5d8c66c1330a60e521570d4037cc93cd7b493d0bdbef1411b3.webp",
+      "display_sha256": "a0c7244ebcf5ad5d8c66c1330a60e521570d4037cc93cd7b493d0bdbef1411b3",
+      "width": 1001,
+      "height": 393,
+      "verified_original_page": 7,
+      "verified_original_url": "https://arxiv.org/pdf/2609.05834v1#page=7",
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    }
+  ]
+}
