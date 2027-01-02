@@ -1,0 +1,333 @@
+{
+  "papers": [
+    {
+      "title": "From Slow Bidirectional to Fast Autoregressive Video Diffusion Models (CausVid)",
+      "authors": [
+        "Tianwei Yin",
+        "Qiang Zhang",
+        "Richard Zhang",
+        "William T. Freeman",
+        "Frédo Durand",
+        "Eli Shechtman",
+        "Xun Huang"
+      ],
+      "source": "https://arxiv.org/pdf/2412.07772v4",
+      "source_sha256": "fa5612e3a49e7f481e00592471b9345fbc09bf8c30aa852c8cb119ae1053c155",
+      "source_version": "2412.07772v4"
+    }
+  ],
+  "purpose": "Existing paper evidence and educational formulas; exact live native WebP/SVG and faithful PNG derivatives; fixed primary source.",
+  "assets": [
+    {
+      "id": "causvid-teaser",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yin_From_Slow_Bidirectional_to_Fast_Autoregressive_Video_Diffusion_Models_CVPR_2025_paper.pdf#page=1",
+      "label": "Figure 1；PDF第1页",
+      "native_sha256": "24213f5b81f5d1c617b68b7839b9766be69729af363e711bd03d564132177263",
+      "original_repo_file": "papers/causvid/historical/24213f5b81f5d1c617b68b7839b9766be69729af363e711bd03d564132177263.webp",
+      "display_repo_file": "papers/causvid/historical/24213f5b81f5d1c617b68b7839b9766be69729af363e711bd03d564132177263.webp",
+      "display_sha256": "24213f5b81f5d1c617b68b7839b9766be69729af363e711bd03d564132177263",
+      "width": 1497,
+      "height": 555,
+      "verified_original_page": 1,
+      "verified_original_pages": [
+        1
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2412.07772v4#page=1",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-architecture",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Yin_From_Slow_Bidirectional_CVPR_2025_supplemental.pdf#page=2",
+      "label": "Supplement Figure 6；PDF第2页",
+      "native_sha256": "234de39664ac0ac9bd75104e39e4b2dfdcc7141e50c2bebd0d96aa99afe4dee1",
+      "original_repo_file": "papers/causvid/historical/234de39664ac0ac9bd75104e39e4b2dfdcc7141e50c2bebd0d96aa99afe4dee1.webp",
+      "display_repo_file": "papers/causvid/historical/234de39664ac0ac9bd75104e39e4b2dfdcc7141e50c2bebd0d96aa99afe4dee1.webp",
+      "display_sha256": "234de39664ac0ac9bd75104e39e4b2dfdcc7141e50c2bebd0d96aa99afe4dee1",
+      "width": 1497,
+      "height": 846,
+      "verified_original_page": 7,
+      "verified_original_pages": [
+        7
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2412.07772v4#page=7",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-mask",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2412.07772v4",
+      "label": "causvid-mask",
+      "native_sha256": "cce9f3a8f03941aacee4ae8cadb96e137bd1a7b176e465ac0622e1ee470aa5d8",
+      "original_repo_file": "papers/causvid/historical/cce9f3a8f03941aacee4ae8cadb96e137bd1a7b176e465ac0622e1ee470aa5d8.svg",
+      "display_repo_file": "papers/causvid/historical/cce9f3a8f03941aacee4ae8cadb96e137bd1a7b176e465ac0622e1ee470aa5d8.png",
+      "display_sha256": "3fa703aa2059827715370fd2bc961526a94345117df75871cbcecf452df5f799",
+      "width": 502,
+      "height": 90,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-noise",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2412.07772v4",
+      "label": "causvid-noise",
+      "native_sha256": "8aa632e57dd5d67f81e30f90bc3b750a7278259b95f8ac5671ed7237dcf24776",
+      "original_repo_file": "papers/causvid/historical/8aa632e57dd5d67f81e30f90bc3b750a7278259b95f8ac5671ed7237dcf24776.svg",
+      "display_repo_file": "papers/causvid/historical/8aa632e57dd5d67f81e30f90bc3b750a7278259b95f8ac5671ed7237dcf24776.png",
+      "display_sha256": "45b05e71fb67aa240c0028ba59ace08c874bb7f93b81bce17915ecd487eaa29e",
+      "width": 749,
+      "height": 96,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-method",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yin_From_Slow_Bidirectional_to_Fast_Autoregressive_Video_Diffusion_Models_CVPR_2025_paper.pdf#page=5",
+      "label": "Figure 3；PDF第5页",
+      "native_sha256": "c5f1aeda4cef158e1b04eb298e32ec383bb292fa6dbab61e1556c903a0d039de",
+      "original_repo_file": "papers/causvid/historical/c5f1aeda4cef158e1b04eb298e32ec383bb292fa6dbab61e1556c903a0d039de.webp",
+      "display_repo_file": "papers/causvid/historical/c5f1aeda4cef158e1b04eb298e32ec383bb292fa6dbab61e1556c903a0d039de.webp",
+      "display_sha256": "c5f1aeda4cef158e1b04eb298e32ec383bb292fa6dbab61e1556c903a0d039de",
+      "width": 1497,
+      "height": 732,
+      "verified_original_page": 8,
+      "verified_original_pages": [
+        8
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2412.07772v4#page=8",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-init",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2412.07772v4",
+      "label": "causvid-init",
+      "native_sha256": "6153c1a58b24bddf4c7e7b041f5be78e98c6ab53ceedd7f66cf1435b6346211a",
+      "original_repo_file": "papers/causvid/historical/6153c1a58b24bddf4c7e7b041f5be78e98c6ab53ceedd7f66cf1435b6346211a.svg",
+      "display_repo_file": "papers/causvid/historical/6153c1a58b24bddf4c7e7b041f5be78e98c6ab53ceedd7f66cf1435b6346211a.png",
+      "display_sha256": "6facfe80cccac8cbebaf9eaf2c4d21fc46089a14284c2bd273574b242fe45c69",
+      "width": 786,
+      "height": 101,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-score",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2412.07772v4",
+      "label": "causvid-score",
+      "native_sha256": "2f869556a746ff282d2933ae186aef3b659e680e2bfb7f4f2c8bcabbe0491e42",
+      "original_repo_file": "papers/causvid/historical/2f869556a746ff282d2933ae186aef3b659e680e2bfb7f4f2c8bcabbe0491e42.svg",
+      "display_repo_file": "papers/causvid/historical/2f869556a746ff282d2933ae186aef3b659e680e2bfb7f4f2c8bcabbe0491e42.png",
+      "display_sha256": "5d55a6f46332999ffddce80cccfa946209a194b0a5af30688266b4a3ace44054",
+      "width": 836,
+      "height": 129,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-dmd",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2412.07772v4",
+      "label": "causvid-dmd",
+      "native_sha256": "1210c7150fad259dacecf8dc037ae5485624533b574e26020c90a887894b8591",
+      "original_repo_file": "papers/causvid/historical/1210c7150fad259dacecf8dc037ae5485624533b574e26020c90a887894b8591.svg",
+      "display_repo_file": "papers/causvid/historical/1210c7150fad259dacecf8dc037ae5485624533b574e26020c90a887894b8591.png",
+      "display_sha256": "97e69db2ede8966a3b1cf59aa89e7605d43010f5f03070ea38b37e12164fd28e",
+      "width": 908,
+      "height": 112,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-stopgrad",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2412.07772v4",
+      "label": "causvid-stopgrad",
+      "native_sha256": "cd95f4219db157565322d452073239f695bdf23ebbbae88c1b7e5c0132d21f1e",
+      "original_repo_file": "papers/causvid/historical/cd95f4219db157565322d452073239f695bdf23ebbbae88c1b7e5c0132d21f1e.svg",
+      "display_repo_file": "papers/causvid/historical/cd95f4219db157565322d452073239f695bdf23ebbbae88c1b7e5c0132d21f1e.png",
+      "display_sha256": "1001afadce5c0b6c116f58438a5730fea7cd670f80e42f1070bdca6ff09973d8",
+      "width": 985,
+      "height": 103,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-algorithms",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yin_From_Slow_Bidirectional_to_Fast_Autoregressive_Video_Diffusion_Models_CVPR_2025_paper.pdf#page=6",
+      "label": "Algorithms 1–2；PDF第6页",
+      "native_sha256": "09807835425b04ade5ead14c3486ac92b40731725293b65b55745c5e42636005",
+      "original_repo_file": "papers/causvid/historical/09807835425b04ade5ead14c3486ac92b40731725293b65b55745c5e42636005.webp",
+      "display_repo_file": "papers/causvid/historical/09807835425b04ade5ead14c3486ac92b40731725293b65b55745c5e42636005.webp",
+      "display_sha256": "09807835425b04ade5ead14c3486ac92b40731725293b65b55745c5e42636005",
+      "width": 1497,
+      "height": 753,
+      "verified_original_page": 7,
+      "verified_original_pages": [
+        7,
+        9
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2412.07772v4#page=7",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-training-deployment",
+      "evidence_kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2412.07772v4",
+      "label": "causvid-training-deployment",
+      "native_sha256": "1464c36795ec2e6aba35795e40b60310a8726ad2f61dbc317133b4498403071a",
+      "original_repo_file": "papers/causvid/historical/1464c36795ec2e6aba35795e40b60310a8726ad2f61dbc317133b4498403071a.svg",
+      "display_repo_file": "papers/causvid/historical/1464c36795ec2e6aba35795e40b60310a8726ad2f61dbc317133b4498403071a.png",
+      "display_sha256": "028b88557bb6995d4e74766b7f3c1d6ad3bbb55ec944db1de66cedeef9f5e629",
+      "width": 2320,
+      "height": 830,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-long-example",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Yin_From_Slow_Bidirectional_CVPR_2025_supplemental.pdf#page=3",
+      "label": "Supplement Figure 10；PDF第3页",
+      "native_sha256": "aa5cdbfc41c2c3c13dc38d5d307bbc6f52d2442aa1ae275c2a9bef9b9e99d770",
+      "original_repo_file": "papers/causvid/historical/aa5cdbfc41c2c3c13dc38d5d307bbc6f52d2442aa1ae275c2a9bef9b9e99d770.webp",
+      "display_repo_file": "papers/causvid/historical/aa5cdbfc41c2c3c13dc38d5d307bbc6f52d2442aa1ae275c2a9bef9b9e99d770.webp",
+      "display_sha256": "aa5cdbfc41c2c3c13dc38d5d307bbc6f52d2442aa1ae275c2a9bef9b9e99d770",
+      "width": 1497,
+      "height": 414,
+      "verified_original_page": 12,
+      "verified_original_pages": [
+        12
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2412.07772v4#page=12",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-benchmarks",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yin_From_Slow_Bidirectional_to_Fast_Autoregressive_Video_Diffusion_Models_CVPR_2025_paper.pdf#page=7",
+      "label": "Tables 1–3；PDF第7页",
+      "native_sha256": "62970b5bdfd3b4c153b40d7c529d4a3b56f0f510e3283b2088281b4ed6029d34",
+      "original_repo_file": "papers/causvid/historical/62970b5bdfd3b4c153b40d7c529d4a3b56f0f510e3283b2088281b4ed6029d34.webp",
+      "display_repo_file": "papers/causvid/historical/62970b5bdfd3b4c153b40d7c529d4a3b56f0f510e3283b2088281b4ed6029d34.webp",
+      "display_sha256": "62970b5bdfd3b4c153b40d7c529d4a3b56f0f510e3283b2088281b4ed6029d34",
+      "width": 720,
+      "height": 975,
+      "verified_original_page": 10,
+      "verified_original_pages": [
+        10
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2412.07772v4#page=10",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-time-ablation",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yin_From_Slow_Bidirectional_to_Fast_Autoregressive_Video_Diffusion_Models_CVPR_2025_paper.pdf#page=8",
+      "label": "Figure 4；Table 4；PDF第8页",
+      "native_sha256": "3790e3d7561a9760110546f0466a83ff548090c9f38ff55cef947e36d34ffada",
+      "original_repo_file": "papers/causvid/historical/3790e3d7561a9760110546f0466a83ff548090c9f38ff55cef947e36d34ffada.webp",
+      "display_repo_file": "papers/causvid/historical/3790e3d7561a9760110546f0466a83ff548090c9f38ff55cef947e36d34ffada.webp",
+      "display_sha256": "3790e3d7561a9760110546f0466a83ff548090c9f38ff55cef947e36d34ffada",
+      "width": 1497,
+      "height": 648,
+      "verified_original_page": 10,
+      "verified_original_pages": [
+        10,
+        11
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2412.07772v4#page=10",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-vbench-full",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Yin_From_Slow_Bidirectional_CVPR_2025_supplemental.pdf#page=3",
+      "label": "Supplement Table 7；PDF第3页",
+      "native_sha256": "90fc087d46c4dddd7fb6dce42fc00962f8c6bf36880df6e2a334f8341575e3c4",
+      "original_repo_file": "papers/causvid/historical/90fc087d46c4dddd7fb6dce42fc00962f8c6bf36880df6e2a334f8341575e3c4.webp",
+      "display_repo_file": "papers/causvid/historical/90fc087d46c4dddd7fb6dce42fc00962f8c6bf36880df6e2a334f8341575e3c4.webp",
+      "display_sha256": "90fc087d46c4dddd7fb6dce42fc00962f8c6bf36880df6e2a334f8341575e3c4",
+      "width": 3493,
+      "height": 476,
+      "verified_original_page": 17,
+      "verified_original_pages": [
+        17
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2412.07772v4#page=17",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-preference",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/supplemental/Yin_From_Slow_Bidirectional_CVPR_2025_supplemental.pdf#page=2",
+      "label": "Supplement Figure 8；PDF第2页",
+      "native_sha256": "3551ca2f95ec511e07ba8c3c8c11d1fa10123d32fe44a384edb0771cf3be1e79",
+      "original_repo_file": "papers/causvid/historical/3551ca2f95ec511e07ba8c3c8c11d1fa10123d32fe44a384edb0771cf3be1e79.webp",
+      "display_repo_file": "papers/causvid/historical/3551ca2f95ec511e07ba8c3c8c11d1fa10123d32fe44a384edb0771cf3be1e79.webp",
+      "display_sha256": "3551ca2f95ec511e07ba8c3c8c11d1fa10123d32fe44a384edb0771cf3be1e79",
+      "width": 720,
+      "height": 642,
+      "verified_original_page": 9,
+      "verified_original_pages": [
+        9
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2412.07772v4#page=9",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "causvid-applications",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yin_From_Slow_Bidirectional_to_Fast_Autoregressive_Video_Diffusion_Models_CVPR_2025_paper.pdf#page=2",
+      "label": "Figure 2；PDF第2页",
+      "native_sha256": "27f1a9606afb0c691613571c344e2f29773cbb69f9e243ab0ac3c64ebcde5db7",
+      "original_repo_file": "papers/causvid/historical/27f1a9606afb0c691613571c344e2f29773cbb69f9e243ab0ac3c64ebcde5db7.webp",
+      "display_repo_file": "papers/causvid/historical/27f1a9606afb0c691613571c344e2f29773cbb69f9e243ab0ac3c64ebcde5db7.webp",
+      "display_sha256": "27f1a9606afb0c691613571c344e2f29773cbb69f9e243ab0ac3c64ebcde5db7",
+      "width": 1497,
+      "height": 1077,
+      "verified_original_page": 2,
+      "verified_original_pages": [
+        2
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2412.07772v4#page=2",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "papers": [
+    {
+      "title": "Scaling Up to Excellence: Practicing Model Scaling for Photo-Realistic Image Restoration In the Wild",
+      "authors": [
+        "Fanghua Yu",
+        "Jinjin Gu",
+        "Zheyuan Li",
+        "Jinfan Hu",
+        "Xiangtao Kong",
+        "Xintao Wang",
+        "Jingwen He",
+        "Yu Qiao",
+        "Chao Dong"
+      ],
+      "source": "https://arxiv.org/pdf/2401.13627v2",
+      "source_sha256": "415310b5352399e1591459ca2faa387a8e81f2e8760206b1e8f89579822c5fa7",
+      "source_version": "2401.13627v2"
+    }
+  ],
+  "purpose": "Existing paper evidence and educational formulas; exact live native WebP/SVG and faithful PNG derivatives; fixed primary source.",
+  "assets": [
+    {
+      "id": "supir-overview",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yu_Scaling_Up_to_Excellence_Practicing_Model_Scaling_for_Photo-Realistic_Image_CVPR_2024_paper.pdf#page=3",
+      "label": "Figure 2；PDF第3页",
+      "native_sha256": "155acb026e5ea94de0bc320e15f4139e4e87548b3856b97b16999d6eb2d8b735",
+      "original_repo_file": "papers/supir-2024/historical/155acb026e5ea94de0bc320e15f4139e4e87548b3856b97b16999d6eb2d8b735.webp",
+      "display_repo_file": "papers/supir-2024/historical/155acb026e5ea94de0bc320e15f4139e4e87548b3856b97b16999d6eb2d8b735.webp",
+      "display_sha256": "155acb026e5ea94de0bc320e15f4139e4e87548b3856b97b16999d6eb2d8b735",
+      "width": 1545,
+      "height": 405,
+      "verified_original_page": 3,
+      "verified_original_pages": [
+        3
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2401.13627v2#page=3",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "supir-enc",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2401.13627v2",
+      "label": "supir-enc",
+      "native_sha256": "ab2b4c2ae3ebd8c184698120b68faaa98890d952419ef28a0070be6f30ff8026",
+      "original_repo_file": "papers/supir-2024/historical/ab2b4c2ae3ebd8c184698120b68faaa98890d952419ef28a0070be6f30ff8026.svg",
+      "display_repo_file": "papers/supir-2024/historical/ab2b4c2ae3ebd8c184698120b68faaa98890d952419ef28a0070be6f30ff8026.png",
+      "display_sha256": "29c6dd0d624bb697b6c07ab23acf138cd5c6101975ffaddb51f79f562ca15fc0",
+      "width": 792,
+      "height": 96,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "supir-adaptor",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yu_Scaling_Up_to_Excellence_Practicing_Model_Scaling_for_Photo-Realistic_Image_CVPR_2024_paper.pdf#page=4",
+      "label": "Figure 3；PDF第4页",
+      "native_sha256": "aa6ee4effcb08f56dc593936f052557823b503bd17bde71ffe7aff4bb4c0db25",
+      "original_repo_file": "papers/supir-2024/historical/aa6ee4effcb08f56dc593936f052557823b503bd17bde71ffe7aff4bb4c0db25.webp",
+      "display_repo_file": "papers/supir-2024/historical/aa6ee4effcb08f56dc593936f052557823b503bd17bde71ffe7aff4bb4c0db25.webp",
+      "display_sha256": "aa6ee4effcb08f56dc593936f052557823b503bd17bde71ffe7aff4bb4c0db25",
+      "width": 1566,
+      "height": 663,
+      "verified_original_page": 4,
+      "verified_original_pages": [
+        4
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2401.13627v2#page=4",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "supir-training-map",
+      "evidence_kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2401.13627v2",
+      "label": "supir-training-map",
+      "native_sha256": "86545595a88e6bf3e85df291b458d92275e4ac7531002d7b9ad44149c54d649f",
+      "original_repo_file": "papers/supir-2024/historical/86545595a88e6bf3e85df291b458d92275e4ac7531002d7b9ad44149c54d649f.svg",
+      "display_repo_file": "papers/supir-2024/historical/86545595a88e6bf3e85df291b458d92275e4ac7531002d7b9ad44149c54d649f.png",
+      "display_sha256": "3648bf6b8fc41f21e1182201232157cd4115bda0e68ecb6256d69ce7b6a92595",
+      "width": 2320,
+      "height": 1070,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "supir-captions",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Yu_Scaling_Up_to_CVPR_2024_supplemental.pdf#page=4",
+      "label": "Appendix A.2 / Figure 18；PDF第4页",
+      "native_sha256": "86fba2e96bd39d19ac4f830b1a56ff05b2e39448c6089856e913f8d477d87a11",
+      "original_repo_file": "papers/supir-2024/historical/86fba2e96bd39d19ac4f830b1a56ff05b2e39448c6089856e913f8d477d87a11.webp",
+      "display_repo_file": "papers/supir-2024/historical/86fba2e96bd39d19ac4f830b1a56ff05b2e39448c6089856e913f8d477d87a11.webp",
+      "display_sha256": "86fba2e96bd39d19ac4f830b1a56ff05b2e39448c6089856e913f8d477d87a11",
+      "width": 1599,
+      "height": 1968,
+      "verified_original_page": 16,
+      "verified_original_pages": [
+        16
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2401.13627v2#page=16",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "supir-negative",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Yu_Scaling_Up_to_CVPR_2024_supplemental.pdf#page=5",
+      "label": "Appendix A.4 / Figure 19；PDF第5页",
+      "native_sha256": "b72e0f0d4bf84565163c2ef35d17a4333b8c33c329eea96373777255700c0da7",
+      "original_repo_file": "papers/supir-2024/historical/b72e0f0d4bf84565163c2ef35d17a4333b8c33c329eea96373777255700c0da7.webp",
+      "display_repo_file": "papers/supir-2024/historical/b72e0f0d4bf84565163c2ef35d17a4333b8c33c329eea96373777255700c0da7.webp",
+      "display_sha256": "b72e0f0d4bf84565163c2ef35d17a4333b8c33c329eea96373777255700c0da7",
+      "width": 1590,
+      "height": 1992,
+      "verified_original_page": 17,
+      "verified_original_pages": [
+        17
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2401.13627v2#page=17",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "supir-cfg",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2401.13627v2",
+      "label": "supir-cfg",
+      "native_sha256": "e19463d4610f93de17920259a7183c69da0aacf19760d8e77c17b7f83979b506",
+      "original_repo_file": "papers/supir-2024/historical/e19463d4610f93de17920259a7183c69da0aacf19760d8e77c17b7f83979b506.svg",
+      "display_repo_file": "papers/supir-2024/historical/e19463d4610f93de17920259a7183c69da0aacf19760d8e77c17b7f83979b506.png",
+      "display_sha256": "c0aeb6a82d598f13c1f6fae12e6bf4e0d7a02a4854ba476df2e968b9c6238a7b",
+      "width": 695,
+      "height": 90,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "supir-sampler",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yu_Scaling_Up_to_Excellence_Practicing_Model_Scaling_for_Photo-Realistic_Image_CVPR_2024_paper.pdf#page=5",
+      "label": "Algorithm 1 / Figure 5；PDF第5页",
+      "native_sha256": "b86911fd16b8aada6476a7d59646a3ea1238f99d37c9fb210d955b77839b50a5",
+      "original_repo_file": "papers/supir-2024/historical/b86911fd16b8aada6476a7d59646a3ea1238f99d37c9fb210d955b77839b50a5.webp",
+      "display_repo_file": "papers/supir-2024/historical/b86911fd16b8aada6476a7d59646a3ea1238f99d37c9fb210d955b77839b50a5.webp",
+      "display_sha256": "b86911fd16b8aada6476a7d59646a3ea1238f99d37c9fb210d955b77839b50a5",
+      "width": 816,
+      "height": 777,
+      "verified_original_page": 5,
+      "verified_original_pages": [
+        5
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2401.13627v2#page=5",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "supir-pull",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2401.13627v2",
+      "label": "supir-pull",
+      "native_sha256": "0b115cf804208a2df8ed4bd4affd042106259ac1cf5d232e26585ea946e615ee",
+      "original_repo_file": "papers/supir-2024/historical/0b115cf804208a2df8ed4bd4affd042106259ac1cf5d232e26585ea946e615ee.svg",
+      "display_repo_file": "papers/supir-2024/historical/0b115cf804208a2df8ed4bd4affd042106259ac1cf5d232e26585ea946e615ee.png",
+      "display_sha256": "c2306bd6322d7c5e345a83ad839fbabf12a535dd10d2ab3a668d9d0190d60ea3",
+      "width": 932,
+      "height": 89,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "supir-step",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2401.13627v2",
+      "label": "supir-step",
+      "native_sha256": "90ef0ec9a7991e962d72238d35aabd2d2a77e4422c2855ea6732bfd6ca105999",
+      "original_repo_file": "papers/supir-2024/historical/90ef0ec9a7991e962d72238d35aabd2d2a77e4422c2855ea6732bfd6ca105999.svg",
+      "display_repo_file": "papers/supir-2024/historical/90ef0ec9a7991e962d72238d35aabd2d2a77e4422c2855ea6732bfd6ca105999.png",
+      "display_sha256": "32277009e100623c81e211284731ab93373ea47a9fe95ec26b90b9d5d2227e69",
+      "width": 1060,
+      "height": 96,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "supir-tables",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yu_Scaling_Up_to_Excellence_Practicing_Model_Scaling_for_Photo-Realistic_Image_CVPR_2024_paper.pdf#page=7",
+      "label": "Tables 1–2；PDF第7页",
+      "native_sha256": "0fc2ddfc7cb76b067a9e82e7056525b8b545c326a74c49bc8a053d90f80fd08e",
+      "original_repo_file": "papers/supir-2024/historical/0fc2ddfc7cb76b067a9e82e7056525b8b545c326a74c49bc8a053d90f80fd08e.webp",
+      "display_repo_file": "papers/supir-2024/historical/0fc2ddfc7cb76b067a9e82e7056525b8b545c326a74c49bc8a053d90f80fd08e.webp",
+      "display_sha256": "0fc2ddfc7cb76b067a9e82e7056525b8b545c326a74c49bc8a053d90f80fd08e",
+      "width": 714,
+      "height": 1302,
+      "verified_original_page": 7,
+      "verified_original_pages": [
+        7
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2401.13627v2#page=7",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "supir-controls",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yu_Scaling_Up_to_Excellence_Practicing_Model_Scaling_for_Photo-Realistic_Image_CVPR_2024_paper.pdf#page=8",
+      "label": "Figures 10–13；PDF第8页",
+      "native_sha256": "dd8fe07cc18941d75f638b90b131ceaea0a7fe9c55e5ccf51c568c33af7f294a",
+      "original_repo_file": "papers/supir-2024/historical/dd8fe07cc18941d75f638b90b131ceaea0a7fe9c55e5ccf51c568c33af7f294a.webp",
+      "display_repo_file": "papers/supir-2024/historical/dd8fe07cc18941d75f638b90b131ceaea0a7fe9c55e5ccf51c568c33af7f294a.webp",
+      "display_sha256": "dd8fe07cc18941d75f638b90b131ceaea0a7fe9c55e5ccf51c568c33af7f294a",
+      "width": 1614,
+      "height": 1296,
+      "verified_original_page": 8,
+      "verified_original_pages": [
+        8
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2401.13627v2#page=8",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    },
+    {
+      "id": "supir-encoder-failure",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Yu_Scaling_Up_to_CVPR_2024_supplemental.pdf#page=1",
+      "label": "Appendix A.1–A.3 / Figures 14–15；PDF第1页",
+      "native_sha256": "0ef4e168603df961d2ee9fa6c600ff70b065a1fa9d6b476b91131a89e48860e6",
+      "original_repo_file": "papers/supir-2024/historical/0ef4e168603df961d2ee9fa6c600ff70b065a1fa9d6b476b91131a89e48860e6.webp",
+      "display_repo_file": "papers/supir-2024/historical/0ef4e168603df961d2ee9fa6c600ff70b065a1fa9d6b476b91131a89e48860e6.webp",
+      "display_sha256": "0ef4e168603df961d2ee9fa6c600ff70b065a1fa9d6b476b91131a89e48860e6",
+      "width": 1527,
+      "height": 1830,
+      "verified_original_page": 13,
+      "verified_original_pages": [
+        13
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2401.13627v2#page=13",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim).",
+      "metadata_only": false
+    }
+  ]
+}

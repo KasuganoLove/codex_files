@@ -1,0 +1,280 @@
+{
+  "papers": [
+    {
+      "title": "SinSR: Diffusion-Based Image Super-Resolution in a Single Step",
+      "authors": [
+        "Yufei Wang",
+        "Wenhan Yang",
+        "Xinyuan Chen",
+        "Yaohui Wang",
+        "Lanqing Guo",
+        "Lap-Pui Chau",
+        "Ziwei Liu",
+        "Yu Qiao",
+        "Alex C. Kot",
+        "Bihan Wen"
+      ],
+      "source": "https://arxiv.org/pdf/2311.14760v1",
+      "source_sha256": "467b9f8f590ea25c65216f7e727be763e166dd5222cc020e168a9880d8f75fde",
+      "source_version": "2311.14760v1"
+    }
+  ],
+  "purpose": "Existing paper evidence and educational formulas; exact live native WebP/SVG and faithful PNG derivatives; fixed primary source.",
+  "assets": [
+    {
+      "id": "sin-fig3",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_SinSR_Diffusion-Based_Image_Super-Resolution_in_a_Single_Step_CVPR_2024_paper.pdf#page=3",
+      "label": "sin-fig3, PDF p3",
+      "native_sha256": "dbf98fabce8b8bf91ceb58f744ca5a9c3de1b549c7a1729bf7794c627a02f938",
+      "original_repo_file": "papers/sinsr-2024/historical/dbf98fabce8b8bf91ceb58f744ca5a9c3de1b549c7a1729bf7794c627a02f938.webp",
+      "display_repo_file": "papers/sinsr-2024/historical/dbf98fabce8b8bf91ceb58f744ca5a9c3de1b549c7a1729bf7794c627a02f938.webp",
+      "display_sha256": "dbf98fabce8b8bf91ceb58f744ca5a9c3de1b549c7a1729bf7794c627a02f938",
+      "width": 622,
+      "height": 705,
+      "verified_original_page": 3,
+      "verified_original_pages": [
+        3
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2311.14760v1#page=3",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim). All 14 current exact runtime SHA and dimensions match historical independently audited actual build and restored accepted native98 figure/equation source map; formal main SHA 6ab3ca1b7f0e2824ebf42801d8d8402aaf6d88a952ccd698ef87d1359566530f; formal supplement SHA 9f196fe54a12fd5e51da7a5238d219fd47f52d9d2494c6ce03a3fe252d9886b3.",
+      "metadata_only": false
+    },
+    {
+      "id": "sin-fig6",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_SinSR_Diffusion-Based_Image_Super-Resolution_in_a_Single_Step_CVPR_2024_paper.pdf#page=7",
+      "label": "sin-fig6, PDF p7",
+      "native_sha256": "757e6207ba9843b642076616b771d10641abe3d47b8ec9136bf5857aa12edf28",
+      "original_repo_file": "papers/sinsr-2024/historical/757e6207ba9843b642076616b771d10641abe3d47b8ec9136bf5857aa12edf28.webp",
+      "display_repo_file": "papers/sinsr-2024/historical/757e6207ba9843b642076616b771d10641abe3d47b8ec9136bf5857aa12edf28.webp",
+      "display_sha256": "757e6207ba9843b642076616b771d10641abe3d47b8ec9136bf5857aa12edf28",
+      "width": 627,
+      "height": 367,
+      "verified_original_page": 7,
+      "verified_original_pages": [
+        7
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2311.14760v1#page=7",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim). All 14 current exact runtime SHA and dimensions match historical independently audited actual build and restored accepted native98 figure/equation source map; formal main SHA 6ab3ca1b7f0e2824ebf42801d8d8402aaf6d88a952ccd698ef87d1359566530f; formal supplement SHA 9f196fe54a12fd5e51da7a5238d219fd47f52d9d2494c6ce03a3fe252d9886b3.",
+      "metadata_only": false
+    },
+    {
+      "id": "sin-marginal",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2311.14760v1",
+      "label": "Eq.(1)；Algorithm1 L4–5",
+      "native_sha256": "234e9968aed0e4be4d7d5a17c12ac5e3c8f8a26dd3c716eebfb09e14c94a36ad",
+      "original_repo_file": "papers/sinsr-2024/historical/234e9968aed0e4be4d7d5a17c12ac5e3c8f8a26dd3c716eebfb09e14c94a36ad.webp",
+      "display_repo_file": "papers/sinsr-2024/historical/234e9968aed0e4be4d7d5a17c12ac5e3c8f8a26dd3c716eebfb09e14c94a36ad.webp",
+      "display_sha256": "234e9968aed0e4be4d7d5a17c12ac5e3c8f8a26dd3c716eebfb09e14c94a36ad",
+      "width": 1400,
+      "height": 155,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim). All 14 current exact runtime SHA and dimensions match historical independently audited actual build and restored accepted native98 figure/equation source map; formal main SHA 6ab3ca1b7f0e2824ebf42801d8d8402aaf6d88a952ccd698ef87d1359566530f; formal supplement SHA 9f196fe54a12fd5e51da7a5238d219fd47f52d9d2494c6ce03a3fe252d9886b3.",
+      "metadata_only": false
+    },
+    {
+      "id": "sin-sampler",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2311.14760v1",
+      "label": "Eq.(3)–(5)；Supplement A",
+      "native_sha256": "495d8157600f42a1edf626d104c0d5825a9b76850ed10d3eb56532c74dc49fd9",
+      "original_repo_file": "papers/sinsr-2024/historical/495d8157600f42a1edf626d104c0d5825a9b76850ed10d3eb56532c74dc49fd9.webp",
+      "display_repo_file": "papers/sinsr-2024/historical/495d8157600f42a1edf626d104c0d5825a9b76850ed10d3eb56532c74dc49fd9.webp",
+      "display_sha256": "495d8157600f42a1edf626d104c0d5825a9b76850ed10d3eb56532c74dc49fd9",
+      "width": 1400,
+      "height": 210,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim). All 14 current exact runtime SHA and dimensions match historical independently audited actual build and restored accepted native98 figure/equation source map; formal main SHA 6ab3ca1b7f0e2824ebf42801d8d8402aaf6d88a952ccd698ef87d1359566530f; formal supplement SHA 9f196fe54a12fd5e51da7a5238d219fd47f52d9d2494c6ce03a3fe252d9886b3.",
+      "metadata_only": false
+    },
+    {
+      "id": "sin-fig4",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_SinSR_Diffusion-Based_Image_Super-Resolution_in_a_Single_Step_CVPR_2024_paper.pdf#page=4",
+      "label": "sin-fig4, PDF p4",
+      "native_sha256": "3384c4920ab97a7676dc04e0ee1922dc532c84f47f2baa927f8312b0f6d71da6",
+      "original_repo_file": "papers/sinsr-2024/historical/3384c4920ab97a7676dc04e0ee1922dc532c84f47f2baa927f8312b0f6d71da6.webp",
+      "display_repo_file": "papers/sinsr-2024/historical/3384c4920ab97a7676dc04e0ee1922dc532c84f47f2baa927f8312b0f6d71da6.webp",
+      "display_sha256": "3384c4920ab97a7676dc04e0ee1922dc532c84f47f2baa927f8312b0f6d71da6",
+      "width": 1298,
+      "height": 417,
+      "verified_original_page": 4,
+      "verified_original_pages": [
+        4
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2311.14760v1#page=4",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim). All 14 current exact runtime SHA and dimensions match historical independently audited actual build and restored accepted native98 figure/equation source map; formal main SHA 6ab3ca1b7f0e2824ebf42801d8d8402aaf6d88a952ccd698ef87d1359566530f; formal supplement SHA 9f196fe54a12fd5e51da7a5238d219fd47f52d9d2494c6ce03a3fe252d9886b3.",
+      "metadata_only": false
+    },
+    {
+      "id": "sin-losses",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2311.14760v1",
+      "label": "Eq.(6)–(9)；Algorithm1",
+      "native_sha256": "32fb32a50e6ba0b8bada1b91f47cb5cd50798e458ec90082db537a0a21649abb",
+      "original_repo_file": "papers/sinsr-2024/historical/32fb32a50e6ba0b8bada1b91f47cb5cd50798e458ec90082db537a0a21649abb.webp",
+      "display_repo_file": "papers/sinsr-2024/historical/32fb32a50e6ba0b8bada1b91f47cb5cd50798e458ec90082db537a0a21649abb.webp",
+      "display_sha256": "32fb32a50e6ba0b8bada1b91f47cb5cd50798e458ec90082db537a0a21649abb",
+      "width": 1400,
+      "height": 265,
+      "verified_original_page": null,
+      "verified_original_pages": [],
+      "verified_original_url": null,
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim). All 14 current exact runtime SHA and dimensions match historical independently audited actual build and restored accepted native98 figure/equation source map; formal main SHA 6ab3ca1b7f0e2824ebf42801d8d8402aaf6d88a952ccd698ef87d1359566530f; formal supplement SHA 9f196fe54a12fd5e51da7a5238d219fd47f52d9d2494c6ce03a3fe252d9886b3.",
+      "metadata_only": false
+    },
+    {
+      "id": "sin-supp-ab",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Wang_SinSR_Diffusion-Based_Image_CVPR_2024_supplemental.pdf#page=3",
+      "label": "sin-supp-ab, PDF p3",
+      "native_sha256": "fc88fc8f96a0f4b50ca3087849bef0e89548beb8d5ba5c006b4e9ff02c2bb352",
+      "original_repo_file": "papers/sinsr-2024/historical/fc88fc8f96a0f4b50ca3087849bef0e89548beb8d5ba5c006b4e9ff02c2bb352.webp",
+      "display_repo_file": "papers/sinsr-2024/historical/fc88fc8f96a0f4b50ca3087849bef0e89548beb8d5ba5c006b4e9ff02c2bb352.webp",
+      "display_sha256": "fc88fc8f96a0f4b50ca3087849bef0e89548beb8d5ba5c006b4e9ff02c2bb352",
+      "width": 625,
+      "height": 1247,
+      "verified_original_page": 3,
+      "verified_original_pages": [],
+      "verified_original_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Wang_SinSR_Diffusion-Based_Image_CVPR_2024_supplemental.pdf#page=3",
+      "source_verification": "Exact current live WebP matches historic formal source-map ID, native98 actual UI and actual v60 build bytes. Formal supplement SHA 9f196fe54a12fd5e51da7a5238d219fd47f52d9d2494c6ce03a3fe252d9886b3; no new supplemental PDF retrieval; source link preserved.",
+      "metadata_only": false
+    },
+    {
+      "id": "sin-alg1",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_SinSR_Diffusion-Based_Image_Super-Resolution_in_a_Single_Step_CVPR_2024_paper.pdf#page=5",
+      "label": "sin-alg1, PDF p5",
+      "native_sha256": "897856aab375eefbbea7fbb8390610b47da86d342c1fd726abd9d7839bf254b0",
+      "original_repo_file": "papers/sinsr-2024/historical/897856aab375eefbbea7fbb8390610b47da86d342c1fd726abd9d7839bf254b0.webp",
+      "display_repo_file": "papers/sinsr-2024/historical/897856aab375eefbbea7fbb8390610b47da86d342c1fd726abd9d7839bf254b0.webp",
+      "display_sha256": "897856aab375eefbbea7fbb8390610b47da86d342c1fd726abd9d7839bf254b0",
+      "width": 630,
+      "height": 752,
+      "verified_original_page": 5,
+      "verified_original_pages": [
+        5
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2311.14760v1#page=5",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim). All 14 current exact runtime SHA and dimensions match historical independently audited actual build and restored accepted native98 figure/equation source map; formal main SHA 6ab3ca1b7f0e2824ebf42801d8d8402aaf6d88a952ccd698ef87d1359566530f; formal supplement SHA 9f196fe54a12fd5e51da7a5238d219fd47f52d9d2494c6ce03a3fe252d9886b3.",
+      "metadata_only": false
+    },
+    {
+      "id": "sin-fig7",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_SinSR_Diffusion-Based_Image_Super-Resolution_in_a_Single_Step_CVPR_2024_paper.pdf#page=8",
+      "label": "sin-fig7, PDF p8",
+      "native_sha256": "dfabe57c0dd637403de2c5c4bed9be89479c1671a513612e821ceca9549d8913",
+      "original_repo_file": "papers/sinsr-2024/historical/dfabe57c0dd637403de2c5c4bed9be89479c1671a513612e821ceca9549d8913.webp",
+      "display_repo_file": "papers/sinsr-2024/historical/dfabe57c0dd637403de2c5c4bed9be89479c1671a513612e821ceca9549d8913.webp",
+      "display_sha256": "dfabe57c0dd637403de2c5c4bed9be89479c1671a513612e821ceca9549d8913",
+      "width": 630,
+      "height": 255,
+      "verified_original_page": 8,
+      "verified_original_pages": [
+        8
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2311.14760v1#page=8",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim). All 14 current exact runtime SHA and dimensions match historical independently audited actual build and restored accepted native98 figure/equation source map; formal main SHA 6ab3ca1b7f0e2824ebf42801d8d8402aaf6d88a952ccd698ef87d1359566530f; formal supplement SHA 9f196fe54a12fd5e51da7a5238d219fd47f52d9d2494c6ce03a3fe252d9886b3.",
+      "metadata_only": false
+    },
+    {
+      "id": "sin-tables2-3",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_SinSR_Diffusion-Based_Image_Super-Resolution_in_a_Single_Step_CVPR_2024_paper.pdf#page=7",
+      "label": "sin-tables2-3, PDF p7",
+      "native_sha256": "fefb100534a4dd32305865ef82f464f288dd5fc8485892434f046edb7aacf82f",
+      "original_repo_file": "papers/sinsr-2024/historical/fefb100534a4dd32305865ef82f464f288dd5fc8485892434f046edb7aacf82f.webp",
+      "display_repo_file": "papers/sinsr-2024/historical/fefb100534a4dd32305865ef82f464f288dd5fc8485892434f046edb7aacf82f.webp",
+      "display_sha256": "fefb100534a4dd32305865ef82f464f288dd5fc8485892434f046edb7aacf82f",
+      "width": 1298,
+      "height": 690,
+      "verified_original_page": 7,
+      "verified_original_pages": [
+        7,
+        8
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2311.14760v1#page=7",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim). All 14 current exact runtime SHA and dimensions match historical independently audited actual build and restored accepted native98 figure/equation source map; formal main SHA 6ab3ca1b7f0e2824ebf42801d8d8402aaf6d88a952ccd698ef87d1359566530f; formal supplement SHA 9f196fe54a12fd5e51da7a5238d219fd47f52d9d2494c6ce03a3fe252d9886b3.",
+      "metadata_only": false
+    },
+    {
+      "id": "sin-table1",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_SinSR_Diffusion-Based_Image_Super-Resolution_in_a_Single_Step_CVPR_2024_paper.pdf#page=6",
+      "label": "sin-table1, PDF p6",
+      "native_sha256": "bd9dcd3186a6ae260b5698119770a40598633d19e82f6b5eff84aa12cf3db530",
+      "original_repo_file": "papers/sinsr-2024/historical/bd9dcd3186a6ae260b5698119770a40598633d19e82f6b5eff84aa12cf3db530.webp",
+      "display_repo_file": "papers/sinsr-2024/historical/bd9dcd3186a6ae260b5698119770a40598633d19e82f6b5eff84aa12cf3db530.webp",
+      "display_sha256": "bd9dcd3186a6ae260b5698119770a40598633d19e82f6b5eff84aa12cf3db530",
+      "width": 1298,
+      "height": 407,
+      "verified_original_page": 7,
+      "verified_original_pages": [
+        7
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2311.14760v1#page=7",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim). All 14 current exact runtime SHA and dimensions match historical independently audited actual build and restored accepted native98 figure/equation source map; formal main SHA 6ab3ca1b7f0e2824ebf42801d8d8402aaf6d88a952ccd698ef87d1359566530f; formal supplement SHA 9f196fe54a12fd5e51da7a5238d219fd47f52d9d2494c6ce03a3fe252d9886b3.",
+      "metadata_only": false
+    },
+    {
+      "id": "sin-supp-tables",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Wang_SinSR_Diffusion-Based_Image_CVPR_2024_supplemental.pdf#page=2",
+      "label": "sin-supp-tables, PDF p2",
+      "native_sha256": "5f588a6683aab90e79129eda8feaab46f160cc2d026c7951e61b8ad423ed5355",
+      "original_repo_file": "papers/sinsr-2024/historical/5f588a6683aab90e79129eda8feaab46f160cc2d026c7951e61b8ad423ed5355.webp",
+      "display_repo_file": "papers/sinsr-2024/historical/5f588a6683aab90e79129eda8feaab46f160cc2d026c7951e61b8ad423ed5355.webp",
+      "display_sha256": "5f588a6683aab90e79129eda8feaab46f160cc2d026c7951e61b8ad423ed5355",
+      "width": 1298,
+      "height": 922,
+      "verified_original_page": 2,
+      "verified_original_pages": [],
+      "verified_original_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Wang_SinSR_Diffusion-Based_Image_CVPR_2024_supplemental.pdf#page=2",
+      "source_verification": "Exact current live WebP matches historic formal source-map ID, native98 actual UI and actual v60 build bytes. Formal supplement SHA 9f196fe54a12fd5e51da7a5238d219fd47f52d9d2494c6ce03a3fe252d9886b3; no new supplemental PDF retrieval; source link preserved.",
+      "metadata_only": false
+    },
+    {
+      "id": "sin-fig2",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_SinSR_Diffusion-Based_Image_Super-Resolution_in_a_Single_Step_CVPR_2024_paper.pdf#page=2",
+      "label": "sin-fig2, PDF p2",
+      "native_sha256": "38789d18403f57462405fe20e817547e04481bbc9798eb7c11dbd871abd33116",
+      "original_repo_file": "papers/sinsr-2024/historical/38789d18403f57462405fe20e817547e04481bbc9798eb7c11dbd871abd33116.webp",
+      "display_repo_file": "papers/sinsr-2024/historical/38789d18403f57462405fe20e817547e04481bbc9798eb7c11dbd871abd33116.webp",
+      "display_sha256": "38789d18403f57462405fe20e817547e04481bbc9798eb7c11dbd871abd33116",
+      "width": 625,
+      "height": 346,
+      "verified_original_page": 2,
+      "verified_original_pages": [
+        2
+      ],
+      "verified_original_url": "https://arxiv.org/pdf/2311.14760v1#page=2",
+      "source_verification": "Exact current live native bytes; original formal source URL retained; visually compared to corresponding fixed author arXiv page content (renumbering/grouped crop layout differs; no formal/preprint byte equivalence claim). All 14 current exact runtime SHA and dimensions match historical independently audited actual build and restored accepted native98 figure/equation source map; formal main SHA 6ab3ca1b7f0e2824ebf42801d8d8402aaf6d88a952ccd698ef87d1359566530f; formal supplement SHA 9f196fe54a12fd5e51da7a5238d219fd47f52d9d2494c6ce03a3fe252d9886b3.",
+      "metadata_only": false
+    },
+    {
+      "id": "sin-supp-i",
+      "evidence_kind": "paper",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Wang_SinSR_Diffusion-Based_Image_CVPR_2024_supplemental.pdf#page=10",
+      "label": "sin-supp-i, PDF p10",
+      "native_sha256": "9ab257450a4568e74a50527a5cf36189c97e0567bc658b36e87d34ebb9c10288",
+      "original_repo_file": "papers/sinsr-2024/historical/9ab257450a4568e74a50527a5cf36189c97e0567bc658b36e87d34ebb9c10288.webp",
+      "display_repo_file": "papers/sinsr-2024/historical/9ab257450a4568e74a50527a5cf36189c97e0567bc658b36e87d34ebb9c10288.webp",
+      "display_sha256": "9ab257450a4568e74a50527a5cf36189c97e0567bc658b36e87d34ebb9c10288",
+      "width": 1298,
+      "height": 1714,
+      "verified_original_page": 10,
+      "verified_original_pages": [],
+      "verified_original_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Wang_SinSR_Diffusion-Based_Image_CVPR_2024_supplemental.pdf#page=10",
+      "source_verification": "Exact current live WebP matches historic formal source-map ID, native98 actual UI and actual v60 build bytes. Formal supplement SHA 9f196fe54a12fd5e51da7a5238d219fd47f52d9d2494c6ce03a3fe252d9886b3; no new supplemental PDF retrieval; source link preserved.",
+      "metadata_only": false
+    }
+  ]
+}
