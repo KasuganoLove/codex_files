@@ -1,0 +1,40 @@
+{
+  "papers": [
+    {
+      "title": "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+      "authors": [
+        "Xingchao Liu",
+        "Chengyue Gong",
+        "Qiang Liu"
+      ],
+      "source": "https://par.nsf.gov/servlets/purl/10445517",
+      "source_sha256": "a7490d128e1a0a4e00cf3783cb6bfe0ac9d900efa6dc2a0962552230731730ec"
+    }
+  ],
+  "purpose": "Historical metadata references only. Existing original evidence and educational art restored; no rendered guide changes or new reading credit.",
+  "assets": [
+    {
+      "paper_id": "rectified-flow-2023",
+      "pointer": "/tutorials/46/figures/4",
+      "id": "rf-afhq-table",
+      "kind": "fig",
+      "evidence_kind": "paper",
+      "source_url": "https://par.nsf.gov/servlets/purl/10445517",
+      "label": "Table 2",
+      "old_path": "assets/promoted/rectified-flow-2023/rf-iclr-table2.png",
+      "native_sha256": "4782e08fd7ba033aaa22e6ad3c107553a53249a8193ef170d1c91cb7da0a2ed2",
+      "native_bytes": 15870,
+      "original_repo_file": "papers/rectified-flow-2023/historical-metadata/4782e08fd7ba033aaa22e6ad3c107553a53249a8193ef170d1c91cb7da0a2ed2.webp",
+      "display_repo_file": "papers/rectified-flow-2023/historical-metadata/4782e08fd7ba033aaa22e6ad3c107553a53249a8193ef170d1c91cb7da0a2ed2.webp",
+      "display_sha256": "4782e08fd7ba033aaa22e6ad3c107553a53249a8193ef170d1c91cb7da0a2ed2",
+      "display_bytes": 15870,
+      "width": 1010,
+      "height": 295,
+      "verified_original_page": 29,
+      "verified_original_url": "https://par.nsf.gov/servlets/purl/10445517#page=29",
+      "source_verification": "Exact historical runtime WebP recovered from fixed readability-candidate linked pack and verified against earlier actual published build inventory; same visual content as actual recovered formal ICLR 2023 PDF page 29 Table 2. Original old source PNG bytes not claimed recovered; native historical runtime dimensions match. Metadata-only current resource.",
+      "metadata_only": true,
+      "metadata_original_exact": false
+    }
+  ]
+}

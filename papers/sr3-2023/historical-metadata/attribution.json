@@ -1,0 +1,43 @@
+{
+  "papers": [
+    {
+      "title": "Image Super-Resolution via Iterative Refinement",
+      "authors": [
+        "Chitwan Saharia",
+        "Jonathan Ho",
+        "William Chan",
+        "Tim Salimans",
+        "David J. Fleet",
+        "Mohammad Norouzi"
+      ],
+      "source": "https://arxiv.org/pdf/2104.07636v2",
+      "source_sha256": "e95cbf4446d10f2e7af0905da1ed92bc044be58eecc83040a04ea1feea7db519"
+    }
+  ],
+  "purpose": "Historical metadata references only. Existing original evidence and educational art restored; no rendered guide changes or new reading credit.",
+  "assets": [
+    {
+      "paper_id": "sr3-2023",
+      "pointer": "/tutorials/74/figures/3",
+      "id": "sr3-condition-map",
+      "kind": "fig",
+      "evidence_kind": "teaching",
+      "source_url": "https://arxiv.org/pdf/2104.07636v2",
+      "label": "sr3-condition-map",
+      "old_path": "assets/promoted/sr3-2023/sr3-condition-map.svg",
+      "native_sha256": "028b9534cdd58f4b28ae006937932af96530a9a56fbcb646adaf645a1dfea43f",
+      "native_bytes": 3820,
+      "original_repo_file": "papers/sr3-2023/historical-metadata/028b9534cdd58f4b28ae006937932af96530a9a56fbcb646adaf645a1dfea43f.svg",
+      "display_repo_file": "papers/sr3-2023/historical-metadata/ff4b208d6ae6cceb7345941a25a26db0b69ce14d7dde4d7a831f9a691a4bb807.png",
+      "display_sha256": "ff4b208d6ae6cceb7345941a25a26db0b69ce14d7dde4d7a831f9a691a4bb807",
+      "display_bytes": 289886,
+      "width": 2320,
+      "height": 1070,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "Exact original educational SVG recovered from private Batch10 fixed source recovery blob (matching historical source commit Git blob 55209e2d104337e6e8536144eb57d653cbb01a39, 3820 B); safe static SVG and faithful 192 DPI PNG derivative. Unused metadata object; no live image replaced.",
+      "metadata_only": true,
+      "metadata_original_exact": true
+    }
+  ]
+}
