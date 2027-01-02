@@ -1,0 +1,1 @@
+Original explanatory diagram, not an author paper figure or model output. Based on Yu et al., PixelDiT2: Representation-Grounded Pixel Diffusion Transformers, arXiv:2609.24919v1, Fig. 1 and Sec. 3; https://arxiv.org/pdf/2609.24919v1. Public educational diagram. No private project records.
