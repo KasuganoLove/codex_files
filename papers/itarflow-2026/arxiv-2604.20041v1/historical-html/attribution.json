@@ -1,0 +1,19 @@
+{
+  "paper": "Normalizing Flows with Iterative Denoising",
+  "authors": [
+    "Tianrong Chen",
+    "Jiatao Gu",
+    "David Berthelot",
+    "Joshua Susskind",
+    "Shuangfei Zhai"
+  ],
+  "version": "arXiv:2604.20041v1",
+  "source": "https://arxiv.org/pdf/2604.20041v1#page=5",
+  "source_pdf_sha256": "2dd98b2a48135a9f2cc3f6751797e648ae1be383c72d8efaceb6c0c2b7372375",
+  "asset": "Unnumbered training objective, p.5; exact historical crop (no modified math).",
+  "sha256": "1e1fbcf605511347492dc0fcdbdb729544cd9ae5c4319abe2ac651f810e32d8b",
+  "bytes": 12022,
+  "width": 668,
+  "height": 147,
+  "purpose": "Reference crop for educational paper explanation. Original authors and source credited."
+}
