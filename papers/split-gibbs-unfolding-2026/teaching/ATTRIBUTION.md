@@ -1,0 +1,1 @@
+Original educational diagram (not original paper image or model output), based on Zhang et al., Learning to Replace MCMC in Split-Gibbs Diffusion Posterior Sampling via Deep Unfolding, arXiv:2609.30539v1, Fig. 1 and Sections 2–3. https://arxiv.org/pdf/2609.30539v1. No private content.
