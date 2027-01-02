@@ -1,0 +1,55 @@
+{
+  "papers": [
+    {
+      "title": "GenDR: Lighten Generative Detail Restoration",
+      "authors": [
+        "Yan Wang",
+        "Shijie Zhao",
+        "Kexin Zhang",
+        "Junlin Li",
+        "Li Zhang"
+      ],
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/061d5d1b7d97117764f205d4e038f9eb-Paper-Conference.pdf",
+      "source_sha256": "7bfab3cbfda127d7b550fa1f746729175269cedd511b9f1ba986c7374d302ab2"
+    }
+  ],
+  "purpose": "Source-linked research explanation metadata only, newly cropped from fixed original PDF, not exact prior asset bytes.",
+  "assets": [
+    {
+      "id": "proof_A1",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/061d5d1b7d97117764f205d4e038f9eb-Paper-Conference.pdf#page=14",
+      "label": "ICLR 2026 publisher24 p14",
+      "display_repo_file": "papers/gendr-2026/historical/073891df8054f0a9ac99d1a709188ff817f53033374ad647a1707f7bbd256e31.png",
+      "display_sha256": "073891df8054f0a9ac99d1a709188ff817f53033374ad647a1707f7bbd256e31",
+      "source_pdf_sha256": "7bfab3cbfda127d7b550fa1f746729175269cedd511b9f1ba986c7374d302ab2",
+      "crop_pdf_points": [
+        105,
+        107,
+        510,
+        333
+      ],
+      "dpi": 180,
+      "previous_asset_sha256": "8c481803f9218a084eeec9c41251d19e84306afba55e2abd766ef6642df9202d",
+      "metadata_only": true,
+      "source_verification": "New precise crop from fixed original PDF page for unused metadata; not a recovered historical byte stream, no existing inline image replaced."
+    },
+    {
+      "id": "algorithms_1_2",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/061d5d1b7d97117764f205d4e038f9eb-Paper-Conference.pdf#page=15",
+      "label": "ICLR 2026 publisher24 p15",
+      "display_repo_file": "papers/gendr-2026/historical/44084aa3489286f4a3e1576dec6c78e70beae5615a2d0ca7c36152af31e21dc7.png",
+      "display_sha256": "44084aa3489286f4a3e1576dec6c78e70beae5615a2d0ca7c36152af31e21dc7",
+      "source_pdf_sha256": "7bfab3cbfda127d7b550fa1f746729175269cedd511b9f1ba986c7374d302ab2",
+      "crop_pdf_points": [
+        95,
+        50,
+        591,
+        724
+      ],
+      "dpi": 180,
+      "previous_asset_sha256": "699812cec629ad76d816eb07bfa8770eaa8128a9543fd68a0417de9f7a690b45",
+      "metadata_only": true,
+      "source_verification": "New precise crop from fixed original PDF page for unused metadata; not a recovered historical byte stream, no existing inline image replaced."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "papers": [
+    {
+      "title": "Chain-of-Zoom: Extreme Super-Resolution via Scale Autoregression and Preference Alignment",
+      "authors": [
+        "Bryan Sangwoo Kim",
+        "Jeongsol Kim",
+        "Jong Chul Ye"
+      ],
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/file/b66d8cbb01ac8212830068f3d75b4c5c-Paper-Conference.pdf",
+      "source_sha256": "5f2a59f48ce1f35d3d9365e3bb5c51988e792c9e13f4f15ac2ed3e69ba6151c1"
+    }
+  ],
+  "purpose": "Source-linked research explanation metadata only, newly cropped from fixed original PDF, not exact prior asset bytes.",
+  "assets": [
+    {
+      "id": "cz-invalid-table",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/b66d8cbb01ac8212830068f3d75b4c5c-Paper-Conference.pdf#page=19",
+      "label": "Table6原图",
+      "display_repo_file": "papers/chain-of-zoom-2025/historical/63721a1f3151a9596ac893ec6a1a84627dcffaab30ced29fb25fd2a9b1a09388.png",
+      "display_sha256": "63721a1f3151a9596ac893ec6a1a84627dcffaab30ced29fb25fd2a9b1a09388",
+      "source_pdf_sha256": "5f2a59f48ce1f35d3d9365e3bb5c51988e792c9e13f4f15ac2ed3e69ba6151c1",
+      "crop_pdf_points": [
+        151,
+        389,
+        460,
+        490
+      ],
+      "dpi": 180,
+      "previous_asset_sha256": null,
+      "metadata_only": true,
+      "source_verification": "New precise crop from fixed original PDF page for unused metadata; not a recovered historical byte stream, no existing inline image replaced."
+    }
+  ]
+}

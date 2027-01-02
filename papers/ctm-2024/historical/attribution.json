@@ -1,0 +1,41 @@
+{
+  "papers": [
+    {
+      "title": "Consistency Trajectory Models: Learning Probability Flow ODE Trajectory of Diffusion",
+      "authors": [
+        "Dongjun Kim",
+        "Chieh-Hsin Lai",
+        "Wei-Hsiang Liao",
+        "Naoki Murata",
+        "Yuhta Takida",
+        "Toshimitsu Uesaka",
+        "Yutong He",
+        "Yuki Mitsufuji",
+        "Stefano Ermon"
+      ],
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/c204d12afa0175285e5aac65188808b4-Paper-Conference.pdf",
+      "source_sha256": "2018a473f5125e55fc7efda0c8ad0568b041f9321089b0709813e0d8c28658c6"
+    }
+  ],
+  "purpose": "Source-linked research explanation metadata only, newly cropped from fixed original PDF, not exact prior asset bytes.",
+  "assets": [
+    {
+      "id": "ctm-fig9",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/c204d12afa0175285e5aac65188808b4-Paper-Conference.pdf#page=8",
+      "label": "fig9",
+      "display_repo_file": "papers/ctm-2024/historical/4a1b52806c1987a5f1e0d82cf8c05c34116f53f4b3b72a55fe917ac68ac033e1.png",
+      "display_sha256": "4a1b52806c1987a5f1e0d82cf8c05c34116f53f4b3b72a55fe917ac68ac033e1",
+      "source_pdf_sha256": "2018a473f5125e55fc7efda0c8ad0568b041f9321089b0709813e0d8c28658c6",
+      "crop_pdf_points": [
+        106,
+        306,
+        507,
+        400
+      ],
+      "dpi": 180,
+      "previous_asset_sha256": null,
+      "metadata_only": true,
+      "source_verification": "New precise crop from fixed original PDF page for unused metadata; not a recovered historical byte stream, no existing inline image replaced."
+    }
+  ]
+}

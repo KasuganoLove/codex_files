@@ -1,0 +1,57 @@
+{
+  "papers": [
+    {
+      "title": "Distilled Decoding 2: One-step Sampling of Image Auto-regressive Models with Conditional Score Distillation",
+      "authors": [
+        "Enshu Liu",
+        "Qian Chen",
+        "Xuefei Ning",
+        "Shengen Yan",
+        "Guohao Dai",
+        "Zinan Lin",
+        "Yu Wang"
+      ],
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/file/085f2a21d3f0cef1585fceaa6dacdc15-Paper-Conference.pdf",
+      "source_sha256": "e6949cbcb79907909e75226c5d64395ed2c4d613d6f3bc0f5232b986a83daa21"
+    }
+  ],
+  "purpose": "Source-linked research explanation metadata only, newly cropped from fixed original PDF, not exact prior asset bytes.",
+  "assets": [
+    {
+      "id": "dd2-algorithms",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/085f2a21d3f0cef1585fceaa6dacdc15-Paper-Conference.pdf#page=7",
+      "label": "Algorithms1–3",
+      "display_repo_file": "papers/distilled-decoding-2-2025/historical/f0283d6c0969a0434f26fb712ace4560ea9009ae7f671eedfbb36eef366d3be0.png",
+      "display_sha256": "f0283d6c0969a0434f26fb712ace4560ea9009ae7f671eedfbb36eef366d3be0",
+      "source_pdf_sha256": "e6949cbcb79907909e75226c5d64395ed2c4d613d6f3bc0f5232b986a83daa21",
+      "crop_pdf_points": [
+        105,
+        24,
+        508,
+        264
+      ],
+      "dpi": 180,
+      "previous_asset_sha256": null,
+      "metadata_only": true,
+      "source_verification": "New precise crop from fixed original PDF page for unused metadata; not a recovered historical byte stream, no existing inline image replaced."
+    },
+    {
+      "id": "dd2-baselines",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/085f2a21d3f0cef1585fceaa6dacdc15-Paper-Conference.pdf#page=21",
+      "label": "Table6：外部扩散蒸馏结果参照",
+      "display_repo_file": "papers/distilled-decoding-2-2025/historical/0ab047b50eabfeb8b8bb8bfd6d196bfb3b65f5feb023ada558e5a483430f601a.png",
+      "display_sha256": "0ab047b50eabfeb8b8bb8bfd6d196bfb3b65f5feb023ada558e5a483430f601a",
+      "source_pdf_sha256": "e6949cbcb79907909e75226c5d64395ed2c4d613d6f3bc0f5232b986a83daa21",
+      "crop_pdf_points": [
+        105,
+        426,
+        506,
+        480
+      ],
+      "dpi": 180,
+      "previous_asset_sha256": null,
+      "metadata_only": true,
+      "source_verification": "New precise crop from fixed original PDF page for unused metadata; not a recovered historical byte stream, no existing inline image replaced."
+    }
+  ]
+}
