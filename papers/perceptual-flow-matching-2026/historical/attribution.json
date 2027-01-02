@@ -1,0 +1,121 @@
+{
+  "papers": [
+    {
+      "title": "Perceptual Flow Matching for Few-Step Generative Modeling",
+      "authors": [
+        "Chuyang Zhao",
+        "Yifei Song",
+        "Hongfa Wang",
+        "Jianlong Yuan",
+        "Yuan Zhang",
+        "Siming Fu",
+        "Zhineng Chen",
+        "Huilin Deng",
+        "Haoyang Huang",
+        "Nan Duan"
+      ],
+      "source": "https://arxiv.org/pdf/2607.03524v1",
+      "source_sha256": "bcb5a52e7c17dfa4df3829057935ced383459e6d162d41c21ae0852db82c8c6e",
+      "source_version": "2607.03524v1"
+    }
+  ],
+  "purpose": "Existing paper evidence and educational formulas; exact live native WebP/SVG and faithful PNG derivatives; fixed primary source.",
+  "assets": [
+    {
+      "id": "pf-eq-clean",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2607.03524v1",
+      "label": "Eq1–6",
+      "native_sha256": "a7b989067b73517bae5e142eacf5ba9f64f3a75fdf0111a552d40ee2b9b84244",
+      "original_repo_file": "papers/perceptual-flow-matching-2026/historical/a7b989067b73517bae5e142eacf5ba9f64f3a75fdf0111a552d40ee2b9b84244.svg",
+      "display_repo_file": "papers/perceptual-flow-matching-2026/historical/a7b989067b73517bae5e142eacf5ba9f64f3a75fdf0111a552d40ee2b9b84244.png",
+      "display_sha256": "b8214341c3666b1c15da3a78d02aac6e5d9e125bf78a8c6d2fa1ab96d9ccfffb",
+      "width": 1216,
+      "height": 314,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "pf-eq-chain",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2607.03524v1",
+      "label": "Eq4–6的教学展开",
+      "native_sha256": "2fbec0764e2fd02857cda831e13d807d6832a2e393a83be98acc3494656a8def",
+      "original_repo_file": "papers/perceptual-flow-matching-2026/historical/2fbec0764e2fd02857cda831e13d807d6832a2e393a83be98acc3494656a8def.svg",
+      "display_repo_file": "papers/perceptual-flow-matching-2026/historical/2fbec0764e2fd02857cda831e13d807d6832a2e393a83be98acc3494656a8def.png",
+      "display_sha256": "229d0920cea847518b0a029259e64d74f0e484b901882153c259b8faec28e969",
+      "width": 771,
+      "height": 124,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "pf-eq-barycenter",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2607.03524v1",
+      "label": "§3.4主张的受限数学展开",
+      "native_sha256": "e2fadacda782d5fce215aa2d35f458f5fa8ef12aabf0e755600401cccf83a657",
+      "original_repo_file": "papers/perceptual-flow-matching-2026/historical/e2fadacda782d5fce215aa2d35f458f5fa8ef12aabf0e755600401cccf83a657.svg",
+      "display_repo_file": "papers/perceptual-flow-matching-2026/historical/e2fadacda782d5fce215aa2d35f458f5fa8ef12aabf0e755600401cccf83a657.png",
+      "display_sha256": "486c13274c432cc33f3067e29ba4c860f914133351e528e3810569f77e36078e",
+      "width": 1232,
+      "height": 241,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "pf-eq-r",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2607.03524v1",
+      "label": "Eq10及p6脚注4",
+      "native_sha256": "3d88e3cdf7bfdd2951d45dd1cf062b5ac34f7cc7e61739a6cfab5e7fa5a237d6",
+      "original_repo_file": "papers/perceptual-flow-matching-2026/historical/3d88e3cdf7bfdd2951d45dd1cf062b5ac34f7cc7e61739a6cfab5e7fa5a237d6.svg",
+      "display_repo_file": "papers/perceptual-flow-matching-2026/historical/3d88e3cdf7bfdd2951d45dd1cf062b5ac34f7cc7e61739a6cfab5e7fa5a237d6.png",
+      "display_sha256": "f790019f51917601c634b8a6e24ba71bf3db193eed63bc6280d4ba0aa023f0db",
+      "width": 1001,
+      "height": 232,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "pf-eq-cfg",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2607.03524v1",
+      "label": "Eq8；Algorithm1；显式代数展开",
+      "native_sha256": "2bd24f4f193eddcd911f910c02deda391b439bb3c516334c1af79ffca32af836",
+      "original_repo_file": "papers/perceptual-flow-matching-2026/historical/2bd24f4f193eddcd911f910c02deda391b439bb3c516334c1af79ffca32af836.svg",
+      "display_repo_file": "papers/perceptual-flow-matching-2026/historical/2bd24f4f193eddcd911f910c02deda391b439bb3c516334c1af79ffca32af836.png",
+      "display_sha256": "b35d199426855bd45dbe2aca2b0fc497c2f56682710fe2cdd81ab426240b60cc",
+      "width": 1201,
+      "height": 211,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "pf-eq-sampling",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2607.03524v1",
+      "label": "§3.2；pipeline_sd3.py L149–184",
+      "native_sha256": "016d79b2830d43d8bf385e904f1eec2c7ef5c6313344f9a8f537a42cb092b87d",
+      "original_repo_file": "papers/perceptual-flow-matching-2026/historical/016d79b2830d43d8bf385e904f1eec2c7ef5c6313344f9a8f537a42cb092b87d.svg",
+      "display_repo_file": "papers/perceptual-flow-matching-2026/historical/016d79b2830d43d8bf385e904f1eec2c7ef5c6313344f9a8f537a42cb092b87d.png",
+      "display_sha256": "cd635f9cf7a57b31c4f9e0119b6a81b8f0a5689a79609284e3324bd7b2f26136",
+      "width": 801,
+      "height": 225,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "papers": [
+    {
+      "title": "PixelIR: Fidelity-Perception Decoupling via Pixel-Space Image-Residual Flow Matching for Efficient One-Step Real-World Super-Resolution",
+      "authors": [
+        "Bingtian Qiao",
+        "Yue Shi",
+        "Yong Guo",
+        "Wenjun Zhang",
+        "Jiezhang Cao"
+      ],
+      "source": "https://arxiv.org/pdf/2608.30782v1",
+      "source_sha256": "6cb5c086f734dca96c76e568224565803f8cb98627b0ff172a54f3f40e2d8c7e",
+      "source_version": "2608.30782v1"
+    }
+  ],
+  "purpose": "Existing paper evidence and educational formulas; exact live native WebP/SVG and faithful PNG derivatives; fixed primary source.",
+  "assets": [
+    {
+      "id": "pix-common-flow",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.30782v1",
+      "label": "Eq.(1)–(3)；复用已读RF对象区分",
+      "native_sha256": "50e472260067d401951a83f96508d9c7ec576fb2fe1645dfd609d619eef48816",
+      "original_repo_file": "papers/pixelir-2026/historical/50e472260067d401951a83f96508d9c7ec576fb2fe1645dfd609d619eef48816.svg",
+      "display_repo_file": "papers/pixelir-2026/historical/50e472260067d401951a83f96508d9c7ec576fb2fe1645dfd609d619eef48816.png",
+      "display_sha256": "3176846e54d64669d0934b960e44cda0c6c89d0fd4314cb412a79dcacc1d43ac",
+      "width": 2800,
+      "height": 530,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "pix-two-targets",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.30782v1",
+      "label": "Eq.(3)、(5)–(7)，pp3–4",
+      "native_sha256": "841d2917ace37bfa69fbab9e43dd01ac2b63615c5d5625136e6b0635b4f0bd36",
+      "original_repo_file": "papers/pixelir-2026/historical/841d2917ace37bfa69fbab9e43dd01ac2b63615c5d5625136e6b0635b4f0bd36.svg",
+      "display_repo_file": "papers/pixelir-2026/historical/841d2917ace37bfa69fbab9e43dd01ac2b63615c5d5625136e6b0635b4f0bd36.png",
+      "display_sha256": "f134974bdac48bb200d61a87982920b7ecc25a6d90d1dc50985309dc365584a5",
+      "width": 2800,
+      "height": 530,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "pix-teacher-losses",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.30782v1",
+      "label": "Eq.(4)、(8)，pp3–4",
+      "native_sha256": "58606e4c005481164ca31e40e945157440855049aef5eb3712ddc83bce7bc326",
+      "original_repo_file": "papers/pixelir-2026/historical/58606e4c005481164ca31e40e945157440855049aef5eb3712ddc83bce7bc326.svg",
+      "display_repo_file": "papers/pixelir-2026/historical/58606e4c005481164ca31e40e945157440855049aef5eb3712ddc83bce7bc326.png",
+      "display_sha256": "240976d53877375bcbe3512d99ffe36310490d23dc32f63051a9d8aea3ca08ed",
+      "width": 2800,
+      "height": 420,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "pix-token-budget",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.30782v1",
+      "label": "Eq.(9)–(12)，p4",
+      "native_sha256": "8ab9c961a278d9455527953423ca6749ab7824b496379794abfb8f6706ab0196",
+      "original_repo_file": "papers/pixelir-2026/historical/8ab9c961a278d9455527953423ca6749ab7824b496379794abfb8f6706ab0196.svg",
+      "display_repo_file": "papers/pixelir-2026/historical/8ab9c961a278d9455527953423ca6749ab7824b496379794abfb8f6706ab0196.png",
+      "display_sha256": "4acfa4151728be2259f09bd389e2306a4cc806a3c5d921346601c4f3f6b03d17",
+      "width": 2800,
+      "height": 530,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    },
+    {
+      "id": "pix-student",
+      "evidence_kind": "equation",
+      "source_url": "https://arxiv.org/pdf/2608.30782v1",
+      "label": "Eq.(13)–(19)，p4",
+      "native_sha256": "3971dfcab9a49a037869ce985027cbbaacac6af565f25963b9190737d3c46805",
+      "original_repo_file": "papers/pixelir-2026/historical/3971dfcab9a49a037869ce985027cbbaacac6af565f25963b9190737d3c46805.svg",
+      "display_repo_file": "papers/pixelir-2026/historical/3971dfcab9a49a037869ce985027cbbaacac6af565f25963b9190737d3c46805.png",
+      "display_sha256": "133e5e0b14f0c9997c0c4013ac74d530d45cfcab5bcea39fd925776ead611840",
+      "width": 2800,
+      "height": 750,
+      "verified_original_page": null,
+      "verified_original_url": null,
+      "source_verification": "exact live native asset; official fixed PDF visually compared and exact digest",
+      "metadata_only": false
+    }
+  ]
+}
