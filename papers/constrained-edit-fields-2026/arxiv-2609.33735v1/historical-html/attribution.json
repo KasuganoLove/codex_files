@@ -1,0 +1,114 @@
+{
+  "title": "Constrained Edit Fields for Training-Free Flow Editing",
+  "authors": [
+    "Jingxuan Kang",
+    "Yinsong Wang",
+    "Che Liu",
+    "Chen Qin"
+  ],
+  "arxiv": "2609.33735v1",
+  "source": "https://arxiv.org/pdf/2609.33735v1",
+  "source_pdf_sha256": "b642fab1f611a3774cad1af6429bb472fdec772125eefca30defd6d14409faf1",
+  "purpose": "Educational paper explanation. Exact crops from the existing guide, visually re-checked against fixed source pages; retain high-resolution crop and original in-image captions.",
+  "assets": [
+    {
+      "index": 0,
+      "sha256": "56d01c95176c540630d9259bf4bc4fcf84f1aceb6d04ec0ae6850ec2155beb79",
+      "bytes": 532980,
+      "filename": "56d01c95176c540630d9259bf4bc4fcf84f1aceb6d04ec0ae6850ec2155beb79.webp",
+      "label": "原论文 Figure1 · p1。固定PDF500dpi裁图，无损WebP；闭眼编辑与潜在编辑场的定性对照。",
+      "page": 1,
+      "width": 1722,
+      "height": 1194,
+      "source": "https://arxiv.org/pdf/2609.33735v1#page=1"
+    },
+    {
+      "index": 1,
+      "sha256": "d674ce1b3f1793c93823e6c414e06572419a2fcd177c0a980db74d99ff68ee72",
+      "bytes": 476718,
+      "filename": "d674ce1b3f1793c93823e6c414e06572419a2fcd177c0a980db74d99ff68ee72.webp",
+      "label": "原论文 Figure2 · p2。固定PDF600dpi裁图，无损WebP；场累积与像素差诊断，不是全任务统计。",
+      "page": 2,
+      "width": 2058,
+      "height": 1567,
+      "source": "https://arxiv.org/pdf/2609.33735v1#page=2"
+    },
+    {
+      "index": 2,
+      "sha256": "b8325ebdda7f4863632841e95bed7b0c0f5e74010b40e007d66b990d5160337a",
+      "bytes": 243199,
+      "filename": "b8325ebdda7f4863632841e95bed7b0c0f5e74010b40e007d66b990d5160337a.png",
+      "label": "原论文 Figure3 · p3。方法总览与概念向量图。",
+      "page": 3,
+      "width": 1584,
+      "height": 639,
+      "source": "https://arxiv.org/pdf/2609.33735v1#page=3"
+    },
+    {
+      "index": 3,
+      "sha256": "fe228e8d1ebb4610706eb18edf475005795aaedd7276e652ca69052c07ad06fc",
+      "bytes": 69955,
+      "filename": "fe228e8d1ebb4610706eb18edf475005795aaedd7276e652ca69052c07ad06fc.png",
+      "label": "原论文 Figure4 · p4。240dpi从固定PDF裁切，保留原始图、坐标与图题；图表数值差异在下文单列。",
+      "page": 4,
+      "width": 855,
+      "height": 790,
+      "source": "https://arxiv.org/pdf/2609.33735v1#page=4"
+    },
+    {
+      "index": 4,
+      "sha256": "f02a3945d89910a4a619613dfb6721a495bfb8807d81d6ad98b117eef00fc840",
+      "bytes": 697302,
+      "filename": "f02a3945d89910a4a619613dfb6721a495bfb8807d81d6ad98b117eef00fc840.png",
+      "label": "原论文 Figure5 · p6。四组编辑、两种backbone的固定配置定性比较。",
+      "page": 6,
+      "width": 837,
+      "height": 427,
+      "source": "https://arxiv.org/pdf/2609.33735v1#page=6"
+    },
+    {
+      "index": 5,
+      "sha256": "eaa5051270e8e8901c192fea7a94279b201466cd0678e46e97b7539913eec670",
+      "bytes": 533504,
+      "filename": "eaa5051270e8e8901c192fea7a94279b201466cd0678e46e97b7539913eec670.webp",
+      "label": "原论文 Figure6 · p7。固定PDF300dpi裁图，无损WebP；proposal / without replay / with replay。官方HTML对应Figure7。",
+      "page": 7,
+      "width": 1029,
+      "height": 750,
+      "source": "https://arxiv.org/pdf/2609.33735v1#page=7"
+    },
+    {
+      "index": 6,
+      "sha256": "f0067606a3e7291ea2353c6b28f5b548f18769c03328b6a111e47f8905d18045",
+      "bytes": 69463,
+      "filename": "f0067606a3e7291ea2353c6b28f5b548f18769c03328b6a111e47f8905d18045.png",
+      "label": "原论文 Figure7 · p7。分解控制与缩短轨迹比较。240dpi固定PDF裁图；官方HTML的Figure8缺绘图。",
+      "page": 7,
+      "width": 830,
+      "height": 690,
+      "source": "https://arxiv.org/pdf/2609.33735v1#page=7"
+    },
+    {
+      "index": 7,
+      "sha256": "265aeca686d36c6ae1b0d633373c2de0dcc56f5cb99c91cd948332d71540efdc",
+      "bytes": 274685,
+      "filename": "265aeca686d36c6ae1b0d633373c2de0dcc56f5cb99c91cd948332d71540efdc.png",
+      "label": "原论文 FigureA2 · p13。关系定位与删除后补全的两种失败；GT只做事后诊断。",
+      "page": 13,
+      "width": 823,
+      "height": 332,
+      "source": "https://arxiv.org/pdf/2609.33735v1#page=13"
+    },
+    {
+      "index": 8,
+      "sha256": "1efe732f851a09f9fee90a6c1f2dcbbcbf7269dc0be3625f0b876f625ef4bbfb",
+      "bytes": 1528093,
+      "filename": "1efe732f851a09f9fee90a6c1f2dcbbcbf7269dc0be3625f0b876f625ef4bbfb.png",
+      "label": "原论文 FigureA1 · p12。额外十组定性比较；保留所有列与提示。",
+      "page": 12,
+      "width": 837,
+      "height": 1025,
+      "source": "https://arxiv.org/pdf/2609.33735v1#page=12"
+    }
+  ]
+}

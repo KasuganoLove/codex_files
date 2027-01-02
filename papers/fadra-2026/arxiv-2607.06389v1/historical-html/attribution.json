@@ -1,0 +1,203 @@
+{
+  "title": "FADRA: Frequency-Aware Diffusion with Residual Adaptation for Video Face Restoration",
+  "authors": [
+    "Jin Jiang",
+    "Jia Wang",
+    "Panwen Hu",
+    "Weiran Zhao",
+    "Shengcai Liao"
+  ],
+  "arxiv": "2607.06389v1",
+  "source": "https://arxiv.org/pdf/2607.06389v1",
+  "source_pdf_sha256": "d693dc5d29f43bcb5d4aa95f2d4bfd28ba8b1f467516495944b445facf7e37fb",
+  "purpose": "Educational paper explanation. Exact crops from the existing guide, visually re-checked against fixed source pages; retain high-resolution crop and original in-image captions.",
+  "assets": [
+    {
+      "index": 0,
+      "sha256": "b1b436fd165e2e362bf4ff0cba06f7ade19024efaa83d7582affa979183f9bf6",
+      "bytes": 83914,
+      "filename": "b1b436fd165e2e362bf4ff0cba06f7ade19024efaa83d7582affa979183f9bf6.png",
+      "label": "FADRA原图1，PDF第1页",
+      "page": 1,
+      "width": 383,
+      "height": 288,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=1"
+    },
+    {
+      "index": 1,
+      "sha256": "df7a587414966f8cad261550dc05f0de47974e9056b7b3885065ad93be67ed76",
+      "bytes": 138752,
+      "filename": "df7a587414966f8cad261550dc05f0de47974e9056b7b3885065ad93be67ed76.png",
+      "label": "FADRA原图2，PDF第3页",
+      "page": 3,
+      "width": 787,
+      "height": 511,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=3"
+    },
+    {
+      "index": 2,
+      "sha256": "0783ef3dc0b7a46376a2bf81d2f1ad257032ca15a55d949b96d29c6403cd15ce",
+      "bytes": 71164,
+      "filename": "0783ef3dc0b7a46376a2bf81d2f1ad257032ca15a55d949b96d29c6403cd15ce.png",
+      "label": "FADRA原图3，PDF第4页",
+      "page": 4,
+      "width": 786,
+      "height": 256,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=4"
+    },
+    {
+      "index": 3,
+      "sha256": "e125cda5e9f6e658b60d58c2ff96e6ca64ce052c85cbd999050442a709c3c36e",
+      "bytes": 111818,
+      "filename": "e125cda5e9f6e658b60d58c2ff96e6ca64ce052c85cbd999050442a709c3c36e.png",
+      "label": "FADRA原表1 p6",
+      "page": 6,
+      "width": 788,
+      "height": 359,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=6"
+    },
+    {
+      "index": 4,
+      "sha256": "e08d10e848df2227232c64a37d7ee157fe3dabf180a800f4cf14f4848762c694",
+      "bytes": 29881,
+      "filename": "e08d10e848df2227232c64a37d7ee157fe3dabf180a800f4cf14f4848762c694.png",
+      "label": "FADRA原表2 p6",
+      "page": 6,
+      "width": 781,
+      "height": 127,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=6"
+    },
+    {
+      "index": 5,
+      "sha256": "bd3089ccf9130b485abd3153e5ac89eca452d58f37b015d9be04f8710c12076c",
+      "bytes": 878534,
+      "filename": "bd3089ccf9130b485abd3153e5ac89eca452d58f37b015d9be04f8710c12076c.png",
+      "label": "FADRA原图4，PDF第7页",
+      "page": 7,
+      "width": 790,
+      "height": 835,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=7"
+    },
+    {
+      "index": 6,
+      "sha256": "a070edc98d5c5bb889c18d25349b15274caa534fcca434089998dfd1420b00c4",
+      "bytes": 919088,
+      "filename": "a070edc98d5c5bb889c18d25349b15274caa534fcca434089998dfd1420b00c4.png",
+      "label": "FADRA原图5，PDF第8页",
+      "page": 8,
+      "width": 791,
+      "height": 821,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=8"
+    },
+    {
+      "index": 7,
+      "sha256": "76b7eaf6b6b8f9e0615fb3348fcee163e406125521f54b6d64b69983a8d5a1b1",
+      "bytes": 19746,
+      "filename": "76b7eaf6b6b8f9e0615fb3348fcee163e406125521f54b6d64b69983a8d5a1b1.png",
+      "label": "FADRA原表3 p9",
+      "page": 9,
+      "width": 381,
+      "height": 154,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=9"
+    },
+    {
+      "index": 8,
+      "sha256": "3ad71c163e5881817b0184d43f82394f837644635f270243b755b4fb757824b0",
+      "bytes": 805557,
+      "filename": "3ad71c163e5881817b0184d43f82394f837644635f270243b755b4fb757824b0.png",
+      "label": "FADRA原图6，PDF第9页",
+      "page": 9,
+      "width": 789,
+      "height": 736,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=9"
+    },
+    {
+      "index": 9,
+      "sha256": "df2e22cfbbb9bb82c2ba7758fe670900b42d996376d6dd74e59e59f7d1e6e0d3",
+      "bytes": 22369,
+      "filename": "df2e22cfbbb9bb82c2ba7758fe670900b42d996376d6dd74e59e59f7d1e6e0d3.png",
+      "label": "FADRA原表4 p9",
+      "page": 9,
+      "width": 392,
+      "height": 167,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=9"
+    },
+    {
+      "index": 10,
+      "sha256": "34eb27e46c7ee4a689d041fdf5e19f77d497a3461002e77a0e1810869b1e4969",
+      "bytes": 61089,
+      "filename": "34eb27e46c7ee4a689d041fdf5e19f77d497a3461002e77a0e1810869b1e4969.png",
+      "label": "FADRA原表5 p10",
+      "page": 10,
+      "width": 783,
+      "height": 205,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=10"
+    },
+    {
+      "index": 11,
+      "sha256": "aa4f00df6ccd49cc7c17018e9687a643184e24623fa243670a5595d7e428464d",
+      "bytes": 27617,
+      "filename": "aa4f00df6ccd49cc7c17018e9687a643184e24623fa243670a5595d7e428464d.png",
+      "label": "FADRA原表6 p10",
+      "page": 10,
+      "width": 380,
+      "height": 179,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=10"
+    },
+    {
+      "index": 12,
+      "sha256": "844f8493df144353a6f4cf216aa8a29df04b5b05675d8c8013c89b84cb6cc804",
+      "bytes": 23188,
+      "filename": "844f8493df144353a6f4cf216aa8a29df04b5b05675d8c8013c89b84cb6cc804.png",
+      "label": "FADRA原表7 p10",
+      "page": 10,
+      "width": 390,
+      "height": 148,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=10"
+    },
+    {
+      "index": 13,
+      "sha256": "4908f80ed4e3db0114c05809e6b0903ea80cd8a5a00e325567b23f682ff920fb",
+      "bytes": 326806,
+      "filename": "4908f80ed4e3db0114c05809e6b0903ea80cd8a5a00e325567b23f682ff920fb.png",
+      "label": "FADRA原图7，PDF第11页",
+      "page": 11,
+      "width": 789,
+      "height": 424,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=11"
+    },
+    {
+      "index": 14,
+      "sha256": "a4149ce18f0105dc5fe8ad3de7833d540679aad499f0ce8aff343d0a8b28c221",
+      "bytes": 40686,
+      "filename": "a4149ce18f0105dc5fe8ad3de7833d540679aad499f0ce8aff343d0a8b28c221.png",
+      "label": "FADRA原表8 p11",
+      "page": 11,
+      "width": 387,
+      "height": 282,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=11"
+    },
+    {
+      "index": 15,
+      "sha256": "dce8bee034972fc0c26d3e309bc0e945d9767fa8d846a27af7ef5649c50a0335",
+      "bytes": 11519,
+      "filename": "dce8bee034972fc0c26d3e309bc0e945d9767fa8d846a27af7ef5649c50a0335.png",
+      "label": "FADRA原表9 p12",
+      "page": 12,
+      "width": 386,
+      "height": 116,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=12"
+    },
+    {
+      "index": 16,
+      "sha256": "61b6b0f9759f623166c7c64cc3b7974a9cfb432e2ac2e052c82b6cdc307de89e",
+      "bytes": 15748,
+      "filename": "61b6b0f9759f623166c7c64cc3b7974a9cfb432e2ac2e052c82b6cdc307de89e.png",
+      "label": "FADRA原表10 p12",
+      "page": 12,
+      "width": 391,
+      "height": 139,
+      "source": "https://arxiv.org/pdf/2607.06389v1#page=12"
+    }
+  ]
+}
